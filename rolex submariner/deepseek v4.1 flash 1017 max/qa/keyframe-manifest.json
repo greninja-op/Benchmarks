@@ -1,0 +1,4569 @@
+{
+  "url": "http://localhost:4173/?qa=1",
+  "capturedAt": "2026-11-29T16:50:36+0530",
+  "renderer": "Chromium headless + SwiftShader (software WebGL2)",
+  "frozenClockSeconds": 18.4,
+  "entries": [
+    {
+      "capture": "qa/screenshots/desktop/phase-01-arrival-p000-enter-v-final.webp",
+      "frameId": "p0000",
+      "pdfPage": 3,
+      "phase": "arrival",
+      "phaseTitle": "Arrival in the studio",
+      "scrollProgress": 0,
+      "camera": {
+        "position": [
+          0.012,
+          0.048,
+          0.086
+        ],
+        "target": [
+          0,
+          0.004,
+          0
+        ],
+        "quaternion": [
+          -0.23180262489553216,
+          0.06736857834828487,
+          0.01609431479083139,
+          0.9702937651939673
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -46,
+          2,
+          -92
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -1.0570122357123173,
+        "hourAngle": -5.324072108959015,
+        "dateIndex": 0,
+        "dateValue": 28,
+        "crownPull": 0,
+        "crownSpin": 0,
+        "bezelAngle": 0,
+        "run": 1,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 2.1,
+        "fillIntensity": 0.9,
+        "rimIntensity": 1.4,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#f7f8fa",
+        "bgBottom": "#dce8f2",
+        "keyIntensity": 2.1,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "arrival",
+        "title": "Arrival in the studio"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 30,
+        "drawCalls": 691,
+        "triangles": 483794,
+        "programs": 80,
+        "frameTimeMs": 67.39
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-01-arrival-p030-rise-v-final.webp",
+      "frameId": "p0030",
+      "pdfPage": 3,
+      "phase": "arrival",
+      "phaseTitle": "Arrival in the studio",
+      "scrollProgress": 0.03,
+      "camera": {
+        "position": [
+          0.012,
+          0.047,
+          0.086
+        ],
+        "target": [
+          0,
+          0.004,
+          0
+        ],
+        "quaternion": [
+          -0.22733393678713767,
+          0.06744194630206617,
+          0.015784048791251105,
+          0.9713504665503622
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -46,
+          2,
+          -92
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "mechanical": {
+        "secondsAngle": -2.9583330821303884,
+        "minuteAngle": -0.9919718405660315,
+        "hourAngle": -5.318652076030158,
+        "dateIndex": -0.035661013044605054,
+        "dateValue": 28,
+        "crownPull": -0.006031090569235012,
+        "crownSpin": -0.2096719993656056,
+        "bezelAngle": 0,
+        "run": 1.014950982137136,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 2.1,
+        "fillIntensity": 0.9,
+        "rimIntensity": 1.4,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#f7f8fa",
+        "bgBottom": "#dce8f2",
+        "keyIntensity": 2.1,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "arrival",
+        "title": "Arrival in the studio"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 20,
+        "drawCalls": 691,
+        "triangles": 483794,
+        "programs": 80,
+        "frameTimeMs": 82.38
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-01-arrival-p060-hero-v-final.webp",
+      "frameId": "p0060",
+      "pdfPage": 3,
+      "phase": "arrival",
+      "phaseTitle": "Arrival in the studio",
+      "scrollProgress": 0.06,
+      "camera": {
+        "position": [
+          0.011,
+          0.046,
+          0.086
+        ],
+        "target": [
+          0,
+          0.004,
+          0
+        ],
+        "quaternion": [
+          -0.22319533338739422,
+          0.061955121459502695,
+          0.014216211053483977,
+          0.972698979860836
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -45,
+          2,
+          -92
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "mechanical": {
+        "secondsAngle": -6.152285613280012,
+        "minuteAngle": -0.8356807417816794,
+        "hourAngle": -5.305627817798128,
+        "dateIndex": -0.10283640971002389,
+        "dateValue": 28,
+        "crownPull": -0.019940946853193222,
+        "crownSpin": -0.6939709389699336,
+        "bezelAngle": 0,
+        "run": 1.0506502660156039,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 2.1,
+        "fillIntensity": 0.9,
+        "rimIntensity": 1.4,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#f7f8fa",
+        "bgBottom": "#dce8f2",
+        "keyIntensity": 2.1,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "arrival",
+        "title": "Arrival in the studio"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 17,
+        "drawCalls": 691,
+        "triangles": 483794,
+        "programs": 80,
+        "frameTimeMs": 87.92
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-02-date-p100-dial-v-final.webp",
+      "frameId": "p0100",
+      "pdfPage": 4,
+      "phase": "date",
+      "phaseTitle": "Date / sapphire optics",
+      "scrollProgress": 0.1,
+      "camera": {
+        "position": [
+          0.004,
+          0.012,
+          0.1
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.05961988933419736,
+          0.01995244253061282,
+          0.001191921208755425,
+          0.998021015889281
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -4.504010695187163,
+          -0.16844919786096268,
+          -7.262366310160423
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "DATE_SETTING",
+      "mechanical": {
+        "secondsAngle": -3.743731245527837,
+        "minuteAngle": -0.5860176661068345,
+        "hourAngle": -5.284822561491891,
+        "dateIndex": -0.1382209807930429,
+        "dateValue": 28,
+        "crownPull": -0.039897387837585514,
+        "crownSpin": -1.391707947166523,
+        "bezelAngle": 0,
+        "run": 1.106792729550972,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.45,
+        "fillIntensity": 0.6,
+        "rimIntensity": 1.8,
+        "envIntensity": 0.78,
+        "exposure": 1.02,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#102b46",
+        "bgBottom": "#081c30",
+        "keyIntensity": 1.45,
+        "envIntensity": 0.78,
+        "exposure": 1.02,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "date",
+        "title": "Date / sapphire optics"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 15,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 80,
+        "frameTimeMs": 91.18
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-02-date-p120-date-focus-v-final.webp",
+      "frameId": "p0120",
+      "pdfPage": 4,
+      "phase": "date",
+      "phaseTitle": "Date / sapphire optics",
+      "scrollProgress": 0.12,
+      "camera": {
+        "position": [
+          0.004,
+          0.006,
+          0.098
+        ],
+        "target": [
+          0.001,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.030551468094749783,
+          0.015293602745617054,
+          0.0004675150091087835,
+          0.9994160769879734
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0.21503429247031175,
+          0.3046118334740162,
+          0.7017055342847187
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "DATE_SETTING",
+      "mechanical": {
+        "secondsAngle": -3.796091123087667,
+        "minuteAngle": -0.48232695322574776,
+        "hourAngle": -5.276181668751802,
+        "dateIndex": -0.09288449909292489,
+        "dateValue": 28,
+        "crownPull": -0.046296464022798245,
+        "crownSpin": -1.6181472879398222,
+        "bezelAngle": 0,
+        "run": 1.129371763798892,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.4344726562499999,
+        "fillIntensity": 0.5896484375,
+        "rimIntensity": 1.820703125,
+        "envIntensity": 0.7634375,
+        "exposure": 1.0220703125,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#0f2a44",
+        "bgBottom": "#081b2e",
+        "keyIntensity": 1.4344726562499999,
+        "envIntensity": 0.7634375,
+        "exposure": 1.0220703125,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.015527343749999988,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.015527343749999988,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "date",
+        "title": "Date / sapphire optics"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 14,
+        "drawCalls": 718,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 91.45
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-02-date-p140-date-29-v-final.webp",
+      "frameId": "p0140",
+      "pdfPage": 4,
+      "phase": "date",
+      "phaseTitle": "Date / sapphire optics",
+      "scrollProgress": 0.14,
+      "camera": {
+        "position": [
+          0.01760416666666667,
+          0.002459999999999999,
+          0.06468333333333331
+        ],
+        "target": [
+          0.011330833333333333,
+          0,
+          0.001253333333333334
+        ],
+        "quaternion": [
+          -0.0192631132700552,
+          0.04926142169992251,
+          0.0009502590027869926,
+          0.9985996904701476
+        ],
+        "fov": 27.88333333333333
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -0.1839336218400838,
+          1.0288304766843621,
+          1.5593456317438217
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "DATE_SETTING",
+      "mechanical": {
+        "secondsAngle": -6.086835766330224,
+        "minuteAngle": -0.4157405453700771,
+        "hourAngle": -5.270632801430496,
+        "dateIndex": 0.35170364724480835,
+        "dateValue": 28,
+        "crownPull": -0.047830383011505426,
+        "crownSpin": -1.6772089296120203,
+        "bezelAngle": 0,
+        "run": 1.1428649404215228,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.375,
+        "fillIntensity": 0.5499999999999999,
+        "rimIntensity": 1.9000000000000001,
+        "envIntensity": 0.7,
+        "exposure": 1.03,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#0c243c",
+        "bgBottom": "#061627",
+        "keyIntensity": 1.375,
+        "envIntensity": 0.7,
+        "exposure": 1.03,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.07500000000000007,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.07500000000000007,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "date",
+        "title": "Date / sapphire optics"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 12,
+        "drawCalls": 710,
+        "triangles": 489678,
+        "programs": 81,
+        "frameTimeMs": 94.26
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-02-date-p160-date-30-v-final.webp",
+      "frameId": "p0160",
+      "pdfPage": 4,
+      "phase": "date",
+      "phaseTitle": "Date / sapphire optics",
+      "scrollProgress": 0.16,
+      "camera": {
+        "position": [
+          0.017803571428571426,
+          0.0013589285714285708,
+          0.05586607142857143
+        ],
+        "target": [
+          0.011639732142857143,
+          0,
+          0.0014446428571428572
+        ],
+        "quaternion": [
+          -0.012383337908892783,
+          0.05635610345811998,
+          0.0006990414931270856,
+          0.9983336886463577
+        ],
+        "fov": 26.696428571428573
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -1.6684910890307785,
+          2.3226747422251868,
+          0.7017055342847203
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "DATE_SETTING",
+      "mechanical": {
+        "secondsAngle": -5.353797480492606,
+        "minuteAngle": -0.40351625883068987,
+        "hourAngle": -5.269614110885546,
+        "dateIndex": 1.417970896527091,
+        "dateValue": 29,
+        "crownPull": -0.042639849059819546,
+        "crownSpin": -1.5045741795197887,
+        "bezelAngle": 0,
+        "run": 1.1432039649597798,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.31552734375,
+        "fillIntensity": 0.5103515625,
+        "rimIntensity": 1.979296875,
+        "envIntensity": 0.6365624999999999,
+        "exposure": 1.0379296875000001,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#091e33",
+        "bgBottom": "#04111e",
+        "keyIntensity": 1.31552734375,
+        "envIntensity": 0.6365624999999999,
+        "exposure": 1.0379296875000001,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.13447265625000002,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.13447265625000002,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "date",
+        "title": "Date / sapphire optics"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 696,
+        "triangles": 485950,
+        "programs": 81,
+        "frameTimeMs": 97.43
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-03-crown-p180-crown-approach-v-final.webp",
+      "frameId": "p0180",
+      "pdfPage": 5,
+      "phase": "crown",
+      "phaseTitle": "Crown / time adjustment",
+      "scrollProgress": 0.18,
+      "camera": {
+        "position": [
+          0.03,
+          0.008,
+          0.085
+        ],
+        "target": [
+          0.006,
+          0,
+          0.001
+        ],
+        "quaternion": [
+          -0.04520246673587445,
+          0.13855665550258242,
+          0.006330828976296051,
+          0.9893021332340307
+        ],
+        "fov": 30
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -3,
+          6,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "mechanical": {
+        "secondsAngle": -2.631083847381452,
+        "minuteAngle": -0.4629119098985011,
+        "hourAngle": -5.274563748474532,
+        "dateIndex": 2.01881957661438,
+        "dateValue": 30,
+        "crownPull": -0.028865566423853153,
+        "crownSpin": -1.035924344999799,
+        "bezelAngle": 0,
+        "run": 1.1263205429545784,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.3,
+        "fillIntensity": 0.5,
+        "rimIntensity": 2,
+        "envIntensity": 0.62,
+        "exposure": 1.04,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#081c30",
+        "bgBottom": "#040f1b",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.04,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.15,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.15,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "crown",
+        "title": "Crown / time adjustment"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 718,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 98.7
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-03-crown-p210-crown-unscrewed-v-final.webp",
+      "frameId": "p0210",
+      "pdfPage": 5,
+      "phase": "crown",
+      "phaseTitle": "Crown / time adjustment",
+      "scrollProgress": 0.21,
+      "camera": {
+        "position": [
+          0.05800000000000001,
+          0.014,
+          0.055
+        ],
+        "target": [
+          0.019,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.0973660769193109,
+          0.30194614490307287,
+          0.031017415116798605,
+          0.9478324179953899
+        ],
+        "fov": 29
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -4,
+          26,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "CROWN_UNSCREWING",
+      "mechanical": {
+        "secondsAngle": -5.733406592801373,
+        "minuteAngle": -0.7240442426499875,
+        "hourAngle": -5.29632477620382,
+        "dateIndex": 2.0492272227997494,
+        "dateValue": 30,
+        "crownPull": 0.2428429065300893,
+        "crownSpin": 8.077890261155591,
+        "bezelAngle": 0,
+        "run": 1.0598039285485445,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.3,
+        "fillIntensity": 0.5,
+        "rimIntensity": 1.9896484375,
+        "envIntensity": 0.62,
+        "exposure": 1.03896484375,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#081d31",
+        "bgBottom": "#040f1b",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.03896484375,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.14482421874999998,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.14482421874999998,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "crown",
+        "title": "Crown / time adjustment"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 14,
+        "drawCalls": 718,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 94.05
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-03-crown-p230-crown-pulled-v-final.webp",
+      "frameId": "p0230",
+      "pdfPage": 5,
+      "phase": "crown",
+      "phaseTitle": "Crown / time adjustment",
+      "scrollProgress": 0.23,
+      "camera": {
+        "position": [
+          0.066,
+          0.012,
+          0.046
+        ],
+        "target": [
+          0.023,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.0874551415623832,
+          0.3654388341664684,
+          0.03451070588366949,
+          0.926075087601846
+        ],
+        "fov": 28
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -4,
+          32,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "TIME_SETTING",
+      "mechanical": {
+        "secondsAngle": -5.7308932758876345,
+        "minuteAngle": -1.0379926840083962,
+        "hourAngle": -5.3224871463170205,
+        "dateIndex": 2.0668807747746896,
+        "dateValue": 30,
+        "crownPull": 0.949117415287628,
+        "crownSpin": 12.808622989054072,
+        "bezelAngle": 0,
+        "run": 0.1145354294827978,
+        "secondsRunning": 0
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.3,
+        "fillIntensity": 0.5,
+        "rimIntensity": 1.9653380594135803,
+        "envIntensity": 0.62,
+        "exposure": 1.036533805941358,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#091e33",
+        "bgBottom": "#04101c",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.036533805941358,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.13266902970679012,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.13266902970679012,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "crown",
+        "title": "Crown / time adjustment"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 12,
+        "drawCalls": 706,
+        "triangles": 488966,
+        "programs": 81,
+        "frameTimeMs": 97.17
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-03-crown-p260-time-setting-v-final.webp",
+      "frameId": "p0260",
+      "pdfPage": 5,
+      "phase": "crown",
+      "phaseTitle": "Crown / time adjustment",
+      "scrollProgress": 0.26,
+      "camera": {
+        "position": [
+          0.052,
+          0.017,
+          0.064
+        ],
+        "target": [
+          0.007,
+          0,
+          0.001
+        ],
+        "quaternion": [
+          -0.1027184307172974,
+          0.3033969208322762,
+          0.032917667385858614,
+          0.9467394887688709
+        ],
+        "fov": 30
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -3,
+          18,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "TIME_SETTING",
+      "mechanical": {
+        "secondsAngle": -2.7767247828496697,
+        "minuteAngle": -5.805865277962119,
+        "hourAngle": -5.719809862479833,
+        "dateIndex": 2.0896373384226843,
+        "dateValue": 30,
+        "crownPull": 1.1487525837535333,
+        "crownSpin": 14.948119986729974,
+        "bezelAngle": 0,
+        "run": -0.2168042572237169,
+        "secondsRunning": 0
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.3,
+        "fillIntensity": 0.5,
+        "rimIntensity": 1.9209876543209876,
+        "envIntensity": 0.62,
+        "exposure": 1.0320987654320988,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#0a2136",
+        "bgBottom": "#05111e",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.0320987654320988,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.11049382716049383,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.11049382716049383,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "crown",
+        "title": "Crown / time adjustment"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 718,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 98.88
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-03-crown-p280-reseal-v-final.webp",
+      "frameId": "p0280",
+      "pdfPage": 5,
+      "phase": "crown",
+      "phaseTitle": "Crown / time adjustment",
+      "scrollProgress": 0.28,
+      "camera": {
+        "position": [
+          0.051,
+          0.014,
+          0.06
+        ],
+        "target": [
+          0.015,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.09499983415707348,
+          0.2656334702305429,
+          0.026313430734269835,
+          0.9590211125759435
+        ],
+        "fov": 29
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -3,
+          24,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "TIME_SETTING",
+      "mechanical": {
+        "secondsAngle": -0.5888810709433655,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1024446110917205,
+        "dateValue": 30,
+        "crownPull": 0.17330603281016096,
+        "crownSpin": 4.473612732095415,
+        "bezelAngle": 0,
+        "run": -0.04653062474792004,
+        "secondsRunning": 0
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.3,
+        "fillIntensity": 0.5,
+        "rimIntensity": 1.9035493827160492,
+        "envIntensity": 0.62,
+        "exposure": 1.0303549382716048,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#0a2238",
+        "bgBottom": "#05121f",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.0303549382716048,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.10177469135802467,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.10177469135802467,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "crown",
+        "title": "Crown / time adjustment"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 718,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 99.56
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-03-crown-p300-normal-v-final.webp",
+      "frameId": "p0300",
+      "pdfPage": 6,
+      "phase": "bezel",
+      "phaseTitle": "Bezel / transition to engineering",
+      "scrollProgress": 0.3,
+      "camera": {
+        "position": [
+          0.038,
+          0.012,
+          0.076
+        ],
+        "target": [
+          0.008,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.07156416340435139,
+          0.1863788206974619,
+          0.013613395232708906,
+          0.9797735356611226
+        ],
+        "fov": 30
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          8,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.113455859774376,
+        "dateValue": 30,
+        "crownPull": -0.02225744509668112,
+        "crownSpin": 0.28992582567046443,
+        "bezelAngle": 0,
+        "run": 1.0670277675840978,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.3,
+        "fillIntensity": 0.5,
+        "rimIntensity": 1.9,
+        "envIntensity": 0.62,
+        "exposure": 1.03,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#0a2238",
+        "bgBottom": "#05121f",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.03,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.1,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.1,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "bezel",
+        "title": "Bezel / transition to engineering"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 718,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 99.81
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-04-bezel-p320-bezel-macro-v-final.webp",
+      "frameId": "p0320",
+      "pdfPage": 6,
+      "phase": "bezel",
+      "phaseTitle": "Bezel / transition to engineering",
+      "scrollProgress": 0.32,
+      "camera": {
+        "position": [
+          0.028,
+          0.062,
+          0.082
+        ],
+        "target": [
+          0,
+          0.004,
+          0.002
+        ],
+        "quaternion": [
+          -0.2913944162325608,
+          0.160057705106089,
+          0.049521236385651216,
+          0.9418165810663421
+        ],
+        "fov": 29
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -10,
+          2,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1227525060340664,
+        "dateValue": 30,
+        "crownPull": -0.04571406682714261,
+        "crownSpin": -0.011561324582131882,
+        "bezelAngle": 0.10471975511965978,
+        "run": 1.1802069724770643,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.6570187471422049,
+        "fillIntensity": 0.7380124980948033,
+        "rimIntensity": 1.6223187522227296,
+        "envIntensity": 0.8104099984758426,
+        "exposure": 1.0180993750952598,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#9a9fa5",
+        "bgBottom": "#91979e",
+        "keyIntensity": 1.6570187471422049,
+        "envIntensity": 0.8104099984758426,
+        "exposure": 1.0180993750952598,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.0603312503175328,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.0603312503175328,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "bezel",
+        "title": "Bezel / transition to engineering"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 720,
+        "triangles": 492890,
+        "programs": 81,
+        "frameTimeMs": 99.92
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-04-bezel-p340-widen-v-final.webp",
+      "frameId": "p0340",
+      "pdfPage": 6,
+      "phase": "bezel",
+      "phaseTitle": "Bezel / transition to engineering",
+      "scrollProgress": 0.34,
+      "camera": {
+        "position": [
+          0.052,
+          0.04,
+          0.096
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.1693377177103023,
+          0.24189292604042206,
+          0.042916536011377515,
+          0.954447861660894
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -3,
+          -4,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1304159714342115,
+        "dateValue": 30,
+        "crownPull": -0.06634268376884932,
+        "crownSpin": -0.2767002268022696,
+        "bezelAngle": 0.3141592653589793,
+        "run": 1.2189152293577983,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 2.1896204846822136,
+        "fillIntensity": 1.0930803231214758,
+        "rimIntensity": 1.2080729563582784,
+        "envIntensity": 1.0944642584971807,
+        "exposure": 1.0003459838439261,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#e7ecf1",
+        "bgBottom": "#dbe3eb",
+        "keyIntensity": 2.1896204846822136,
+        "envIntensity": 1.0944642584971807,
+        "exposure": 1.0003459838439261,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.001153279479754049,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.001153279479754049,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "bezel",
+        "title": "Bezel / transition to engineering"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 13,
+        "drawCalls": 719,
+        "triangles": 492890,
+        "programs": 81,
+        "frameTimeMs": 94.82
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-05-front-explosion-p360-side-rest-v-final.webp",
+      "frameId": "p0360",
+      "pdfPage": 7,
+      "phase": "front-explosion",
+      "phaseTitle": "The anatomy / front explosion",
+      "scrollProgress": 0.36,
+      "camera": {
+        "position": [
+          0.1,
+          0.032,
+          0.114
+        ],
+        "target": [
+          0.004,
+          -0.002,
+          0
+        ],
+        "quaternion": [
+          -0.1051287133697929,
+          0.3406937802384955,
+          0.03836859455698492,
+          0.9334899853151812
+        ],
+        "fov": 32
+      },
+      "watch": {
+        "position": [
+          0.004,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          -12,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1365276775382265,
+        "dateValue": 30,
+        "crownPull": -0.08427155010723227,
+        "crownSpin": -0.5071393276127352,
+        "bezelAngle": 0.3141592653589793,
+        "run": 1.1871892354740061,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 2.4,
+        "fillIntensity": 1.2,
+        "rimIntensity": 1,
+        "envIntensity": 1.15,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f0f2f5",
+        "keyIntensity": 2.4,
+        "envIntensity": 1.15,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "front-explosion",
+        "title": "The anatomy / front explosion"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 719,
+        "triangles": 492890,
+        "programs": 81,
+        "frameTimeMs": 98.07
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-05-front-explosion-p390-release-v-final.webp",
+      "frameId": "p0390",
+      "pdfPage": 7,
+      "phase": "front-explosion",
+      "phaseTitle": "The anatomy / front explosion",
+      "scrollProgress": 0.39,
+      "camera": {
+        "position": [
+          0.135,
+          0.03799999999999999,
+          0.092
+        ],
+        "target": [
+          0,
+          -0.004,
+          0.004
+        ],
+        "quaternion": [
+          -0.11177895216459702,
+          0.4725382780802632,
+          0.06056680371983379,
+          0.8720921418572051
+        ],
+        "fov": 32
+      },
+      "watch": {
+        "position": [
+          0.003,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1429637976839837,
+        "dateValue": 30,
+        "crownPull": -0.1063833732642052,
+        "crownSpin": -0.7913418281726479,
+        "bezelAngle": 0.3141592653589793,
+        "run": 1.0163662996941898,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0.14,
+        "rearOpen": 0,
+        "spread": 0.03650000000000007
+      },
+      "lightingState": {
+        "keyIntensity": 2.3981924052214123,
+        "fillIntensity": 1.1990962026107062,
+        "rimIntensity": 1,
+        "envIntensity": 1.149096202610706,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f0f2f5",
+        "keyIntensity": 2.3981924052214123,
+        "envIntensity": 1.149096202610706,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "front-explosion",
+        "title": "The anatomy / front explosion"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 99.19
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-05-front-explosion-p420-layers-v-final.webp",
+      "frameId": "p0420",
+      "pdfPage": 7,
+      "phase": "front-explosion",
+      "phaseTitle": "The anatomy / front explosion",
+      "scrollProgress": 0.42,
+      "camera": {
+        "position": [
+          0.168,
+          0.041999999999999996,
+          0.062
+        ],
+        "target": [
+          0,
+          -0.004,
+          0.01
+        ],
+        "quaternion": [
+          -0.10267835761848342,
+          0.5885806545912157,
+          0.07570303167912643,
+          0.7983101019731218
+        ],
+        "fov": 33
+      },
+      "watch": {
+        "position": [
+          0.001,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          15,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.146366455707672,
+        "dateValue": 30,
+        "crownPull": -0.12314218735674944,
+        "crownSpin": -1.0067422878139778,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.04672455317530742,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0.58,
+        "rearOpen": 0,
+        "spread": 0.1
+      },
+      "lightingState": {
+        "keyIntensity": 2.3884689799782266,
+        "fillIntensity": 1.1942344899891133,
+        "rimIntensity": 1,
+        "envIntensity": 1.1442344899891133,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f0f2f5",
+        "keyIntensity": 2.3884689799782266,
+        "envIntensity": 1.1442344899891133,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "front-explosion",
+        "title": "The anatomy / front explosion"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 99.64
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-05-front-explosion-p460-explosion-v-final.webp",
+      "frameId": "p0460",
+      "pdfPage": 7,
+      "phase": "front-explosion",
+      "phaseTitle": "The anatomy / front explosion",
+      "scrollProgress": 0.46,
+      "camera": {
+        "position": [
+          0.185,
+          0.045,
+          0.035
+        ],
+        "target": [
+          0,
+          -0.002,
+          0.018
+        ],
+        "quaternion": [
+          -0.09129324924557099,
+          0.6688122311761973,
+          0.083288775152288,
+          0.7330884817025396
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          20,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1466595733359743,
+        "dateValue": 30,
+        "crownPull": -0.13790851923937833,
+        "crownSpin": -1.1965334423175487,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.1866472303206998,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 1,
+        "rearOpen": 0,
+        "spread": 0.18
+      },
+      "lightingState": {
+        "keyIntensity": 2.3620902739335055,
+        "fillIntensity": 1.1810451369667527,
+        "rimIntensity": 1,
+        "envIntensity": 1.1310451369667527,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f0f2f5",
+        "keyIntensity": 2.3620902739335055,
+        "envIntensity": 1.1310451369667527,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "front-explosion",
+        "title": "The anatomy / front explosion"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 99.84
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-06-rear-reassembly-p490-orbit-v-final.webp",
+      "frameId": "p0490",
+      "pdfPage": 8,
+      "phase": "rear-reassembly",
+      "phaseTitle": "Rear architecture / reassembly",
+      "scrollProgress": 0.49,
+      "camera": {
+        "position": [
+          0.15,
+          0.044,
+          0
+        ],
+        "target": [
+          0,
+          0,
+          0.008
+        ],
+        "quaternion": [
+          -0.09769297049349891,
+          0.7183391581392135,
+          0.10304210470444317,
+          0.6810486488189231
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          20,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1440528110946904,
+        "dateValue": 30,
+        "crownPull": -0.14386031503203822,
+        "crownSpin": -1.2730316684062688,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.19721534731905196,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 1.051965811965812,
+        "rearOpen": 0.08,
+        "spread": 0.36
+      },
+      "lightingState": {
+        "keyIntensity": 2.3379097260664943,
+        "fillIntensity": 1.1689548630332471,
+        "rimIntensity": 1,
+        "envIntensity": 1.1189548630332473,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.3379097260664943,
+        "envIntensity": 1.1189548630332473,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "rear-reassembly",
+        "title": "Rear architecture / reassembly"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 14,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 94.89
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-06-rear-reassembly-p520-rear-v-final.webp",
+      "frameId": "p0520",
+      "pdfPage": 8,
+      "phase": "rear-reassembly",
+      "phaseTitle": "Rear architecture / reassembly",
+      "scrollProgress": 0.52,
+      "camera": {
+        "position": [
+          0.02,
+          0.03599999999999999,
+          -0.108
+        ],
+        "target": [
+          0,
+          -0.004,
+          -0.026
+        ],
+        "quaternion": [
+          -0.026190579360563914,
+          0.9686460376454634,
+          0.2179105852071168,
+          0.11642114997367618
+        ],
+        "fov": 33
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.139328579319784,
+        "dateValue": 30,
+        "crownPull": -0.14590196134636882,
+        "crownSpin": -1.2992728780827631,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.13580428444669806,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 1.0393162393162394,
+        "rearOpen": 0.85,
+        "spread": 0.95
+      },
+      "lightingState": {
+        "keyIntensity": 2.316887959513655,
+        "fillIntensity": 1.1584439797568276,
+        "rimIntensity": 1,
+        "envIntensity": 1.1084439797568277,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.316887959513655,
+        "envIntensity": 1.1084439797568277,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "rear-reassembly",
+        "title": "Rear architecture / reassembly"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 12,
+        "drawCalls": 711,
+        "triangles": 488798,
+        "programs": 81,
+        "frameTimeMs": 97.98
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-06-rear-reassembly-p550-reassembly-v-final.webp",
+      "frameId": "p0550",
+      "pdfPage": 8,
+      "phase": "rear-reassembly",
+      "phaseTitle": "Rear architecture / reassembly",
+      "scrollProgress": 0.55,
+      "camera": {
+        "position": [
+          0.016,
+          0.03799999999999999,
+          -0.106
+        ],
+        "target": [
+          0,
+          -0.004,
+          -0.014
+        ],
+        "quaternion": [
+          -0.018037244408641274,
+          0.9741309524383692,
+          0.20898508298764507,
+          0.08407603941852695
+        ],
+        "fov": 32
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "REASSEMBLY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1327616757877883,
+        "dateValue": 30,
+        "crownPull": -0.14446631605819996,
+        "crownSpin": -1.2808205786989386,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.010435495626822212,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 1,
+        "rearOpen": 1,
+        "spread": 1
+      },
+      "lightingState": {
+        "keyIntensity": 2.30398338000321,
+        "fillIntensity": 1.151991690001605,
+        "rimIntensity": 1,
+        "envIntensity": 1.101991690001605,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.30398338000321,
+        "envIntensity": 1.101991690001605,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "rear-reassembly",
+        "title": "Rear architecture / reassembly"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 13,
+        "drawCalls": 706,
+        "triangles": 470036,
+        "programs": 81,
+        "frameTimeMs": 96.5
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-06-rear-reassembly-p580-seated-v-final.webp",
+      "frameId": "p0580",
+      "pdfPage": 8,
+      "phase": "rear-reassembly",
+      "phaseTitle": "Rear architecture / reassembly",
+      "scrollProgress": 0.58,
+      "camera": {
+        "position": [
+          0.028,
+          0.036,
+          -0.11
+        ],
+        "target": [
+          0,
+          -0.002,
+          -0.006
+        ],
+        "quaternion": [
+          -0.022130368230833176,
+          0.9771440832792506,
+          0.16732399640424486,
+          0.12923763980216013
+        ],
+        "fov": 32
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "REASSEMBLY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1246268982752374,
+        "dateValue": 30,
+        "crownPull": -0.13998623704336147,
+        "crownSpin": -1.2232382776067026,
+        "bezelAngle": 0,
+        "run": 0.9798053106198599,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0.26696428571428565
+      },
+      "lightingState": {
+        "keyIntensity": 2.300076922563014,
+        "fillIntensity": 1.150038461281507,
+        "rimIntensity": 1,
+        "envIntensity": 1.1000384612815073,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.300076922563014,
+        "envIntensity": 1.1000384612815073,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "rear-reassembly",
+        "title": "Rear architecture / reassembly"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 719,
+        "triangles": 492890,
+        "programs": 81,
+        "frameTimeMs": 98.53
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-07-chromalight-p590-side-rest-v-final.webp",
+      "frameId": "p0590",
+      "pdfPage": 9,
+      "phase": "chromalight",
+      "phaseTitle": "Chromalight / light to darkness",
+      "scrollProgress": 0.59,
+      "camera": {
+        "position": [
+          0.1,
+          0.03,
+          0.055
+        ],
+        "target": [
+          0,
+          -0.002,
+          0
+        ],
+        "quaternion": [
+          -0.11729083310917758,
+          0.5042133539884691,
+          0.06935069411059151,
+          0.852761534870466
+        ],
+        "fov": 33
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          -15,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "LUME_DISPLAY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.1216143852429235,
+        "dateValue": 30,
+        "crownPull": -0.13789115148510123,
+        "crownSpin": -1.1963102151707135,
+        "bezelAngle": 0,
+        "run": 1.0017143713818621,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.01883988844579979,
+        "rearOpen": -0.017963614564599797,
+        "spread": 0.03841652323580033
+      },
+      "lightingState": {
+        "keyIntensity": 2.3,
+        "fillIntensity": 1.15,
+        "rimIntensity": 1,
+        "envIntensity": 1.1,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.3,
+        "envIntensity": 1.1,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "chromalight",
+        "title": "Chromalight / light to darkness"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 719,
+        "triangles": 492890,
+        "programs": 81,
+        "frameTimeMs": 99.38
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-07-chromalight-p630-dim-v-final.webp",
+      "frameId": "p0630",
+      "pdfPage": 9,
+      "phase": "chromalight",
+      "phaseTitle": "Chromalight / light to darkness",
+      "scrollProgress": 0.63,
+      "camera": {
+        "position": [
+          0.012,
+          0.008,
+          0.11
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.03602531524552415,
+          0.054268528727289794,
+          0.0019592053945336153,
+          0.9978743733383767
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -2,
+          -6,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "LUME_DISPLAY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.10833113568441,
+        "dateValue": 30,
+        "crownPull": -0.1269296937702603,
+        "crownSpin": -1.0554229771431634,
+        "bezelAngle": 0,
+        "run": 1.012565597737016,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.07671566710975582,
+        "rearOpen": -0.07314749654651136,
+        "spread": -0.007422289156626511
+      },
+      "lightingState": {
+        "keyIntensity": 0.32000000000000006,
+        "fillIntensity": 0.21999999999999997,
+        "rimIntensity": 0.5,
+        "envIntensity": 0.30000000000000004,
+        "exposure": 0.98,
+        "bloom": 0.24,
+        "lume": 0.55
+      },
+      "environmentState": {
+        "bgTop": "#101820",
+        "bgBottom": "#05090d",
+        "keyIntensity": 0.32000000000000006,
+        "envIntensity": 0.30000000000000004,
+        "exposure": 0.98,
+        "lume": 0.55,
+        "bloom": 0.24,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "chromalight",
+        "title": "Chromalight / light to darkness"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 12,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 96.78
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-07-chromalight-p670-lume-v-final.webp",
+      "frameId": "p0670",
+      "pdfPage": 9,
+      "phase": "chromalight",
+      "phaseTitle": "Chromalight / light to darkness",
+      "scrollProgress": 0.67,
+      "camera": {
+        "position": [
+          0.003,
+          0.004,
+          0.098
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.020383502979593696,
+          0.015297567177612183,
+          0.0003119193340110325,
+          0.9996751472108608
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "LUME_DISPLAY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.0935632996195865,
+        "dateValue": 30,
+        "crownPull": -0.11260797639712575,
+        "crownSpin": -0.8713464375985882,
+        "bezelAngle": 0,
+        "run": 1.0188805219467072,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.10984517945109082,
+        "rearOpen": -0.10473610133708659,
+        "spread": -0.013776506024096392
+      },
+      "lightingState": {
+        "keyIntensity": 0.06,
+        "fillIntensity": 0.1,
+        "rimIntensity": 0.16000000000000003,
+        "envIntensity": 0.1,
+        "exposure": 0.96,
+        "bloom": 0.92,
+        "lume": 1
+      },
+      "environmentState": {
+        "bgTop": "#02060a",
+        "bgBottom": "#010305",
+        "keyIntensity": 0.06,
+        "envIntensity": 0.1,
+        "exposure": 0.96,
+        "lume": 1,
+        "bloom": 0.92,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "deep"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "chromalight",
+        "title": "Chromalight / light to darkness"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 12,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 96.01
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-07-chromalight-p700-hold-v-final.webp",
+      "frameId": "p0700",
+      "pdfPage": 9,
+      "phase": "chromalight",
+      "phaseTitle": "Chromalight / light to darkness",
+      "scrollProgress": 0.7,
+      "camera": {
+        "position": [
+          0.001,
+          0.003,
+          0.096
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.01561822302623805,
+          0.005207486158944542,
+          8.134270509274783e-05,
+          0.9998644641053964
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "LUME_DISPLAY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.0819050039501494,
+        "dateValue": 30,
+        "crownPull": -0.10027874123390668,
+        "crownSpin": -0.7128792031917737,
+        "bezelAngle": 0,
+        "run": 1.0211109384916999,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.12104152005629837,
+        "rearOpen": -0.11541168191414494,
+        "spread": -0.016265060240963854
+      },
+      "lightingState": {
+        "keyIntensity": 0.06,
+        "fillIntensity": 0.1,
+        "rimIntensity": 0.16,
+        "envIntensity": 0.1,
+        "exposure": 0.96,
+        "bloom": 0.92,
+        "lume": 1
+      },
+      "environmentState": {
+        "bgTop": "#02060a",
+        "bgBottom": "#010305",
+        "keyIntensity": 0.06,
+        "envIntensity": 0.1,
+        "exposure": 0.96,
+        "lume": 1,
+        "bloom": 0.92,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "deep"
+      },
+      "waterState": {
+        "visible": 0,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "chromalight",
+        "title": "Chromalight / light to darkness"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 98.1
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-08-pre-dive-p720-rise-v-final.webp",
+      "frameId": "p0720",
+      "pdfPage": 10,
+      "phase": "pre-dive",
+      "phaseTitle": "Before the dive / dry air",
+      "scrollProgress": 0.72,
+      "camera": {
+        "position": [
+          0,
+          0.004,
+          0.1
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          -0.01998801238505941,
+          0,
+          0,
+          0.999800219724368
+        ],
+        "fov": 31
+      },
+      "watch": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "PRE_DIVE",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.074008130068208,
+        "dateValue": 30,
+        "crownPull": -0.0915435624211732,
+        "crownSpin": -0.600606251124773,
+        "bezelAngle": 0,
+        "run": 1.0215882292749905,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.1230140485312899,
+        "rearOpen": -0.11729246487867176,
+        "spread": -0.017002409638554216
+      },
+      "lightingState": {
+        "keyIntensity": 1.1300000000000001,
+        "fillIntensity": 0.55,
+        "rimIntensity": 0.68,
+        "envIntensity": 0.5750000000000001,
+        "exposure": 0.98,
+        "bloom": 0.46,
+        "lume": 0.5
+      },
+      "environmentState": {
+        "bgTop": "#acb2b7",
+        "bgBottom": "#9da9b2",
+        "keyIntensity": 1.1300000000000001,
+        "envIntensity": 0.5750000000000001,
+        "exposure": 0.98,
+        "lume": 0.5,
+        "bloom": 0.46,
+        "waterVisible": 0.175,
+        "underwater": 0,
+        "causticWatch": 0.1,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0.175,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.1,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "pre-dive",
+        "title": "Before the dive / dry air"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 717,
+        "triangles": 492886,
+        "programs": 81,
+        "frameTimeMs": 96.81
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-08-pre-dive-p750-wide-v-final.webp",
+      "frameId": "p0750",
+      "pdfPage": 10,
+      "phase": "pre-dive",
+      "phaseTitle": "Before the dive / dry air",
+      "scrollProgress": 0.75,
+      "camera": {
+        "position": [
+          0.085,
+          0.028,
+          0.15
+        ],
+        "target": [
+          0,
+          0.035,
+          0
+        ],
+        "quaternion": [
+          0.019617661234412463,
+          0.25487674962206736,
+          -0.005171999399054337,
+          0.9667606944285634
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          0.032,
+          0
+        ],
+        "rotation": [
+          -10,
+          38,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "PRE_DIVE",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.062179358000366,
+        "dateValue": 30,
+        "crownPull": -0.07798789660976953,
+        "crownSpin": -0.42637574588755345,
+        "bezelAngle": 0,
+        "run": 1.0210344495841213,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.1190801991294602,
+        "rearOpen": -0.11354158521646204,
+        "spread": -0.016942771084337345
+      },
+      "lightingState": {
+        "keyIntensity": 2.2209876543209877,
+        "fillIntensity": 1,
+        "rimIntensity": 1.1790123456790123,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0.010493827160493827
+      },
+      "environmentState": {
+        "bgTop": "#e7f0f8",
+        "bgBottom": "#d1e3f0",
+        "keyIntensity": 2.2209876543209877,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0.010493827160493827,
+        "bloom": 0,
+        "waterVisible": 0.45493827160493827,
+        "underwater": 0,
+        "causticWatch": 0.22098765432098766,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0.45493827160493827,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.22098765432098766,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "pre-dive",
+        "title": "Before the dive / dry air"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 719,
+        "triangles": 511517.3333333333,
+        "programs": 83,
+        "frameTimeMs": 95.63
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-08-pre-dive-p770-water-v-final.webp",
+      "frameId": "p0770",
+      "pdfPage": 10,
+      "phase": "pre-dive",
+      "phaseTitle": "Before the dive / dry air",
+      "scrollProgress": 0.77,
+      "camera": {
+        "position": [
+          0.093,
+          0.022,
+          0.142
+        ],
+        "target": [
+          0,
+          0.048,
+          0
+        ],
+        "quaternion": [
+          0.07275377081525132,
+          0.28504703977685536,
+          -0.021704033817420025,
+          0.9555019669590775
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          0.048,
+          0
+        ],
+        "rotation": [
+          -12,
+          44,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "PRE_DIVE",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.0544232755718337,
+        "dateValue": 30,
+        "crownPull": -0.0688358916943851,
+        "crownSpin": -0.30874534229649386,
+        "bezelAngle": 0,
+        "run": 1.0199615651738185,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.11264706648943099,
+        "rearOpen": -0.10740766804806211,
+        "spread": -0.016252409638554215
+      },
+      "lightingState": {
+        "keyIntensity": 2.3,
+        "fillIntensity": 1,
+        "rimIntensity": 1.1,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0.05
+      },
+      "environmentState": {
+        "bgTop": "#dae8f2",
+        "bgBottom": "#bbd6e7",
+        "keyIntensity": 2.3,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0.05,
+        "bloom": 0,
+        "waterVisible": 0.85,
+        "underwater": 0,
+        "causticWatch": 0.3,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 0.85,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.3,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "pre-dive",
+        "title": "Before the dive / dry air"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 718,
+        "triangles": 511515.3333333333,
+        "programs": 83,
+        "frameTimeMs": 97.92
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-08-pre-dive-p800-dry-v-final.webp",
+      "frameId": "p0800",
+      "pdfPage": 11,
+      "phase": "impact",
+      "phaseTitle": "The moment of impact",
+      "scrollProgress": 0.8,
+      "camera": {
+        "position": [
+          0.102,
+          0.02,
+          0.148
+        ],
+        "target": [
+          0,
+          0.05,
+          0
+        ],
+        "quaternion": [
+          0.07886447008153209,
+          0.296144484350758,
+          -0.024544063350621502,
+          0.9515652519410445
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          0.05,
+          0
+        ],
+        "rotation": [
+          -12,
+          44,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "WATER_ENTRY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.0431873542626238,
+        "dateValue": 30,
+        "crownPull": -0.05525617822321299,
+        "crownSpin": -0.1342057533175005,
+        "bezelAngle": 0,
+        "run": 1.017541456138031,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.09862642374957646,
+        "rearOpen": -0.09403914822634035,
+        "spread": -0.014457831325301205
+      },
+      "lightingState": {
+        "keyIntensity": 2.35,
+        "fillIntensity": 1,
+        "rimIntensity": 1.1,
+        "envIntensity": 1,
+        "exposure": 1,
+        "bloom": 0,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#dae8f2",
+        "bgBottom": "#a9c8dd",
+        "keyIntensity": 2.35,
+        "envIntensity": 1,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 1,
+        "underwater": 0,
+        "causticWatch": 0.35,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0,
+        "caustic": 0.35,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "impact",
+        "title": "The moment of impact"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 718,
+        "triangles": 511515.3333333333,
+        "programs": 83,
+        "frameTimeMs": 99.07
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-09-impact-p820-contact-v-final.webp",
+      "frameId": "p0820",
+      "pdfPage": 11,
+      "phase": "impact",
+      "phaseTitle": "The moment of impact",
+      "scrollProgress": 0.82,
+      "camera": {
+        "position": [
+          0.1,
+          0.016,
+          0.145
+        ],
+        "target": [
+          0,
+          0.012,
+          0
+        ],
+        "quaternion": [
+          -0.01083911470513518,
+          0.2972914647486221,
+          0.003375208136636645,
+          0.9547192815430418
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          0.016,
+          0
+        ],
+        "rotation": [
+          -8,
+          36,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "WATER_ENTRY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.03608094805886,
+        "dateValue": 30,
+        "crownPull": -0.04648893586412194,
+        "crownSpin": -0.021520689594805353,
+        "bezelAngle": 0,
+        "run": 1.0155303077947635,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.08714989444053482,
+        "rearOpen": -0.08309641097818436,
+        "spread": -0.012881927710843375
+      },
+      "lightingState": {
+        "keyIntensity": 2.2250000000000005,
+        "fillIntensity": 0.9750000000000001,
+        "rimIntensity": 1.0500000000000003,
+        "envIntensity": 0.9750000000000001,
+        "exposure": 1,
+        "bloom": 0.03999999999999979,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#d9e7f2",
+        "bgBottom": "#96b9d2",
+        "keyIntensity": 2.2250000000000005,
+        "envIntensity": 0.9750000000000001,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0.03999999999999979,
+        "waterVisible": 1,
+        "underwater": 0,
+        "causticWatch": 0.4499999999999995,
+        "fogDensity": 0.02499999999999987,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0.02499999999999987,
+        "caustic": 0.4499999999999995,
+        "splash": 0.4999999999999974
+      },
+      "typographyState": {
+        "chapter": "impact",
+        "title": "The moment of impact"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 15,
+        "drawCalls": 723,
+        "triangles": 514591.3333333333,
+        "programs": 150,
+        "frameTimeMs": 89.24
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-09-impact-p840-partial-v-final.webp",
+      "frameId": "p0840",
+      "pdfPage": 11,
+      "phase": "impact",
+      "phaseTitle": "The moment of impact",
+      "scrollProgress": 0.84,
+      "camera": {
+        "position": [
+          0.096,
+          0.012000000000000002,
+          0.143
+        ],
+        "target": [
+          0,
+          -0.014,
+          0
+        ],
+        "quaternion": [
+          -0.07159612093376622,
+          0.29050791885465815,
+          0.021803483045462632,
+          0.953941168352147
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          -0.014,
+          0
+        ],
+        "rotation": [
+          -6,
+          22,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "WATER_ENTRY",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.029376900080983,
+        "dateValue": 30,
+        "crownPull": -0.038100043352052276,
+        "crownSpin": 0.08630145659067051,
+        "bezelAngle": 0,
+        "run": 1.0133151890312866,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.07459744050877057,
+        "rearOpen": -0.0711277921130138,
+        "spread": -0.011103614457831323
+      },
+      "lightingState": {
+        "keyIntensity": 2.1,
+        "fillIntensity": 0.95,
+        "rimIntensity": 1,
+        "envIntensity": 0.95,
+        "exposure": 1,
+        "bloom": 0.08,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#d7e6f1",
+        "bgBottom": "#7fa9c6",
+        "keyIntensity": 2.1,
+        "envIntensity": 0.95,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0.08,
+        "waterVisible": 1,
+        "underwater": 0,
+        "causticWatch": 0.55,
+        "fogDensity": 0.05,
+        "theme": "light"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 0,
+        "fogDensity": 0.05,
+        "caustic": 0.55,
+        "splash": 1
+      },
+      "typographyState": {
+        "chapter": "impact",
+        "title": "The moment of impact"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 13,
+        "drawCalls": 724,
+        "triangles": 514591.3333333333,
+        "programs": 151,
+        "frameTimeMs": 92.69
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-09-impact-p870-immersed-v-final.webp",
+      "frameId": "p0870",
+      "pdfPage": 12,
+      "phase": "depth",
+      "phaseTitle": "Depth / performance",
+      "scrollProgress": 0.87,
+      "camera": {
+        "position": [
+          0.092,
+          0.009000000000000001,
+          0.138
+        ],
+        "target": [
+          0,
+          -0.05,
+          0
+        ],
+        "quaternion": [
+          -0.16275868413736722,
+          0.2855632978461675,
+          0.049279364386111635,
+          0.9431515031567275
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          -0.058,
+          0
+        ],
+        "rotation": [
+          -4,
+          18,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "UNDERWATER",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.020253359457682,
+        "dateValue": 30,
+        "crownPull": -0.026506666577743802,
+        "crownSpin": 0.23531072849924445,
+        "bezelAngle": 0,
+        "run": 1.0098242352893982,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.05492819349962198,
+        "rearOpen": -0.05237339380196514,
+        "spread": -0.00824638554216868
+      },
+      "lightingState": {
+        "keyIntensity": 1.6,
+        "fillIntensity": 0.8,
+        "rimIntensity": 0.8,
+        "envIntensity": 0.75,
+        "exposure": 1,
+        "bloom": 0.12,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#4e7f9f",
+        "bgBottom": "#0b4770",
+        "keyIntensity": 1.6,
+        "envIntensity": 0.75,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0.12,
+        "waterVisible": 1,
+        "underwater": 0.35,
+        "causticWatch": 0.8,
+        "fogDensity": 0.18,
+        "theme": "dark"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 0.35,
+        "fogDensity": 0.18,
+        "caustic": 0.8,
+        "splash": 0.7
+      },
+      "typographyState": {
+        "chapter": "depth",
+        "title": "Depth / performance"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 724,
+        "triangles": 514591.3333333333,
+        "programs": 151,
+        "frameTimeMs": 96.92
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-10-depth-p900-depth-v-final.webp",
+      "frameId": "p0900",
+      "pdfPage": 12,
+      "phase": "depth",
+      "phaseTitle": "Depth / performance",
+      "scrollProgress": 0.9,
+      "camera": {
+        "position": [
+          0.062,
+          -0.03,
+          0.126
+        ],
+        "target": [
+          0,
+          -0.086,
+          0
+        ],
+        "quaternion": [
+          -0.18368342123663337,
+          0.22258515501638276,
+          0.042744665144592686,
+          0.9564983759164545
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          -0.086,
+          0
+        ],
+        "rotation": [
+          -4,
+          22,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "UNDERWATER",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.012493121136851,
+        "dateValue": 30,
+        "crownPull": -0.016486006752283535,
+        "crownSpin": 0.36410592369589123,
+        "bezelAngle": 0,
+        "run": 1.0064250682366043,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.03586415409075498,
+        "rearOpen": -0.03419605390048731,
+        "spread": -0.00542168674698794
+      },
+      "lightingState": {
+        "keyIntensity": 1.8,
+        "fillIntensity": 0.85,
+        "rimIntensity": 0.7,
+        "envIntensity": 0.7,
+        "exposure": 1.02,
+        "bloom": 0.1,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#075e96",
+        "bgBottom": "#043a61",
+        "keyIntensity": 1.8,
+        "envIntensity": 0.7,
+        "exposure": 1.02,
+        "lume": 0,
+        "bloom": 0.1,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 1,
+        "fogDensity": 0.34,
+        "theme": "deep"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 1,
+        "fogDensity": 0.34,
+        "caustic": 1,
+        "splash": 0.2
+      },
+      "typographyState": {
+        "chapter": "depth",
+        "title": "Depth / performance"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 11,
+        "drawCalls": 724,
+        "triangles": 511521.3333333333,
+        "programs": 153,
+        "frameTimeMs": 96.58
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-10-depth-p930-calm-v-final.webp",
+      "frameId": "p0930",
+      "pdfPage": 12,
+      "phase": "depth",
+      "phaseTitle": "Depth / performance",
+      "scrollProgress": 0.93,
+      "camera": {
+        "position": [
+          0.054,
+          -0.036,
+          0.13
+        ],
+        "target": [
+          0,
+          -0.096,
+          0
+        ],
+        "quaternion": [
+          -0.19623148004690633,
+          0.19162492059954508,
+          0.039134788699625035,
+          0.9608546010491152
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          -0.096,
+          0
+        ],
+        "rotation": [
+          -2,
+          14,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "UNDERWATER",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.0063709828950227,
+        "dateValue": 30,
+        "crownPull": -0.008470921751501522,
+        "crownSpin": 0.46712353482870106,
+        "bezelAngle": 0,
+        "run": 1.0034481199536442,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.01922094508301404,
+        "rearOpen": -0.018326947637292455,
+        "spread": -0.002922289156626501
+      },
+      "lightingState": {
+        "keyIntensity": 1.65,
+        "fillIntensity": 0.8,
+        "rimIntensity": 0.65,
+        "envIntensity": 0.68,
+        "exposure": 1.03,
+        "bloom": 0.08,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#054a7e",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.65,
+        "envIntensity": 0.68,
+        "exposure": 1.03,
+        "lume": 0,
+        "bloom": 0.08,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.8,
+        "fogDensity": 0.44,
+        "theme": "deep"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 1,
+        "fogDensity": 0.44,
+        "caustic": 0.8,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "depth",
+        "title": "Depth / performance"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 721,
+        "triangles": 511519.3333333333,
+        "programs": 153,
+        "frameTimeMs": 98.56
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-10-depth-p950-rotate-v-final.webp",
+      "frameId": "p0950",
+      "pdfPage": 13,
+      "phase": "finale",
+      "phaseTitle": "The final signature",
+      "scrollProgress": 0.95,
+      "camera": {
+        "position": [
+          0.05,
+          -0.038,
+          0.128
+        ],
+        "target": [
+          0,
+          -0.1,
+          0
+        ],
+        "quaternion": [
+          -0.20669700213601963,
+          0.18098388996550877,
+          0.03893785861013675,
+          0.9607315046607934
+        ],
+        "fov": 34
+      },
+      "watch": {
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          10,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "FINALE",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.003335315605612,
+        "dateValue": 30,
+        "crownPull": -0.004455496962630957,
+        "crownSpin": 0.5187336511771307,
+        "bezelAngle": 0,
+        "run": 1.0018612300844132,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.01036698204185891,
+        "rearOpen": -0.009884796830609659,
+        "spread": -0.0015813253012048193
+      },
+      "lightingState": {
+        "keyIntensity": 1.6250000000000002,
+        "fillIntensity": 0.7500000000000002,
+        "rimIntensity": 0.6250000000000001,
+        "envIntensity": 0.67,
+        "exposure": 1.035,
+        "bloom": 0.07000000000000005,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#043b64",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.6250000000000002,
+        "envIntensity": 0.67,
+        "exposure": 1.035,
+        "lume": 0,
+        "bloom": 0.07000000000000005,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.6750000000000007,
+        "fogDensity": 0.43000000000000005,
+        "theme": "deep"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 1,
+        "fogDensity": 0.43000000000000005,
+        "caustic": 0.6750000000000007,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "finale",
+        "title": "The final signature"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 10,
+        "drawCalls": 721,
+        "triangles": 511519.3333333333,
+        "programs": 153,
+        "frameTimeMs": 99.36
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-11-finale-p970-half-v-final.webp",
+      "frameId": "p0970",
+      "pdfPage": 13,
+      "phase": "finale",
+      "phaseTitle": "The final signature",
+      "scrollProgress": 0.97,
+      "camera": {
+        "position": [
+          0.03,
+          -0.042,
+          0.148
+        ],
+        "target": [
+          0,
+          -0.098,
+          0
+        ],
+        "quaternion": [
+          -0.17574392572660846,
+          0.09826038580955845,
+          0.01763258401150529,
+          0.9793610473833612
+        ],
+        "fov": 33
+      },
+      "watch": {
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          5,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "FINALE",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.0012312467043016,
+        "dateValue": 30,
+        "crownPull": -0.0016520742260837608,
+        "crownSpin": 0.5547659469402223,
+        "bezelAngle": 0,
+        "run": 1.0007067575060264,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.003933849401829646,
+        "rearOpen": -0.003750879662209662,
+        "spread": -0.0006018072289156597
+      },
+      "lightingState": {
+        "keyIntensity": 1.6,
+        "fillIntensity": 0.7,
+        "rimIntensity": 0.6,
+        "envIntensity": 0.66,
+        "exposure": 1.04,
+        "bloom": 0.06,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#04263d",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.6,
+        "envIntensity": 0.66,
+        "exposure": 1.04,
+        "lume": 0,
+        "bloom": 0.06,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.55,
+        "fogDensity": 0.42,
+        "theme": "deep"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 1,
+        "fogDensity": 0.42,
+        "caustic": 0.55,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "finale",
+        "title": "The final signature"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 12,
+        "drawCalls": 721,
+        "triangles": 511519.3333333333,
+        "programs": 153,
+        "frameTimeMs": 96.91
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-11-finale-p990-upright-v-final.webp",
+      "frameId": "p0990",
+      "pdfPage": 13,
+      "phase": "finale",
+      "phaseTitle": "The final signature",
+      "scrollProgress": 0.99,
+      "camera": {
+        "position": [
+          0.004,
+          -0.044,
+          0.14
+        ],
+        "target": [
+          0,
+          -0.094,
+          0
+        ],
+        "quaternion": [
+          -0.1705912735038516,
+          0.014071962721992144,
+          0.002436521045157304,
+          0.9852383775689422
+        ],
+        "fov": 33
+      },
+      "watch": {
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          1,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "FINALE",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2.0001401977545092,
+        "dateValue": 30,
+        "crownPull": -0.00018890772729113355,
+        "crownSpin": 0.5735719754951867,
+        "bezelAngle": 0,
+        "run": 1.000082608020185,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.00045950947428780465,
+        "rearOpen": -0.00043813694059999974,
+        "spread": -7.048192771084604e-05
+      },
+      "lightingState": {
+        "keyIntensity": 1.5604938271604938,
+        "fillIntensity": 0.7,
+        "rimIntensity": 0.5604938271604939,
+        "envIntensity": 0.6441975308641975,
+        "exposure": 1.0479012345679013,
+        "bloom": 0.052098765432098765,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#022132",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.5604938271604938,
+        "envIntensity": 0.6441975308641975,
+        "exposure": 1.0479012345679013,
+        "lume": 0,
+        "bloom": 0.052098765432098765,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.47098765432098766,
+        "fogDensity": 0.4041975308641975,
+        "theme": "deep"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 1,
+        "fogDensity": 0.4041975308641975,
+        "caustic": 0.47098765432098766,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "finale",
+        "title": "The final signature"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 13,
+        "drawCalls": 721,
+        "triangles": 511519.3333333333,
+        "programs": 153,
+        "frameTimeMs": 94.4
+      }
+    },
+    {
+      "capture": "qa/screenshots/desktop/phase-11-finale-p100-final-v-final.webp",
+      "frameId": "p1000",
+      "pdfPage": 13,
+      "phase": "finale",
+      "phaseTitle": "The final signature",
+      "scrollProgress": 1,
+      "camera": {
+        "position": [
+          0,
+          -0.044,
+          0.14
+        ],
+        "target": [
+          0,
+          -0.094,
+          0
+        ],
+        "quaternion": [
+          -0.1706723299266207,
+          0,
+          0,
+          0.9853278417853718
+        ],
+        "fov": 33
+      },
+      "watch": {
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "mechanicalState": "FINALE",
+      "mechanical": {
+        "secondsAngle": -0.5759586531581288,
+        "minuteAngle": -6.0835604814559865,
+        "hourAngle": -5.742951129437655,
+        "dateIndex": 2,
+        "dateValue": 30,
+        "crownPull": 0,
+        "crownSpin": 0.5760000000000001,
+        "bezelAngle": 0,
+        "run": 1,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "lightingState": {
+        "keyIntensity": 1.55,
+        "fillIntensity": 0.7,
+        "rimIntensity": 0.55,
+        "envIntensity": 0.64,
+        "exposure": 1.05,
+        "bloom": 0.05,
+        "lume": 0
+      },
+      "environmentState": {
+        "bgTop": "#02202f",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.55,
+        "envIntensity": 0.64,
+        "exposure": 1.05,
+        "lume": 0,
+        "bloom": 0.05,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.45,
+        "fogDensity": 0.4,
+        "theme": "deep"
+      },
+      "waterState": {
+        "visible": 1,
+        "level": 0,
+        "underwater": 1,
+        "fogDensity": 0.4,
+        "caustic": 0.45,
+        "splash": 0
+      },
+      "typographyState": {
+        "chapter": "finale",
+        "title": "The final signature"
+      },
+      "captureResolution": [
+        1600,
+        900
+      ],
+      "time": {
+        "clock": 33.62340000003577,
+        "elapsed": 0.6234000000357628,
+        "frozen": true
+      },
+      "performance": {
+        "fps": 13,
+        "drawCalls": 721,
+        "triangles": 511519.3333333333,
+        "programs": 153,
+        "frameTimeMs": 95.5
+      }
+    }
+  ],
+  "consoleErrors": []
+}

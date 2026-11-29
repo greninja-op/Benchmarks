@@ -1,0 +1,21 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+8
+08 / 49–59%
+Rear architecture / reassembly
+Visual reference • generated concept, not a validated CAD render.
+Orbit around the separated watch to reveal caseback,
+gasket, rotor, bridges, barrel, gear train, balance and
+escapement. Animate the balance and gear train as an
+illustrative powered mechanism; unsupported
+separated wheels must not imply real operation. Then
+retract every part along its original path, seat seals and
+caseback, verify no gaps.
+Environment White technical studio. No water; fine
+grey leader lines. Reference poster is schematic, not a
+manufacturing drawing.
+Animation checkpoints
+49%: rear approach.
+52%: rear detail, rotor and gears.
+55%: reverse separation.
+58%: all parts seated.
+59%: vertical side rest.

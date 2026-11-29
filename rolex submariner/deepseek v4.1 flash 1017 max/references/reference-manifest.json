@@ -1,0 +1,4193 @@
+{
+  "project": "PROJECT SUBMARINER \u2014 Rolex Submariner Date 126613LB interactive concept",
+  "pdf": "references/pdf/Submariner_Animation_Production_Brief.pdf",
+  "pdfPages": 18,
+  "ingestion": {
+    "method": "PyMuPDF text extraction + per-page raster render + native embedded image extraction, followed by human/agent visual inspection of all 18 pages.",
+    "report": "references/ingest-report.json",
+    "renderedPages": "references/rendered-pages/",
+    "nativeExtractedImages": "references/extracted-images/"
+  },
+  "archive": {
+    "storyboard": [
+      "references/storyboard/storyboard-earlier-01.jpg",
+      "references/storyboard/storyboard-earlier-02.jpg",
+      "references/storyboard/storyboard-earlier-03.jpg",
+      "references/storyboard/storyboard-earlier-04.jpg",
+      "references/storyboard/storyboard-earlier-05.jpg",
+      "references/storyboard/storyboard-earlier-06.jpg",
+      "references/storyboard/storyboard-closing-01.jpg",
+      "references/storyboard/storyboard-closing-02.jpg",
+      "references/storyboard/storyboard-closing-03.jpg",
+      "references/storyboard/storyboard-closing-04.jpg",
+      "references/storyboard/storyboard-closing-05.jpg",
+      "references/storyboard/storyboard-closing-06.jpg"
+    ],
+    "keyframes": [
+      "references/keyframes/hero-opening-pdf01.webp",
+      "references/keyframes/arrival-studio-pdf03.webp",
+      "references/keyframes/date-cyclops-pdf04.webp",
+      "references/keyframes/crown-macro-pdf05.webp",
+      "references/keyframes/bezel-macro-pdf06.webp",
+      "references/keyframes/chromalight-reference-pdf09.webp",
+      "references/keyframes/water-impact-pdf11.webp",
+      "references/keyframes/underwater-depth-pdf12.webp",
+      "references/keyframes/finale-signature-pdf13.webp",
+      "references/keyframes/watch-photo-portrait-pdf17.webp"
+    ],
+    "environments": [
+      "references/environments/air-water-reference-pdf10.webp",
+      "references/environments/white-studio-plate-pdf14.webp",
+      "references/environments/ocean-caustics-plate-pdf14.webp",
+      "references/environments/ocean-surface-pdf18.webp",
+      "references/environments/ocean-surface-alt-pdf18.webp"
+    ],
+    "mechanicalDetails": [
+      "references/mechanical-details/front-explosion-pdf07.webp",
+      "references/mechanical-details/technical-exploded-overview-pdf08.webp",
+      "references/mechanical-details/exploded-strip-pdf17.webp"
+    ]
+  },
+  "precedence": [
+    "Explicit requirements in the master prompt",
+    "Canonical written instructions in PDF pages 1\u201316",
+    "Verified official product specifications and mechanical references",
+    "Individual visual reference images",
+    "Earlier storyboard and archive illustrations",
+    "Creative interpretation"
+  ],
+  "entries": [
+    {
+      "id": "p000-enter",
+      "pdfPage": 3,
+      "phase": "arrival",
+      "scrollProgress": 0.0,
+      "checkpoint": "Opening frame \u2014 watch below viewport",
+      "referenceImages": [
+        "references/keyframes/arrival-studio-pdf03.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.012,
+        0.048,
+        0.086
+      ],
+      "cameraTarget": [
+        0,
+        0.004,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.23180262489553216,
+        0.06736857834828487,
+        0.01609431479083139,
+        0.9702937651939673
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -46,
+        2,
+        -92
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -1.0563207362626015,
+        "hourAngle": -5.3240144840048735,
+        "dateIndex": 0,
+        "dateValue": 28,
+        "crownPull": 0,
+        "crownSpin": 0,
+        "bezelAngle": 0,
+        "run": 1,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#f7f8fa",
+        "bgBottom": "#dce8f2",
+        "keyIntensity": 2.1,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Case, bezel, ceramic insert, crystal, dial, markers, hands, date, crown, bracelet all present and assembled.",
+      "expectedMaterials": "Oystersteel + warm 18k yellow gold, blue sunray dial, blue ceramic insert, sapphire.",
+      "expectedLighting": "Dry white studio #F5F7FA \u2192 ice blue #C4DCEB; softboxes; caustic-like projected light only; no liquid.",
+      "expectedMechanicalState": "NORMAL_TIMEKEEPING (seconds advancing, 8 beats/s).",
+      "expectedTypography": "SUBMARINER wordmark fades in behind/below watch; live HTML.",
+      "expectedWatchPose": "One persistent 3D watch; crown centred, face tilted 60\u201370\u00b0 from front-on; horizontal dress; complete bracelet or partial bracelet as framed.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference shows a water-like background and heavy condensation; the production Phase 1 must be dry white/ice-blue studio."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p030-rise",
+      "pdfPage": 3,
+      "phase": "arrival",
+      "scrollProgress": 0.03,
+      "checkpoint": "Halfway rise",
+      "referenceImages": [
+        "references/keyframes/arrival-studio-pdf03.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0,
+        0.004000000829537775,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -45.99965175152705,
+        2.000000467944386,
+        -92.00001824983106
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "mechanical": {
+        "secondsAngle": -2.919063173960516,
+        "minuteAngle": -0.9911945820277126,
+        "hourAngle": -5.318587304485299,
+        "dateIndex": -0.035704731943105486,
+        "dateValue": 28,
+        "crownPull": -0.0060389389542636574,
+        "crownSpin": -0.2099449783665823,
+        "bezelAngle": 0,
+        "run": 1.0149706551688145,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#f7f8fa",
+        "bgBottom": "#dce8f2",
+        "keyIntensity": 2.1,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Case, bezel, ceramic insert, crystal, dial, markers, hands, date, crown, bracelet all present and assembled.",
+      "expectedMaterials": "Oystersteel + warm 18k yellow gold, blue sunray dial, blue ceramic insert, sapphire.",
+      "expectedLighting": "Dry white studio #F5F7FA \u2192 ice blue #C4DCEB; softboxes; caustic-like projected light only; no liquid.",
+      "expectedMechanicalState": "NORMAL_TIMEKEEPING (seconds advancing, 8 beats/s).",
+      "expectedTypography": "SUBMARINER wordmark fades in behind/below watch; live HTML.",
+      "expectedWatchPose": "One persistent 3D watch; crown centred, face tilted 60\u201370\u00b0 from front-on; horizontal dress; complete bracelet or partial bracelet as framed.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference shows a water-like background and heavy condensation; the production Phase 1 must be dry white/ice-blue studio."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p060-hero",
+      "pdfPage": 3,
+      "phase": "arrival",
+      "scrollProgress": 0.06,
+      "checkpoint": "Settled hero composition",
+      "referenceImages": [
+        "references/keyframes/arrival-studio-pdf03.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0,
+        0.004,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -45,
+        2,
+        -92
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "mechanical": {
+        "secondsAngle": -6.113015705110139,
+        "minuteAngle": -0.8349892423319637,
+        "hourAngle": -5.305570192843985,
+        "dateIndex": -0.10283640971002389,
+        "dateValue": 28,
+        "crownPull": -0.019940946853193222,
+        "crownSpin": -0.6939709389699336,
+        "bezelAngle": 0,
+        "run": 1.0506502660156039,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#f7f8fa",
+        "bgBottom": "#dce8f2",
+        "keyIntensity": 2.1,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Case, bezel, ceramic insert, crystal, dial, markers, hands, date, crown, bracelet all present and assembled.",
+      "expectedMaterials": "Oystersteel + warm 18k yellow gold, blue sunray dial, blue ceramic insert, sapphire.",
+      "expectedLighting": "Dry white studio #F5F7FA \u2192 ice blue #C4DCEB; softboxes; caustic-like projected light only; no liquid.",
+      "expectedMechanicalState": "NORMAL_TIMEKEEPING (seconds advancing, 8 beats/s).",
+      "expectedTypography": "SUBMARINER wordmark fades in behind/below watch; live HTML.",
+      "expectedWatchPose": "One persistent 3D watch; crown centred, face tilted 60\u201370\u00b0 from front-on; horizontal dress; complete bracelet or partial bracelet as framed.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference shows a water-like background and heavy condensation; the production Phase 1 must be dry white/ice-blue studio."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p100-dial",
+      "pdfPage": 4,
+      "phase": "date",
+      "scrollProgress": 0.1,
+      "checkpoint": "Full dial front-on",
+      "referenceImages": [
+        "references/keyframes/date-cyclops-pdf04.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -4.504010695187163,
+        -0.16844919786096268,
+        -7.262366310160423
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "mechanical": {
+        "secondsAngle": -3.691371367968007,
+        "minuteAngle": -0.5853261666571068,
+        "hourAngle": -5.284764936537747,
+        "dateIndex": -0.1382209807930429,
+        "dateValue": 28,
+        "crownPull": -0.039897387837585514,
+        "crownSpin": -1.391707947166523,
+        "bezelAngle": 0,
+        "run": 1.106792729550972,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#102b46",
+        "bgBottom": "#081c30",
+        "keyIntensity": 1.45,
+        "envIntensity": 0.78,
+        "exposure": 1.02,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Date aperture in dial, physical indexing date wheel behind dial, curved cyclops lens; 28\u219229\u219230 staged quick-set.",
+      "expectedMaterials": "Cyclops refraction, sapphire transmission, sunray dial.",
+      "expectedLighting": "Dry blue studio #102B46; controlled sapphire highlights; no bubbles or underwater rays.",
+      "expectedMechanicalState": "DATE_SETTING demonstration; wheel indexes discretely; printed numerals do not morph.",
+      "expectedTypography": "Chapter title; date legible through lens.",
+      "expectedWatchPose": "Continuous orbit to straight-on dial then dolly to 3 o'clock date window; Cyclops lens becomes subject.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference Cyclops is over-magnified/soft; date numeral is baked into a generated image. Production uses live optics and a real indexing date wheel."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p120-date-focus",
+      "pdfPage": 4,
+      "phase": "date",
+      "scrollProgress": 0.12,
+      "checkpoint": "Date window becomes primary focus",
+      "referenceImages": [
+        "references/keyframes/date-cyclops-pdf04.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0.001,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0.21503429247031175,
+        0.3046118334740162,
+        0.7017055342847187
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "mechanical": {
+        "secondsAngle": -3.756821214917794,
+        "minuteAngle": -0.4816354537760201,
+        "hourAngle": -5.276124043797658,
+        "dateIndex": -0.09288449909292489,
+        "dateValue": 28,
+        "crownPull": -0.046296464022798245,
+        "crownSpin": -1.6181472879398222,
+        "bezelAngle": 0,
+        "run": 1.129371763798892,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#0f2a44",
+        "bgBottom": "#081b2e",
+        "keyIntensity": 1.4344726562499999,
+        "envIntensity": 0.7634375,
+        "exposure": 1.0220703125,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.015527343749999988,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Date aperture in dial, physical indexing date wheel behind dial, curved cyclops lens; 28\u219229\u219230 staged quick-set.",
+      "expectedMaterials": "Cyclops refraction, sapphire transmission, sunray dial.",
+      "expectedLighting": "Dry blue studio #102B46; controlled sapphire highlights; no bubbles or underwater rays.",
+      "expectedMechanicalState": "DATE_SETTING demonstration; wheel indexes discretely; printed numerals do not morph.",
+      "expectedTypography": "Chapter title; date legible through lens.",
+      "expectedWatchPose": "Continuous orbit to straight-on dial then dolly to 3 o'clock date window; Cyclops lens becomes subject.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference Cyclops is over-magnified/soft; date numeral is baked into a generated image. Production uses live optics and a real indexing date wheel."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p140-date-29",
+      "pdfPage": 4,
+      "phase": "date",
+      "scrollProgress": 0.14,
+      "checkpoint": "Date 28 \u2192 29",
+      "referenceImages": [
+        "references/keyframes/date-cyclops-pdf04.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0.011330833333333333,
+        0,
+        0.001253333333333334
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -0.1839336218400838,
+        1.0288304766843621,
+        1.5593456317438217
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "mechanical": {
+        "secondsAngle": -6.047565858160352,
+        "minuteAngle": -0.4150490459203613,
+        "hourAngle": -5.270575176476352,
+        "dateIndex": 0.35170364724480835,
+        "dateValue": 28,
+        "crownPull": -0.047830383011505426,
+        "crownSpin": -1.6772089296120203,
+        "bezelAngle": 0,
+        "run": 1.1428649404215228,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#0c243c",
+        "bgBottom": "#061627",
+        "keyIntensity": 1.375,
+        "envIntensity": 0.7,
+        "exposure": 1.03,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.07500000000000007,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Date aperture in dial, physical indexing date wheel behind dial, curved cyclops lens; 28\u219229\u219230 staged quick-set.",
+      "expectedMaterials": "Cyclops refraction, sapphire transmission, sunray dial.",
+      "expectedLighting": "Dry blue studio #102B46; controlled sapphire highlights; no bubbles or underwater rays.",
+      "expectedMechanicalState": "DATE_SETTING demonstration; wheel indexes discretely; printed numerals do not morph.",
+      "expectedTypography": "Chapter title; date legible through lens.",
+      "expectedWatchPose": "Continuous orbit to straight-on dial then dolly to 3 o'clock date window; Cyclops lens becomes subject.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference Cyclops is over-magnified/soft; date numeral is baked into a generated image. Production uses live optics and a real indexing date wheel."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p160-date-30",
+      "pdfPage": 4,
+      "phase": "date",
+      "scrollProgress": 0.16,
+      "checkpoint": "Date 29 \u2192 30",
+      "referenceImages": [
+        "references/keyframes/date-cyclops-pdf04.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0.011639732142857143,
+        0,
+        0.0014446428571428572
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -1.6684910890307785,
+        2.3226747422251868,
+        0.7017055342847203
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "mechanical": {
+        "secondsAngle": -5.314527572322733,
+        "minuteAngle": -0.4028247593809622,
+        "hourAngle": -5.269556485931402,
+        "dateIndex": 1.417970896527091,
+        "dateValue": 29,
+        "crownPull": -0.042639849059819546,
+        "crownSpin": -1.5045741795197887,
+        "bezelAngle": 0,
+        "run": 1.1432039649597798,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#091e33",
+        "bgBottom": "#04111e",
+        "keyIntensity": 1.31552734375,
+        "envIntensity": 0.6365624999999999,
+        "exposure": 1.0379296875000001,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.13447265625000002,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Date aperture in dial, physical indexing date wheel behind dial, curved cyclops lens; 28\u219229\u219230 staged quick-set.",
+      "expectedMaterials": "Cyclops refraction, sapphire transmission, sunray dial.",
+      "expectedLighting": "Dry blue studio #102B46; controlled sapphire highlights; no bubbles or underwater rays.",
+      "expectedMechanicalState": "DATE_SETTING demonstration; wheel indexes discretely; printed numerals do not morph.",
+      "expectedTypography": "Chapter title; date legible through lens.",
+      "expectedWatchPose": "Continuous orbit to straight-on dial then dolly to 3 o'clock date window; Cyclops lens becomes subject.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference Cyclops is over-magnified/soft; date numeral is baked into a generated image. Production uses live optics and a real indexing date wheel."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p180-crown-approach",
+      "pdfPage": 4,
+      "phase": "crown",
+      "scrollProgress": 0.18,
+      "checkpoint": "Pull back toward crown",
+      "referenceImages": [
+        "references/keyframes/date-cyclops-pdf04.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0.006,
+        0,
+        0.001
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -3,
+        6,
+        0
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "mechanical": {
+        "secondsAngle": -2.5918139392115793,
+        "minuteAngle": -0.46222041044877343,
+        "hourAngle": -5.2745061235203865,
+        "dateIndex": 2.01881957661438,
+        "dateValue": 30,
+        "crownPull": -0.028865566423853153,
+        "crownSpin": -1.035924344999799,
+        "bezelAngle": 0,
+        "run": 1.1263205429545784,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#081c30",
+        "bgBottom": "#040f1b",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.04,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.15,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Triplock crown, fluted gold head, tube, stem, gaskets, crown guards; crown moves on its local +X axis.",
+      "expectedMaterials": "Gold crown, steel tube/guards, black seals.",
+      "expectedLighting": "Dry navy #081C30; crisp gold rim light; no glowing arrows.",
+      "expectedMechanicalState": "CROWN_UNSCREWING \u2192 TIME_SETTING (seconds hacked) \u2192 CROWN_RESEALING; hour/minute hands linked.",
+      "expectedTypography": "Chapter title + mechanical meta.",
+      "expectedWatchPose": "Orbit to crown side with hands visible. Crown sealed \u2192 rotated/unscrewed \u2192 pulled \u2192 setting \u2192 pushed \u2192 sealed.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference Cyclops is over-magnified/soft; date numeral is baked into a generated image. Production uses live optics and a real indexing date wheel."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p210-crown-unscrewed",
+      "pdfPage": 5,
+      "phase": "crown",
+      "scrollProgress": 0.21,
+      "checkpoint": "Crown unscrewed",
+      "referenceImages": [
+        "references/keyframes/crown-macro-pdf05.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0.019,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -4,
+        26,
+        0
+      ],
+      "mechanicalState": "CROWN_UNSCREWING",
+      "mechanical": {
+        "secondsAngle": -5.6941366846315,
+        "minuteAngle": -0.7233527432002717,
+        "hourAngle": -5.296267151249678,
+        "dateIndex": 2.0492272227997494,
+        "dateValue": 30,
+        "crownPull": 0.2428429065300893,
+        "crownSpin": 8.077890261155591,
+        "bezelAngle": 0,
+        "run": 1.0598039285485445,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#081d31",
+        "bgBottom": "#040f1b",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.03896484375,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.14482421874999998,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Triplock crown, fluted gold head, tube, stem, gaskets, crown guards; crown moves on its local +X axis.",
+      "expectedMaterials": "Gold crown, steel tube/guards, black seals.",
+      "expectedLighting": "Dry navy #081C30; crisp gold rim light; no glowing arrows.",
+      "expectedMechanicalState": "CROWN_UNSCREWING \u2192 TIME_SETTING (seconds hacked) \u2192 CROWN_RESEALING; hour/minute hands linked.",
+      "expectedTypography": "Chapter title + mechanical meta.",
+      "expectedWatchPose": "Orbit to crown side with hands visible. Crown sealed \u2192 rotated/unscrewed \u2192 pulled \u2192 setting \u2192 pushed \u2192 sealed.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference includes a glowing directional arrow which must not appear in production; thread travel is illustrative until verified."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p230-crown-pulled",
+      "pdfPage": 5,
+      "phase": "crown",
+      "scrollProgress": 0.23,
+      "checkpoint": "Crown pulled to setting position",
+      "referenceImages": [
+        "references/keyframes/crown-macro-pdf05.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011999643966634076,
+        0.046999287795373185,
+        0.08599999889394963
+      ],
+      "cameraTarget": [
+        0.023,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.2273308779374133,
+        0.0674400251213146,
+        0.015783372808413774,
+        0.9713513268074698
+      ],
+      "cameraFov": 31,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -4,
+        32,
+        0
+      ],
+      "mechanicalState": "TIME_SETTING",
+      "mechanical": {
+        "secondsAngle": -5.689403308904354,
+        "minuteAngle": -1.0373011845586804,
+        "hourAngle": -5.322429521362879,
+        "dateIndex": 2.0668807747746896,
+        "dateValue": 30,
+        "crownPull": 0.949117415287628,
+        "crownSpin": 12.808622989054072,
+        "bezelAngle": 0,
+        "run": 0.1145354294827978,
+        "secondsRunning": 0
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#091e33",
+        "bgBottom": "#04101c",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.036533805941358,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.13266902970679012,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Triplock crown, fluted gold head, tube, stem, gaskets, crown guards; crown moves on its local +X axis.",
+      "expectedMaterials": "Gold crown, steel tube/guards, black seals.",
+      "expectedLighting": "Dry navy #081C30; crisp gold rim light; no glowing arrows.",
+      "expectedMechanicalState": "CROWN_UNSCREWING \u2192 TIME_SETTING (seconds hacked) \u2192 CROWN_RESEALING; hour/minute hands linked.",
+      "expectedTypography": "Chapter title + mechanical meta.",
+      "expectedWatchPose": "Orbit to crown side with hands visible. Crown sealed \u2192 rotated/unscrewed \u2192 pulled \u2192 setting \u2192 pushed \u2192 sealed.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference includes a glowing directional arrow which must not appear in production; thread travel is illustrative until verified."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p260-time-setting",
+      "pdfPage": 5,
+      "phase": "crown",
+      "scrollProgress": 0.26,
+      "checkpoint": "Crown rotation, linked hands, seconds stopped",
+      "referenceImages": [
+        "references/keyframes/crown-macro-pdf05.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.05198725243122089,
+        0.01700167246141078,
+        0.06401183268445623
+      ],
+      "cameraTarget": [
+        0.0069932987254489685,
+        0,
+        0.0009999886003594501
+      ],
+      "cameraQuaternion": [
+        -0.10272285077656192,
+        0.3033246849275065,
+        0.03291044948897204,
+        0.9467624061803461
+      ],
+      "cameraFov": 30.000837374571763,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -2.999155781741594,
+        17.993296427960438,
+        0
+      ],
+      "mechanicalState": "TIME_SETTING",
+      "mechanical": {
+        "secondsAngle": -3.122502665023906,
+        "minuteAngle": -5.811628242665016,
+        "hourAngle": -5.720290109538406,
+        "dateIndex": 2.0896666769257344,
+        "dateValue": 30,
+        "crownPull": 1.1484927017888233,
+        "crownSpin": 14.949007192731989,
+        "bezelAngle": 0,
+        "run": -0.21670819657047458,
+        "secondsRunning": 0
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#0a2136",
+        "bgBottom": "#05111e",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.032093492320741,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.11046746160370471,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Triplock crown, fluted gold head, tube, stem, gaskets, crown guards; crown moves on its local +X axis.",
+      "expectedMaterials": "Gold crown, steel tube/guards, black seals.",
+      "expectedLighting": "Dry navy #081C30; crisp gold rim light; no glowing arrows.",
+      "expectedMechanicalState": "CROWN_UNSCREWING \u2192 TIME_SETTING (seconds hacked) \u2192 CROWN_RESEALING; hour/minute hands linked.",
+      "expectedTypography": "Chapter title + mechanical meta.",
+      "expectedWatchPose": "Orbit to crown side with hands visible. Crown sealed \u2192 rotated/unscrewed \u2192 pulled \u2192 setting \u2192 pushed \u2192 sealed.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference includes a glowing directional arrow which must not appear in production; thread travel is illustrative until verified."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p280-reseal",
+      "pdfPage": 5,
+      "phase": "crown",
+      "scrollProgress": 0.28,
+      "checkpoint": "Crown pushed and screwed down",
+      "referenceImages": [
+        "references/keyframes/crown-macro-pdf05.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.05198725243122089,
+        0.01700167246141078,
+        0.06401183268445623
+      ],
+      "cameraTarget": [
+        0.015,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.10272285077656192,
+        0.3033246849275065,
+        0.03291044948897204,
+        0.9467624061803461
+      ],
+      "cameraFov": 30.000837374571763,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -3,
+        24,
+        0
+      ],
+      "mechanicalState": "TIME_SETTING",
+      "mechanical": {
+        "secondsAngle": -0.5473911039600848,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1024446110917205,
+        "dateValue": 30,
+        "crownPull": 0.17330603281016096,
+        "crownSpin": 4.473612732095415,
+        "bezelAngle": 0,
+        "run": -0.04653062474792004,
+        "secondsRunning": 0
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#0a2238",
+        "bgBottom": "#05121f",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.0303549382716048,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.10177469135802467,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Triplock crown, fluted gold head, tube, stem, gaskets, crown guards; crown moves on its local +X axis.",
+      "expectedMaterials": "Gold crown, steel tube/guards, black seals.",
+      "expectedLighting": "Dry navy #081C30; crisp gold rim light; no glowing arrows.",
+      "expectedMechanicalState": "CROWN_UNSCREWING \u2192 TIME_SETTING (seconds hacked) \u2192 CROWN_RESEALING; hour/minute hands linked.",
+      "expectedTypography": "Chapter title + mechanical meta.",
+      "expectedWatchPose": "Orbit to crown side with hands visible. Crown sealed \u2192 rotated/unscrewed \u2192 pulled \u2192 setting \u2192 pushed \u2192 sealed.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference includes a glowing directional arrow which must not appear in production; thread travel is illustrative until verified."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p300-normal",
+      "pdfPage": 5,
+      "phase": "bezel",
+      "scrollProgress": 0.3,
+      "checkpoint": "Normal timekeeping resumes",
+      "referenceImages": [
+        "references/keyframes/crown-macro-pdf05.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.05198725243122089,
+        0.01700167246141078,
+        0.06401183268445623
+      ],
+      "cameraTarget": [
+        0.008,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.10272285077656192,
+        0.3033246849275065,
+        0.03291044948897204,
+        0.9467624061803461
+      ],
+      "cameraFov": 30.000837374571763,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        8,
+        0
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.113455859774376,
+        "dateValue": 30,
+        "crownPull": -0.02225744509668112,
+        "crownSpin": 0.28992582567046443,
+        "bezelAngle": 0,
+        "run": 1.0670277675840978,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#0a2238",
+        "bgBottom": "#05121f",
+        "keyIntensity": 1.3,
+        "envIntensity": 0.62,
+        "exposure": 1.03,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.1,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Knurled gold bezel edge, blue Cerachrom insert, gold graduations, luminous pip at 12; independent rotation.",
+      "expectedMaterials": "Glossy blue ceramic, gold PVD-filled graduations, polished gold teeth.",
+      "expectedLighting": "Navy \u2192 neutral white #F7F8FA continuous crossfade.",
+      "expectedMechanicalState": "BEZEL_ADJUSTMENT; 60-click unidirectional scale.",
+      "expectedTypography": "Chapter title; reference alignment restored during reassembly.",
+      "expectedWatchPose": "Camera rises to ceramic bezel; bezel rotates counterclockwise in discrete clicks while dial fixed; pull out to vertical side rest.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference includes a glowing directional arrow which must not appear in production; thread travel is illustrative until verified."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p320-bezel-macro",
+      "pdfPage": 6,
+      "phase": "bezel",
+      "scrollProgress": 0.32,
+      "checkpoint": "Bezel macro / incremental rotation",
+      "referenceImages": [
+        "references/keyframes/bezel-macro-pdf06.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.05198725243122089,
+        0.01700167246141078,
+        0.06401183268445623
+      ],
+      "cameraTarget": [
+        0,
+        0.004,
+        0.002
+      ],
+      "cameraQuaternion": [
+        -0.10272285077656192,
+        0.3033246849275065,
+        0.03291044948897204,
+        0.9467624061803461
+      ],
+      "cameraFov": 30.000837374571763,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -10,
+        2,
+        0
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1227525060340664,
+        "dateValue": 30,
+        "crownPull": -0.04571406682714261,
+        "crownSpin": -0.011561324582131882,
+        "bezelAngle": 0.10471975511965978,
+        "run": 1.1802069724770643,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#9a9fa5",
+        "bgBottom": "#91979e",
+        "keyIntensity": 1.6570187471422049,
+        "envIntensity": 0.8104099984758426,
+        "exposure": 1.0180993750952598,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.0603312503175328,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Knurled gold bezel edge, blue Cerachrom insert, gold graduations, luminous pip at 12; independent rotation.",
+      "expectedMaterials": "Glossy blue ceramic, gold PVD-filled graduations, polished gold teeth.",
+      "expectedLighting": "Navy \u2192 neutral white #F7F8FA continuous crossfade.",
+      "expectedMechanicalState": "BEZEL_ADJUSTMENT; 60-click unidirectional scale.",
+      "expectedTypography": "Chapter title; reference alignment restored during reassembly.",
+      "expectedWatchPose": "Camera rises to ceramic bezel; bezel rotates counterclockwise in discrete clicks while dial fixed; pull out to vertical side rest.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference bezel numerals/markers are approximate; graduation count and orientation must follow authoritative product references."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p340-widen",
+      "pdfPage": 6,
+      "phase": "bezel",
+      "scrollProgress": 0.34,
+      "checkpoint": "Orbit and widen, environment to white",
+      "referenceImages": [
+        "references/keyframes/bezel-macro-pdf06.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.05198725243122089,
+        0.01700167246141078,
+        0.06401183268445623
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.10272285077656192,
+        0.3033246849275065,
+        0.03291044948897204,
+        0.9467624061803461
+      ],
+      "cameraFov": 30.000837374571763,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -3,
+        -4,
+        0
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1304159714342115,
+        "dateValue": 30,
+        "crownPull": -0.06634268376884932,
+        "crownSpin": -0.2767002268022696,
+        "bezelAngle": 0.3141592653589793,
+        "run": 1.2189152293577983,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#e7ecf1",
+        "bgBottom": "#dbe3eb",
+        "keyIntensity": 2.1896204846822136,
+        "envIntensity": 1.0944642584971807,
+        "exposure": 1.0003459838439261,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0.001153279479754049,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Knurled gold bezel edge, blue Cerachrom insert, gold graduations, luminous pip at 12; independent rotation.",
+      "expectedMaterials": "Glossy blue ceramic, gold PVD-filled graduations, polished gold teeth.",
+      "expectedLighting": "Navy \u2192 neutral white #F7F8FA continuous crossfade.",
+      "expectedMechanicalState": "BEZEL_ADJUSTMENT; 60-click unidirectional scale.",
+      "expectedTypography": "Chapter title; reference alignment restored during reassembly.",
+      "expectedWatchPose": "Camera rises to ceramic bezel; bezel rotates counterclockwise in discrete clicks while dial fixed; pull out to vertical side rest.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference bezel numerals/markers are approximate; graduation count and orientation must follow authoritative product references."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p360-side-rest",
+      "pdfPage": 6,
+      "phase": "front-explosion",
+      "scrollProgress": 0.36,
+      "checkpoint": "Vertical side rest, complete bracelet",
+      "referenceImages": [
+        "references/keyframes/bezel-macro-pdf06.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.05198725243122089,
+        0.01700167246141078,
+        0.06401183268445623
+      ],
+      "cameraTarget": [
+        0.004,
+        -0.002,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.10272285077656192,
+        0.3033246849275065,
+        0.03291044948897204,
+        0.9467624061803461
+      ],
+      "cameraFov": 30.000837374571763,
+      "watchPosition": [
+        0.004,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        -12,
+        0
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1365276775382265,
+        "dateValue": 30,
+        "crownPull": -0.08427155010723227,
+        "crownSpin": -0.5071393276127352,
+        "bezelAngle": 0.3141592653589793,
+        "run": 1.1871892354740061,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f0f2f5",
+        "keyIntensity": 2.4,
+        "envIntensity": 1.15,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "All layers individually addressable; stable pivots; mechanically sensible axial paths; no random scatter.",
+      "expectedMaterials": "Steel, gold, ceramic, sunray dial, sapphire; projected HTML labels dark navy.",
+      "expectedLighting": "Pure white #FFFFFF engineering studio, neutral shadows.",
+      "expectedMechanicalState": "EXPLODED_INSPECTION; movement animate only where supported (brief: illustrative).",
+      "expectedTypography": "HTML annotations follow 3D anchors, staggered, no overlap.",
+      "expectedWatchPose": "Upright three-quarter view; complete bracelet visible; axial separation of crystal, bezel, hands, dial, date wheel, calendar and movement.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference bezel numerals/markers are approximate; graduation count and orientation must follow authoritative product references."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No validated rear/side views of the explosion; production renders its own from the scene."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p390-release",
+      "pdfPage": 7,
+      "phase": "front-explosion",
+      "scrollProgress": 0.39,
+      "checkpoint": "Crystal and bezel release",
+      "referenceImages": [
+        "references/mechanical-details/front-explosion-pdf07.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.13495159288549177,
+        0.037992858847900816,
+        0.09203706053071359
+      ],
+      "cameraTarget": [
+        2.865219139843725e-06,
+        -0.003998572253582969,
+        0.003992878306293578
+      ],
+      "cameraQuaternion": [
+        -0.11178187798997784,
+        0.47236298055267784,
+        0.06053922105002416,
+        0.8721886430532563
+      ],
+      "cameraFov": 31.99929099283498,
+      "watchPosition": [
+        0.003002140398056118,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        3.6473646672918785e-06,
+        -0.01924413856531178,
+        0
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1429568521709723,
+        "dateValue": 30,
+        "crownPull": -0.10635578496153232,
+        "crownSpin": -0.7909872366697142,
+        "bezelAngle": 0.3141592653589793,
+        "run": 1.016709436719458,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0.13958721923067782,
+        "rearOpen": 0,
+        "spread": 0.03641242058989332
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f0f2f5",
+        "keyIntensity": 2.3981995673591454,
+        "envIntensity": 1.1490997836795727,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "All layers individually addressable; stable pivots; mechanically sensible axial paths; no random scatter.",
+      "expectedMaterials": "Steel, gold, ceramic, sunray dial, sapphire; projected HTML labels dark navy.",
+      "expectedLighting": "Pure white #FFFFFF engineering studio, neutral shadows.",
+      "expectedMechanicalState": "EXPLODED_INSPECTION; movement animate only where supported (brief: illustrative).",
+      "expectedTypography": "HTML annotations follow 3D anchors, staggered, no overlap.",
+      "expectedWatchPose": "Upright three-quarter view; complete bracelet visible; axial separation of crystal, bezel, hands, dial, date wheel, calendar and movement.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Exploded composite is visually impossible (dial faces camera while layers spread laterally); production uses true axial separation along the case axis and keeps the complete bracelet visible."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No validated rear/side views of the explosion; production renders its own from the scene."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p420-layers",
+      "pdfPage": 7,
+      "phase": "front-explosion",
+      "scrollProgress": 0.42,
+      "checkpoint": "Hands, dial and calendar separation",
+      "referenceImages": [
+        "references/mechanical-details/front-explosion-pdf07.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.16798472625546196,
+        0.04199786274056218,
+        0.062017406945928596
+      ],
+      "cameraTarget": [
+        -1.0138795030201198e-09,
+        -0.00400061013820097,
+        0.009995725988786747
+      ],
+      "cameraQuaternion": [
+        -0.10268508713495698,
+        0.5885232688843816,
+        0.07569662476002834,
+        0.7983521502831114
+      ],
+      "cameraFov": 32.99938910102808,
+      "watchPosition": [
+        0.001000916728843361,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        14.993887713365757,
+        0
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.146365046513459,
+        "dateValue": 30,
+        "crownPull": -0.12313205320593312,
+        "crownSpin": -1.0066120339229891,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.0466084124931934,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0.5797373362507487,
+        "rearOpen": 0,
+        "spread": 0.09996152781237115
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f0f2f5",
+        "keyIntensity": 2.3884793394228216,
+        "envIntensity": 1.144239669711411,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "All layers individually addressable; stable pivots; mechanically sensible axial paths; no random scatter.",
+      "expectedMaterials": "Steel, gold, ceramic, sunray dial, sapphire; projected HTML labels dark navy.",
+      "expectedLighting": "Pure white #FFFFFF engineering studio, neutral shadows.",
+      "expectedMechanicalState": "EXPLODED_INSPECTION; movement animate only where supported (brief: illustrative).",
+      "expectedTypography": "HTML annotations follow 3D anchors, staggered, no overlap.",
+      "expectedWatchPose": "Upright three-quarter view; complete bracelet visible; axial separation of crystal, bezel, hands, dial, date wheel, calendar and movement.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Exploded composite is visually impossible (dial faces camera while layers spread laterally); production uses true axial separation along the case axis and keeps the complete bracelet visible."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No validated rear/side views of the explosion; production renders its own from the scene."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p460-explosion",
+      "pdfPage": 7,
+      "phase": "front-explosion",
+      "scrollProgress": 0.46,
+      "checkpoint": "Full front explosion",
+      "referenceImages": [
+        "references/mechanical-details/front-explosion-pdf07.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.18498899658120618,
+        0.04500122056164265,
+        0.034962188740375946
+      ],
+      "cameraTarget": [
+        0,
+        -0.001997550759897456,
+        0.01799876623552162
+      ],
+      "cameraQuaternion": [
+        -0.09128973956442171,
+        0.6688816083549995,
+        0.0833015203382908,
+        0.7330241702454418
+      ],
+      "cameraFov": 34.000609775688204,
+      "watchPosition": [
+        -6.087625313518123e-07,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        20.003064075793798,
+        0
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1466574962248393,
+        "dateValue": 30,
+        "crownPull": -0.13791998371705172,
+        "crownSpin": -1.1966807948537581,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.18671727953311082,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 1.000137963017667,
+        "rearOpen": -3.746367868810369e-07,
+        "spread": 0.18015859285708438
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f0f2f5",
+        "keyIntensity": 2.3620566076086065,
+        "envIntensity": 1.1310283038043034,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "All layers individually addressable; stable pivots; mechanically sensible axial paths; no random scatter.",
+      "expectedMaterials": "Steel, gold, ceramic, sunray dial, sapphire; projected HTML labels dark navy.",
+      "expectedLighting": "Pure white #FFFFFF engineering studio, neutral shadows.",
+      "expectedMechanicalState": "EXPLODED_INSPECTION; movement animate only where supported (brief: illustrative).",
+      "expectedTypography": "HTML annotations follow 3D anchors, staggered, no overlap.",
+      "expectedWatchPose": "Upright three-quarter view; complete bracelet visible; axial separation of crystal, bezel, hands, dial, date wheel, calendar and movement.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Exploded composite is visually impossible (dial faces camera while layers spread laterally); production uses true axial separation along the case axis and keeps the complete bracelet visible."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No validated rear/side views of the explosion; production renders its own from the scene."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p490-orbit",
+      "pdfPage": 7,
+      "phase": "rear-reassembly",
+      "scrollProgress": 0.49,
+      "checkpoint": "Orbit toward rear",
+      "referenceImages": [
+        "references/mechanical-details/front-explosion-pdf07.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.15011738401983257,
+        0.04400639982525123,
+        0.00010172090437420879
+      ],
+      "cameraTarget": [
+        0,
+        1.4117559236924057e-06,
+        0.008031308891419611
+      ],
+      "cameraQuaternion": [
+        -0.0976602438723655,
+        0.7181746144720415,
+        0.10295506234967854,
+        0.6812400127938014
+      ],
+      "cameraFov": 34.000711091373404,
+      "watchPosition": [
+        -8.684201588790169e-10,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        20.014208801165687,
+        0
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1440580956935156,
+        "dateValue": 30,
+        "crownPull": -0.14385472049752637,
+        "crownSpin": -1.2729597620471031,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.19725339163812494,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 1.0519467530362945,
+        "rearOpen": 0.07939582394320473,
+        "spread": 0.359452259385534
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.3379433923913933,
+        "envIntensity": 1.1189716961956966,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Exploded movement layers; caseback gasket; every part returns exactly to assembled transform.",
+      "expectedMaterials": "Rhodium/brass jewels, Geneva stripes, perlage, blued steel.",
+      "expectedLighting": "White technical studio; fine grey leader lines.",
+      "expectedMechanicalState": "REASSEMBLY; balance/gear train static while separated; no floating screws or caseback gaps.",
+      "expectedTypography": "Rear annotations; no cropped bracelet.",
+      "expectedWatchPose": "Orbit around to rear architecture: caseback, gasket, rotor, bridges, barrel, gear train, balance, escapement; then reverse separation.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Exploded composite is visually impossible (dial faces camera while layers spread laterally); production uses true axial separation along the case axis and keeps the complete bracelet visible."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p520-rear",
+      "pdfPage": 8,
+      "phase": "rear-reassembly",
+      "scrollProgress": 0.52,
+      "checkpoint": "Rear mechanical detail",
+      "referenceImages": [
+        "references/mechanical-details/technical-exploded-overview-pdf08.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.020047808774531183,
+        0.03600214359763002,
+        -0.10796217642570421
+      ],
+      "cameraTarget": [
+        0,
+        -0.003998571949274587,
+        -0.025992135831349163
+      ],
+      "cameraQuaternion": [
+        -0.026264872155270066,
+        0.9685994229190007,
+        0.21794506303306616,
+        0.11672730576501376
+      ],
+      "cameraFov": 33.00071250418213,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        0.007137718928306169,
+        0
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1393326325327733,
+        "dateValue": 30,
+        "crownPull": -0.14590179603588302,
+        "crownSpin": -1.2992707533527894,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.13587173747888256,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 1.039339243726797,
+        "rearOpen": 0.8496421327474161,
+        "spread": 0.9497717020044071
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.3169004548175445,
+        "envIntensity": 1.1084502274087724,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Exploded movement layers; caseback gasket; every part returns exactly to assembled transform.",
+      "expectedMaterials": "Rhodium/brass jewels, Geneva stripes, perlage, blued steel.",
+      "expectedLighting": "White technical studio; fine grey leader lines.",
+      "expectedMechanicalState": "REASSEMBLY; balance/gear train static while separated; no floating screws or caseback gaps.",
+      "expectedTypography": "Rear annotations; no cropped bracelet.",
+      "expectedWatchPose": "Orbit around to rear architecture: caseback, gasket, rotor, bridges, barrel, gear train, balance, escapement; then reverse separation.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Poster is schematic, not a manufacturing drawing; movement layout/part shapes are representative only."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p550-reassembly",
+      "pdfPage": 8,
+      "phase": "rear-reassembly",
+      "scrollProgress": 0.55,
+      "checkpoint": "Reassembly begins",
+      "referenceImages": [
+        "references/mechanical-details/technical-exploded-overview-pdf08.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.016,
+        0.03799999999999999,
+        -0.106
+      ],
+      "cameraTarget": [
+        0,
+        -0.004,
+        -0.014
+      ],
+      "cameraQuaternion": [
+        -0.018037244408641274,
+        0.9741309524383692,
+        0.20898508298764507,
+        0.08407603941852695
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        0,
+        0
+      ],
+      "mechanicalState": "REASSEMBLY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1327616757877883,
+        "dateValue": 30,
+        "crownPull": -0.14446631605819996,
+        "crownSpin": -1.2808205786989386,
+        "bezelAngle": 0.3141592653589793,
+        "run": -0.010435495626822212,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 1,
+        "rearOpen": 1,
+        "spread": 1
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.30398338000321,
+        "envIntensity": 1.101991690001605,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Exploded movement layers; caseback gasket; every part returns exactly to assembled transform.",
+      "expectedMaterials": "Rhodium/brass jewels, Geneva stripes, perlage, blued steel.",
+      "expectedLighting": "White technical studio; fine grey leader lines.",
+      "expectedMechanicalState": "REASSEMBLY; balance/gear train static while separated; no floating screws or caseback gaps.",
+      "expectedTypography": "Rear annotations; no cropped bracelet.",
+      "expectedWatchPose": "Orbit around to rear architecture: caseback, gasket, rotor, bridges, barrel, gear train, balance, escapement; then reverse separation.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Poster is schematic, not a manufacturing drawing; movement layout/part shapes are representative only."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p580-seated",
+      "pdfPage": 8,
+      "phase": "rear-reassembly",
+      "scrollProgress": 0.58,
+      "checkpoint": "All components seated",
+      "referenceImages": [
+        "references/mechanical-details/technical-exploded-overview-pdf08.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.02804567960744906,
+        0.03599568818669052,
+        -0.10991230652853913
+      ],
+      "cameraTarget": [
+        0,
+        -0.00199893800714498,
+        -0.005992476694783602
+      ],
+      "cameraQuaternion": [
+        -0.022190344142458934,
+        0.9770927810324745,
+        0.16738892341769124,
+        0.12953082335154875
+      ],
+      "cameraFov": 32.00054649642657,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        1.822381561603342e-06,
+        -0.008178311392206183,
+        0
+      ],
+      "mechanicalState": "REASSEMBLY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1246206108281447,
+        "dateValue": 30,
+        "crownPull": -0.13998206400922228,
+        "crownSpin": -1.2231846417428094,
+        "bezelAngle": 0,
+        "run": 0.9799908684988569,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -4.223953714225262e-05,
+        "rearOpen": -4.027490750772924e-05,
+        "spread": 0.2662236596040737
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.3000764415072497,
+        "envIntensity": 1.100038220753625,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Exploded movement layers; caseback gasket; every part returns exactly to assembled transform.",
+      "expectedMaterials": "Rhodium/brass jewels, Geneva stripes, perlage, blued steel.",
+      "expectedLighting": "White technical studio; fine grey leader lines.",
+      "expectedMechanicalState": "REASSEMBLY; balance/gear train static while separated; no floating screws or caseback gaps.",
+      "expectedTypography": "Rear annotations; no cropped bracelet.",
+      "expectedWatchPose": "Orbit around to rear architecture: caseback, gasket, rotor, bridges, barrel, gear train, balance, escapement; then reverse separation.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Poster is schematic, not a manufacturing drawing; movement layout/part shapes are representative only."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p590-side-rest",
+      "pdfPage": 8,
+      "phase": "chromalight",
+      "scrollProgress": 0.59,
+      "checkpoint": "Vertical side rest",
+      "referenceImages": [
+        "references/mechanical-details/technical-exploded-overview-pdf08.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.10001000692739134,
+        0.030024018942153917,
+        0.0548052870957281
+      ],
+      "cameraTarget": [
+        0,
+        -0.0020016857302606796,
+        -5.348615739251339e-06
+      ],
+      "cameraQuaternion": [
+        -0.1174079330853385,
+        0.5048378039121033,
+        0.06953860227561577,
+        0.8523605761550608
+      ],
+      "cameraFov": 33.00079732510287,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0.0016948226569072577,
+        -14.994164238645673,
+        0
+      ],
+      "mechanicalState": "REASSEMBLY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.121627550511095,
+        "dateValue": 30,
+        "crownPull": -0.13790069953363118,
+        "crownSpin": -1.1964329359092258,
+        "bezelAngle": 0,
+        "run": 1.0017000729829797,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.01876328695333062,
+        "rearOpen": -0.01789057593224547,
+        "spread": 0.038870056020929473
+      },
+      "environment": {
+        "bgTop": "#ffffff",
+        "bgBottom": "#f1f3f6",
+        "keyIntensity": 2.3000000000064125,
+        "envIntensity": 1.1000000000032064,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Lume in markers, hands and bezel pip only; no glowing date numerals/lettering/whole bezel.",
+      "expectedMaterials": "Chromalight #56CFFF emissive; rest of watch dark with restrained rim light.",
+      "expectedLighting": "#F7F8FA \u2192 #101820 \u2192 #02060A; bloom controlled and lume-only.",
+      "expectedMechanicalState": "LUME_DISPLAY; seconds continue.",
+      "expectedTypography": "Chapter copy must remain legible over black.",
+      "expectedWatchPose": "Turn to face-on, hold camera and watch; dim environment; only luminous inserts emit blue light.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Poster is schematic, not a manufacturing drawing; movement layout/part shapes are representative only."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No standalone production-quality lume keyframe; generated from the actual renderer."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p630-dim",
+      "pdfPage": 9,
+      "phase": "chromalight",
+      "scrollProgress": 0.63,
+      "checkpoint": "Intermediate lighting reduction",
+      "referenceImages": [
+        "references/keyframes/chromalight-reference-pdf09.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.011974113643386082,
+        0.00799306036465915,
+        0.11001146478811455
+      ],
+      "cameraTarget": [
+        0,
+        5.336174729099564e-07,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.03598924739836841,
+        0.05414696839840869,
+        0.0019528441976931765,
+        0.997882290796114
+      ],
+      "cameraFov": 30.99946638252709,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -1.999998614416512,
+        -5.995993712202711,
+        0
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.1083235852028985,
+        "dateValue": 30,
+        "crownPull": -0.1269228489569158,
+        "crownSpin": -1.0553350009932747,
+        "bezelAngle": 0,
+        "run": 1.0125701123324389,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.07673958738381875,
+        "rearOpen": -0.07317030424968764,
+        "spread": -0.007426717826286547
+      },
+      "environment": {
+        "bgTop": "#101820",
+        "bgBottom": "#05090d",
+        "keyIntensity": 0.31999999960398856,
+        "envIntensity": 0.2999999996953758,
+        "exposure": 0.9799999999695376,
+        "lume": 0.5500000006854044,
+        "bloom": 0.24000000103572228,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Lume in markers, hands and bezel pip only; no glowing date numerals/lettering/whole bezel.",
+      "expectedMaterials": "Chromalight #56CFFF emissive; rest of watch dark with restrained rim light.",
+      "expectedLighting": "#F7F8FA \u2192 #101820 \u2192 #02060A; bloom controlled and lume-only.",
+      "expectedMechanicalState": "LUME_DISPLAY; seconds continue.",
+      "expectedTypography": "Chapter copy must remain legible over black.",
+      "expectedWatchPose": "Turn to face-on, hold camera and watch; dim environment; only luminous inserts emit blue light.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Composite storyboard crop; production renders a standalone Chromalight keyframe from the actual scene."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No standalone production-quality lume keyframe; generated from the actual renderer."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p670-lume",
+      "pdfPage": 9,
+      "phase": "chromalight",
+      "scrollProgress": 0.67,
+      "checkpoint": "Near-black environment with visible lume",
+      "referenceImages": [
+        "references/keyframes/chromalight-reference-pdf09.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        2.8520442163504356e-10,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        -0.0006115600718700378,
+        -0.0018325411824478507,
+        0
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.093571468841046,
+        "dateValue": 30,
+        "crownPull": -0.11261634136108649,
+        "crownSpin": -0.8714539521919287,
+        "bezelAngle": 0,
+        "run": 1.0188782202064666,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.10983332239679808,
+        "rearOpen": -0.10472479577369119,
+        "spread": -0.01377408431389812
+      },
+      "environment": {
+        "bgTop": "#02060a",
+        "bgBottom": "#010305",
+        "keyIntensity": 0.060000000396011555,
+        "envIntensity": 0.10000000030462428,
+        "exposure": 0.9600000000304624,
+        "lume": 0.9999999993145954,
+        "bloom": 0.9199999989642775,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "deep"
+      },
+      "expectedGeometry": "Lume in markers, hands and bezel pip only; no glowing date numerals/lettering/whole bezel.",
+      "expectedMaterials": "Chromalight #56CFFF emissive; rest of watch dark with restrained rim light.",
+      "expectedLighting": "#F7F8FA \u2192 #101820 \u2192 #02060A; bloom controlled and lume-only.",
+      "expectedMechanicalState": "LUME_DISPLAY; seconds continue.",
+      "expectedTypography": "Chapter copy must remain legible over black.",
+      "expectedWatchPose": "Turn to face-on, hold camera and watch; dim environment; only luminous inserts emit blue light.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Composite storyboard crop; production renders a standalone Chromalight keyframe from the actual scene."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No standalone production-quality lume keyframe; generated from the actual renderer."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p700-hold",
+      "pdfPage": 9,
+      "phase": "chromalight",
+      "scrollProgress": 0.7,
+      "checkpoint": "Illuminated hold, seconds moving",
+      "referenceImages": [
+        "references/keyframes/chromalight-reference-pdf09.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        0,
+        0
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.0819050039501494,
+        "dateValue": 30,
+        "crownPull": -0.10027874123390668,
+        "crownSpin": -0.7128792031917737,
+        "bezelAngle": 0,
+        "run": 1.0211109384916999,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.12104152005629837,
+        "rearOpen": -0.11541168191414494,
+        "spread": -0.016265060240963854
+      },
+      "environment": {
+        "bgTop": "#02060a",
+        "bgBottom": "#010305",
+        "keyIntensity": 0.06,
+        "envIntensity": 0.1,
+        "exposure": 0.96,
+        "lume": 1,
+        "bloom": 0.92,
+        "waterVisible": 0,
+        "underwater": 0,
+        "causticWatch": 0,
+        "fogDensity": 0,
+        "theme": "deep"
+      },
+      "expectedGeometry": "Lume in markers, hands and bezel pip only; no glowing date numerals/lettering/whole bezel.",
+      "expectedMaterials": "Chromalight #56CFFF emissive; rest of watch dark with restrained rim light.",
+      "expectedLighting": "#F7F8FA \u2192 #101820 \u2192 #02060A; bloom controlled and lume-only.",
+      "expectedMechanicalState": "LUME_DISPLAY; seconds continue.",
+      "expectedTypography": "Chapter copy must remain legible over black.",
+      "expectedWatchPose": "Turn to face-on, hold camera and watch; dim environment; only luminous inserts emit blue light.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Composite storyboard crop; production renders a standalone Chromalight keyframe from the actual scene."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No standalone production-quality lume keyframe; generated from the actual renderer."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p720-rise",
+      "pdfPage": 9,
+      "phase": "pre-dive",
+      "scrollProgress": 0.72,
+      "checkpoint": "Lighting begins returning",
+      "referenceImages": [
+        "references/keyframes/chromalight-reference-pdf09.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        0,
+        0
+      ],
+      "mechanicalState": "PRE_DIVE",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.074008130068208,
+        "dateValue": 30,
+        "crownPull": -0.0915435624211732,
+        "crownSpin": -0.600606251124773,
+        "bezelAngle": 0,
+        "run": 1.0215882292749905,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.1230140485312899,
+        "rearOpen": -0.11729246487867176,
+        "spread": -0.017002409638554216
+      },
+      "environment": {
+        "bgTop": "#acb2b7",
+        "bgBottom": "#9da9b2",
+        "keyIntensity": 1.1300000000000001,
+        "envIntensity": 0.5750000000000001,
+        "exposure": 0.98,
+        "lume": 0.5,
+        "bloom": 0.46,
+        "waterVisible": 0.175,
+        "underwater": 0,
+        "causticWatch": 0.1,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Complete watch/bracelet in air; waterline near 55\u201365% of viewport.",
+      "expectedMaterials": "Dry surfaces; no droplets/bubbles.",
+      "expectedLighting": "Upper air #DAE8F2, lower water #0B4770; clearly defined air-water boundary.",
+      "expectedMechanicalState": "PRE_DIVE; crown fully sealed.",
+      "expectedTypography": "Dry-air chapter title; no underwater copy yet.",
+      "expectedWatchPose": "Pull back until entire closed bracelet visible; three-quarter side pose; watch lifted above a calm horizontal water plane with a clear air gap.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Composite storyboard crop; production renders a standalone Chromalight keyframe from the actual scene."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No wide dry-air frame with complete bracelet and air gap; generated independently."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p750-wide",
+      "pdfPage": 10,
+      "phase": "pre-dive",
+      "scrollProgress": 0.75,
+      "checkpoint": "Wide three-quarter side view",
+      "referenceImages": [
+        "references/environments/air-water-reference-pdf10.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        0.035,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        0.032,
+        0
+      ],
+      "watchOrientation": [
+        -10,
+        38,
+        0
+      ],
+      "mechanicalState": "PRE_DIVE",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.062179358000366,
+        "dateValue": 30,
+        "crownPull": -0.07798789660976953,
+        "crownSpin": -0.42637574588755345,
+        "bezelAngle": 0,
+        "run": 1.0210344495841213,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.1190801991294602,
+        "rearOpen": -0.11354158521646204,
+        "spread": -0.016942771084337345
+      },
+      "environment": {
+        "bgTop": "#e7f0f8",
+        "bgBottom": "#d1e3f0",
+        "keyIntensity": 2.2209876543209877,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0.010493827160493827,
+        "bloom": 0,
+        "waterVisible": 0.45493827160493827,
+        "underwater": 0,
+        "causticWatch": 0.22098765432098766,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Complete watch/bracelet in air; waterline near 55\u201365% of viewport.",
+      "expectedMaterials": "Dry surfaces; no droplets/bubbles.",
+      "expectedLighting": "Upper air #DAE8F2, lower water #0B4770; clearly defined air-water boundary.",
+      "expectedMechanicalState": "PRE_DIVE; crown fully sealed.",
+      "expectedTypography": "Dry-air chapter title; no underwater copy yet.",
+      "expectedWatchPose": "Pull back until entire closed bracelet visible; three-quarter side pose; watch lifted above a calm horizontal water plane with a clear air gap.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference watcher is already beside/touching water; production must show a clearly dry watch with an air gap before impact."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No wide dry-air frame with complete bracelet and air gap; generated independently."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p770-water",
+      "pdfPage": 10,
+      "phase": "pre-dive",
+      "scrollProgress": 0.77,
+      "checkpoint": "Water surface revealed below",
+      "referenceImages": [
+        "references/environments/air-water-reference-pdf10.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        0.048,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        0.048,
+        0
+      ],
+      "watchOrientation": [
+        -12,
+        44,
+        0
+      ],
+      "mechanicalState": "PRE_DIVE",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.0544232755718337,
+        "dateValue": 30,
+        "crownPull": -0.0688358916943851,
+        "crownSpin": -0.30874534229649386,
+        "bezelAngle": 0,
+        "run": 1.0199615651738185,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.11264706648943099,
+        "rearOpen": -0.10740766804806211,
+        "spread": -0.016252409638554215
+      },
+      "environment": {
+        "bgTop": "#dae8f2",
+        "bgBottom": "#bbd6e7",
+        "keyIntensity": 2.3,
+        "envIntensity": 1.05,
+        "exposure": 1,
+        "lume": 0.05,
+        "bloom": 0,
+        "waterVisible": 0.85,
+        "underwater": 0,
+        "causticWatch": 0.3,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Complete watch/bracelet in air; waterline near 55\u201365% of viewport.",
+      "expectedMaterials": "Dry surfaces; no droplets/bubbles.",
+      "expectedLighting": "Upper air #DAE8F2, lower water #0B4770; clearly defined air-water boundary.",
+      "expectedMechanicalState": "PRE_DIVE; crown fully sealed.",
+      "expectedTypography": "Dry-air chapter title; no underwater copy yet.",
+      "expectedWatchPose": "Pull back until entire closed bracelet visible; three-quarter side pose; watch lifted above a calm horizontal water plane with a clear air gap.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference watcher is already beside/touching water; production must show a clearly dry watch with an air gap before impact."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No wide dry-air frame with complete bracelet and air gap; generated independently."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p800-dry",
+      "pdfPage": 10,
+      "phase": "pre-dive",
+      "scrollProgress": 0.8,
+      "checkpoint": "Dry watch suspended above water",
+      "referenceImages": [
+        "references/environments/air-water-reference-pdf10.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        0.05,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        0.05,
+        0
+      ],
+      "watchOrientation": [
+        -12,
+        44,
+        0
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.0431873542626238,
+        "dateValue": 30,
+        "crownPull": -0.05525617822321299,
+        "crownSpin": -0.1342057533175005,
+        "bezelAngle": 0,
+        "run": 1.017541456138031,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.09862642374957646,
+        "rearOpen": -0.09403914822634035,
+        "spread": -0.014457831325301205
+      },
+      "environment": {
+        "bgTop": "#dae8f2",
+        "bgBottom": "#a9c8dd",
+        "keyIntensity": 2.35,
+        "envIntensity": 1,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0,
+        "waterVisible": 1,
+        "underwater": 0,
+        "causticWatch": 0.35,
+        "fogDensity": 0,
+        "theme": "light"
+      },
+      "expectedGeometry": "Complete watch/bracelet in air; waterline near 55\u201365% of viewport.",
+      "expectedMaterials": "Dry surfaces; no droplets/bubbles.",
+      "expectedLighting": "Upper air #DAE8F2, lower water #0B4770; clearly defined air-water boundary.",
+      "expectedMechanicalState": "PRE_DIVE; crown fully sealed.",
+      "expectedTypography": "Dry-air chapter title; no underwater copy yet.",
+      "expectedWatchPose": "Pull back until entire closed bracelet visible; three-quarter side pose; watch lifted above a calm horizontal water plane with a clear air gap.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference watcher is already beside/touching water; production must show a clearly dry watch with an air gap before impact."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback).",
+        "No wide dry-air frame with complete bracelet and air gap; generated independently."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p820-contact",
+      "pdfPage": 11,
+      "phase": "impact",
+      "scrollProgress": 0.82,
+      "checkpoint": "First contact",
+      "referenceImages": [
+        "references/keyframes/water-impact-pdf11.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        0.012,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        0.016,
+        0
+      ],
+      "watchOrientation": [
+        -8,
+        36,
+        0
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.03608094805886,
+        "dateValue": 30,
+        "crownPull": -0.04648893586412194,
+        "crownSpin": -0.021520689594805353,
+        "bezelAngle": 0,
+        "run": 1.0155303077947635,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.08714989444053482,
+        "rearOpen": -0.08309641097818436,
+        "spread": -0.012881927710843375
+      },
+      "environment": {
+        "bgTop": "#d9e7f2",
+        "bgBottom": "#96b9d2",
+        "keyIntensity": 2.2250000000000005,
+        "envIntensity": 0.9750000000000001,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0.03999999999999979,
+        "waterVisible": 1,
+        "underwater": 0,
+        "causticWatch": 0.4499999999999995,
+        "fogDensity": 0.02499999999999987,
+        "theme": "light"
+      },
+      "expectedGeometry": "Splash crown, droplets, expanding ripples, bubble trail, displaced surface; waterline physically coherent.",
+      "expectedMaterials": "Air/water optical split with IOR \u22481.333; underwater tint below surface only.",
+      "expectedLighting": "Distinct air/water lighting.",
+      "expectedMechanicalState": "WATER_ENTRY; crown sealed.",
+      "expectedTypography": "Chapter title only; no claims of pressure testing.",
+      "expectedWatchPose": "Watch drops vertically from pre-dive pose, physically crossing a visible water surface; side-on tank-like camera without tank edges; full watch in frame.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference crops the bracelet; production must render a wider frame with the whole watch."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p840-partial",
+      "pdfPage": 11,
+      "phase": "impact",
+      "scrollProgress": 0.84,
+      "checkpoint": "Partial immersion",
+      "referenceImages": [
+        "references/keyframes/water-impact-pdf11.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        -0.014,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        -0.014,
+        0
+      ],
+      "watchOrientation": [
+        -6,
+        22,
+        0
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.029376900080983,
+        "dateValue": 30,
+        "crownPull": -0.038100043352052276,
+        "crownSpin": 0.08630145659067051,
+        "bezelAngle": 0,
+        "run": 1.0133151890312866,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.07459744050877057,
+        "rearOpen": -0.0711277921130138,
+        "spread": -0.011103614457831323
+      },
+      "environment": {
+        "bgTop": "#d7e6f1",
+        "bgBottom": "#7fa9c6",
+        "keyIntensity": 2.1,
+        "envIntensity": 0.95,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0.08,
+        "waterVisible": 1,
+        "underwater": 0,
+        "causticWatch": 0.55,
+        "fogDensity": 0.05,
+        "theme": "light"
+      },
+      "expectedGeometry": "Splash crown, droplets, expanding ripples, bubble trail, displaced surface; waterline physically coherent.",
+      "expectedMaterials": "Air/water optical split with IOR \u22481.333; underwater tint below surface only.",
+      "expectedLighting": "Distinct air/water lighting.",
+      "expectedMechanicalState": "WATER_ENTRY; crown sealed.",
+      "expectedTypography": "Chapter title only; no claims of pressure testing.",
+      "expectedWatchPose": "Watch drops vertically from pre-dive pose, physically crossing a visible water surface; side-on tank-like camera without tank edges; full watch in frame.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference crops the bracelet; production must render a wider frame with the whole watch."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p870-immersed",
+      "pdfPage": 11,
+      "phase": "impact",
+      "scrollProgress": 0.87,
+      "checkpoint": "Complete immersion",
+      "referenceImages": [
+        "references/keyframes/water-impact-pdf11.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        -0.05,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        -0.058,
+        0
+      ],
+      "watchOrientation": [
+        -4,
+        18,
+        0
+      ],
+      "mechanicalState": "UNDERWATER",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.020253359457682,
+        "dateValue": 30,
+        "crownPull": -0.026506666577743802,
+        "crownSpin": 0.23531072849924445,
+        "bezelAngle": 0,
+        "run": 1.0098242352893982,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.05492819349962198,
+        "rearOpen": -0.05237339380196514,
+        "spread": -0.00824638554216868
+      },
+      "environment": {
+        "bgTop": "#4e7f9f",
+        "bgBottom": "#0b4770",
+        "keyIntensity": 1.6,
+        "envIntensity": 0.75,
+        "exposure": 1,
+        "lume": 0,
+        "bloom": 0.12,
+        "waterVisible": 1,
+        "underwater": 0.35,
+        "causticWatch": 0.8,
+        "fogDensity": 0.18,
+        "theme": "dark"
+      },
+      "expectedGeometry": "Splash crown, droplets, expanding ripples, bubble trail, displaced surface; waterline physically coherent.",
+      "expectedMaterials": "Air/water optical split with IOR \u22481.333; underwater tint below surface only.",
+      "expectedLighting": "Distinct air/water lighting.",
+      "expectedMechanicalState": "WATER_ENTRY; crown sealed.",
+      "expectedTypography": "Chapter title only; no claims of pressure testing.",
+      "expectedWatchPose": "Watch drops vertically from pre-dive pose, physically crossing a visible water surface; side-on tank-like camera without tank edges; full watch in frame.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference crops the bracelet; production must render a wider frame with the whole watch."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p900-depth",
+      "pdfPage": 12,
+      "phase": "depth",
+      "scrollProgress": 0.9,
+      "checkpoint": "Depth-rating typography appears",
+      "referenceImages": [
+        "references/keyframes/underwater-depth-pdf12.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        -0.086,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        -0.086,
+        0
+      ],
+      "watchOrientation": [
+        -4,
+        22,
+        0
+      ],
+      "mechanicalState": "UNDERWATER",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.012493121136851,
+        "dateValue": 30,
+        "crownPull": -0.016486006752283535,
+        "crownSpin": 0.36410592369589123,
+        "bezelAngle": 0,
+        "run": 1.0064250682366043,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.03586415409075498,
+        "rearOpen": -0.03419605390048731,
+        "spread": -0.00542168674698794
+      },
+      "environment": {
+        "bgTop": "#075e96",
+        "bgBottom": "#043a61",
+        "keyIntensity": 1.8,
+        "envIntensity": 0.7,
+        "exposure": 1.02,
+        "lume": 0,
+        "bloom": 0.1,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 1,
+        "fogDensity": 0.34,
+        "theme": "deep"
+      },
+      "expectedGeometry": "Watch fully submerged; legible.",
+      "expectedMaterials": "Underwater attenuation, caustics, distance fog.",
+      "expectedLighting": "#07518A \u2192 #031B2C; volumetric-style light shafts.",
+      "expectedMechanicalState": "UNDERWATER; crown sealed.",
+      "expectedTypography": "HTML '300 m / 1,000 ft' + water-resistance line.",
+      "expectedWatchPose": "Follow underwater, three-quarter; turbulence and bubbles reduce; moving caustics on steel, gold and crystal.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Depth framing is a cinematic representation, not a pressure-test claim."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p930-calm",
+      "pdfPage": 12,
+      "phase": "depth",
+      "scrollProgress": 0.93,
+      "checkpoint": "Caustics, bubbles dissipate",
+      "referenceImages": [
+        "references/keyframes/underwater-depth-pdf12.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        -0.096,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        -0.096,
+        0
+      ],
+      "watchOrientation": [
+        -2,
+        14,
+        0
+      ],
+      "mechanicalState": "UNDERWATER",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.0063709828950227,
+        "dateValue": 30,
+        "crownPull": -0.008470921751501522,
+        "crownSpin": 0.46712353482870106,
+        "bezelAngle": 0,
+        "run": 1.0034481199536442,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.01922094508301404,
+        "rearOpen": -0.018326947637292455,
+        "spread": -0.002922289156626501
+      },
+      "environment": {
+        "bgTop": "#054a7e",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.65,
+        "envIntensity": 0.68,
+        "exposure": 1.03,
+        "lume": 0,
+        "bloom": 0.08,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.8,
+        "fogDensity": 0.44,
+        "theme": "deep"
+      },
+      "expectedGeometry": "Watch fully submerged; legible.",
+      "expectedMaterials": "Underwater attenuation, caustics, distance fog.",
+      "expectedLighting": "#07518A \u2192 #031B2C; volumetric-style light shafts.",
+      "expectedMechanicalState": "UNDERWATER; crown sealed.",
+      "expectedTypography": "HTML '300 m / 1,000 ft' + water-resistance line.",
+      "expectedWatchPose": "Follow underwater, three-quarter; turbulence and bubbles reduce; moving caustics on steel, gold and crystal.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Depth framing is a cinematic representation, not a pressure-test claim."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p950-rotate",
+      "pdfPage": 12,
+      "phase": "depth",
+      "scrollProgress": 0.95,
+      "checkpoint": "Begin frontal rotation",
+      "referenceImages": [
+        "references/keyframes/underwater-depth-pdf12.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        -0.1,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        -0.1,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        10,
+        0
+      ],
+      "mechanicalState": "FINALE",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.003335315605612,
+        "dateValue": 30,
+        "crownPull": -0.004455496962630957,
+        "crownSpin": 0.5187336511771307,
+        "bezelAngle": 0,
+        "run": 1.0018612300844132,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.01036698204185891,
+        "rearOpen": -0.009884796830609659,
+        "spread": -0.0015813253012048193
+      },
+      "environment": {
+        "bgTop": "#043b64",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.6250000000000002,
+        "envIntensity": 0.67,
+        "exposure": 1.035,
+        "lume": 0,
+        "bloom": 0.07000000000000005,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.6750000000000007,
+        "fogDensity": 0.43000000000000005,
+        "theme": "deep"
+      },
+      "expectedGeometry": "Watch fully submerged; legible.",
+      "expectedMaterials": "Underwater attenuation, caustics, distance fog.",
+      "expectedLighting": "#07518A \u2192 #031B2C; volumetric-style light shafts.",
+      "expectedMechanicalState": "UNDERWATER; crown sealed.",
+      "expectedTypography": "HTML '300 m / 1,000 ft' + water-resistance line.",
+      "expectedWatchPose": "Follow underwater, three-quarter; turbulence and bubbles reduce; moving caustics on steel, gold and crystal.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Depth framing is a cinematic representation, not a pressure-test claim."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p970-half",
+      "pdfPage": 13,
+      "phase": "finale",
+      "scrollProgress": 0.97,
+      "checkpoint": "Halfway to front",
+      "referenceImages": [
+        "references/keyframes/finale-signature-pdf13.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.003003348036449438,
+        0.0040015243367564944,
+        0.09800428534086676
+      ],
+      "cameraTarget": [
+        0,
+        -0.098,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.020390343580721882,
+        0.015313956124095621,
+        0.00031235841945142264,
+        0.9996747566427329
+      ],
+      "cameraFov": 30.999999714795578,
+      "watchPosition": [
+        0,
+        -0.1,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        5,
+        0
+      ],
+      "mechanicalState": "FINALE",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.0012312467043016,
+        "dateValue": 30,
+        "crownPull": -0.0016520742260837608,
+        "crownSpin": 0.5547659469402223,
+        "bezelAngle": 0,
+        "run": 1.0007067575060264,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.003933849401829646,
+        "rearOpen": -0.003750879662209662,
+        "spread": -0.0006018072289156597
+      },
+      "environment": {
+        "bgTop": "#04263d",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.6,
+        "envIntensity": 0.66,
+        "exposure": 1.04,
+        "lume": 0,
+        "bloom": 0.06,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.55,
+        "fogDensity": 0.42,
+        "theme": "deep"
+      },
+      "expectedGeometry": "Watch complete, no missing components.",
+      "expectedMaterials": "Deep ocean lighting with ivory typography.",
+      "expectedLighting": "#031B2C deep ocean; no bubbles in settled frame.",
+      "expectedMechanicalState": "FINALE; seconds hand and caustics continue after scroll stops.",
+      "expectedTypography": "Oversized SUBMARINER behind/beside watch + small model identification + 300 m line.",
+      "expectedWatchPose": "Rotate smoothly to perfectly upright front-on; complete bracelet visible and centred; calm water; caustics continue.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference typography is baked into image; production uses live HTML typography."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p990-upright",
+      "pdfPage": 13,
+      "phase": "finale",
+      "scrollProgress": 0.99,
+      "checkpoint": "Upright pose, title appears",
+      "referenceImages": [
+        "references/keyframes/finale-signature-pdf13.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0.004042803440578298,
+        -0.04399714947199583,
+        0.14001148411918693
+      ],
+      "cameraTarget": [
+        0,
+        -0.09400571472387004,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.1706034683338254,
+        0.01422125397784799,
+        0.0024625572307979014,
+        0.9852340576429808
+      ],
+      "cameraFov": 32.999997722023046,
+      "watchPosition": [
+        0,
+        -0.1,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        1.007126310254613,
+        0
+      ],
+      "mechanicalState": "FINALE",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2.000141391275163,
+        "dateValue": 30,
+        "crownPull": -0.00019051425679668206,
+        "crownSpin": 0.5735513268268494,
+        "bezelAngle": 0,
+        "run": 1.000083306788951,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": -0.00046339699189650724,
+        "rearOpen": -0.0004418436434362045,
+        "spread": -7.107783519767152e-05
+      },
+      "environment": {
+        "bgTop": "#022132",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.5605995707688813,
+        "envIntensity": 0.6442398283075524,
+        "exposure": 1.0478800858462238,
+        "lume": 0,
+        "bloom": 0.05211991415377624,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.4711991415377624,
+        "fogDensity": 0.4042398283075525,
+        "theme": "deep"
+      },
+      "expectedGeometry": "Watch complete, no missing components.",
+      "expectedMaterials": "Deep ocean lighting with ivory typography.",
+      "expectedLighting": "#031B2C deep ocean; no bubbles in settled frame.",
+      "expectedMechanicalState": "FINALE; seconds hand and caustics continue after scroll stops.",
+      "expectedTypography": "Oversized SUBMARINER behind/beside watch + small model identification + 300 m line.",
+      "expectedWatchPose": "Rotate smoothly to perfectly upright front-on; complete bracelet visible and centred; calm water; caustics continue.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference typography is baked into image; production uses live HTML typography."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    },
+    {
+      "id": "p100-final",
+      "pdfPage": 13,
+      "phase": "finale",
+      "scrollProgress": 1.0,
+      "checkpoint": "Final composition, ambient animation continues",
+      "referenceImages": [
+        "references/keyframes/finale-signature-pdf13.webp"
+      ],
+      "storyboardTiles": [
+        "references/storyboard/storyboard-earlier-01.jpg",
+        "references/storyboard/storyboard-earlier-02.jpg",
+        "references/storyboard/storyboard-earlier-03.jpg",
+        "references/storyboard/storyboard-earlier-04.jpg",
+        "references/storyboard/storyboard-earlier-05.jpg",
+        "references/storyboard/storyboard-earlier-06.jpg",
+        "references/storyboard/storyboard-closing-01.jpg",
+        "references/storyboard/storyboard-closing-02.jpg",
+        "references/storyboard/storyboard-closing-03.jpg",
+        "references/storyboard/storyboard-closing-04.jpg",
+        "references/storyboard/storyboard-closing-05.jpg",
+        "references/storyboard/storyboard-closing-06.jpg"
+      ],
+      "cameraPosition": [
+        0,
+        -0.044,
+        0.14
+      ],
+      "cameraTarget": [
+        0,
+        -0.094,
+        0
+      ],
+      "cameraQuaternion": [
+        -0.1706723299266207,
+        0,
+        0,
+        0.9853278417853718
+      ],
+      "cameraFov": 32.999997722023046,
+      "watchPosition": [
+        0,
+        -0.1,
+        0
+      ],
+      "watchOrientation": [
+        0,
+        0,
+        0
+      ],
+      "mechanicalState": "FINALE",
+      "mechanical": {
+        "secondsAngle": -0.5366887449882564,
+        "minuteAngle": -6.0828689820062705,
+        "hourAngle": -5.7428935044835105,
+        "dateIndex": 2,
+        "dateValue": 30,
+        "crownPull": 0,
+        "crownSpin": 0.5760000000000001,
+        "bezelAngle": 0,
+        "run": 1,
+        "secondsRunning": 1
+      },
+      "assembly": {
+        "frontOpen": 0,
+        "rearOpen": 0,
+        "spread": 0
+      },
+      "environment": {
+        "bgTop": "#02202f",
+        "bgBottom": "#031b2c",
+        "keyIntensity": 1.55,
+        "envIntensity": 0.64,
+        "exposure": 1.05,
+        "lume": 0,
+        "bloom": 0.05,
+        "waterVisible": 1,
+        "underwater": 1,
+        "causticWatch": 0.45,
+        "fogDensity": 0.4,
+        "theme": "deep"
+      },
+      "expectedGeometry": "Watch complete, no missing components.",
+      "expectedMaterials": "Deep ocean lighting with ivory typography.",
+      "expectedLighting": "#031B2C deep ocean; no bubbles in settled frame.",
+      "expectedMechanicalState": "FINALE; seconds hand and caustics continue after scroll stops.",
+      "expectedTypography": "Oversized SUBMARINER behind/beside watch + small model identification + 300 m line.",
+      "expectedWatchPose": "Rotate smoothly to perfectly upright front-on; complete bracelet visible and centred; calm water; caustics continue.",
+      "knownInaccuraciesInSuppliedImages": [
+        "Reference typography is baked into image; production uses live HTML typography."
+      ],
+      "missingIntermediateFrames": [
+        "The brief supplies principal targets only. Every intermediate frame is generated live by the persistent 3D scene (no image-sequence playback)."
+      ],
+      "acceptanceCriteria": [
+        "Watch identity: blue-dial yellow Rolesor Submariner Date 126613LB.",
+        "One persistent watch; no image-sequence playback.",
+        "No premature water before the pre-dive phase.",
+        "Complete bracelet visible where required.",
+        "No broken geometry, floating parts or impossible mechanical behaviour.",
+        "Live HTML typography with WCAG AA contrast."
+      ]
+    }
+  ]
+}

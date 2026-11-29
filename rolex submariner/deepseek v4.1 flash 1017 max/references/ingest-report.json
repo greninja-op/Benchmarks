@@ -1,0 +1,458 @@
+{
+  "source": "C:\\ARJUN\\PROJECTS\\watch\\references\\pdf\\Submariner_Animation_Production_Brief.pdf",
+  "pageCount": 18,
+  "metadata": {
+    "format": "PDF 1.4",
+    "title": "(anonymous)",
+    "author": "(anonymous)",
+    "subject": "(unspecified)",
+    "keywords": "",
+    "creator": "(unspecified)",
+    "producer": "ReportLab PDF Library - (opensource)",
+    "creationDate": "D:20261128063220+00'00'",
+    "modDate": "D:20261128063220+00'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "pages": [
+    {
+      "page": 1,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 864,
+      "renderedPng": "references\\rendered-pages\\page-01.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p01-img00-1774x887.png",
+          "xref": 4,
+          "width": 1774,
+          "height": 887,
+          "bytes": 2362652,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 530,
+      "renderedPng": "references\\rendered-pages\\page-02.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p02-img00-1672x941.png",
+          "xref": 7,
+          "width": 1672,
+          "height": 941,
+          "bytes": 2939347,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p02-img01-1774x887.png",
+          "xref": 8,
+          "width": 1774,
+          "height": 887,
+          "bytes": 2666457,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 659,
+      "renderedPng": "references\\rendered-pages\\page-03.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p03-img00-1774x887.png",
+          "xref": 11,
+          "width": 1774,
+          "height": 887,
+          "bytes": 3302306,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 667,
+      "renderedPng": "references\\rendered-pages\\page-04.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p04-img00-1774x887.png",
+          "xref": 13,
+          "width": 1774,
+          "height": 887,
+          "bytes": 3184899,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 783,
+      "renderedPng": "references\\rendered-pages\\page-05.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p05-img00-1774x887.png",
+          "xref": 15,
+          "width": 1774,
+          "height": 887,
+          "bytes": 2921096,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 764,
+      "renderedPng": "references\\rendered-pages\\page-06.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p06-img00-1774x887.png",
+          "xref": 17,
+          "width": 1774,
+          "height": 887,
+          "bytes": 2921993,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 771,
+      "renderedPng": "references\\rendered-pages\\page-07.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p07-img00-1774x887.png",
+          "xref": 19,
+          "width": 1774,
+          "height": 887,
+          "bytes": 2978776,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 799,
+      "renderedPng": "references\\rendered-pages\\page-08.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p08-img00-1199x1312.png",
+          "xref": 21,
+          "width": 1199,
+          "height": 1312,
+          "bytes": 1959330,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 748,
+      "renderedPng": "references\\rendered-pages\\page-09.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p09-img00-592x443.jpeg",
+          "xref": 23,
+          "width": 592,
+          "height": 443,
+          "bytes": 49513,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 760,
+      "renderedPng": "references\\rendered-pages\\page-10.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p10-img00-1199x1312.png",
+          "xref": 25,
+          "width": 1199,
+          "height": 1312,
+          "bytes": 3412398,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 691,
+      "renderedPng": "references\\rendered-pages\\page-11.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p11-img00-1672x941.png",
+          "xref": 27,
+          "width": 1672,
+          "height": 941,
+          "bytes": 2869366,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 735,
+      "renderedPng": "references\\rendered-pages\\page-12.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p12-img00-1774x887.png",
+          "xref": 29,
+          "width": 1774,
+          "height": 887,
+          "bytes": 2935652,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 719,
+      "renderedPng": "references\\rendered-pages\\page-13.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p13-img00-1086x1448.png",
+          "xref": 31,
+          "width": 1086,
+          "height": 1448,
+          "bytes": 2887273,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 922,
+      "renderedPng": "references\\rendered-pages\\page-14.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p14-img00-592x443.jpeg",
+          "xref": 23,
+          "width": 592,
+          "height": 443,
+          "bytes": 49513,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p14-img01-1774x887.png",
+          "xref": 4,
+          "width": 1774,
+          "height": 887,
+          "bytes": 2362652,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p14-img02-941x1672.png",
+          "xref": 33,
+          "width": 941,
+          "height": 1672,
+          "bytes": 2739082,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 2411,
+      "renderedPng": "references\\rendered-pages\\page-15.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": []
+    },
+    {
+      "page": 16,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 2422,
+      "renderedPng": "references\\rendered-pages\\page-16.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": []
+    },
+    {
+      "page": 17,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 259,
+      "renderedPng": "references\\rendered-pages\\page-17.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p17-img00-946x1536.png",
+          "xref": 41,
+          "width": 946,
+          "height": 1536,
+          "bytes": 944137,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p17-img01-1774x887.png",
+          "xref": 43,
+          "width": 1774,
+          "height": 887,
+          "bytes": 3188087,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p17-img02-2172x724.png",
+          "xref": 42,
+          "width": 2172,
+          "height": 724,
+          "bytes": 1769014,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p17-img03-1086x1448.png",
+          "xref": 46,
+          "width": 1086,
+          "height": 1448,
+          "bytes": 3002317,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p17-img04-1774x887.png",
+          "xref": 44,
+          "width": 1774,
+          "height": 887,
+          "bytes": 3218340,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p17-img05-1672x941.png",
+          "xref": 45,
+          "width": 1672,
+          "height": 941,
+          "bytes": 3324266,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "textChars": 283,
+      "renderedPng": "references\\rendered-pages\\page-18.png",
+      "renderZoom": 2.375296912114014,
+      "embeddedImages": [
+        {
+          "file": "references\\extracted-images\\p18-img00-1086x1448.png",
+          "xref": 49,
+          "width": 1086,
+          "height": 1448,
+          "bytes": 3356921,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p18-img01-1774x887.png",
+          "xref": 50,
+          "width": 1774,
+          "height": 887,
+          "bytes": 2742434,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p18-img02-1086x1448.png",
+          "xref": 48,
+          "width": 1086,
+          "height": 1448,
+          "bytes": 3528413,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p18-img03-1774x887.png",
+          "xref": 11,
+          "width": 1774,
+          "height": 887,
+          "bytes": 3302306,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p18-img04-1672x941.png",
+          "xref": 27,
+          "width": 1672,
+          "height": 941,
+          "bytes": 2869366,
+          "colorspace": 3,
+          "bpc": 8
+        },
+        {
+          "file": "references\\extracted-images\\p18-img05-1672x941.png",
+          "xref": 51,
+          "width": 1672,
+          "height": 941,
+          "bytes": 2917390,
+          "colorspace": 3,
+          "bpc": 8
+        }
+      ]
+    }
+  ]
+}

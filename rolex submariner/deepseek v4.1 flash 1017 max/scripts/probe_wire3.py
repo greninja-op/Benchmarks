@@ -1,0 +1,16 @@
+﻿from playwright.sync_api import sync_playwright
+with sync_playwright() as pw:
+    b = pw.chromium.launch(headless=True, args=["--use-angle=swiftshader","--enable-unsafe-swiftshader","--disable-gpu-sandbox"])
+    pg = b.new_page(viewport={"width":1280,"height":720})
+    pg.set_default_timeout(180000)
+    pg.goto("http://localhost:4173/", wait_until="load", timeout=120000)
+    pg.wait_for_function("() => window.__SUBMARINER__ && window.__SUBMARINER__.ready()", timeout=180000)
+    pg.evaluate("() => window.__SUBMARINER__.freeze(true)")
+    pg.evaluate("(p) => window.__SUBMARINER__.seek(p)", 0.06)
+    pg.wait_for_timeout(2000)
+    pg.screenshot(path="qa/intermediate-frames/wire-with-ann.png", timeout=180000)
+    pg.evaluate("() => { const st=document.createElement('style'); st.textContent='.ann, .ann-leader, .ann-pin, .ann-html { display:none !important; }'; document.head.appendChild(st); }")
+    pg.wait_for_timeout(500)
+    pg.screenshot(path="qa/intermediate-frames/wire-without-ann.png", timeout=180000)
+    print("captured")
+    b.close()

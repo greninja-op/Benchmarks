@@ -1,0 +1,19 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+6
+06 / 30–36%
+Bezel / transition to engineering
+Visual reference • generated concept, not a validated CAD render.
+Move camera upward to focus on the ceramic bezel.
+Rotate its ring counterclockwise in discrete increments
+while dial stays fixed. Restore the indicator to its
+starting alignment via permissible forward rotation in
+the demo or reset only off camera. Pull out to full
+watch, vertical side-on, slightly right of center.
+Environment Navy light transitions continuously to
+neutral white #F7F8FA; crossfade environment
+intensity, not watch images.
+Animation checkpoints
+30%: bezel close-up.
+32%: incremental rotation.
+34%: orbit and widen.
+36%: vertical side rest, complete bracelet visible.

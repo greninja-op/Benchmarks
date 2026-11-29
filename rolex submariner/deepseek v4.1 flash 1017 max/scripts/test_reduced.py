@@ -1,0 +1,27 @@
+﻿from playwright.sync_api import sync_playwright
+with sync_playwright() as pw:
+    b = pw.chromium.launch(headless=True, args=["--use-angle=swiftshader","--enable-unsafe-swiftshader","--disable-gpu-sandbox"])
+    # 1) production page without qa param: debug API must be absent
+    pg = b.new_page(viewport={"width":900,"height":600})
+    pg.goto("http://localhost:4173/", wait_until="load", timeout=120000)
+    pg.wait_for_timeout(6000)
+    print("prod debug api present:", pg.evaluate("() => !!window.__SUBMARINER__"))
+    print("loader hidden:", pg.evaluate("() => document.querySelector('.loader-veil')?.classList.contains('is-hidden')"))
+    print("title:", pg.evaluate("() => document.title"))
+    # 2) reduced motion
+    ctx = b.new_context(viewport={"width":1024,"height":768}, reduced_motion="reduce")
+    pg2 = ctx.new_page()
+    pg2.set_default_timeout(120000)
+    pg2.goto("http://localhost:4173/?qa=1", wait_until="load", timeout=120000)
+    pg2.wait_for_function("() => window.__SUBMARINER__ && window.__SUBMARINER__.ready()", timeout=180000)
+    pg2.wait_for_timeout(1500)
+    print("reduced nav count:", pg2.evaluate("() => document.querySelectorAll('.reduced-nav-button').length"))
+    print("scroll track height:", pg2.evaluate("() => document.getElementById('scroll-track')?.style.height"))
+    print("reduced class:", pg2.evaluate("() => document.documentElement.classList.contains('is-reduced')"))
+    p_before = pg2.evaluate("() => window.__SUBMARINER__.state().p")
+    pg2.click(".reduced-nav-button[data-chapter='chromalight']")
+    pg2.wait_for_timeout(1200)
+    st = pg2.evaluate("() => window.__SUBMARINER__.state()")
+    print("p before/after:", round(p_before,3), round(st["p"],3), "phase:", st["phase"])
+    pg2.screenshot(path="qa/screenshots/mobile/reduced-mode-tablet.png", timeout=120000)
+    b.close()

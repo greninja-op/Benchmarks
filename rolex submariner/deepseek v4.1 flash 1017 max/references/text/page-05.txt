@@ -1,0 +1,21 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+5
+05 / 18–30%
+Crown / time adjustment
+Visual reference • generated concept, not a validated CAD render.
+Orbit to the crown side so the hands remain visible.
+Unscrew the crown along its local axis, then pull to the
+time-setting position. Halt seconds; rotate crown and
+adjust linked hour/minute hands. Push back, reseal,
+resume ticking. Do not use the glowing arrow from the
+reference; animate actual geometry.
+Environment Dry navy #081C30; hard rim on gold,
+soft steel reflections. Thread travel is illustrative until
+verified.
+Animation checkpoints
+18%: sealed crown.
+21%: unscrewed.
+23%: pulled to setting position.
+26%: turn crown, hands respond, seconds stopped.
+28%: push and screw down.
+30%: resume normal clock.

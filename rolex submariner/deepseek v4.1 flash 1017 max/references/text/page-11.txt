@@ -1,0 +1,19 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+11
+11 / 80–87%
+The moment of impact
+Visual reference • generated concept, not a validated CAD render.
+Drop the sealed watch into the water from the pre-dive
+pose. Use a side-on tank-like camera, visible air and
+water split, splash crown, outward ripples and a short
+bubble trail. Keep the whole watch in frame; the
+existing reference crops the bracelet, so render a
+wider version.
+Environment Physically distinct air/water lighting;
+water IOR approximately 1.333. Refract geometry
+under surface only. No tank edges.
+Animation checkpoints
+80%: above surface.
+82%: first contact.
+84%: partial immersion.
+87%: complete immersion.

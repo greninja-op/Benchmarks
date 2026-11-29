@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# raw reference material derived from the (large) supplied PDF is curated
+# separately; keep the repo light
+references/pdf/
+references/extracted-images/*.png
+references/rendered-pages/*.png
+references/storyboard/crop-*.png
+
+# working QA artefacts (curated evidence is committed as .webp)
+qa/work-*/
+qa/intermediate-frames/component-isolation/
+qa/**/*.png
+qa/**/_raw/
+qa/**/manifest-*.json
+
+# local environment files
+.env
+.env.*

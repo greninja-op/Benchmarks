@@ -1,0 +1,222 @@
+/* ==========================================================================
+   PROJECT SUBMARINER — exploded-view annotation layer
+   --------------------------------------------------------------------------
+   The engineering chapters (front explosion p≈0.39–0.49, rear architecture
+   p≈0.49–0.56) live on a pure white studio. Their annotation language is the
+   editorial one from the product specification: a small uppercase Inter label
+   in dark navy, one hairline leader ending in a single gold pin. No cards, no
+   fills, no glass, no glow — the typography and the hairline are the whole
+   graphic.
+
+   The WebGL layer only projects the anchors and writes the leader geometry;
+   every appearance/retraction transition below is CSS, toggled by the `.is-in`
+   class at discrete thresholds so React never renders per frame.
+
+   Palette is inherited from the surface theme: the annotations are only
+   mounted on the white engineering surface, but the dark/deep overrides keep
+   the layer honest if it is ever shown on film black.
+   ========================================================================== */
+
+:root {
+  --ann-ink: #10283b;
+  --ann-line: rgba(16, 40, 59, 0.38);
+  --ann-pin: #b99256;
+  --ann-pin-ring: rgba(255, 255, 255, 0.92);
+  --ann-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ann-duration: 0.62s;
+  --ann-out: 0.38s;
+}
+
+html[data-surface="dark"],
+html[data-surface="deep"] {
+  --ann-ink: #f4f5f2;
+  --ann-line: rgba(244, 245, 242, 0.42);
+  --ann-pin: #d6b276;
+  --ann-pin-ring: rgba(4, 16, 26, 0.55);
+}
+
+/* The outer wrapper is the drei <Html> portal element: it is translated to the
+   projected anchor every frame by drei, so it must never receive layout or
+   pointer input of its own. */
+.ann-html {
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* --------------------------------------------------------------------------
+   Label root — sits exactly on the projected anchor (0,0 = anchor point)
+   -------------------------------------------------------------------------- */
+
+.ann {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  overflow: visible;
+  color: var(--ann-ink);
+  font-family: var(--font-sans);
+  font-size: clamp(8.5px, 1.06vh, 10.5px);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.18em;
+  line-height: 1.25;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: color 0.6s var(--ease-out);
+}
+
+/* --------------------------------------------------------------------------
+   Leader: 1px hairline from the pin to the label, drawn in as a stroke
+   -------------------------------------------------------------------------- */
+
+.ann-leader {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.ann-line {
+  fill: none;
+  stroke: var(--ann-line);
+  stroke-width: 1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition:
+    stroke-dashoffset var(--ann-out) var(--ann-ease),
+    stroke 0.6s var(--ease-out);
+}
+
+.ann.is-in .ann-line {
+  stroke-dashoffset: 0;
+  transition-duration: var(--ann-duration), 0.6s;
+  transition-delay: 0.06s, 0s;
+}
+
+/* --------------------------------------------------------------------------
+   Pin: the single point of contact with the machined part
+   -------------------------------------------------------------------------- */
+
+.ann-pin {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--ann-pin);
+  box-shadow: 0 0 0 1.5px var(--ann-pin-ring);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.45);
+  transition:
+    opacity 0.2s var(--ann-ease),
+    transform 0.2s var(--ann-ease);
+  pointer-events: none;
+}
+
+.ann.is-in .ann-pin {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  transition-duration: 0.45s, 0.55s;
+  transition-delay: 0s, 0.04s;
+}
+
+/* --------------------------------------------------------------------------
+   Label text
+   -------------------------------------------------------------------------- */
+
+.ann-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-block;
+  color: inherit;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.ann-text {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(var(--ann-slide, 7px), 0, 0);
+  transition:
+    opacity 0.24s var(--ann-ease),
+    transform 0.24s var(--ann-ease),
+    color 0.6s var(--ease-out);
+}
+
+.ann[data-side="left"] {
+  --ann-slide: 7px;
+}
+
+.ann[data-side="right"] {
+  --ann-slide: -7px;
+}
+
+.ann[data-side="center"] {
+  --ann-slide: 0px;
+  --ann-lift: 6px;
+}
+
+.ann[data-side="center"] .ann-text {
+  transform: translate3d(0, var(--ann-lift, 6px), 0);
+}
+
+.ann.is-in .ann-text {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition-duration: 0.5s, 0.56s, 0.6s;
+  transition-delay: 0.18s, 0.18s, 0s;
+}
+
+/* --------------------------------------------------------------------------
+   Compact (phone / portrait) — larger relative offsets, smaller crowded type
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 760px), (max-aspect-ratio: 5/4) {
+  .ann {
+    font-size: clamp(7.5px, 1.55vw, 8.5px);
+    letter-spacing: 0.16em;
+  }
+
+  .ann-pin {
+    width: 3px;
+    height: 3px;
+    box-shadow: 0 0 0 1px var(--ann-pin-ring);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced motion — keep the annotations legible without the choreography
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .ann-line,
+  .ann-pin,
+  .ann-text {
+    transition-duration: 0.01s !important;
+    transition-delay: 0s !important;
+  }
+}
+
+html.reduced-motion .ann-line,
+html.reduced-motion .ann-pin,
+html.reduced-motion .ann-text,
+html.is-reduced .ann-line,
+html.is-reduced .ann-pin,
+html.is-reduced .ann-text {
+  transition-duration: 0.01s !important;
+  transition-delay: 0s !important;
+}

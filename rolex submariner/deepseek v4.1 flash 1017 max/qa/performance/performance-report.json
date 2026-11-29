@@ -1,0 +1,156 @@
+{
+  "source": "headless Chromium, SwiftShader software rasteriser (single-threaded CPU rendering)",
+  "note": "Hardware-GPU figures will be materially higher; treat these as conservative lower bounds.",
+  "samples": [
+    {
+      "phase": "arrival",
+      "progress": 0.06,
+      "fps": 11,
+      "drawCalls": 691,
+      "triangles": 483794,
+      "programs": 153,
+      "render": {
+        "frame": 1092,
+        "calls": 691,
+        "triangles": 483794,
+        "points": 0,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "date",
+      "progress": 0.145,
+      "fps": 11,
+      "drawCalls": 696,
+      "triangles": 485950,
+      "programs": 153,
+      "render": {
+        "frame": 1096,
+        "calls": 696,
+        "triangles": 485950,
+        "points": 420,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "crown",
+      "progress": 0.26,
+      "fps": 11,
+      "drawCalls": 696,
+      "triangles": 485950,
+      "programs": 153,
+      "render": {
+        "frame": 1097,
+        "calls": 696,
+        "triangles": 485950,
+        "points": 420,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "front-explosion",
+      "progress": 0.46,
+      "fps": 11,
+      "drawCalls": 717,
+      "triangles": 492886,
+      "programs": 153,
+      "render": {
+        "frame": 1098,
+        "calls": 717,
+        "triangles": 492886,
+        "points": 0,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "rear",
+      "progress": 0.52,
+      "fps": 11,
+      "drawCalls": 711,
+      "triangles": 488798,
+      "programs": 153,
+      "render": {
+        "frame": 1099,
+        "calls": 711,
+        "triangles": 488798,
+        "points": 0,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "chromalight",
+      "progress": 0.67,
+      "fps": 11,
+      "drawCalls": 717,
+      "triangles": 492886,
+      "programs": 153,
+      "render": {
+        "frame": 1100,
+        "calls": 717,
+        "triangles": 492886,
+        "points": 0,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "pre-dive",
+      "progress": 0.8,
+      "fps": 11,
+      "drawCalls": 718,
+      "triangles": 511515.3333333333,
+      "programs": 153,
+      "render": {
+        "frame": 1101,
+        "calls": 718,
+        "triangles": 511515.3333333333,
+        "points": 0,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "impact",
+      "progress": 0.84,
+      "fps": 11,
+      "drawCalls": 724,
+      "triangles": 514591.3333333333,
+      "programs": 153,
+      "render": {
+        "frame": 1102,
+        "calls": 724,
+        "triangles": 514591.3333333333,
+        "points": 490,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "depth",
+      "progress": 0.9,
+      "fps": 10,
+      "drawCalls": 724,
+      "triangles": 511521.3333333333,
+      "programs": 153,
+      "render": {
+        "frame": 1105,
+        "calls": 724,
+        "triangles": 511521.3333333333,
+        "points": 490,
+        "lines": 0
+      }
+    },
+    {
+      "phase": "finale",
+      "progress": 1.0,
+      "fps": 10,
+      "drawCalls": 721,
+      "triangles": 511519.3333333333,
+      "programs": 153,
+      "render": {
+        "frame": 1106,
+        "calls": 721,
+        "triangles": 511519.3333333333,
+        "points": 420,
+        "lines": 0
+      }
+    }
+  ]
+}
