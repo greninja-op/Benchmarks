@@ -1,0 +1,19 @@
+{
+  "framework": null,
+  "installCommand": "npm ci --prefix tools/benchmark-previews --no-audit --no-fund",
+  "buildCommand": "node tools/benchmark-previews/build.mjs",
+  "outputDirectory": ".benchmark-site",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Content-Security-Policy", "value": "frame-ancestors https://benchmark-fieldnotes.vercel.app" }
+      ]
+    },
+    {
+      "source": "/preview-index.json",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    }
+  ]
+}
