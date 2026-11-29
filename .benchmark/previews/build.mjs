@@ -194,6 +194,23 @@ async function buildEntry([id, { sha: treeSha }]) {
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript',
   '.css': 'text/css', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png',
   '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.json': 'application/json', '.wasm': 'application/wasm' };
+async function waitForScene(page, timeout) {
+  await page.waitForFunction(() => {
+    const onScreen = element => {
+      const { width, height, bottom, right, top, left } = element.getBoundingClientRect();
+      const style = getComputedStyle(element);
+      return width > 32 && height > 18 && bottom > 0 && right > 0
+        && top < innerHeight && left < innerWidth && style.visibility !== 'hidden' && Number(style.opacity) > 0.05;
+    };
+    const loaders = document.querySelectorAll('[aria-busy="true"], [id*="preloader" i], [class*="preloader" i], [id*="loading-screen" i], [class*="loading-screen" i], [data-loading-overlay]');
+    if ([...loaders].some(element => {
+      const rect = element.getBoundingClientRect();
+      return onScreen(element) && rect.width > innerWidth * 0.6 && rect.height > innerHeight * 0.6;
+    })) return false;
+    return [...document.querySelectorAll('canvas, video, img, svg, h1, h2, main, [role="main"]')].some(onScreen);
+  }, null, { timeout });
+}
+
 async function retryMissingCapture(browser, origin, entry) {
   const context = await browser.newContext({
     viewport: { width: 800, height: 500 }, deviceScaleFactor: 1, reducedMotion: 'reduce'
@@ -204,13 +221,7 @@ async function retryMissingCapture(browser, origin, entry) {
     page.on('pageerror', () => { crashed = true; });
     const response = await page.goto(origin + '/' + entry.path, { waitUntil: 'domcontentloaded', timeout: 9000 });
     if (!response?.ok()) return;
-    await page.waitForFunction(() => {
-      if (document.querySelector('[aria-busy="true"]')) return false;
-      return [...document.querySelectorAll('canvas, main, h1')].some(element => {
-        const { width, height } = element.getBoundingClientRect();
-        return width > 80 && height > 35 && getComputedStyle(element).visibility !== 'hidden';
-      });
-    }, null, { timeout: 5000 });
+    await waitForScene(page, 7000);
     await page.waitForTimeout(900);
     if (!crashed) await captureScene(context, page, entry);
   } catch (error) {
@@ -253,13 +264,7 @@ async function smokeTest(entries) {
       try {
         const response = await page.goto(origin + '/' + entry.path, { waitUntil: 'commit', timeout: 12_000 });
         if (!response?.ok()) throw Error('Preview HTML failed to load.');
-        await page.waitForFunction(() => {
-          if (document.body?.innerText.trim()) return true;
-          return [...document.querySelectorAll('canvas,img,video,svg')].some(element => {
-            const { width, height } = element.getBoundingClientRect();
-            return width > 12 && height > 12;
-          });
-        }, null, { timeout: 9_000 });
+        await waitForScene(page, 9000);
         // Wait for canvas initialization, Web fonts and above-the-fold assets.
         await page.waitForLoadState('load', { timeout: 4000 }).catch(() => {});
         await page.waitForTimeout(1400);
