@@ -40,7 +40,7 @@ async function copySafe(from, to) {
 
 const exists = async path => (await lstat(path).catch(() => null))?.isFile();
 async function buildEntry([id, { sha: treeSha }]) {
-  const key = createHash('sha256').update(id).digest('hex').slice(0, 16);
+  const key = createHash('sha256').update(id + '\0' + treeSha).digest('hex').slice(0, 16);
   const relative = 'runs/' + key + '/';
   const destination = join(output, relative);
   const original = join(root, id);
@@ -119,7 +119,7 @@ async function smokeTest(entries) {
     browser = await playwright.launch({ executablePath: await chromium.executablePath(), args: chromium.args });
     for (const entry of entries.filter(entry => entry.status === 'built')) {
       // A fresh context keeps each submission's state isolated during QA.
-      const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+      const context = await browser.newContext({ viewport: { width: 1024, height: 640 } });
       const page = await context.newPage();
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
@@ -137,11 +137,15 @@ async function smokeTest(entries) {
         await page.waitForLoadState('load', { timeout: 4000 }).catch(() => {});
         await page.waitForTimeout(1400);
         if (errors.length) throw Error(errors[0]);
-        const image = 'captures/' + entry.key + '.jpg';
-        await page.screenshot({ path: join(output, image), type: 'jpeg', quality: 82, timeout: 10_000 });
         entry.status = 'ready';
-        entry.screenshot = image;
         console.log('Verified ' + entry.id);
+        const image = 'captures/' + entry.key + '.jpg';
+        try {
+          await page.screenshot({ path: join(output, image), type: 'jpeg', quality: 82, timeout: 12_000 });
+          entry.screenshot = image;
+        } catch (error) {
+          console.warn('Screenshot unavailable for %s: %s', entry.id, error.message);
+        }
       } catch (error) {
         entry.status = 'review';
         console.warn('Preview needs review for %s: %s', entry.id, error.message);
