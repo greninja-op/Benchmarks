@@ -38,6 +38,101 @@ async function copySafe(from, to) {
   });
 }
 
+
+const previewOrigin = 'https://benchmark-fieldnotes-runs.vercel.app';
+const capturePath = /^captures\/[a-f0-9]{16}\.(?:jpg|png|webp|avif)$/;
+const imageFormats = new Map([['jpg', 'jpg'], ['jpeg', 'jpg'], ['png', 'png'], ['webp', 'webp'], ['avif', 'avif']]);
+const screenshotNames = [
+  /^screenshots\/hero\.(?:webp|png|jpe?g|avif)$/i,
+  /^(?:(?:screenshots?|previews?|captures|public\/stills)\/)?(?:hero|home|desktop|index)\.(?:webp|png|jpe?g|avif)$/i,
+  /^(?:screenshots?|previews?|captures)\/(?:desktop[-_]\d+[-_]hero|01[-_].*)\.(?:webp|png|jpe?g|avif)$/i,
+  /^qa\/(?:reports\/prod-verify-desktop|screenshots\/desktop\/[^/]*hero[^/]*)\.(?:webp|png|jpe?g|avif)$/i
+];
+
+function imageFormat(bytes) {
+  if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return 'jpg';
+  if (bytes.subarray(0, 8).toString('hex') === '89504e470d0a1a0a') return 'png';
+  if (bytes.subarray(0, 4).toString() === 'RIFF' && bytes.subarray(8, 12).toString() === 'WEBP') return 'webp';
+  if (bytes.subarray(4, 12).toString() === 'ftypavif') return 'avif';
+  return '';
+}
+
+async function publishImage(entry, bytes) {
+  const format = imageFormat(bytes);
+  if (!format || bytes.length > 12 * 1024 * 1024) return false;
+  const path = 'captures/' + entry.key + '.' + format;
+  await writeFile(join(output, path), bytes);
+  entry.screenshot = path;
+  return true;
+}
+
+async function priorIndex() {
+  try {
+    const res = await fetch(previewOrigin + '/preview-index.json', { signal: AbortSignal.timeout(6000) });
+    if (!res.ok) return new Map();
+    const { entries } = await res.json();
+    return new Map(Array.isArray(entries) ? entries.map(entry => [entry.id, entry]) : []);
+  } catch {
+    return new Map();
+  }
+}
+
+async function hydrateScreenshots(entries, previous) {
+  for (const entry of entries) {
+    const prefix = entry.id + '/';
+    const files = [...tree].filter(([path, file]) => path.startsWith(prefix) && file.type === 'blob' && file.mode !== '120000')
+      .map(([path]) => path.slice(prefix.length));
+    const prior = previous.get(entry.id);
+    for (const pattern of screenshotNames) {
+      const name = files.find(path => pattern.test(path));
+      if (!name || !imageFormats.has(extname(name).toLowerCase().slice(1))) continue;
+      try {
+        if (await publishImage(entry, await readFile(join(root, entry.id, name)))) break;
+      } catch {
+        // A missing checkout asset should fall through to the browser capture.
+      }
+    }
+    if (!entry.screenshot && prior?.treeSha === entry.treeSha && capturePath.test(prior.screenshot || '')) {
+      try {
+        const res = await fetch(previewOrigin + '/' + prior.screenshot, { signal: AbortSignal.timeout(6000) });
+        if (res.ok) await publishImage(entry, Buffer.from(await res.arrayBuffer()));
+      } catch {
+        // Retry capture when a prior image is no longer reachable.
+      }
+    }
+    if (entry.status === 'built' && entry.screenshot && prior?.treeSha === entry.treeSha && prior.status === 'ready') {
+      entry.status = 'ready';
+    }
+  }
+}
+
+async function captureScene(context, page, entry) {
+  const client = await context.newCDPSession(page);
+  try {
+    let timer;
+    try {
+      // Capture the painted viewport without Playwright waiting for web fonts.
+      const deadline = new Promise((_, reject) => {
+        timer = setTimeout(() => reject(Error('Compositor capture timed out')), 6500);
+      });
+      const { data } = await Promise.race([
+        client.send('Page.captureScreenshot', { format: 'jpeg', quality: 82, fromSurface: true, captureBeyondViewport: false }),
+        deadline
+      ]);
+      const bytes = Buffer.from(data, 'base64');
+      if (bytes.length >= 3500 && await publishImage(entry, bytes)) return;
+    } finally {
+      clearTimeout(timer);
+    }
+  } catch {
+    // Use the regular screenshot path if the compositor is unavailable.
+  } finally {
+    await client.detach().catch(() => {});
+  }
+  const image = await page.screenshot({ type: 'jpeg', quality: 80, timeout: 6500, animations: 'disabled' });
+  if (image.length < 3500 || !await publishImage(entry, image)) throw Error('The captured frame was empty');
+}
+
 const exists = async path => (await lstat(path).catch(() => null))?.isFile();
 async function buildEntry([id, { sha: treeSha }]) {
   const key = createHash('sha256').update(id + '\0' + treeSha).digest('hex').slice(0, 16);
@@ -45,7 +140,7 @@ async function buildEntry([id, { sha: treeSha }]) {
   const destination = join(output, relative);
   const original = join(root, id);
   const folder = join(staging, key);
-  const result = { id, treeSha };
+  const result = { id, treeSha, key };
   try {
     const pkg = tree.has(id + '/package.json')
       ? JSON.parse(await readFile(join(original, 'package.json'), 'utf8')) : {};
@@ -99,6 +194,32 @@ async function buildEntry([id, { sha: treeSha }]) {
 const mime = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript',
   '.css': 'text/css', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png',
   '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.json': 'application/json', '.wasm': 'application/wasm' };
+async function retryMissingCapture(browser, origin, entry) {
+  const context = await browser.newContext({
+    viewport: { width: 800, height: 500 }, deviceScaleFactor: 1, reducedMotion: 'reduce'
+  });
+  try {
+    const page = await context.newPage();
+    let crashed = false;
+    page.on('pageerror', () => { crashed = true; });
+    const response = await page.goto(origin + '/' + entry.path, { waitUntil: 'domcontentloaded', timeout: 9000 });
+    if (!response?.ok()) return;
+    await page.waitForFunction(() => {
+      if (document.querySelector('[aria-busy="true"]')) return false;
+      return [...document.querySelectorAll('canvas, main, h1')].some(element => {
+        const { width, height } = element.getBoundingClientRect();
+        return width > 80 && height > 35 && getComputedStyle(element).visibility !== 'hidden';
+      });
+    }, null, { timeout: 5000 });
+    await page.waitForTimeout(900);
+    if (!crashed) await captureScene(context, page, entry);
+  } catch (error) {
+    console.warn('Screenshot still pending for %s: %s', entry.id, error.message);
+  } finally {
+    await context.close();
+  }
+}
+
 async function smokeTest(entries) {
   const server = createServer(async (req, res) => {
     try {
@@ -119,7 +240,7 @@ async function smokeTest(entries) {
     browser = await playwright.launch({ executablePath: await chromium.executablePath(), args: chromium.args });
     for (const entry of entries.filter(entry => entry.status === 'built')) {
       // A fresh context keeps each submission's state isolated during QA.
-      const context = await browser.newContext({ viewport: { width: 1024, height: 640 } });
+      const context = await browser.newContext({ viewport: { width: 960, height: 600 }, deviceScaleFactor: 1 });
       const page = await context.newPage();
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
@@ -130,7 +251,7 @@ async function smokeTest(entries) {
         }
       });
       try {
-        const response = await page.goto(origin + '/' + entry.path, { waitUntil: 'domcontentloaded', timeout: 12_000 });
+        const response = await page.goto(origin + '/' + entry.path, { waitUntil: 'commit', timeout: 12_000 });
         if (!response?.ok()) throw Error('Preview HTML failed to load.');
         await page.waitForFunction(() => {
           if (document.body?.innerText.trim()) return true;
@@ -145,12 +266,12 @@ async function smokeTest(entries) {
         if (errors.length) throw Error(errors[0]);
         entry.status = 'ready';
         console.log('Verified ' + entry.id);
-        const image = 'captures/' + entry.key + '.jpg';
-        try {
-          await page.screenshot({ path: join(output, image), type: 'jpeg', quality: 82, timeout: 12_000 });
-          entry.screenshot = image;
-        } catch (error) {
-          console.warn('Screenshot unavailable for %s: %s', entry.id, error.message);
+        if (!entry.screenshot) {
+          try {
+            await captureScene(context, page, entry);
+          } catch (error) {
+            console.warn('Screenshot retry needed for %s: %s', entry.id, error.message);
+          }
         }
       } catch (error) {
         entry.status = 'review';
@@ -158,6 +279,7 @@ async function smokeTest(entries) {
       } finally {
         await context.close();
       }
+      if (!entry.screenshot) await retryMissingCapture(browser, origin, entry);
     }
   } catch (error) {
     console.warn('Browser verification unavailable in this build: %s', error.message);
@@ -174,7 +296,10 @@ try {
   for (let index = 0; index < projects.length; index += 3) {
     entries.push(...await Promise.all(projects.slice(index, index + 3).map(buildEntry)));
   }
+  await hydrateScreenshots(entries, await priorIndex());
   await smokeTest(entries);
+  for (const entry of entries) entry.screenshotStatus = entry.screenshot ? 'available' : 'pending';
+  console.log('Screenshots available for %d/%d submissions', entries.filter(entry => entry.screenshot).length, entries.length);
   await writeFile(join(output, 'preview-index.json'), JSON.stringify({ revision, entries }, null, 2) + '\n');
   const counts = Object.fromEntries(['ready', 'built', 'review', 'failed'].map(status =>
     [status, entries.filter(entry => entry.status === status).length]));
