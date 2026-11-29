@@ -1,0 +1,67 @@
+{
+  "revision": "final",
+  "timestamp": "2026-11-28T18:13:28.660Z",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "reducedMotionVerified": true,
+  "reverseScrollCheck": [
+    {
+      "p": 1,
+      "state": "FINALE",
+      "crownSealed": true,
+      "explosion": 0
+    },
+    {
+      "p": 0.84,
+      "state": "WATER_ENTRY",
+      "crownSealed": true,
+      "explosion": 0
+    },
+    {
+      "p": 0.79,
+      "state": "PRE_DIVE",
+      "crownSealed": true,
+      "explosion": 0
+    },
+    {
+      "p": 0.68,
+      "state": "LUME_DISPLAY",
+      "crownSealed": true,
+      "explosion": 0
+    },
+    {
+      "p": 0.59,
+      "state": "LUME_DISPLAY",
+      "crownSealed": true,
+      "explosion": 0
+    },
+    {
+      "p": 0.46,
+      "state": "EXPLODED_INSPECTION",
+      "crownSealed": true,
+      "explosion": 0.99883289917091
+    },
+    {
+      "p": 0.25,
+      "state": "TIME_SETTING",
+      "crownSealed": false,
+      "explosion": 0
+    },
+    {
+      "p": 0.06,
+      "state": "NORMAL_TIMEKEEPING",
+      "crownSealed": true,
+      "explosion": 0
+    }
+  ],
+  "performanceSample": {
+    "drawCalls": 1,
+    "triangles": 1,
+    "geometries": 136,
+    "textures": 35,
+    "estimatedFps": 74
+  },
+  "capturedDesktopCount": 14,
+  "capturedIntermediateCount": 28,
+  "capturedCleanPlatesCount": 6
+}

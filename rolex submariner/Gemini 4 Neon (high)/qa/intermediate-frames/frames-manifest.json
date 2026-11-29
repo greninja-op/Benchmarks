@@ -1,0 +1,2274 @@
+{
+  "revision": "final",
+  "count": 42,
+  "frames": [
+    {
+      "frameId": "phase-01-hero-p006-final",
+      "file": "qa/screenshots/desktop/phase-01-hero-p006-final.png",
+      "pdfPage": 3,
+      "phase": 1,
+      "phaseName": "Arrival in the studio",
+      "scrollProgress": 0.06,
+      "cameraPosition": [
+        0,
+        0.003,
+        0.08200000000021423
+      ],
+      "cameraTarget": [
+        0,
+        0.004,
+        0
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0,
+        -0.001,
+        0
+      ],
+      "watchQuaternion": [
+        -0.4137262493499571,
+        -0.41372624934995705,
+        -0.5734375210943361,
+        0.5734375210943362
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "displayedDate": 28,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#f5f7fa",
+        "bgBottom": "#c4dceb",
+        "envIntensity": 1.1799999999967865,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.9499999999946442,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.1999999999946442,
+        "rimLightColor": "#d8eaf8",
+        "ambientIntensity": 0.49999999999785777,
+        "studioCausticFloor": 0.6999999999946444,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 125,
+        "textures": 35,
+        "estimatedFps": 6
+      }
+    },
+    {
+      "frameId": "phase-02-date28-p0125-final",
+      "file": "qa/screenshots/desktop/phase-02-date28-p0125-final.png",
+      "pdfPage": 4,
+      "phase": 2,
+      "phaseName": "Date / sapphire optics",
+      "scrollProgress": 0.125,
+      "cameraPosition": [
+        0.0072,
+        0.0008,
+        0.042
+      ],
+      "cameraTarget": [
+        0.0076,
+        0,
+        0.002
+      ],
+      "cameraFov": 28,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.014990251288672624,
+        -0.03498891798200571,
+        -0.000524873135805766,
+        0.999275133530772
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "displayedDate": 28,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#153657",
+        "bgMid": "#102b46",
+        "bgBottom": "#081a2e",
+        "envIntensity": 1.12,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.9,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.5,
+        "rimLightColor": "#b5dafa",
+        "ambientIntensity": 0.36,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 132,
+        "textures": 35,
+        "estimatedFps": 69
+      }
+    },
+    {
+      "frameId": "phase-02-date29-p0148-final",
+      "file": "qa/screenshots/desktop/phase-02-date29-p0148-final.png",
+      "pdfPage": 4,
+      "phase": 2,
+      "phaseName": "Date / sapphire optics",
+      "scrollProgress": 0.148,
+      "cameraPosition": [
+        0.007711392505577621,
+        0.0006082278104083921,
+        0.04072151873605595
+      ],
+      "cameraTarget": [
+        0.007855696252788811,
+        0,
+        0.002
+      ],
+      "cameraFov": 27.360759368027974,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.011798345922851594,
+        -0.02860154437766744,
+        -0.0003491487814980123,
+        0.9995211997690823
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "displayedDate": 29,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#153657",
+        "bgMid": "#102b46",
+        "bgBottom": "#081a2e",
+        "envIntensity": 1.12,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.9,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.5,
+        "rimLightColor": "#b5dafa",
+        "ambientIntensity": 0.36,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 132,
+        "textures": 35,
+        "estimatedFps": 11
+      }
+    },
+    {
+      "frameId": "phase-02-date30-p0168-final",
+      "file": "qa/screenshots/desktop/phase-02-date30-p0168-final.png",
+      "pdfPage": 4,
+      "phase": 2,
+      "phaseName": "Date / sapphire optics",
+      "scrollProgress": 0.168,
+      "cameraPosition": [
+        0.008527091769917826,
+        0.0005922410597356195,
+        0.04010541835398357
+      ],
+      "cameraTarget": [
+        0.008131772942479456,
+        0,
+        0.0019736454115041086
+      ],
+      "cameraFov": 27.02635458849589,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.010389097447835262,
+        -0.027498179600581152,
+        -0.0003223890256427587,
+        0.9995678130263047
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#153656",
+        "bgMid": "#102b46",
+        "bgBottom": "#081a2e",
+        "envIntensity": 1.1189458164601644,
+        "exposure": 1.0194729082300822,
+        "keyLightIntensity": 1.8960468117256162,
+        "keyLightColor": "#fffffe",
+        "rimLightIntensity": 1.5131772942479456,
+        "rimLightColor": "#b7daf8",
+        "ambientIntensity": 0.3584187246902465,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 132,
+        "textures": 35,
+        "estimatedFps": 48
+      }
+    },
+    {
+      "frameId": "phase-03-crown-p0255-final",
+      "file": "qa/screenshots/desktop/phase-03-crown-p0255-final.png",
+      "pdfPage": 5,
+      "phase": 3,
+      "phaseName": "Crown / time adjustment",
+      "scrollProgress": 0.255,
+      "cameraPosition": [
+        0.030650037066920092,
+        0.0021749814665399537,
+        0.04093323448821309
+      ],
+      "cameraTarget": [
+        0.01470836422243341,
+        0.00005832715551331794,
+        0.001
+      ],
+      "cameraFov": 27.058327155513318,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.0200812252980382,
+        -0.14240072415384122,
+        -0.0029035061886360162,
+        0.9896011053969188
+      ],
+      "mechanicalState": "TIME_SETTING",
+      "displayedDate": 30,
+      "crownSealed": false,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#0b243e",
+        "bgMid": "#081c30",
+        "bgBottom": "#04101d",
+        "envIntensity": 1.1,
+        "exposure": 1,
+        "keyLightIntensity": 1.8,
+        "keyLightColor": "#fff7e7",
+        "rimLightIntensity": 2.0825018533460047,
+        "rimLightColor": "#ffe0a8",
+        "ambientIntensity": 0.30116654311026636,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 132,
+        "textures": 35,
+        "estimatedFps": 46
+      }
+    },
+    {
+      "frameId": "phase-04-bezel-p0320-final",
+      "file": "qa/screenshots/desktop/phase-04-bezel-p0320-final.png",
+      "pdfPage": 6,
+      "phase": 4,
+      "phaseName": "Bezel / transition to engineering",
+      "scrollProgress": 0.32,
+      "cameraPosition": [
+        0,
+        0.016250826717862366,
+        0.044996693128550536
+      ],
+      "cameraTarget": [
+        0,
+        0.013250826717862365,
+        0.003
+      ],
+      "cameraFov": 28,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.0749453892616635,
+        0.004971302561333512,
+        0.00034856068113585387,
+        0.9971751868577121
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#36506a",
+        "bgMid": "#415970",
+        "bgBottom": "#2c4359",
+        "envIntensity": 1.12,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.8750826717862366,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.5003306871449464,
+        "rimLightColor": "#daebfa",
+        "ambientIntensity": 0.39983465642752675,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 133,
+        "textures": 35,
+        "estimatedFps": 49
+      }
+    },
+    {
+      "frameId": "phase-05-explode-front-p0460-final",
+      "file": "qa/screenshots/desktop/phase-05-explode-front-p0460-final.png",
+      "pdfPage": 7,
+      "phase": 5,
+      "phaseName": "The anatomy / front explosion",
+      "scrollProgress": 0.46,
+      "cameraPosition": [
+        0,
+        0.005988380986486245,
+        0.17590704789188993
+      ],
+      "cameraTarget": [
+        -0.004023238027027511,
+        0,
+        -0.0000464760540550219
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0.012046476054055021,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.029032629064842566,
+        -0.5558284064904037,
+        -0.01943057271799074,
+        0.8305626658066042
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0.99883289917091,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#ffffff",
+        "bgBottom": "#f4f6f9",
+        "envIntensity": 1.14,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.1,
+        "rimLightColor": "#ffffff",
+        "ambientIntensity": 0.58,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 2,
+        "triangles": 4,
+        "geometries": 133,
+        "textures": 35,
+        "estimatedFps": 64
+      }
+    },
+    {
+      "frameId": "phase-06-explode-rear-p0520-final",
+      "file": "qa/screenshots/desktop/phase-06-explode-rear-p0520-final.png",
+      "pdfPage": 8,
+      "phase": 6,
+      "phaseName": "Rear architecture / reassembly",
+      "scrollProgress": 0.52,
+      "cameraPosition": [
+        0,
+        0.013999999991103625,
+        0.1779999999977759
+      ],
+      "cameraTarget": [
+        0.0019999999933277184,
+        0,
+        0
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        -0.007999999977759062,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.04226073172960881,
+        -0.9288876459509507,
+        -0.11200465663602002,
+        0.35048071080335663
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 1,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#ffffff",
+        "bgBottom": "#f4f6f9",
+        "envIntensity": 1.159999999977759,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.8999999999443975,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.1499999999443975,
+        "rimLightColor": "#ffffff",
+        "ambientIntensity": 0.58,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 2,
+        "triangles": 4,
+        "geometries": 133,
+        "textures": 35,
+        "estimatedFps": 79
+      }
+    },
+    {
+      "frameId": "phase-06-reassembled-p0590-final",
+      "file": "qa/screenshots/desktop/phase-06-reassembled-p0590-final.png",
+      "pdfPage": 8,
+      "phase": 7,
+      "phaseName": "Chromalight / light to darkness",
+      "scrollProgress": 0.59,
+      "cameraPosition": [
+        0,
+        0,
+        0.13499999999891568
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        7.228849554613431e-13,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#f7f8fa",
+        "bgMid": "#f7f8fa",
+        "bgBottom": "#eceff4",
+        "envIntensity": 1.0999999997542191,
+        "exposure": 0.9999999999783135,
+        "keyLightIntensity": 1.7999999995843412,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.0999999999277117,
+        "rimLightColor": "#ffffff",
+        "ambientIntensity": 0.5199999998662663,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 133,
+        "textures": 35,
+        "estimatedFps": 76
+      }
+    },
+    {
+      "frameId": "phase-07-chromalight-p0680-final",
+      "file": "qa/screenshots/desktop/phase-07-chromalight-p0680-final.png",
+      "pdfPage": 9,
+      "phase": 7,
+      "phaseName": "Chromalight / light to darkness",
+      "scrollProgress": 0.68,
+      "cameraPosition": [
+        0,
+        0,
+        0.132
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0.003,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 1,
+      "environmentState": {
+        "bgTop": "#03080d",
+        "bgMid": "#02060a",
+        "bgBottom": "#010306",
+        "envIntensity": 0.22291295078813328,
+        "exposure": 0.96,
+        "keyLightIntensity": 0.18291295078813327,
+        "keyLightColor": "#a8d8ff",
+        "rimLightIntensity": 0.8,
+        "rimLightColor": "#5ba5df",
+        "ambientIntensity": 0.051456475394066635,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": false,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 133,
+        "textures": 35,
+        "estimatedFps": 67
+      }
+    },
+    {
+      "frameId": "phase-08-predive-dry-p0795-final",
+      "file": "qa/screenshots/desktop/phase-08-predive-dry-p0795-final.png",
+      "pdfPage": 10,
+      "phase": 8,
+      "phaseName": "Before the dive / dry air",
+      "scrollProgress": 0.795,
+      "cameraPosition": [
+        0,
+        -0.005984257542175825,
+        0.2279829456706905
+      ],
+      "cameraTarget": [
+        0,
+        -0.007994752514058609,
+        -0.010002623742970696
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        0.016997376257029306,
+        0
+      ],
+      "watchQuaternion": [
+        0.05769098305877411,
+        -0.23366370863798916,
+        -0.08699956933463997,
+        0.9666975207761942
+      ],
+      "mechanicalState": "PRE_DIVE",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#eaf3f9",
+        "bgMid": "#dae8f2",
+        "bgBottom": "#0d4770",
+        "envIntensity": 1.12,
+        "exposure": 1,
+        "keyLightIntensity": 1.8999344064257324,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.2498688128514652,
+        "rimLightColor": "#cfe8fa",
+        "ambientIntensity": 0.48,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#0b4770",
+        "waterSurfaceY": -0.031040668016045787,
+        "isDarkTheme": false
+      },
+      "waterState": {
+        "waterVisible": true,
+        "immersionFraction": 0,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 134,
+        "textures": 35,
+        "estimatedFps": 78
+      }
+    },
+    {
+      "frameId": "phase-09-impact-p0842-final",
+      "file": "qa/screenshots/desktop/phase-09-impact-p0842-final.png",
+      "pdfPage": 11,
+      "phase": 9,
+      "phaseName": "The moment of impact",
+      "scrollProgress": 0.842,
+      "cameraPosition": [
+        0,
+        -0.013999999999953723,
+        0.1950000000004628
+      ],
+      "cameraTarget": [
+        0,
+        -0.01599999999995372,
+        -0.01
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        -0.017999999999305828,
+        0
+      ],
+      "watchQuaternion": [
+        0.057005539217994776,
+        -0.17406491063998822,
+        -0.10526541828611953,
+        0.9774307991338348
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#4a82aa",
+        "bgMid": "#083d66",
+        "bgBottom": "#031a2e",
+        "envIntensity": 1.0400000000004628,
+        "exposure": 0.9999999999995373,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#dff4ff",
+        "rimLightIntensity": 1.5999999999953722,
+        "rimLightColor": "#66c7fa",
+        "ambientIntensity": 0.3600000000009256,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.3499999999953722,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.018,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": true,
+        "immersionFraction": 0.5175909569745076,
+        "splashIntensity": 1,
+        "bubbleDensity": 0.76261724673749
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 136,
+        "textures": 35,
+        "estimatedFps": 49
+      }
+    },
+    {
+      "frameId": "phase-10-depth-p0915-final",
+      "file": "qa/screenshots/desktop/phase-10-depth-p0915-final.png",
+      "pdfPage": 12,
+      "phase": 10,
+      "phaseName": "Depth / performance",
+      "scrollProgress": 0.915,
+      "cameraPosition": [
+        -0.00990297283118287,
+        -0.08221022553243712,
+        0.18204851358440857
+      ],
+      "cameraTarget": [
+        0.007870630441577162,
+        -0.08616171194802855,
+        -0.008
+      ],
+      "cameraFov": 32.98382880519714,
+      "watchPosition": [
+        -0.01580594566236574,
+        -0.08812936955842283,
+        0
+      ],
+      "watchQuaternion": [
+        0.03822921855994289,
+        -0.1465515407652391,
+        -0.06321608105628884,
+        0.986440520175198
+      ],
+      "mechanicalState": "UNDERWATER",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#08487a",
+        "bgMid": "#053257",
+        "bgBottom": "#031b2c",
+        "envIntensity": 0.9603234238960571,
+        "exposure": 0.9801617119480285,
+        "keyLightIntensity": 1.75,
+        "keyLightColor": "#beebff",
+        "rimLightIntensity": 1.5491914402598572,
+        "rimLightColor": "#56cfff",
+        "ambientIntensity": 0.3,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.6491914402598573,
+        "underwaterFogColor": "#05355a",
+        "waterSurfaceY": 0.015323423896057096,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": true,
+        "immersionFraction": 1,
+        "splashIntensity": 0,
+        "bubbleDensity": 0.9549351401534756
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 2,
+        "triangles": 4,
+        "geometries": 136,
+        "textures": 35,
+        "estimatedFps": 55
+      }
+    },
+    {
+      "frameId": "phase-11-finale-p1000-final",
+      "file": "qa/screenshots/desktop/phase-11-finale-p1000-final.png",
+      "pdfPage": 13,
+      "phase": 11,
+      "phaseName": "The final signature",
+      "scrollProgress": 1,
+      "cameraPosition": [
+        0,
+        -0.1,
+        0.194
+      ],
+      "cameraTarget": [
+        0,
+        -0.103,
+        -0.008
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0,
+        -0.095,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "FINALE",
+      "displayedDate": 30,
+      "crownSealed": true,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#053154",
+        "bgMid": "#031e33",
+        "bgBottom": "#021320",
+        "envIntensity": 1.04,
+        "exposure": 1,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#d8f3ff",
+        "rimLightIntensity": 1.6,
+        "rimLightColor": "#7ad6ff",
+        "ambientIntensity": 0.32,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.52,
+        "underwaterFogColor": "#031b2c",
+        "waterSurfaceY": 0.045,
+        "isDarkTheme": true
+      },
+      "waterState": {
+        "waterVisible": true,
+        "immersionFraction": 1,
+        "splashIntensity": 0,
+        "bubbleDensity": 0
+      },
+      "captureResolution": "1920x1080",
+      "rendererInfo": {
+        "drawCalls": 1,
+        "triangles": 1,
+        "geometries": 136,
+        "textures": 35,
+        "estimatedFps": 69
+      }
+    },
+    {
+      "frameId": "inter-p000-entrance-start",
+      "file": "qa/intermediate-frames/inter-p000-entrance-start.png",
+      "pdfPage": 3,
+      "phase": 1,
+      "scrollProgress": 0,
+      "cameraPosition": [
+        0,
+        0.003,
+        0.084
+      ],
+      "cameraTarget": [
+        0,
+        0.004,
+        0
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0,
+        -0.056,
+        0
+      ],
+      "watchQuaternion": [
+        -0.4137262493499571,
+        -0.41372624934995705,
+        -0.5734375210943361,
+        0.5734375210943362
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#f5f7fa",
+        "bgBottom": "#c4dceb",
+        "envIntensity": 1.15,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.9,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.15,
+        "rimLightColor": "#e3f0fa",
+        "ambientIntensity": 0.48,
+        "studioCausticFloor": 0.65,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p003-entrance-mid",
+      "file": "qa/intermediate-frames/inter-p003-entrance-mid.png",
+      "pdfPage": 3,
+      "phase": 1,
+      "scrollProgress": 0.03,
+      "cameraPosition": [
+        0,
+        0.003,
+        0.08299834656170374
+      ],
+      "cameraTarget": [
+        0,
+        0.004,
+        0
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0,
+        -0.003176117061672269,
+        0
+      ],
+      "watchQuaternion": [
+        -0.4137262493499571,
+        -0.41372624934995705,
+        -0.5734375210943361,
+        0.5734375210943362
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#f5f7fa",
+        "bgBottom": "#c4dceb",
+        "envIntensity": 1.1650248015744438,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.9250413359574066,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.1750413359574066,
+        "rimLightColor": "#deedf9",
+        "ambientIntensity": 0.4900165343829626,
+        "studioCausticFloor": 0.6750413359574066,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p010-dial-front",
+      "file": "qa/intermediate-frames/inter-p010-dial-front.png",
+      "pdfPage": 4,
+      "phase": 2,
+      "scrollProgress": 0.1,
+      "cameraPosition": [
+        0,
+        0,
+        0.095
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "environmentState": {
+        "bgTop": "#16385a",
+        "bgMid": "#102b46",
+        "bgBottom": "#0a1e33",
+        "envIntensity": 1.12,
+        "exposure": 1,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#f5f8ff",
+        "rimLightIntensity": 1.45,
+        "rimLightColor": "#9ac8f0",
+        "ambientIntensity": 0.35,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p018-crown-sealed",
+      "file": "qa/intermediate-frames/inter-p018-crown-sealed.png",
+      "pdfPage": 5,
+      "phase": 3,
+      "scrollProgress": 0.18,
+      "cameraPosition": [
+        0.02595749080931726,
+        0.0036425608916305203,
+        0.04359149816186345
+      ],
+      "cameraTarget": [
+        0.012489372702329315,
+        0,
+        0.0011021254595341371
+      ],
+      "cameraFov": 27.897874540465864,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.02331225872002997,
+        -0.11004172468092975,
+        -0.002713254308835657,
+        0.9936498355425175
+      ],
+      "mechanicalState": "CROWN_UNSCREWING",
+      "environmentState": {
+        "bgTop": "#0c2641",
+        "bgMid": "#091e33",
+        "bgBottom": "#04111f",
+        "envIntensity": 1.0840850183813655,
+        "exposure": 1.0020425091906828,
+        "keyLightIntensity": 1.7653188189301205,
+        "keyLightColor": "#fff7e8",
+        "rimLightIntensity": 1.9489372702329315,
+        "rimLightColor": "#f9d9a8",
+        "ambientIntensity": 0.3061275275720482,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p021-crown-unscrewed",
+      "file": "qa/intermediate-frames/inter-p021-crown-unscrewed.png",
+      "pdfPage": 5,
+      "phase": 3,
+      "scrollProgress": 0.21,
+      "cameraPosition": [
+        0.029038686252016218,
+        0.003307542498655854,
+        0.04261508499731171
+      ],
+      "cameraTarget": [
+        0.013692457501344145,
+        0,
+        0.001
+      ],
+      "cameraFov": 27.653771249327928,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.023082531410542912,
+        -0.12655020575797696,
+        -0.0029227591065270914,
+        0.9916872993265066
+      ],
+      "mechanicalState": "CROWN_UNSCREWING",
+      "environmentState": {
+        "bgTop": "#0b243e",
+        "bgMid": "#081c30",
+        "bgBottom": "#04101d",
+        "envIntensity": 1.0869245750134415,
+        "exposure": 1,
+        "keyLightIntensity": 1.7673114375336036,
+        "keyLightColor": "#fff6e5",
+        "rimLightIntensity": 2.0346228750672073,
+        "rimLightColor": "#ffdba0",
+        "ambientIntensity": 0.3,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p023-crown-pulled",
+      "file": "qa/intermediate-frames/inter-p023-crown-pulled.png",
+      "pdfPage": 5,
+      "phase": 3,
+      "scrollProgress": 0.23,
+      "cameraPosition": [
+        0.030690846573648504,
+        0.002206102284234331,
+        0.04041220456846866
+      ],
+      "cameraTarget": [
+        0.01479389771576567,
+        0,
+        0.001
+      ],
+      "cameraFov": 27.103051142117167,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.020320162211168138,
+        -0.13747333039168957,
+        -0.002811528953722483,
+        0.9902930221624667
+      ],
+      "mechanicalState": "TIME_SETTING",
+      "environmentState": {
+        "bgTop": "#0b243e",
+        "bgMid": "#081c30",
+        "bgBottom": "#04101d",
+        "envIntensity": 1.0979389771576569,
+        "exposure": 1,
+        "keyLightIntensity": 1.7948474428941417,
+        "keyLightColor": "#fff6e5",
+        "rimLightIntensity": 2.0896948857882833,
+        "rimLightColor": "#ffdfa7",
+        "ambientIntensity": 0.3,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p028-crown-reseal",
+      "file": "qa/intermediate-frames/inter-p028-crown-reseal.png",
+      "pdfPage": 5,
+      "phase": 3,
+      "scrollProgress": 0.28,
+      "cameraPosition": [
+        0.02597428423511209,
+        0.004512857882443956,
+        0.05340190870636777
+      ],
+      "cameraTarget": [
+        0.010811903529260074,
+        0.0008376192941479853,
+        0.001
+      ],
+      "cameraFov": 27.837619294147984,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.023781025877148622,
+        -0.18082614727401244,
+        -0.004408218782237379,
+        0.9832176436971802
+      ],
+      "mechanicalState": "CROWN_RESEALING",
+      "environmentState": {
+        "bgTop": "#0c2540",
+        "bgMid": "#081c30",
+        "bgBottom": "#051220",
+        "envIntensity": 1.1,
+        "exposure": 1,
+        "keyLightIntensity": 1.8,
+        "keyLightColor": "#fffefb",
+        "rimLightIntensity": 1.8487142117556044,
+        "rimLightColor": "#ffe1ad",
+        "ambientIntensity": 0.31675238588295973,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p030-bezel-start",
+      "file": "qa/intermediate-frames/inter-p030-bezel-start.png",
+      "pdfPage": 6,
+      "phase": 4,
+      "scrollProgress": 0.3,
+      "cameraPosition": [
+        0.0125,
+        0.01075,
+        0.05
+      ],
+      "cameraTarget": [
+        0.005,
+        0.00725,
+        0.002
+      ],
+      "cameraFov": 28,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.05248736912838809,
+        -0.09486306942493425,
+        -0.0023720709376608214,
+        0.9941028354354127
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "environmentState": {
+        "bgTop": "#0d2743",
+        "bgMid": "#081c30",
+        "bgBottom": "#051423",
+        "envIntensity": 1.11,
+        "exposure": 1.01,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.7000000000000002,
+        "rimLightColor": "#e9e3d8",
+        "ambientIntensity": 0.33499999999999996,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p034-bezel-widen",
+      "file": "qa/intermediate-frames/inter-p034-bezel-widen.png",
+      "pdfPage": 6,
+      "phase": 4,
+      "scrollProgress": 0.34,
+      "cameraPosition": [
+        0,
+        0.015300074133840203,
+        0.052357659950951485
+      ],
+      "cameraTarget": [
+        -0.00023330862205326564,
+        0.012241746978326886,
+        0.0022417469783268867
+      ],
+      "cameraFov": 28.233308622053265,
+      "watchPosition": [
+        0.001166543110266328,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.06730041018976382,
+        -0.02210660972095853,
+        0.000031304562392678445,
+        0.9974878202840168
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "environmentState": {
+        "bgTop": "#62788f",
+        "bgMid": "#6c849c",
+        "bgBottom": "#576c82",
+        "envIntensity": 1.12,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.3854182111216709,
+        "rimLightColor": "#e6f0fa",
+        "ambientIntensity": 0.45583271555133165,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p036-side-rest",
+      "file": "qa/intermediate-frames/inter-p036-side-rest.png",
+      "pdfPage": 7,
+      "phase": 4,
+      "scrollProgress": 0.36,
+      "cameraPosition": [
+        0,
+        0.0040000000177603245,
+        0.15499999983867707
+      ],
+      "cameraTarget": [
+        -0.003999999994079892,
+        1.9240350632165892e-11,
+        -0.00999999998075965
+      ],
+      "cameraFov": 31.999999994079893,
+      "watchPosition": [
+        0.01999999997039946,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.01715303012478186,
+        -0.514033167184884,
+        -0.010282034317387709,
+        0.8575371457620432
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#f7f8fa",
+        "bgBottom": "#eef1f5",
+        "envIntensity": 1.12,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.1500000003700066,
+        "rimLightColor": "#f0f4f8",
+        "ambientIntensity": 0.5499999998519973,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p039-crystal-release",
+      "file": "qa/intermediate-frames/inter-p039-crystal-release.png",
+      "pdfPage": 7,
+      "phase": 5,
+      "scrollProgress": 0.39,
+      "cameraPosition": [
+        0,
+        0.004500413359734787,
+        0.16150537367655224
+      ],
+      "cameraTarget": [
+        -0.005000826719469575,
+        0,
+        -0.0069975198415912765
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0.017998346561060852,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.02120913476103387,
+        -0.5267875264278119,
+        -0.013238379173838072,
+        0.8496292249679299
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#fbfcfd",
+        "bgBottom": "#f2f4f8",
+        "envIntensity": 1.1300082671946958,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.1249793320132606,
+        "rimLightColor": "#f8fafc",
+        "ambientIntensity": 0.5650124007920436,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p042-dial-release",
+      "file": "qa/intermediate-frames/inter-p042-dial-release.png",
+      "pdfPage": 7,
+      "phase": 5,
+      "scrollProgress": 0.42,
+      "cameraPosition": [
+        0,
+        0.004999999999143388,
+        0.16799999998886406
+      ],
+      "cameraTarget": [
+        -0.005999999998286775,
+        0,
+        -0.004000000005139674
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0.01600000000342645,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.025253240864033206,
+        -0.5393892325025849,
+        -0.016186533222021987,
+        0.8415221481508304
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#ffffff",
+        "bgBottom": "#f5f7fa",
+        "envIntensity": 1.1399999999828676,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.1000000000428307,
+        "rimLightColor": "#ffffff",
+        "ambientIntensity": 0.5799999999743016,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p049-rear-approach",
+      "file": "qa/intermediate-frames/inter-p049-rear-approach.png",
+      "pdfPage": 8,
+      "phase": 6,
+      "scrollProgress": 0.49,
+      "cameraPosition": [
+        0,
+        0.009325477512555386,
+        0.17683136937813884
+      ],
+      "cameraTarget": [
+        -0.0015058918655834613,
+        0,
+        0
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0.003686306218611537,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.03630312598302357,
+        -0.7472231443184043,
+        -0.06105999446620268,
+        0.6607657169637094
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#ffffff",
+        "bgBottom": "#f4f6f9",
+        "envIntensity": 1.1483136937813885,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.870784234453471,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.120784234453471,
+        "rimLightColor": "#ffffff",
+        "ambientIntensity": 0.58,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p055-reassembly-mid",
+      "file": "qa/intermediate-frames/inter-p055-reassembly-mid.png",
+      "pdfPage": 8,
+      "phase": 6,
+      "scrollProgress": 0.55,
+      "cameraPosition": [
+        0,
+        0.005931640625,
+        0.166345703125
+      ],
+      "cameraTarget": [
+        0.00020703124999999997,
+        0,
+        -0.004482421875
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0.0027578125,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.023538628841295196,
+        -0.6078800094940602,
+        -0.025012606127841695,
+        0.7932856966720544
+      ],
+      "mechanicalState": "REASSEMBLY",
+      "environmentState": {
+        "bgTop": "#ffffff",
+        "bgMid": "#f9fafb",
+        "bgBottom": "#f0f2f6",
+        "envIntensity": 1.1241406250000001,
+        "exposure": 1.02,
+        "keyLightIntensity": 1.85517578125,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.15,
+        "rimLightColor": "#ffffff",
+        "ambientIntensity": 0.55310546875,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p058-seated",
+      "file": "qa/intermediate-frames/inter-p058-seated.png",
+      "pdfPage": 8,
+      "phase": 6,
+      "scrollProgress": 0.58,
+      "cameraPosition": [
+        0,
+        0.0010428592625166752,
+        0.14125715557510005
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        -0.0010428592625166752
+      ],
+      "cameraFov": 30.41714370500667,
+      "watchPosition": [
+        0.0008342874100133401,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.004583088444012421,
+        -0.12271973668762982,
+        -0.0030686327423177506,
+        0.9924260400758971
+      ],
+      "mechanicalState": "REASSEMBLY",
+      "environmentState": {
+        "bgTop": "#f9f9fb",
+        "bgMid": "#f7f8fa",
+        "bgBottom": "#edf0f4",
+        "envIntensity": 1.1041714370500668,
+        "exposure": 1.0041714370500667,
+        "keyLightIntensity": 1.8104285926251669,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.110428592625167,
+        "rimLightColor": "#ffffff",
+        "ambientIntensity": 0.5262571555751001,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p063-lume-dim",
+      "file": "qa/intermediate-frames/inter-p063-lume-dim.png",
+      "pdfPage": 9,
+      "phase": 7,
+      "scrollProgress": 0.63,
+      "cameraPosition": [
+        0,
+        0,
+        0.132
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0.0020000000028901053,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "environmentState": {
+        "bgTop": "#16202b",
+        "bgMid": "#101820",
+        "bgBottom": "#0a1016",
+        "envIntensity": 0.4199999994219789,
+        "exposure": 0.940000000057802,
+        "keyLightIntensity": 0.6499999986416505,
+        "keyLightColor": "#d5e8fa",
+        "rimLightIntensity": 0.8999999997109894,
+        "rimLightColor": "#7cb8e8",
+        "ambientIntensity": 0.14999999971098946,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p070-lume-hold",
+      "file": "qa/intermediate-frames/inter-p070-lume-hold.png",
+      "pdfPage": 9,
+      "phase": 7,
+      "scrollProgress": 0.7,
+      "cameraPosition": [
+        0,
+        0,
+        0.132
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0.003,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "environmentState": {
+        "bgTop": "#03080d",
+        "bgMid": "#02060a",
+        "bgBottom": "#010306",
+        "envIntensity": 0.23953471767715828,
+        "exposure": 0.96,
+        "keyLightIntensity": 0.1995347176771583,
+        "keyLightColor": "#a8d8ff",
+        "rimLightIntensity": 0.8,
+        "rimLightColor": "#5ba5df",
+        "ambientIntensity": 0.05976735883857915,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.25,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p072-light-return",
+      "file": "qa/intermediate-frames/inter-p072-light-return.png",
+      "pdfPage": 10,
+      "phase": 7,
+      "scrollProgress": 0.72,
+      "cameraPosition": [
+        0,
+        0.0021991383242591952,
+        0.16242141348558553
+      ],
+      "cameraTarget": [
+        0,
+        -0.0014660922161727967,
+        -0.0043982766485183905
+      ],
+      "cameraFov": 31.466092216172797,
+      "watchPosition": [
+        0,
+        0.0073982766485183905,
+        0
+      ],
+      "watchQuaternion": [
+        0.01889569085752691,
+        -0.09066479455243756,
+        -0.021566092603440508,
+        0.9954686090206968
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "environmentState": {
+        "bgTop": "#989da0",
+        "bgMid": "#8b949b",
+        "bgBottom": "#798a95",
+        "envIntensity": 0.5625402875580153,
+        "exposure": 0.974660922161728,
+        "keyLightIntensity": 0.8047630391712788,
+        "keyLightColor": "#cee7ff",
+        "rimLightIntensity": 0.9282830689151197,
+        "rimLightColor": "#98c3e9",
+        "ambientIntensity": 0.21393968269814365,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#084e81",
+        "waterSurfaceY": -0.18109366583987857,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p075-wide-side",
+      "file": "qa/intermediate-frames/inter-p075-wide-side.png",
+      "pdfPage": 10,
+      "phase": 8,
+      "scrollProgress": 0.75,
+      "cameraPosition": [
+        0,
+        0.005533058825714737,
+        0.21550585293880903
+      ],
+      "cameraTarget": [
+        0,
+        -0.004155647058095088,
+        -0.011922176470952457
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        0.015077823529047543,
+        0
+      ],
+      "watchQuaternion": [
+        0.05131249064043668,
+        -0.2445250240184455,
+        -0.05938843637388481,
+        0.966461356991638
+      ],
+      "mechanicalState": "PRE_DIVE",
+      "environmentState": {
+        "bgTop": "#eef5fa",
+        "bgMid": "#dae8f2",
+        "bgBottom": "#bcd5e7",
+        "envIntensity": 1.12,
+        "exposure": 1,
+        "keyLightIntensity": 1.8519455882261886,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.1538911764523772,
+        "rimLightColor": "#d6ecfa",
+        "ambientIntensity": 0.48,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#0b4770",
+        "waterSurfaceY": -0.06079373529976307,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p077-water-reveal",
+      "file": "qa/intermediate-frames/inter-p077-water-reveal.png",
+      "pdfPage": 10,
+      "phase": 8,
+      "scrollProgress": 0.77,
+      "cameraPosition": [
+        0,
+        -0.00037738465499222596,
+        0.2219088333762416
+      ],
+      "cameraTarget": [
+        0,
+        -0.006125794884997409,
+        -0.010937102557501296
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        0.016062897442498704,
+        0
+      ],
+      "watchQuaternion": [
+        0.054592108447275356,
+        -0.23897867480765062,
+        -0.07356647574492672,
+        0.9666937820886877
+      ],
+      "mechanicalState": "PRE_DIVE",
+      "environmentState": {
+        "bgTop": "#ecf4f9",
+        "bgMid": "#dae8f2",
+        "bgBottom": "#88a1b7",
+        "envIntensity": 1.12,
+        "exposure": 1,
+        "keyLightIntensity": 1.8765724360624676,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.2031448721249351,
+        "rimLightColor": "#d2eafa",
+        "ambientIntensity": 0.48,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0,
+        "underwaterFogColor": "#0b4770",
+        "waterSurfaceY": -0.04552508964127008,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p080-above-water",
+      "file": "qa/intermediate-frames/inter-p080-above-water.png",
+      "pdfPage": 11,
+      "phase": 9,
+      "scrollProgress": 0.8,
+      "cameraPosition": [
+        0,
+        -0.006030526620370371,
+        0.22793385898919755
+      ],
+      "cameraTarget": [
+        0,
+        -0.008030526620370371,
+        -0.01
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        0.01697456114969136,
+        0
+      ],
+      "watchQuaternion": [
+        0.05771453656635376,
+        -0.23354448706646386,
+        -0.08713407396921699,
+        0.9667128104992301
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "environmentState": {
+        "bgTop": "#eaf3f9",
+        "bgMid": "#dae8f2",
+        "bgBottom": "#0b4770",
+        "envIntensity": 1.1196947337962964,
+        "exposure": 0.9998982445987654,
+        "keyLightIntensity": 1.8997456114969136,
+        "keyLightColor": "#ffffff",
+        "rimLightIntensity": 1.2507631655092593,
+        "rimLightColor": "#cfe8fa",
+        "ambientIntensity": 0.4795929783950617,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.0007631655092592693,
+        "underwaterFogColor": "#0b4770",
+        "waterSurfaceY": -0.03093385898919753,
+        "isDarkTheme": false
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p082-first-contact",
+      "file": "qa/intermediate-frames/inter-p082-first-contact.png",
+      "pdfPage": 11,
+      "phase": 9,
+      "scrollProgress": 0.822,
+      "cameraPosition": [
+        0,
+        -0.012000000033683428,
+        0.21499999966316571
+      ],
+      "cameraTarget": [
+        0,
+        -0.014000000033683428,
+        -0.01
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        0.011999999494748574,
+        0
+      ],
+      "watchQuaternion": [
+        0.06059970620166605,
+        -0.21306964702498404,
+        -0.10603250469240974,
+        0.9693740810820017
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "environmentState": {
+        "bgTop": "#b5d2e8",
+        "bgMid": "#0d4e7b",
+        "bgBottom": "#062c4a",
+        "envIntensity": 1.0599999996631657,
+        "exposure": 0.9800000003368343,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#eff8ff",
+        "rimLightIntensity": 1.4000000033683428,
+        "rimLightColor": "#76c9f5",
+        "ambientIntensity": 0.39999999932633146,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.15000000336834282,
+        "underwaterFogColor": "#0b4770",
+        "waterSurfaceY": -0.018,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p087-full-immersion",
+      "file": "qa/intermediate-frames/inter-p087-full-immersion.png",
+      "pdfPage": 11,
+      "phase": 9,
+      "scrollProgress": 0.87,
+      "cameraPosition": [
+        0,
+        -0.04999999969679436,
+        0.195
+      ],
+      "cameraTarget": [
+        0,
+        -0.055999999663104844,
+        -0.01
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        -0.057999999663104845,
+        0
+      ],
+      "watchQuaternion": [
+        0.05526206888369186,
+        -0.17462625335272616,
+        -0.09548601005443066,
+        0.9784345646319782
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "environmentState": {
+        "bgTop": "#0d5a96",
+        "bgMid": "#074b80",
+        "bgBottom": "#032036",
+        "envIntensity": 0.9600000006737903,
+        "exposure": 0.9800000001684476,
+        "keyLightIntensity": 1.7500000008422378,
+        "keyLightColor": "#beebff",
+        "rimLightIntensity": 1.5000000008422378,
+        "rimLightColor": "#56cfff",
+        "ambientIntensity": 0.3200000003368952,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.5499999983155243,
+        "underwaterFogColor": "#07518a",
+        "waterSurfaceY": -0.012000000050534275,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p090-depth-text",
+      "file": "qa/intermediate-frames/inter-p090-depth-text.png",
+      "pdfPage": 12,
+      "phase": 10,
+      "scrollProgress": 0.9,
+      "cameraPosition": [
+        -0.00896484375,
+        -0.07868750000000001,
+        0.183345703125
+      ],
+      "cameraTarget": [
+        0.007171875,
+        -0.08289453124999999,
+        -0.00820703125
+      ],
+      "cameraFov": 33.103515625,
+      "watchPosition": [
+        -0.01434375,
+        -0.08489453124999999,
+        0
+      ],
+      "watchQuaternion": [
+        0.04029523358408182,
+        -0.1501651899153433,
+        -0.06703210499872786,
+        0.9855624824370766
+      ],
+      "mechanicalState": "UNDERWATER",
+      "environmentState": {
+        "bgTop": "#094a7d",
+        "bgMid": "#05355c",
+        "bgBottom": "#031c2d",
+        "envIntensity": 0.96,
+        "exposure": 0.98,
+        "keyLightIntensity": 1.75,
+        "keyLightColor": "#beebff",
+        "rimLightIntensity": 1.54482421875,
+        "rimLightColor": "#56cfff",
+        "ambientIntensity": 0.3020703125,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.6396484375,
+        "underwaterFogColor": "#053961",
+        "waterSurfaceY": 0.012205078125000001,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p093-calm-caustics",
+      "file": "qa/intermediate-frames/inter-p093-calm-caustics.png",
+      "pdfPage": 12,
+      "phase": 10,
+      "scrollProgress": 0.93,
+      "cameraPosition": [
+        -0.006992559532488455,
+        -0.08851612101294168,
+        0.18350372023375577
+      ],
+      "cameraTarget": [
+        0.003990079376651272,
+        -0.0910124007791859,
+        -0.008
+      ],
+      "cameraFov": 32.49875992208141,
+      "watchPosition": [
+        -0.00998511906497691,
+        -0.09200992062334873,
+        0
+      ],
+      "watchQuaternion": [
+        0.02822506813958133,
+        -0.12332642392378604,
+        -0.04752141530286101,
+        0.9908257433970413
+      ],
+      "mechanicalState": "UNDERWATER",
+      "environmentState": {
+        "bgTop": "#074170",
+        "bgMid": "#042c4c",
+        "bgBottom": "#031b2c",
+        "envIntensity": 0.9700248015583718,
+        "exposure": 0.985012400779186,
+        "keyLightIntensity": 1.75,
+        "keyLightColor": "#c3edff",
+        "rimLightIntensity": 1.5249379961040705,
+        "rimLightColor": "#5ecfff",
+        "ambientIntensity": 0.3,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.6249379961040704,
+        "underwaterFogColor": "#042a48",
+        "waterSurfaceY": 0.02502480155837182,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p095-frontal-start",
+      "file": "qa/intermediate-frames/inter-p095-frontal-start.png",
+      "pdfPage": 13,
+      "phase": 11,
+      "scrollProgress": 0.95,
+      "cameraPosition": [
+        -0.004,
+        -0.095,
+        0.185
+      ],
+      "cameraTarget": [
+        0,
+        -0.096,
+        -0.008
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        -0.004,
+        -0.096,
+        0
+      ],
+      "watchQuaternion": [
+        0.01791200366137229,
+        -0.09932960105679021,
+        -0.03133906136295887,
+        0.9943996448670035
+      ],
+      "mechanicalState": "FINALE",
+      "environmentState": {
+        "bgTop": "#063a64",
+        "bgMid": "#042540",
+        "bgBottom": "#031b2c",
+        "envIntensity": 0.98,
+        "exposure": 0.99,
+        "keyLightIntensity": 1.75,
+        "keyLightColor": "#c8efff",
+        "rimLightIntensity": 1.5,
+        "rimLightColor": "#66cfff",
+        "ambientIntensity": 0.3,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.6,
+        "underwaterFogColor": "#031b2c",
+        "waterSurfaceY": 0.035,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p097-half-front",
+      "file": "qa/intermediate-frames/inter-p097-half-front.png",
+      "pdfPage": 13,
+      "phase": 11,
+      "scrollProgress": 0.97,
+      "cameraPosition": [
+        -0.0020049603116743743,
+        -0.09749379961040704,
+        0.18849131945456984
+      ],
+      "cameraTarget": [
+        0,
+        -0.09949131945456985,
+        -0.008
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        -0.0020049603116743743,
+        -0.09550124007791859,
+        0
+      ],
+      "watchQuaternion": [
+        0.008990790006293546,
+        -0.04985771560757347,
+        -0.01573039650032788,
+        0.998591972987666
+      ],
+      "mechanicalState": "FINALE",
+      "environmentState": {
+        "bgTop": "#06365c",
+        "bgMid": "#04223a",
+        "bgBottom": "#031726",
+        "envIntensity": 0.9999503968832563,
+        "exposure": 0.994987599220814,
+        "keyLightIntensity": 1.7998759922081407,
+        "keyLightColor": "#cff1ff",
+        "rimLightIntensity": 1.5249379961040703,
+        "rimLightColor": "#6ed2ff",
+        "ambientIntensity": 0.30997519844162813,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.5750620038959297,
+        "underwaterFogColor": "#031b2c",
+        "waterSurfaceY": 0.03998759922081407,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    },
+    {
+      "frameId": "inter-p099-title-appear",
+      "file": "qa/intermediate-frames/inter-p099-title-appear.png",
+      "pdfPage": 13,
+      "phase": 11,
+      "scrollProgress": 0.99,
+      "cameraPosition": [
+        0,
+        -0.1,
+        0.1920000000461958
+      ],
+      "cameraTarget": [
+        0,
+        -0.103,
+        -0.008
+      ],
+      "cameraFov": 32,
+      "watchPosition": [
+        0,
+        -0.095,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "FINALE",
+      "environmentState": {
+        "bgTop": "#053154",
+        "bgMid": "#031e33",
+        "bgBottom": "#021320",
+        "envIntensity": 1.020000000461958,
+        "exposure": 1,
+        "keyLightIntensity": 1.85,
+        "keyLightColor": "#d6f2ff",
+        "rimLightIntensity": 1.5500000011548951,
+        "rimLightColor": "#76d4ff",
+        "ambientIntensity": 0.32,
+        "studioCausticFloor": 0,
+        "underwaterFogDensity": 0.549999999307063,
+        "underwaterFogColor": "#031b2c",
+        "waterSurfaceY": 0.045,
+        "isDarkTheme": true
+      },
+      "captureResolution": "1920x1080"
+    }
+  ]
+}

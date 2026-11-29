@@ -1,0 +1,571 @@
+:root {
+  --color-studio-white: #f7f8fa;
+  --color-ice-blue: #c4dceb;
+  --color-dry-navy: #081c30;
+  --color-eng-white: #ffffff;
+  --color-charcoal: #101820;
+  --color-lume-black: #02060a;
+  --color-chromalight: #56cfff;
+  --color-ocean-blue: #07518a;
+  --color-ocean-depths: #031b2c;
+  --color-dark-ink: #10283b;
+  --color-ivory: #f4f5f2;
+  --color-gold: #cba66a;
+
+  --font-serif: 'Bodoni Moda', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  background: var(--color-studio-white);
+  color: var(--color-dark-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Scroll container: 15 viewport heights as specified on PDF p.15 */
+.scroll-experience {
+  position: relative;
+  width: 100%;
+  height: 1500vh;
+}
+
+.scroll-experience.is-reduced-motion {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.stage-fixed {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+}
+
+/* HUD overlay layer sits cleanly above canvas without blocking pointer scroll */
+.hud-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Top editorial masthead */
+.masthead {
+  position: absolute;
+  top: 28px;
+  left: 40px;
+  right: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: color 0.35s ease;
+}
+
+.masthead-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.masthead-sep {
+  width: 24px;
+  height: 1px;
+  background: var(--color-gold);
+  display: inline-block;
+}
+
+.masthead-phase {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.phase-num {
+  color: var(--color-gold);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+/* Phase 01: Hero SUBMARINER title */
+.hero-title-block {
+  position: absolute;
+  top: clamp(48px, 6.2vh, 92px);
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: min(92vw, 1180px);
+  color: var(--color-dark-ink);
+}
+
+.hero-coronet {
+  margin-bottom: 6px;
+}
+
+.hero-brand {
+  font-family: var(--font-serif);
+  font-size: clamp(12px, 1.1vw, 16px);
+  letter-spacing: 0.42em;
+  text-indent: 0.42em;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--color-dark-ink);
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(34px, 5.4vw, 84px);
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  line-height: 1.05;
+  color: var(--color-dark-ink);
+}
+
+.hero-tagline {
+  margin-top: 10px;
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  color: rgba(16, 40, 59, 0.62);
+  font-weight: 500;
+}
+
+/* Scroll cue */
+.scroll-cue {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(16, 40, 59, 0.72);
+}
+
+.scroll-cue-line {
+  width: 1px;
+  height: 28px;
+  background: linear-gradient(to bottom, var(--color-gold), transparent);
+}
+
+/* Restrained editorial captions */
+.editorial-caption {
+  position: absolute;
+  max-width: 410px;
+}
+
+.caption-bottom-left {
+  left: 48px;
+  bottom: 52px;
+}
+
+.caption-bottom-center {
+  left: 50%;
+  bottom: 48px;
+  transform: translateX(-50%);
+  text-align: center;
+  max-width: 520px;
+}
+
+.caption-eyebrow {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.caption-heading {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(22px, 2.3vw, 34px);
+  line-height: 1.18;
+  letter-spacing: 0.02em;
+  margin-bottom: 10px;
+}
+
+.caption-body {
+  font-size: 13.5px;
+  line-height: 1.62;
+  font-weight: 400;
+}
+
+/* Phase 05-06: Anatomy Header & Projected Annotations */
+.anatomy-header {
+  position: absolute;
+  top: 66px;
+  left: 40px;
+  color: var(--color-dark-ink);
+}
+
+.anatomy-title {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(20px, 2vw, 30px);
+  color: var(--color-dark-ink);
+}
+
+.annotations-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.annotations-svg {
+  position: absolute;
+  inset: 0;
+}
+
+.annotation-node {
+  position: absolute;
+  transform: translate(-50%, 0);
+  text-align: center;
+  min-width: 138px;
+  max-width: 185px;
+  padding: 4px 8px;
+  background: rgba(255, 255, 255, 0.86);
+}
+
+.annotation-title {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-dark-ink);
+  margin-bottom: 2px;
+}
+
+.annotation-sub {
+  display: block;
+  font-size: 10.5px;
+  line-height: 1.35;
+  color: rgba(16, 40, 59, 0.68);
+}
+
+/* Phase 10: Underwater Depth Rating (Live HTML) */
+.depth-rating-panel {
+  position: absolute;
+  right: clamp(32px, 8vw, 130px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(360px, 42vw);
+  color: var(--color-ivory);
+}
+
+.depth-hero-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.depth-meters {
+  font-family: var(--font-serif);
+  font-size: clamp(46px, 5.2vw, 76px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--color-ivory);
+}
+
+.depth-feet {
+  font-family: var(--font-sans);
+  font-size: clamp(16px, 1.5vw, 22px);
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  color: rgba(244, 245, 242, 0.78);
+}
+
+.depth-subtitle {
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  color: var(--color-gold);
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.depth-rule {
+  width: 56px;
+  height: 1px;
+  background: rgba(203, 166, 106, 0.55);
+  margin-bottom: 22px;
+}
+
+.depth-specs-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.depth-specs-list li strong {
+  display: block;
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  color: var(--color-ivory);
+  margin-bottom: 3px;
+}
+
+.depth-specs-list li span {
+  display: block;
+  font-size: 12.5px;
+  color: rgba(244, 245, 242, 0.72);
+  line-height: 1.45;
+}
+
+/* Phase 11: Final Signature Reveal */
+.finale-signature {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 44px;
+}
+
+.finale-backdrop-word {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -52%);
+  font-family: var(--font-serif);
+  font-size: clamp(54px, 10.5vw, 164px);
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  font-weight: 400;
+  color: rgba(244, 245, 242, 0.075);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.finale-footer {
+  position: relative;
+  text-align: center;
+  color: var(--color-ivory);
+}
+
+.finale-brand {
+  margin-top: 8px;
+  font-family: var(--font-serif);
+  font-size: 13px;
+  letter-spacing: 0.42em;
+  text-indent: 0.42em;
+  color: var(--color-ivory);
+}
+
+.finale-title {
+  margin-top: 4px;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(28px, 3.6vw, 52px);
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  color: var(--color-ivory);
+}
+
+.finale-meta {
+  margin-top: 10px;
+  font-size: 10.5px;
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  color: rgba(244, 245, 242, 0.74);
+}
+
+/* Minimal accessible right-edge chapter rail */
+.chapter-rail {
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: auto;
+  z-index: 20;
+}
+
+.rail-item {
+  background: transparent;
+  border: none;
+  padding: 4px 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  color: inherit;
+}
+
+.rail-tick {
+  display: block;
+  width: 14px;
+  height: 1.5px;
+  background: currentColor;
+  opacity: 0.32;
+  transition: width 0.25s ease, opacity 0.25s ease, background-color 0.25s ease;
+}
+
+.theme-light .rail-item {
+  color: var(--color-dark-ink);
+}
+
+.theme-dark .rail-item {
+  color: var(--color-ivory);
+}
+
+.rail-item:hover .rail-tick,
+.rail-item:focus-visible .rail-tick {
+  opacity: 0.8;
+  width: 22px;
+}
+
+.rail-item.is-active .rail-tick {
+  width: 28px;
+  opacity: 1;
+  background: var(--color-gold);
+}
+
+.rail-name {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Screen-reader only semantic chapters */
+.sr-chapters {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* WebGL Fallback */
+.webgl-fallback {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+  background: linear-gradient(180deg, #f7f8fa 0%, #c4dceb 100%);
+  color: var(--color-dark-ink);
+}
+
+.webgl-fallback h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 5vw, 60px);
+  letter-spacing: 0.22em;
+  margin-bottom: 16px;
+}
+
+.webgl-fallback p {
+  max-width: 560px;
+  line-height: 1.7;
+  font-size: 15px;
+  color: rgba(16, 40, 59, 0.8);
+}
+
+/* Responsive Tablet & Mobile */
+@media (max-width: 1024px) {
+  .masthead {
+    top: 20px;
+    left: 24px;
+    right: 24px;
+  }
+  .caption-bottom-left {
+    left: 24px;
+    bottom: 36px;
+    max-width: 340px;
+  }
+  .depth-rating-panel {
+    right: 28px;
+    width: min(320px, 46vw);
+  }
+}
+
+@media (max-width: 680px) {
+  .masthead-sub,
+  .masthead-sep,
+  .phase-label {
+    display: none;
+  }
+  .masthead {
+    top: 16px;
+    left: 18px;
+    right: 18px;
+  }
+  .hero-title-block {
+    top: 11vh;
+  }
+  .editorial-caption,
+  .caption-bottom-left {
+    left: 18px;
+    right: 42px;
+    bottom: 28px;
+    max-width: none;
+  }
+  .anatomy-header {
+    top: 52px;
+    left: 18px;
+  }
+  .annotation-node {
+    min-width: 96px;
+    max-width: 124px;
+    padding: 2px 4px;
+  }
+  .annotation-title {
+    font-size: 9px;
+  }
+  .annotation-sub {
+    display: none;
+  }
+  .depth-rating-panel {
+    top: auto;
+    bottom: 30px;
+    left: 20px;
+    right: 44px;
+    transform: none;
+    width: auto;
+  }
+  .depth-specs-list {
+    gap: 8px;
+  }
+  .chapter-rail {
+    right: 10px;
+    gap: 8px;
+  }
+  .finale-signature {
+    padding-bottom: 28px;
+  }
+}
