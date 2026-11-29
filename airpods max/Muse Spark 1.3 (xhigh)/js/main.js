@@ -110,7 +110,9 @@ try {
         case: mats.case.color.clone().lerp(colorTarget.case, 0.08),
       };
       model.setColorway(chased);
-      if (mats.aluminum.color.distanceTo(colorTarget.aluminum) < 0.01) colorPending = false;
+      const { r, g, b } = mats.aluminum.color;
+      const target = colorTarget.aluminum;
+      if (Math.hypot(r - target.r, g - target.g, b - target.b) < 0.01) colorPending = false;
     }
     requestAnimationFrame(tick);
   }
