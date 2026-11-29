@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"fixture-codex"}
+{"type":"turn.started"}
+{"type":"item.started","item":{"id":"tool-1","type":"command_execution","command":"private-output"}}
+{"type":"item.completed","item":{"id":"tool-1","type":"command_execution","command":"private-output"}}
+{"type":"turn.completed","usage":{"input_tokens":120,"cached_input_tokens":0,"cache_write_input_tokens":10,"output_tokens":70,"reasoning_output_tokens":21}}

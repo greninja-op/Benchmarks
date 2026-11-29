@@ -1,0 +1,12 @@
+{
+  "name": "benchmark-source-publisher",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test test/*.test.mjs"},
+  "dependencies": {
+    "cross-spawn": "7.0.6",
+    "playwright": "1.62.0",
+    "sharp": "0.35.6"
+  }
+}

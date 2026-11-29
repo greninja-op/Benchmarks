@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "path": "airpods max/Chatgpt 6 luna",
+      "key": "airpods-max",
+      "modelKey": "chatgpt-6-luna"
+    },
+    {
+      "path": "airpods max/Chatgpt 6.1 sol",
+      "key": "airpods-max",
+      "modelKey": "chatgpt-6-1-sol",
+      "screenshot": "airpods max/Chatgpt 6.1 sol/screenshots/hero.jpg"
+    },
+    {
+      "path": "airpods max/Chatgpt 6.1 terra",
+      "key": "airpods-max",
+      "modelKey": "chatgpt-6-1-terra"
+    },
+    {
+      "path": "airpods max/Chatgpt 6.2 sol",
+      "key": "airpods-max",
+      "modelKey": "chatgpt-6-2-sol"
+    },
+    {
+      "path": "airpods max/Claude Haiku 5.5 (max)",
+      "key": "airpods-max",
+      "modelKey": "claude-haiku-5-5-max"
+    },
+    {
+      "path": "airpods max/Claude opus 5.5 (Medium) Agy",
+      "key": "airpods-max",
+      "modelKey": "claude-opus-5-5-medium-agy"
+    },
+    {
+      "path": "airpods max/Claude Opus 5.5 (Medium) Kiro",
+      "key": "airpods-max",
+      "modelKey": "claude-opus-5-5-medium-kiro"
+    },
+    {
+      "path": "airpods max/deepseek v4.1 flash 1017 max",
+      "key": "airpods-max",
+      "modelKey": "deepseek-v4-1-flash-1017-max",
+      "screenshot": "airpods max/deepseek v4.1 flash 1017 max/screenshots/desktop-01-hero.png"
+    },
+    {
+      "path": "airpods max/gemini 3.8 flash (High)",
+      "key": "airpods-max",
+      "modelKey": "gemini-3-8-flash-high"
+    },
+    {
+      "path": "airpods max/Gemini 4 carbon (Medium)",
+      "key": "airpods-max",
+      "modelKey": "gemini-4-carbon-medium"
+    },
+    {
+      "path": "airpods max/Gemini 4 Hydrogen (Max) Ai studio",
+      "key": "airpods-max",
+      "modelKey": "gemini-4-hydrogen-max-ai-studio"
+    },
+    {
+      "path": "airpods max/Gemini 4 Neon (high)",
+      "key": "airpods-max",
+      "modelKey": "gemini-4-neon-high"
+    },
+    {
+      "path": "airpods max/glm 5.3 flash (max)",
+      "key": "airpods-max",
+      "modelKey": "glm-5-3-flash-max"
+    },
+    {
+      "path": "airpods max/HungerG (Max) Qoder stealth",
+      "key": "airpods-max",
+      "modelKey": "hungerg-max-qoder-stealth"
+    },
+    {
+      "path": "airpods max/Muse Ember (Max)",
+      "key": "airpods-max",
+      "modelKey": "muse-ember-max"
+    },
+    {
+      "path": "airpods max/Muse Spark 1.3 (xhigh)",
+      "key": "airpods-max",
+      "modelKey": "muse-spark-1-3-xhigh"
+    },
+    {
+      "path": "airpods max/Muse Wonder (Max)",
+      "key": "airpods-max",
+      "modelKey": "muse-wonder-max"
+    },
+    {
+      "path": "rolex submariner/deepseek v4.1 flash 1017 max",
+      "key": "rolex-submariner",
+      "modelKey": "deepseek-v4-1-flash-1017-max",
+      "screenshot": "rolex submariner/deepseek v4.1 flash 1017 max/screenshots/hero.webp"
+    },
+    {
+      "path": "rolex submariner/Gemini 4 Neon (high)",
+      "key": "rolex-submariner",
+      "modelKey": "gemini-4-neon-high",
+      "screenshot": "rolex submariner/Gemini 4 Neon (high)/qa/reports/prod-verify-desktop.png"
+    },
+    {
+      "path": "rolex submariner/GLM 5.3 Flash Max",
+      "key": "rolex-submariner",
+      "modelKey": "glm-5-3-flash-max",
+      "screenshot": "rolex submariner/GLM 5.3 Flash Max/qa/screenshots/desktop/p0000-final.png"
+    },
+    {
+      "path": "rolex submariner/Muse Spark 1.3 Contributor",
+      "key": "rolex-submariner",
+      "modelKey": "muse-spark-1-3-contributor"
+    }
+  ]
+}
