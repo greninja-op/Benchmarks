@@ -1,0 +1,69 @@
+{
+  "project": "PROJECT SUBMARINER — Reference Manifest",
+  "generated": "2026-11-29",
+  "source": {
+    "file": "references/pdf/Submariner_Animation_Production_Brief.pdf",
+    "sha256": "5922c8b74e2176489d31c11d27a2dbcf147fc35edd04d9815696b4393cadaa49",
+    "bytes": 85169420,
+    "pages": 18,
+    "textExtract": "references/pdf/fulltext.txt",
+    "pageRenders": "references/rendered-pages/page-NN.png (150 DPI, 1755x1240)"
+  },
+  "product": {
+    "identity": "Rolex Submariner Date 126613LB (blue dial, yellow Rolesor)",
+    "caseDiameterMm": 41,
+    "scale": "model in meters, case diameter 0.041",
+    "materials": ["Oystersteel", "18ct yellow gold", "Cerachrom blue ceramic bezel", "blue sunray dial", "sapphire crystal", "Chromalight lume"],
+    "movement": "Calibre 3235, 28,800 vph (4 Hz, 8 half-steps/sec), ~70h reserve, 31 jewels (approximation), 300 m rating",
+    "bracelet": "Oyster, three-link, gold centre links, Oysterlock clasp, Glidelock"
+  },
+  "precedence": [
+    "1. Master prompt requirements",
+    "2. PDF pages 1-16 canonical written instructions",
+    "3. Verified official product specs",
+    "4. Individual visual reference images",
+    "5. Earlier storyboard/archive illustrations",
+    "6. Creative interpretation"
+  ],
+  "knownImageInaccuracies": [
+    "Storyboards are generated concept art, not CAD; dial text/geometry approximate",
+    "Impact reference (p11) crops the bracelet and shows date 26 — brief requires full bracelet and continuous 28→29→30 demo state",
+    "Depth reference (p12) crops the bracelet — brief requires full bracelet",
+    "Crown reference (p5) contains a glowing arrow — explicitly forbidden in output",
+    "Lume reference (p9/14) is a cropped storyboard panel — must be re-rendered standalone",
+    "Pre-dive reference (p10) touches water — new dry frame with air gap required",
+    "Exploded posters are schematic, not manufacturing drawings"
+  ],
+  "pages": [
+    { "page": 1, "subject": "Project mandate + opening hero", "image": "references/keyframes/phase01-hero-composition.png", "role": "identity/hero target", "notes": "Horizontal watch, crown centered, ~60-70deg off front, bracelet extends past frame, SUBMARINER behind" },
+    { "page": 2, "subject": "Complete storyboard + canonical order", "images": ["references/storyboard/earlier-storyboard-composite.png", "references/storyboard/revised-closing-composite.png"], "canonicalOrder": "Entrance → date → crown/time setting → bezel → vertical side rest → front/back explosion → reassembly → face-on lume → dry pre-dive → impact → depth → upright finale" },
+    { "page": 3, "subject": "Phase 01 Arrival 0-10%", "image": "references/keyframes/phase01-arrival-pose.png", "environment": "#F5F7FA→#C4DCEB dry white/ice studio, caustic-like light only", "checkpoints": { "0": "below frame", "3": "halfway rise", "6": "settled hero", "10": "orbit begins" }, "notes": "1.2-1.6s load-driven rise, ease-out; seconds hand ticking" },
+    { "page": 4, "subject": "Phase 02 Date/sapphire 10-18%", "image": "references/keyframes/phase02-cyclops-date.png", "environment": "#102B46 dry blue studio", "checkpoints": { "10": "full dial front-on", "12": "date enters center", "14": "28→29", "16": "29→30", "18": "pull toward crown" }, "notes": "Dial text: ROLEX/crown/PERPETUAL DATE above centre, SUBMARINER / 1000ft=300m / SUPERLATIVE CHRONOMETER OFFICIALLY CERTIFIED below; white date wheel, black serif digits" },
+    { "page": 5, "subject": "Phase 03 Crown/time 18-30%", "image": "references/keyframes/phase03-crown.png", "environment": "#081C30 dry navy, gold rim", "checkpoints": { "18": "sealed", "21": "unscrewed", "23": "pulled to setting", "26": "crown turns, hands respond, seconds stopped", "28": "push + screw down", "30": "normal clock" }, "forbidden": "glowing arrow" },
+    { "page": 6, "subject": "Phase 04 Bezel 30-36%", "image": "references/keyframes/phase04-bezel.png", "environment": "#081C30→#F7F8FA crossfade", "checkpoints": { "30": "bezel macro", "32": "CCW discrete increments", "34": "orbit widen", "36": "vertical side rest, full bracelet" }, "notes": "bezel numerals 50/10 visible near pip, gold triangle pip at 12" },
+    { "page": 7, "subject": "Phase 05 Front explosion 36-49%", "image": "references/keyframes/phase05-front-explosion.png", "environment": "#FFFFFF engineering white", "checkpoints": { "36": "assembled side rest", "39": "crystal/bezel release", "42": "hands+dial+calendar separate", "46": "full separation", "49": "orbit toward rear" }, "notes": "Layer order L→R: crystal, bezel insert, (carrier), dial+hands, date ring, calendar/movement stack, case middle, caseback+gasket; bracelet stays on case; HTML labels staggered" },
+    { "page": 8, "subject": "Phase 06 Rear explosion + reassembly 49-59%", "image": "references/mechanical-details/cal3235-exploded-schematic.png", "environment": "white technical studio, grey leader lines", "checkpoints": { "49": "rear approach", "52": "rotor/gears detail", "55": "reverse separation", "58": "all seated", "59": "vertical side rest" }, "componentCards": ["Exterior & Crystal", "Dial & Hands", "Calendar System", "Timekeeping (Escapement)", "Gear Train & Winding", "Movement Plates Cal.3235", "Case & Sealing", "Bracelet (Oyster)"] },
+    { "page": 9, "subject": "Phase 07 Chromalight 59-72%", "image": "references/keyframes/phase07-lume-lowres.png", "environment": "#F7F8FA→#101820→#02060A, lume #56CFFF", "checkpoints": { "59": "face-on bright", "63": "halfway dim", "67": "black + lume", "70": "hold, seconds moving", "72": "light rises" }, "lumeElements": ["hour markers", "hour hand", "minute hand", "seconds hand lume", "bezel pip"], "forbidden": ["glowing date", "glowing lettering", "whole bezel glow"] },
+    { "page": 10, "subject": "Phase 08 Dry pre-dive 72-80%", "image": "references/keyframes/phase10-predive-orientation.png", "environment": "air #DAE8F2, water #0B4770, waterline 55-65% viewport", "checkpoints": { "72": "bright dry returns", "75": "wide side view", "77": "water plane revealed", "80": "dry watch above surface" }, "mandatory": "air gap between bracelet and water; new wide frame required" },
+    { "page": 11, "subject": "Phase 09 Impact 80-87%", "image": "references/keyframes/phase09-impact.png", "environment": "air/water split, IOR 1.333", "checkpoints": { "80": "above surface", "82": "first contact", "84": "partial immersion", "87": "complete immersion" }, "effects": ["splash crown", "ripples", "droplets", "bubble trail", "refraction"] },
+    { "page": 12, "subject": "Phase 10 Depth 87-95%", "image": "references/keyframes/phase10-depth.png", "environment": "#07518A→#031B2C", "checkpoints": { "87": "turbulence", "90": "depth typography HTML", "93": "caustics calm", "95": "frontal rotation begins" }, "htmlText": ["300 m / 1,000 ft", "Water resistance"] },
+    { "page": 13, "subject": "Phase 11 Finale 95-100%", "image": "references/keyframes/phase11-finale.png", "environment": "#031B2C calm, caustics", "checkpoints": { "95": "three-quarter underwater", "97": "halfway rotation", "99": "upright + title", "100": "final composition, ambient continues" }, "notes": "SUBMARINER + crown below watch, small model line + 300m" },
+    { "page": 14, "subject": "Environment plates + typography", "images": ["references/environments/ocean-caustics.png", "references/environments/white-studio-hero.png", "references/environments/lume-dark.png"], "typography": { "headings": "Bodoni Moda (serif), tracking 0.14-0.24em on hero", "ui": "Inter", "darkText": "#10283B on white", "ivory": "#F4F5F2 on dark", "goldAccent": "#CBA66A", "contrast": "WCAG AA" }, "palette": { "studioWhite": "#F7F8FA", "iceBlue": "#C4DCEB", "dryNavy": "#081C30", "engineeringWhite": "#FFFFFF", "charcoal": "#101820", "lumeBlack": "#02060A", "chromalightBlue": "#56CFFF", "oceanBlue": "#07518A", "oceanDepths": "#031B2C", "darkTypography": "#10283B", "ivoryTypography": "#F4F5F2", "goldAccent": "#CBA66A" } },
+    { "page": 15, "subject": "Render architecture & motion system", "stack": ["TypeScript", "React", "Vite", "Three.js via R3F", "Drei", "GSAP ScrollTrigger", "GLSL water/caustics/anisotropic dial", "WebGL2 baseline"], "scale": "meters, case diameter 0.041, single watch root", "timeline": "p=0..1, eased position/scale, quaternion slerp, continuous splines, 12-16 viewport heights pinned, scrub 0.4-0.7s, all mechanical states derived from p, separate elapsed-time clock", "water": "shared world plane, animated normals, reflection/refraction RTs, depth tint, deterministic splash/ripples, air/water fog blend by geometry position" },
+    { "page": 16, "subject": "Implementation contract & acceptance", "requiredNodes": ["watchRoot", "case", "caseback", "caseGasket", "crystal", "cyclops", "bezelCarrier", "bezelInsert", "pip", "dial", "hourHand", "minuteHand", "secondsHand", "dateDisc", "crown", "stem", "tube", "seals", "mainplate", "calendar", "barrel", "gearTrain", "balance", "escapement", "bridges", "rotor", "braceletLinks", "clasp"], "mechanicalRules": ["dial fixed", "minute/hour linked", "seconds stops only in time-setting demo", "date changes discretely in demo only", "crown sealed before water", "lume only in inserts", "no battery/circuit board"], "captures": "every checkpoint pages 3-13 at 1920x1080 + 1080x1920, JSON manifest with progress/camera/transforms/lighting/materials; standalone rear explosion, dry pre-dive, half-immersion, clean plates", "acceptance": "p=0,0.1,...,1 + sub-checkpoints; reverse scroll, reload mid-page, resize, touch, keyboard, reduced motion, slow GPU; no bracelet cropping in engineering/dive/finale; no date morphing; no premature water" },
+    { "page": 17, "subject": "Reference archive", "images": ["references/archive/original-watch-photo.png", "references/archive/white-exploded-wide.png", "references/archive/dark-exploded-view.png", "references/archive/dial-macro.png", "references/archive/cyclops-macro.png", "references/archive/dive-study-portrait.png"], "notes": "white-exploded-wide.png is the definitive axial layer order reference; dark exploded superseded by white engineering" },
+    { "page": 18, "subject": "Ocean archive studies", "images": ["references/archive/ocean-topdown-1.png", "references/archive/ocean-topdown-2.png", "references/archive/ocean-surface-study.png", "references/storyboard/archive-storyboard-composite.png", "references/archive/studio-bezel-macro.png", "references/archive/ocean-impact-study.png"], "notes": "underwater studies only valid after water entry" }
+  ],
+  "missingFramesToGenerate": [
+    "all phase checkpoints and midpoints via production renderer",
+    "standalone rear exploded view",
+    "dry pre-dive wide frame with air gap",
+    "half-immersion frame",
+    "clean background plates A-E",
+    "crown unscrew/pull/turn/reseal states",
+    "date indexing states",
+    "bezel increment states",
+    "partial reassembly states",
+    "intermediate chromalight states"
+  ]
+}
