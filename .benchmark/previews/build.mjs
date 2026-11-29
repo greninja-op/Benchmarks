@@ -132,7 +132,13 @@ async function smokeTest(entries) {
       try {
         const response = await page.goto(origin + '/' + entry.path, { waitUntil: 'domcontentloaded', timeout: 12_000 });
         if (!response?.ok()) throw Error('Preview HTML failed to load.');
-        await page.locator('body').waitFor({ state: 'visible', timeout: 9_000 });
+        await page.waitForFunction(() => {
+          if (document.body?.innerText.trim()) return true;
+          return [...document.querySelectorAll('canvas,img,video,svg')].some(element => {
+            const { width, height } = element.getBoundingClientRect();
+            return width > 12 && height > 12;
+          });
+        }, null, { timeout: 9_000 });
         // Wait for canvas initialization, Web fonts and above-the-fold assets.
         await page.waitForLoadState('load', { timeout: 4000 }).catch(() => {});
         await page.waitForTimeout(1400);

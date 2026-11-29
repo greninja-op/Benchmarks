@@ -1,7 +1,7 @@
 {
   "framework": null,
-  "installCommand": "npm ci --prefix tools/benchmark-previews --no-audit --no-fund",
-  "buildCommand": "node tools/benchmark-previews/build.mjs",
+  "installCommand": "npm ci --prefix .benchmark/previews --no-audit --no-fund",
+  "buildCommand": "node .benchmark/previews/build.mjs",
   "outputDirectory": ".benchmark-site",
   "headers": [
     {
