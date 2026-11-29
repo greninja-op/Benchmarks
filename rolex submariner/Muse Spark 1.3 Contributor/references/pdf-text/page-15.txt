@@ -1,0 +1,23 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+15
+15 / TECHNICAL BUILD
+Render architecture & motion system
+Stack: TypeScript + React + Vite, Three.js via React Three Fiber, Drei helpers, GSAP ScrollTrigger for a single normalized timeline, CSS/HTML overlays.
+Use GLSL for custom water, caustics and anisotropic dial shading as necessary. WebGL2 baseline; optional WebGPU experimentation only after parity. No
+Spline embeds.
+Geometry: Create parametric mesh generators for case, lugs, bezel teeth, crown threads, bracelet links and clasp; use curves and extrusions for hands and
+dial markers. Import verified CAD/glTF for complex movement if permitted; otherwise explicitly identify approximations. Use separate named nodes, stable
+pivots and cached assembled transforms. Model in meters with case diameter 0.041. Use a single watch root; no duplicate hero meshes.
+Materials: PBR metalness/roughness, brushed steel anisotropy, polished yellow gold, glossy blue ceramic and sunray dial. Dielectric sapphire transmission
+with IOR around 1.76 and thickness; separate curved Cyclops geometry; avoid double refraction artifacts. Use environment reflections and controlled bloom
+only for lume.
+Timeline: Define normalized progress p=0..1; interpolate position/scale with eased curves, orientation with quaternion slerp, camera targets with continuous
+splines. Pin a canvas behind accessible text sections across roughly 12–16 viewport heights; tune after user testing. ScrollTrigger scrub about 0.4–0.7
+seconds. Derive all mechanical states from p so reverse scrolling and random seeks work. Keep a separate elapsed-time clock for ambient motion and
+pause it in time-setting state.
+Water: Use a shared world-space plane, animated normals, reflection/refraction render targets and depth-based tint; render splash particles and expanding
+ripple rings from deterministic progress. Blend air and water fog based on geometry position. Use seeded particles or baked simulation curves for reverse
+playback; avoid unbounded real-time physics that breaks seeking.
+Performance: Target 60 fps on capable desktops, 30 fps minimum target on supported mobile; measure rather than promise. Adaptive DPR, LODs,
+instancing for links/fasteners, compressed textures, capped particle counts, lazy-load movement assets, dispose resources. Reduced motion: static chapter
+poses with readable content, no pinned long scroll.

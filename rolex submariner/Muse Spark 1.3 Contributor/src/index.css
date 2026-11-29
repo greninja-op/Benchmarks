@@ -1,0 +1,35 @@
+:root {
+  --ink: #10283B; --ivory: #F4F5F2; --gold: #CBA66A; --paper: #F7F8FA;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+#root { position: relative; }
+.stage { position: fixed; inset: 0; z-index: 0; }
+.copy-layer { position: relative; z-index: 1; pointer-events: none; }
+.progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; background: rgba(16,40,59,.12); z-index: 5; }
+.progress #progress-bar { height: 100%; background: var(--gold); transform-origin: 0 50%; transform: scaleX(0); }
+.topbar { position: fixed; top: 12px; left: 0; right: 0; display: flex; gap: 12px; justify-content: center; align-items: center; font-size: 11px; letter-spacing: .22em; opacity: .8; }
+.topbar .crown { color: var(--gold); }
+.hero-spread { min-height: 160vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 12vh 6vw 10vh; transition: opacity .4s, transform .4s; }
+.hero-spread h1, .chapter h2 { font-family: "Bodoni Moda", Didot, serif; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 12px; }
+.hero-spread h1 { font-size: clamp(42px, 7vw, 110px); line-height: .95; }
+.hero-spread h1 em { display: block; font-size: .32em; letter-spacing: .3em; color: #3c5a76; }
+.eyebrow { font-size: 12px; letter-spacing: .28em; text-transform: uppercase; color: #7a8ea3; }
+.lede { max-width: 52ch; font-size: clamp(15px, 1.6vw, 19px); }
+.spec { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+.chapter { min-height: 130vh; display: flex; flex-direction: column; justify-content: center; padding: 10vh 6vw; max-width: 640px; transition: opacity .4s, transform .4s; }
+.chapter:nth-of-type(even) { margin-left: auto; text-align: right; align-items: flex-end; }
+.chapter h2 { font-size: clamp(28px, 4vw, 54px); }
+.depth { font-family: "Bodoni Moda", serif; font-size: clamp(28px, 4vw, 56px); color: var(--gold); }
+.labels { list-style: none; padding: 0; display: grid; gap: 6px; font-size: 13px; }
+.labels li { background: rgba(255,255,255,.7); border: 1px solid rgba(16,40,59,.2); padding: 6px 10px; border-radius: 999px; width: fit-content; }
+.foot { padding: 8vh 6vw 12vh; font-size: 12px; opacity: .7; max-width: 70ch; }
+.fallback { position: fixed; inset: auto 12px 12px auto; z-index: 9; display: flex; gap: 8px; }
+.fallback button { pointer-events: auto; }
+@media (max-width: 720px) {
+  .hero-spread h1 { letter-spacing: .08em; }
+  .chapter { max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chapter, .hero-spread { transition: none; }
+}

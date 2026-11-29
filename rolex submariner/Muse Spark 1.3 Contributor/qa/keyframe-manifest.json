@@ -1,0 +1,405 @@
+{
+  "frames": [
+    {
+      "frameId": "p000",
+      "scrollProgress": 0,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p003",
+      "scrollProgress": 0.03,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p006",
+      "scrollProgress": 0.06,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p010",
+      "scrollProgress": 0.1,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p012",
+      "scrollProgress": 0.12,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p014",
+      "scrollProgress": 0.14,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p016",
+      "scrollProgress": 0.16,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p018",
+      "scrollProgress": 0.18,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p021",
+      "scrollProgress": 0.21,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p023",
+      "scrollProgress": 0.23,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p026",
+      "scrollProgress": 0.26,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p028",
+      "scrollProgress": 0.28,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p030",
+      "scrollProgress": 0.3,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p032",
+      "scrollProgress": 0.32,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p034",
+      "scrollProgress": 0.34,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p036",
+      "scrollProgress": 0.36,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p039",
+      "scrollProgress": 0.39,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p042",
+      "scrollProgress": 0.42,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p046",
+      "scrollProgress": 0.46,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p049",
+      "scrollProgress": 0.49,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p052",
+      "scrollProgress": 0.52,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p055",
+      "scrollProgress": 0.55,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p057",
+      "scrollProgress": 0.58,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p059",
+      "scrollProgress": 0.59,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p063",
+      "scrollProgress": 0.63,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p067",
+      "scrollProgress": 0.67,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p070",
+      "scrollProgress": 0.7,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p072",
+      "scrollProgress": 0.72,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p075",
+      "scrollProgress": 0.75,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p077",
+      "scrollProgress": 0.77,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p080",
+      "scrollProgress": 0.8,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p082",
+      "scrollProgress": 0.82,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p084",
+      "scrollProgress": 0.84,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p087",
+      "scrollProgress": 0.87,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p090",
+      "scrollProgress": 0.9,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p093",
+      "scrollProgress": 0.93,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p095",
+      "scrollProgress": 0.95,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p097",
+      "scrollProgress": 0.97,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p099",
+      "scrollProgress": 0.99,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    },
+    {
+      "frameId": "p100",
+      "scrollProgress": 1.0,
+      "captureResolution": [
+        "1920x1080",
+        "1080x1920"
+      ],
+      "mechanicalFrom": "timeline.ts mechStateAt()",
+      "note": "render from production SceneCanvas, freeze seed for regression"
+    }
+  ],
+  "count": 40
+}

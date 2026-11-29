@@ -1,0 +1,18 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+3
+03 / 0–10%
+Arrival in the studio
+Visual reference • generated concept, not a validated CAD render.
+On first load, raise the horizontal watch from below the
+viewport over 1.2–1.6 seconds; use restrained
+ease-out. Crown centered, face tilted approximately
+60–70 degrees from front-on, partial bracelet visible.
+Fade in SUBMARINER behind the watch, then hold.
+Environment Dry white #F5F7FA to ice blue
+#C4DCEB. Softboxes, faint projected caustic-like light
+only; no liquid.
+Animation checkpoints
+0%: below frame (agent creates).
+3%: halfway rise.
+6%: settled hero.
+10%: orbit begins toward face.
