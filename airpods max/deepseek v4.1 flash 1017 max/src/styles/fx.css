@@ -1,0 +1,174 @@
+/* ============================================================
+   Projected leader lines + technical callout cards
+   ============================================================ */
+
+.fx-lines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  font-family: var(--font-sans);
+  color: #f5f5f7;
+}
+
+.fx-svg {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+
+.fx-line {
+  transition: opacity 0.12s linear;
+}
+
+.fx-path {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.7);
+  stroke-width: 1.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 1.4px rgba(0, 0, 0, 0.6));
+}
+
+.fx-dot {
+  fill: #ffffff;
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.7));
+}
+
+.fx-dot-halo {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.8);
+  stroke-width: 0.9;
+}
+
+.fx-card {
+  position: absolute;
+  width: max-content;
+  max-width: 232px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 11px 14px 12px;
+  border-radius: 12px;
+  background: rgba(8, 8, 11, 0.44);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  backdrop-filter: blur(16px) saturate(1.2);
+  will-change: opacity, transform;
+  transition: opacity 0.18s linear;
+}
+
+.fx-card .fx-eyebrow {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  line-height: 1.2;
+  color: rgba(245, 245, 247, 0.42);
+  font-feature-settings: "tnum";
+}
+
+.fx-card .fx-title {
+  font-size: 15px;
+  font-weight: 550;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  color: #f5f5f7;
+}
+
+.fx-card .fx-body {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.002em;
+  color: rgba(245, 245, 247, 0.52);
+  max-width: 214px;
+}
+
+.fx-card::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.fx-card[data-side="left"]::before {
+  right: -13px;
+}
+
+.fx-card[data-side="right"]::before {
+  left: -13px;
+}
+
+@media (max-width: 900px) {
+  .fx-card {
+    display: none;
+  }
+  .fx-path {
+    display: none;
+  }
+  .fx-dot-halo {
+    display: none;
+  }
+}
+
+
+/* ============================================================
+   Integration overrides — light-theme finale split layout.
+   Product owns the right half of the screen; editorial column left.
+   ============================================================ */
+#backdrop-enhance {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+  background:
+    radial-gradient(46% 46% at 62% 55%, rgba(20, 22, 28, 0.11) 0%, rgba(20, 22, 28, 0) 72%),
+    radial-gradient(80% 70% at 62% 55%, rgba(20, 22, 28, 0.05) 0%, rgba(20, 22, 28, 0) 80%);
+}
+html[data-theme="light"] #backdrop-enhance { opacity: 1; }
+
+@media (min-width: 901px) {
+  .am-stage--case .am-case__head {
+    top: 15vh;
+    left: 6vw;
+    transform: none;
+    width: min(560px, 40vw);
+    text-align: left;
+  }
+  .am-stage--case .am-case__head .am-eyebrow {
+    margin: 0;
+    justify-content: flex-start;
+  }
+  .am-stage--case .am-case__head .am-h { margin-top: 16px; }
+  .am-stage--case .am-case__head .am-body { margin: 16px 0 0; max-width: 34ch; }
+
+  .am-stage--case .am-specs {
+    left: 6vw;
+    right: auto;
+    transform: none;
+    bottom: calc(var(--rail-h) + 158px);
+    width: min(560px, 40vw);
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 20px;
+    column-gap: 0;
+  }
+  .am-case__actions {
+    left: 6vw;
+    right: auto;
+    transform: none;
+    bottom: calc(var(--rail-h) + 86px);
+    justify-content: flex-start;
+  }
+  .am-stage--case .am-foot {
+    left: 6vw;
+    right: auto;
+    transform: none;
+    bottom: calc(var(--rail-h) + 26px);
+    width: min(560px, 40vw);
+    line-height: 1.5;
+  }
+}
