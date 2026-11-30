@@ -1,0 +1,431 @@
+/* SUBMARINER — a journey into depth
+   Typography: Bodoni Moda (campaign serif) + Inter (UI sans).
+   Palette: ink #10283B on white, ivory #F4F5F2 on dark, gold #CBA66A accents. */
+
+:root {
+  --ink: #10283b;
+  --ivory: #f4f5f2;
+  --gold: #cba66a;
+  --iceblue: #56cfff;
+  --navy: #102b46;
+  --serif: 'Bodoni Moda', 'Didot', 'Times New Roman', serif;
+  --sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none;
+}
+
+body {
+  background: #f5f7fa;
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  position: relative;
+}
+
+/* Scroll length for the pinned experience (14 viewport heights). */
+#scroll-track {
+  height: 1400vh;
+  width: 100%;
+  pointer-events: none;
+}
+
+/* The canvas and overlay are fixed; scroll only drives progress. */
+#stage {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+}
+
+#stage canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+#overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------- text */
+
+.caption {
+  position: absolute;
+  max-width: 34ch;
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+.caption .kicker {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.caption h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(28px, 3.6vw, 52px);
+  line-height: 1.04;
+  letter-spacing: 0.02em;
+  margin: 0 0 14px;
+}
+
+.caption p {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: clamp(13px, 1.05vw, 16px);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.caption.on-dark {
+  color: var(--ivory);
+}
+
+.caption.on-light {
+  color: var(--ink);
+}
+
+.caption.on-light p {
+  color: #3c5568;
+}
+
+/* positioned blocks (left / right rail) */
+.caption.left {
+  left: 7vw;
+  top: 26vh;
+}
+.caption.right {
+  right: 7vw;
+  top: 26vh;
+  text-align: right;
+}
+
+/* ---------------------------------------------------------------- hero */
+
+.hero-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 5vh;
+  transform: translateX(-50%);
+  text-align: center;
+  opacity: 0;
+  will-change: opacity;
+}
+
+.hero-hint .line {
+  display: block;
+  width: 1px;
+  height: 44px;
+  margin: 0 auto 12px;
+  background: linear-gradient(to bottom, transparent, var(--ink));
+}
+
+.hero-hint span {
+  font-size: 10px;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* ------------------------------------------------------------- depth ui */
+
+.depth-block {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -58%);
+  text-align: center;
+  opacity: 0;
+  will-change: opacity;
+  color: var(--ivory);
+}
+
+.depth-block .meters {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(44px, 7vw, 110px);
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: #eaf6ff;
+  text-shadow: 0 2px 30px rgba(86, 207, 255, 0.35);
+}
+
+.depth-block .meters em {
+  font-style: normal;
+  color: var(--gold);
+}
+
+.depth-block .rating {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: clamp(11px, 1vw, 14px);
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: rgba(244, 245, 242, 0.75);
+  margin-top: 18px;
+}
+
+.depth-block .note {
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: clamp(10px, 0.8vw, 12px);
+  letter-spacing: 0.14em;
+  color: rgba(244, 245, 242, 0.5);
+  margin-top: 26px;
+}
+
+/* -------------------------------------------------------------- finale */
+
+.finale-block {
+  position: absolute;
+  left: 50%;
+  bottom: 7vh;
+  transform: translateX(-50%);
+  text-align: center;
+  opacity: 0;
+  will-change: opacity;
+  color: var(--ivory);
+}
+
+.finale-block .model {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(18px, 2vw, 28px);
+  color: #dceaf5;
+  margin: 0 0 10px;
+}
+
+.finale-block .ref {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 8px;
+}
+
+.finale-block .spec {
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: rgba(244, 245, 242, 0.55);
+}
+
+/* ------------------------------------------------------- part labels */
+
+.part-label {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.82);
+  padding: 5px 9px 4px;
+  border-left: 2px solid var(--gold);
+  white-space: nowrap;
+  box-shadow: 0 1px 8px rgba(16, 40, 59, 0.12);
+}
+
+.part-label .leader {
+  display: inline-block;
+  width: 26px;
+  height: 1px;
+  background: #9aa7b4;
+  vertical-align: middle;
+  margin-right: 8px;
+  position: relative;
+}
+
+.part-label .leader::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -1.5px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.part-label.on-dark {
+  color: #e8eef4;
+  background: rgba(8, 20, 34, 0.55);
+  border-left-color: var(--iceblue);
+}
+
+/* ------------------------------------------------------------- HUD rail */
+
+#hud {
+  position: fixed;
+  right: 26px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+#hud .tick {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  color: #8fa1b0;
+  font-weight: 500;
+}
+
+#hud .tick .bar {
+  width: 14px;
+  height: 1px;
+  background: #b8c4cf;
+  transition: width 0.35s ease, background 0.35s ease;
+}
+
+#hud .tick.active {
+  color: var(--gold);
+}
+
+#hud .tick.active .bar {
+  width: 30px;
+  background: var(--gold);
+}
+
+#hud.on-dark .tick {
+  color: rgba(244, 245, 242, 0.4);
+}
+
+#hud.on-dark .tick .bar {
+  background: rgba(244, 245, 242, 0.3);
+}
+
+#hud.on-dark .tick.active {
+  color: var(--iceblue);
+}
+
+#hud.on-dark .tick.active .bar {
+  background: var(--iceblue);
+}
+
+/* -------------------------------------------------------- loading veil */
+
+#veil {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #f5f7fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 18px;
+  transition: opacity 0.9s ease;
+}
+
+#veil.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#veil .mark {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(22px, 3vw, 34px);
+  letter-spacing: 0.24em;
+  color: var(--ink);
+}
+
+#veil .rule {
+  width: 44px;
+  height: 1px;
+  background: var(--gold);
+}
+
+#veil .status {
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #7d8fa0;
+}
+
+/* ------------------------------------------------------- reduced motion */
+
+#static-page {
+  position: relative;
+  z-index: 2;
+}
+
+.static-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 7vw;
+}
+
+.static-section .caption {
+  position: relative;
+  left: auto;
+  right: auto;
+  top: auto;
+  opacity: 1;
+  max-width: 44ch;
+  transform: none;
+}
+
+.static-section .caption p {
+  font-size: 15px;
+}
+
+.static-section .spacer {
+  flex: 1;
+}
+
+/* thin screens */
+@media (max-width: 720px) {
+  .caption.left,
+  .caption.right {
+    left: 6vw;
+    right: 6vw;
+    top: 12vh;
+    text-align: left;
+    max-width: 30ch;
+  }
+  #hud {
+    right: 14px;
+  }
+  .depth-block {
+    transform: translate(-50%, -62%);
+  }
+}

@@ -1,0 +1,7816 @@
+{
+  "generatedAt": "2026-11-29T20:08:04.517Z",
+  "base": "http://localhost:5180",
+  "framing": {
+    "desktop": "1920×1080",
+    "mobile": "1080×1920"
+  },
+  "checkpointCount": 40,
+  "watchManifest": {
+    "model": "Submariner Date 126613LB (independent concept)",
+    "caseDiameterMeters": 0.041,
+    "crownAssembledX": 0.0242,
+    "crownUnscrewTravel": 0.0013,
+    "crownPullTravel": 0.0026,
+    "dateStepRad": 0.2026833970057931,
+    "bezelClickRad": 0.10471975511965977,
+    "front": [
+      {
+        "name": "crystal",
+        "pivot": [
+          0,
+          0,
+          0.009
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          0
+        ],
+        "explodeDist": 0.03,
+        "window": {
+          "up": [
+            0.365,
+            0.4
+          ],
+          "down": [
+            0.564,
+            0.58
+          ],
+          "dist": 0.03
+        },
+        "note": "sapphire crystal, IOR 1.76"
+      },
+      {
+        "name": "cyclops",
+        "pivot": [
+          0.0125,
+          0,
+          0.011
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0.0125,
+          0,
+          0.0106
+        ],
+        "explodeDist": 0.033,
+        "window": {
+          "up": [
+            0.365,
+            0.4
+          ],
+          "down": [
+            0.564,
+            0.58
+          ],
+          "dist": 0.033
+        },
+        "note": "Cyclops lens over the date window"
+      },
+      {
+        "name": "bezelCarrier",
+        "pivot": [
+          0,
+          0,
+          0.0044
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          0
+        ],
+        "explodeDist": 0.023,
+        "window": {
+          "up": [
+            0.375,
+            0.415
+          ],
+          "down": [
+            0.562,
+            0.579
+          ],
+          "dist": 0.023
+        },
+        "note": "knurled bezel carrier ring"
+      },
+      {
+        "name": "bezelInsert",
+        "pivot": [
+          0,
+          0,
+          0.0066
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          0.0062
+        ],
+        "explodeDist": 0.026,
+        "window": {
+          "up": [
+            0.385,
+            0.425
+          ],
+          "down": [
+            0.56,
+            0.578
+          ],
+          "dist": 0.026
+        },
+        "note": "blue Cerachrom insert (child of carrier, +0.003 relative)"
+      },
+      {
+        "name": "pip",
+        "pivot": [
+          0,
+          0.0182,
+          0.0066
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0.0182,
+          0.0015
+        ],
+        "explodeDist": 0.0265,
+        "window": {
+          "up": [
+            0.385,
+            0.425
+          ],
+          "down": [
+            0.56,
+            0.578
+          ],
+          "dist": 0.0265
+        },
+        "note": "luminous bezel pip at 12"
+      },
+      {
+        "name": "hands",
+        "pivot": [
+          0,
+          0,
+          0.0064
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          0
+        ],
+        "explodeDist": 0.019,
+        "window": {
+          "up": [
+            0.395,
+            0.435
+          ],
+          "down": [
+            0.557,
+            0.577
+          ],
+          "dist": 0.019
+        },
+        "note": "hour / minute / seconds hand stack"
+      },
+      {
+        "name": "dial",
+        "pivot": [
+          0,
+          0,
+          0.0055
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          0
+        ],
+        "explodeDist": 0.0145,
+        "window": {
+          "up": [
+            0.405,
+            0.445
+          ],
+          "down": [
+            0.554,
+            0.574
+          ],
+          "dist": 0.0145
+        },
+        "note": "sunray dial with 3 o’clock date aperture"
+      },
+      {
+        "name": "dateDisc",
+        "pivot": [
+          0,
+          0,
+          0.0042
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          0
+        ],
+        "explodeDist": 0.011,
+        "window": {
+          "up": [
+            0.415,
+            0.455
+          ],
+          "down": [
+            0.551,
+            0.571
+          ],
+          "dist": 0.011
+        },
+        "note": "31-position date wheel behind the dial"
+      },
+      {
+        "name": "calendar",
+        "pivot": [
+          0.0095,
+          0,
+          0.0008
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0.0095,
+          0,
+          0.0008
+        ],
+        "explodeDist": 0.0085,
+        "window": {
+          "up": [
+            0.425,
+            0.465
+          ],
+          "down": [
+            0.548,
+            0.568
+          ],
+          "dist": 0.0085
+        },
+        "note": "instant-change calendar module"
+      },
+      {
+        "name": "movement",
+        "pivot": [
+          0,
+          0,
+          -0.0012
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          0
+        ],
+        "explodeDist": 0.005,
+        "window": {
+          "up": [
+            0.435,
+            0.475
+          ],
+          "down": [
+            0.545,
+            0.565
+          ],
+          "dist": 0.005
+        },
+        "note": "mainplate, barrel, gear train, balance, escapement"
+      }
+    ],
+    "rear": [
+      {
+        "name": "caseback",
+        "pivot": [
+          0,
+          0,
+          -0.0074
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          -0.0074
+        ],
+        "explodeDist": -0.034,
+        "window": {
+          "up": [
+            0.49,
+            0.505
+          ],
+          "down": [
+            0.556,
+            0.578
+          ],
+          "dist": -0.034
+        },
+        "note": "domed Oyster caseback"
+      },
+      {
+        "name": "caseGasket",
+        "pivot": [
+          0,
+          0,
+          -0.0062
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          -0.0062
+        ],
+        "explodeDist": -0.024,
+        "window": {
+          "up": [
+            0.495,
+            0.51
+          ],
+          "down": [
+            0.552,
+            0.574
+          ],
+          "dist": -0.024
+        },
+        "note": "caseback gasket"
+      },
+      {
+        "name": "rotor",
+        "pivot": [
+          0,
+          0,
+          -0.0054
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          -0.0054
+        ],
+        "explodeDist": -0.017,
+        "window": {
+          "up": [
+            0.5,
+            0.515
+          ],
+          "down": [
+            0.545,
+            0.566
+          ],
+          "dist": -0.017
+        },
+        "note": "perpetual winding rotor"
+      },
+      {
+        "name": "bridges",
+        "pivot": [
+          0,
+          0,
+          -0.004
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          -0.004
+        ],
+        "explodeDist": -0.013,
+        "window": {
+          "up": [
+            0.505,
+            0.52
+          ],
+          "down": [
+            0.547,
+            0.568
+          ],
+          "dist": -0.013
+        },
+        "note": "rhodium bridges"
+      },
+      {
+        "name": "gearTrain",
+        "pivot": [
+          0,
+          0,
+          -0.0019
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0,
+          0,
+          -0.0019
+        ],
+        "explodeDist": -0.01,
+        "window": {
+          "up": [
+            0.51,
+            0.525
+          ],
+          "down": [
+            0.549,
+            0.57
+          ],
+          "dist": -0.01
+        },
+        "note": "going train wheels"
+      },
+      {
+        "name": "barrel",
+        "pivot": [
+          -0.0068,
+          0.0045,
+          -0.0016
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          -0.0068,
+          0.0045,
+          -0.0016
+        ],
+        "explodeDist": -0.009,
+        "window": {
+          "up": [
+            0.512,
+            0.527
+          ],
+          "down": [
+            0.548,
+            0.569
+          ],
+          "dist": -0.009
+        },
+        "note": "mainspring barrel"
+      },
+      {
+        "name": "escapement",
+        "pivot": [
+          0.0068,
+          -0.0052,
+          -0.0022
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0.0068,
+          -0.0052,
+          -0.0022
+        ],
+        "explodeDist": -0.011,
+        "window": {
+          "up": [
+            0.515,
+            0.53
+          ],
+          "down": [
+            0.549,
+            0.57
+          ],
+          "dist": -0.011
+        },
+        "note": "pallet lever and escape wheel"
+      },
+      {
+        "name": "balance",
+        "pivot": [
+          0.0035,
+          -0.0075,
+          -0.0022
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "assembled": [
+          0.0035,
+          -0.0075,
+          -0.0022
+        ],
+        "explodeDist": -0.007,
+        "window": {
+          "up": [
+            0.518,
+            0.533
+          ],
+          "down": [
+            0.551,
+            0.572
+          ],
+          "dist": -0.007
+        },
+        "note": "balance wheel"
+      }
+    ]
+  },
+  "performance": {
+    "fpsDesktopHero": 23,
+    "fpsDesktopExplosion": 25,
+    "fpsDesktopDepth": 22,
+    "fpsMobileExplosion": 6
+  },
+  "desktop": [
+    {
+      "p": 0,
+      "name": "arrival-below-frame",
+      "file": "captures\\desktop\\000_arrival-below-frame.png",
+      "state": {
+        "p": 0,
+        "chapter": 1,
+        "watchPos": [
+          0,
+          -0.092,
+          0
+        ],
+        "watchQuat": [
+          -0.4916,
+          0.1247,
+          0.1065,
+          0.8552
+        ],
+        "camPos": [
+          0,
+          0.012,
+          0.16
+        ],
+        "camTarget": [
+          0,
+          0.004,
+          0
+        ],
+        "camFov": 32,
+        "bg": "#f5f7fa",
+        "fog": {
+          "color": "#f5f7fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5,
+        "rim": {
+          "intensity": 0.8,
+          "color": "#ffffff"
+        },
+        "rearIntensity": 0,
+        "exposure": 1,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 0,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            245,
+            247,
+            250
+          ],
+          [
+            245,
+            247,
+            250
+          ],
+          [
+            245,
+            247,
+            250
+          ],
+          [
+            245,
+            247,
+            250
+          ]
+        ],
+        "center": [
+          245,
+          247,
+          250
+        ],
+        "centerLuma": 247,
+        "topHalfLuma": 247,
+        "bottomHalfLuma": 247
+      }
+    },
+    {
+      "p": 0.03,
+      "name": "arrival-halfway-rise",
+      "file": "captures\\desktop\\030_arrival-halfway-rise.png",
+      "state": {
+        "p": 0.03,
+        "chapter": 1,
+        "watchPos": [
+          0,
+          -0.046,
+          0
+        ],
+        "watchQuat": [
+          -0.4916,
+          0.1247,
+          0.1065,
+          0.8552
+        ],
+        "camPos": [
+          -0.0004,
+          0.0111,
+          0.1551
+        ],
+        "camTarget": [
+          0,
+          0.0035,
+          0
+        ],
+        "camFov": 31,
+        "bg": "#eff4f8",
+        "fog": {
+          "color": "#e9ecef",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#fcfdfe"
+        },
+        "fillIntensity": 0.4844,
+        "rim": {
+          "intensity": 0.8624,
+          "color": "#f6f8fc"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0004,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 0,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            239,
+            244,
+            248
+          ],
+          [
+            239,
+            244,
+            248
+          ],
+          [
+            239,
+            244,
+            248
+          ],
+          [
+            239,
+            244,
+            248
+          ]
+        ],
+        "center": [
+          239,
+          244,
+          248
+        ],
+        "centerLuma": 243,
+        "topHalfLuma": 243,
+        "bottomHalfLuma": 233
+      }
+    },
+    {
+      "p": 0.06,
+      "name": "arrival-settled-hero",
+      "file": "captures\\desktop\\060_arrival-settled-hero.png",
+      "state": {
+        "p": 0.06,
+        "chapter": 1,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          -0.4865,
+          0.1234,
+          0.1054,
+          0.8585
+        ],
+        "camPos": [
+          0,
+          0.01,
+          0.15
+        ],
+        "camTarget": [
+          0,
+          0.003,
+          0
+        ],
+        "camFov": 30,
+        "bg": "#e9f0f5",
+        "fog": {
+          "color": "#cacdd2",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#f5f9fd"
+        },
+        "fillIntensity": 0.4472,
+        "rim": {
+          "intensity": 1.0112,
+          "color": "#dde8f5"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0014,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 0,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 1,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            233,
+            240,
+            245
+          ],
+          [
+            233,
+            240,
+            245
+          ],
+          [
+            233,
+            240,
+            245
+          ],
+          [
+            233,
+            240,
+            245
+          ]
+        ],
+        "center": [
+          66,
+          89,
+          110
+        ],
+        "centerLuma": 89,
+        "topHalfLuma": 212,
+        "bottomHalfLuma": 208
+      }
+    },
+    {
+      "p": 0.1,
+      "name": "date-full-dial-fronton",
+      "file": "captures\\desktop\\100_date-full-dial-fronton.png",
+      "state": {
+        "p": 0.1,
+        "chapter": 2,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.012,
+          0.004,
+          0.132
+        ],
+        "camTarget": [
+          0,
+          0.001,
+          0
+        ],
+        "camFov": 30,
+        "bg": "#c4dceb",
+        "fog": {
+          "color": "#878b93",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ecf3fa"
+        },
+        "fillIntensity": 0.3889,
+        "rim": {
+          "intensity": 1.2444,
+          "color": "#adcae9"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0038,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 0,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0.352,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            196,
+            220,
+            235
+          ],
+          [
+            196,
+            220,
+            235
+          ],
+          [
+            196,
+            220,
+            235
+          ],
+          [
+            196,
+            220,
+            235
+          ]
+        ],
+        "center": [
+          34,
+          43,
+          52
+        ],
+        "centerLuma": 48,
+        "topHalfLuma": 180,
+        "bottomHalfLuma": 177
+      }
+    },
+    {
+      "p": 0.12,
+      "name": "date-enters-center",
+      "file": "captures\\desktop\\120_date-enters-center.png",
+      "state": {
+        "p": 0.12,
+        "chapter": 2,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.045,
+          0.002,
+          0.062
+        ],
+        "camTarget": [
+          0.0125,
+          0,
+          0.004
+        ],
+        "camFov": 26,
+        "bg": "#7595b5",
+        "fog": {
+          "color": "#59616d",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#eaf2fa"
+        },
+        "fillIntensity": 0.3656,
+        "rim": {
+          "intensity": 1.3376,
+          "color": "#94bce3"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0054,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 0,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            117,
+            149,
+            181
+          ],
+          [
+            117,
+            149,
+            181
+          ],
+          [
+            117,
+            149,
+            181
+          ],
+          [
+            117,
+            149,
+            181
+          ]
+        ],
+        "center": [
+          108,
+          116,
+          123
+        ],
+        "centerLuma": 63,
+        "topHalfLuma": 86,
+        "bottomHalfLuma": 87
+      }
+    },
+    {
+      "p": 0.14,
+      "name": "date-28-to-29",
+      "file": "captures\\desktop\\140_date-28-to-29.png",
+      "state": {
+        "p": 0.14,
+        "chapter": 2,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.0437,
+          0.0015,
+          0.0596
+        ],
+        "camTarget": [
+          0.0182,
+          -0.001,
+          0.0116
+        ],
+        "camFov": 26,
+        "bg": "#2d557b",
+        "fog": {
+          "color": "#23354c",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#e3eef8"
+        },
+        "fillIntensity": 0.3519,
+        "rim": {
+          "intensity": 1.3924,
+          "color": "#82b3e0"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0071,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 0.432,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            45,
+            85,
+            123
+          ],
+          [
+            45,
+            85,
+            123
+          ],
+          [
+            45,
+            85,
+            123
+          ],
+          [
+            45,
+            85,
+            123
+          ]
+        ],
+        "center": [
+          40,
+          60,
+          83
+        ],
+        "centerLuma": 64,
+        "topHalfLuma": 68,
+        "bottomHalfLuma": 66
+      }
+    },
+    {
+      "p": 0.16,
+      "name": "date-29-to-30",
+      "file": "captures\\desktop\\160_date-29-to-30.png",
+      "state": {
+        "p": 0.16,
+        "chapter": 2,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.043,
+          0.001,
+          0.058
+        ],
+        "camTarget": [
+          0.0125,
+          0,
+          0.004
+        ],
+        "camFov": 26,
+        "bg": "#0e2841",
+        "fog": {
+          "color": "#1b3149",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#d6e6f4"
+        },
+        "fillIntensity": 0.3513,
+        "rim": {
+          "intensity": 1.4519,
+          "color": "#80b3e0"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.009,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 1.352,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            14,
+            40,
+            65
+          ],
+          [
+            14,
+            40,
+            65
+          ],
+          [
+            14,
+            40,
+            65
+          ],
+          [
+            14,
+            40,
+            65
+          ]
+        ],
+        "center": [
+          106,
+          116,
+          125
+        ],
+        "centerLuma": 70,
+        "topHalfLuma": 56,
+        "bottomHalfLuma": 57
+      }
+    },
+    {
+      "p": 0.18,
+      "name": "crown-sealed-pullback",
+      "file": "captures\\desktop\\180_crown-sealed-pullback.png",
+      "state": {
+        "p": 0.18,
+        "chapter": 3,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.095,
+          0.004,
+          0.055
+        ],
+        "camTarget": [
+          0.016,
+          0,
+          0.002
+        ],
+        "camFov": 30,
+        "bg": "#081c30",
+        "fog": {
+          "color": "#434d5e",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#cfe2f2"
+        },
+        "fillIntensity": 0.3611,
+        "rim": {
+          "intensity": 1.6,
+          "color": "#8ab7e2"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0111,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ]
+        ],
+        "center": [
+          83,
+          82,
+          77
+        ],
+        "centerLuma": 72,
+        "topHalfLuma": 54,
+        "bottomHalfLuma": 51
+      }
+    },
+    {
+      "p": 0.21,
+      "name": "crown-unscrewed",
+      "file": "captures\\desktop\\210_crown-unscrewed.png",
+      "state": {
+        "p": 0.21,
+        "chapter": 3,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.062,
+          0.002,
+          0.03
+        ],
+        "camTarget": [
+          0.022,
+          0,
+          0
+        ],
+        "camFov": 24,
+        "bg": "#081c30",
+        "fog": {
+          "color": "#787d86",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#cfe2f2"
+        },
+        "fillIntensity": 0.3897,
+        "rim": {
+          "intensity": 1.6,
+          "color": "#a3c5e7"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0145,
+        "crown": {
+          "unscrew": 1,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            97,
+            105,
+            119
+          ],
+          [
+            34,
+            39,
+            43
+          ],
+          [
+            23,
+            34,
+            46
+          ],
+          [
+            190,
+            195,
+            201
+          ]
+        ],
+        "center": [
+          69,
+          48,
+          19
+        ],
+        "centerLuma": 74,
+        "topHalfLuma": 83,
+        "bottomHalfLuma": 75
+      }
+    },
+    {
+      "p": 0.23,
+      "name": "crown-pulled-to-setting",
+      "file": "captures\\desktop\\230_crown-pulled-to-setting.png",
+      "state": {
+        "p": 0.23,
+        "chapter": 3,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.0596,
+          0.0016,
+          0.031
+        ],
+        "camTarget": [
+          0.0359,
+          0,
+          -0.0053
+        ],
+        "camFov": 24,
+        "bg": "#081c30",
+        "fog": {
+          "color": "#969aa0",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#cfe2f2"
+        },
+        "fillIntensity": 0.415,
+        "rim": {
+          "intensity": 1.6,
+          "color": "#b6cfeb"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0169,
+        "crown": {
+          "unscrew": 1,
+          "pull": 1,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": false,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            194,
+            204,
+            215
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            51,
+            59,
+            67
+          ],
+          [
+            8,
+            28,
+            48
+          ]
+        ],
+        "center": [
+          45,
+          49,
+          54
+        ],
+        "centerLuma": 47,
+        "topHalfLuma": 50,
+        "bottomHalfLuma": 44
+      }
+    },
+    {
+      "p": 0.26,
+      "name": "crown-turn-hands-respond",
+      "file": "captures\\desktop\\260_crown-turn-hands-respond.png",
+      "state": {
+        "p": 0.26,
+        "chapter": 3,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.058,
+          0.001,
+          0.034
+        ],
+        "camTarget": [
+          0.022,
+          0,
+          0
+        ],
+        "camFov": 24,
+        "bg": "#081c30",
+        "fog": {
+          "color": "#bcbec2",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#cfe2f2"
+        },
+        "fillIntensity": 0.4571,
+        "rim": {
+          "intensity": 1.6,
+          "color": "#d1e0f1"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0206,
+        "crown": {
+          "unscrew": 1,
+          "pull": 1,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": false,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            176,
+            169,
+            156
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            182,
+            179,
+            152
+          ],
+          [
+            8,
+            28,
+            48
+          ]
+        ],
+        "center": [
+          85,
+          71,
+          39
+        ],
+        "centerLuma": 83,
+        "topHalfLuma": 75,
+        "bottomHalfLuma": 76
+      }
+    },
+    {
+      "p": 0.28,
+      "name": "crown-push-screw-down",
+      "file": "captures\\desktop\\280_crown-push-screw-down.png",
+      "state": {
+        "p": 0.28,
+        "chapter": 3,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.088,
+          0.002,
+          0.052
+        ],
+        "camTarget": [
+          0.02,
+          0,
+          0.001
+        ],
+        "camFov": 28,
+        "bg": "#081c30",
+        "fog": {
+          "color": "#d0d2d5",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#cfe2f2"
+        },
+        "fillIntensity": 0.485,
+        "rim": {
+          "intensity": 1.6,
+          "color": "#e0eaf5"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0231,
+        "crown": {
+          "unscrew": 1,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": false,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ]
+        ],
+        "center": [
+          111,
+          95,
+          60
+        ],
+        "centerLuma": 63,
+        "topHalfLuma": 62,
+        "bottomHalfLuma": 59
+      }
+    },
+    {
+      "p": 0.3,
+      "name": "bezel-closeup",
+      "file": "captures\\desktop\\300_bezel-closeup.png",
+      "state": {
+        "p": 0.3,
+        "chapter": 4,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.012,
+          0.058,
+          0.062
+        ],
+        "camTarget": [
+          0,
+          0.008,
+          0.002
+        ],
+        "camFov": 26,
+        "bg": "#344453",
+        "fog": {
+          "color": "#e0e2e4",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#cfe2f2"
+        },
+        "fillIntensity": 0.5103,
+        "rim": {
+          "intensity": 1.6,
+          "color": "#edf2f9"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0256,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            52,
+            68,
+            83
+          ],
+          [
+            52,
+            68,
+            83
+          ],
+          [
+            52,
+            68,
+            83
+          ],
+          [
+            52,
+            68,
+            83
+          ]
+        ],
+        "center": [
+          48,
+          65,
+          84
+        ],
+        "centerLuma": 59,
+        "topHalfLuma": 77,
+        "bottomHalfLuma": 61
+      }
+    },
+    {
+      "p": 0.32,
+      "name": "bezel-incremental-rotation",
+      "file": "captures\\desktop\\320_bezel-incremental-rotation.png",
+      "state": {
+        "p": 0.32,
+        "chapter": 4,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.0501,
+          0.0442,
+          0.0594
+        ],
+        "camTarget": [
+          -0.001,
+          0.004,
+          0.001
+        ],
+        "camFov": 30,
+        "bg": "#758c9d",
+        "fog": {
+          "color": "#eceef0",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ddeaf5"
+        },
+        "fillIntensity": 0.531,
+        "rim": {
+          "intensity": 1.4185,
+          "color": "#f6f9fc"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0282,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": -0.084,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            117,
+            140,
+            157
+          ],
+          [
+            117,
+            140,
+            157
+          ],
+          [
+            117,
+            140,
+            157
+          ],
+          [
+            117,
+            140,
+            157
+          ]
+        ],
+        "center": [
+          37,
+          62,
+          90
+        ],
+        "centerLuma": 62,
+        "topHalfLuma": 105,
+        "bottomHalfLuma": 102
+      }
+    },
+    {
+      "p": 0.34,
+      "name": "bezel-orbit-widen",
+      "file": "captures\\desktop\\340_bezel-orbit-widen.png",
+      "state": {
+        "p": 0.34,
+        "chapter": 4,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.108,
+          0.02,
+          0.052
+        ],
+        "camTarget": [
+          0,
+          0,
+          0
+        ],
+        "camFov": 34,
+        "bg": "#a9b7c2",
+        "fog": {
+          "color": "#f4f5f7",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#f4f8fc"
+        },
+        "fillIntensity": 0.5449,
+        "rim": {
+          "intensity": 1.0815,
+          "color": "#fdfdfe"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0307,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": -0.2094,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            169,
+            183,
+            194
+          ],
+          [
+            169,
+            183,
+            194
+          ],
+          [
+            169,
+            183,
+            194
+          ],
+          [
+            169,
+            183,
+            194
+          ]
+        ],
+        "center": [
+          123,
+          141,
+          163
+        ],
+        "centerLuma": 139,
+        "topHalfLuma": 164,
+        "bottomHalfLuma": 165
+      }
+    },
+    {
+      "p": 0.36,
+      "name": "engineering-vertical-side-rest",
+      "file": "captures\\desktop\\360_engineering-vertical-side-rest.png",
+      "state": {
+        "p": 0.36,
+        "chapter": 5,
+        "watchPos": [
+          0.005,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.7071,
+          0,
+          0.7071
+        ],
+        "camPos": [
+          0.172,
+          0,
+          0.03
+        ],
+        "camTarget": [
+          0.004,
+          0,
+          0
+        ],
+        "camFov": 38,
+        "bg": "#f7f8fa",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.55,
+        "rim": {
+          "intensity": 0.9,
+          "color": "#ffffff"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0331,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": -0.0994,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "center": [
+          40,
+          53,
+          65
+        ],
+        "centerLuma": 63,
+        "topHalfLuma": 232,
+        "bottomHalfLuma": 232
+      }
+    },
+    {
+      "p": 0.39,
+      "name": "front-crystal-bezel-release",
+      "file": "captures\\desktop\\390_front-crystal-bezel-release.png",
+      "state": {
+        "p": 0.39,
+        "chapter": 5,
+        "watchPos": [
+          0.0047,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.6168,
+          0,
+          0.7871
+        ],
+        "camPos": [
+          0.108,
+          0.025,
+          0.086
+        ],
+        "camTarget": [
+          0,
+          0,
+          0.006
+        ],
+        "camFov": 36,
+        "bg": "#f9fafb",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5477,
+        "rim": {
+          "intensity": 0.8907,
+          "color": "#fcfcfc"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0367,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0.8017,
+          "cyclops": 0.8017,
+          "bezelCarrier": 0.3164,
+          "bezelInsert": 0.043,
+          "pip": 0.043,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            249,
+            250,
+            251
+          ],
+          [
+            249,
+            250,
+            251
+          ],
+          [
+            249,
+            250,
+            251
+          ],
+          [
+            249,
+            250,
+            251
+          ]
+        ],
+        "center": [
+          36,
+          62,
+          90
+        ],
+        "centerLuma": 82,
+        "topHalfLuma": 217,
+        "bottomHalfLuma": 221
+      }
+    },
+    {
+      "p": 0.42,
+      "name": "front-hands-dial-calendar-separate",
+      "file": "captures\\desktop\\420_front-hands-dial-calendar-separate.png",
+      "state": {
+        "p": 0.42,
+        "chapter": 5,
+        "watchPos": [
+          0.0038,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2114,
+          0,
+          0.9774
+        ],
+        "camPos": [
+          0.07,
+          0.02,
+          0.106
+        ],
+        "camTarget": [
+          0,
+          0,
+          0.004
+        ],
+        "camFov": 36,
+        "bg": "#fdfdfe",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5416,
+        "rim": {
+          "intensity": 0.8663,
+          "color": "#f4f4f4"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0399,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 1,
+          "cyclops": 1,
+          "bezelCarrier": 1,
+          "bezelInsert": 0.957,
+          "pip": 0.957,
+          "hands": 0.6836,
+          "dial": 0.3164,
+          "dateDisc": 0.043,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            253,
+            253,
+            254
+          ],
+          [
+            253,
+            253,
+            254
+          ],
+          [
+            253,
+            253,
+            254
+          ],
+          [
+            253,
+            253,
+            254
+          ]
+        ],
+        "center": [
+          37,
+          49,
+          60
+        ],
+        "centerLuma": 54,
+        "topHalfLuma": 216,
+        "bottomHalfLuma": 209
+      }
+    },
+    {
+      "p": 0.46,
+      "name": "front-full-separation",
+      "file": "captures\\desktop\\460_front-full-separation.png",
+      "state": {
+        "p": 0.46,
+        "chapter": 5,
+        "watchPos": [
+          0.0023,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2393,
+          0,
+          0.971
+        ],
+        "camPos": [
+          0.03,
+          0.015,
+          0.115
+        ],
+        "camTarget": [
+          0,
+          0,
+          0.002
+        ],
+        "camFov": 36,
+        "bg": "#ffffff",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5299,
+        "rim": {
+          "intensity": 0.8195,
+          "color": "#e1e1e1"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0438,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 1,
+          "cyclops": 1,
+          "bezelCarrier": 1,
+          "bezelInsert": 1,
+          "pip": 1,
+          "hands": 1,
+          "dial": 1,
+          "dateDisc": 1,
+          "calendar": 0.957,
+          "movement": 0.6836
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ],
+        "center": [
+          33,
+          50,
+          67
+        ],
+        "centerLuma": 56,
+        "topHalfLuma": 211,
+        "bottomHalfLuma": 203
+      }
+    },
+    {
+      "p": 0.49,
+      "name": "rear-approach",
+      "file": "captures\\desktop\\490_rear-approach.png",
+      "state": {
+        "p": 0.49,
+        "chapter": 6,
+        "watchPos": [
+          0.0012,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2474,
+          0,
+          0.9689
+        ],
+        "camPos": [
+          -0.055,
+          0.014,
+          -0.105
+        ],
+        "camTarget": [
+          0,
+          0.001,
+          -0.004
+        ],
+        "camFov": 36,
+        "bg": "#fdfefe",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5201,
+        "rim": {
+          "intensity": 0.7805,
+          "color": "#cecece"
+        },
+        "rearIntensity": 1.35,
+        "exposure": 1.0462,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 1,
+          "cyclops": 1,
+          "bezelCarrier": 1,
+          "bezelInsert": 1,
+          "pip": 1,
+          "hands": 1,
+          "dial": 1,
+          "dateDisc": 1,
+          "calendar": 1,
+          "movement": 1
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            253,
+            254,
+            254
+          ],
+          [
+            253,
+            254,
+            254
+          ],
+          [
+            253,
+            254,
+            254
+          ],
+          [
+            253,
+            254,
+            254
+          ]
+        ],
+        "center": [
+          208,
+          184,
+          128
+        ],
+        "centerLuma": 168,
+        "topHalfLuma": 225,
+        "bottomHalfLuma": 221
+      }
+    },
+    {
+      "p": 0.52,
+      "name": "rear-detail-rotor-gears",
+      "file": "captures\\desktop\\520_rear-detail-rotor-gears.png",
+      "state": {
+        "p": 0.52,
+        "chapter": 6,
+        "watchPos": [
+          0.0003,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2474,
+          0,
+          0.9689
+        ],
+        "camPos": [
+          -0.082,
+          0.016,
+          -0.068
+        ],
+        "camTarget": [
+          0.001,
+          0.002,
+          -0.008
+        ],
+        "camFov": 30,
+        "bg": "#fbfcfd",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5111,
+        "rim": {
+          "intensity": 0.7443,
+          "color": "#b7b7b7"
+        },
+        "rearIntensity": 1.6,
+        "exposure": 1.0481,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 1,
+          "cyclops": 1,
+          "bezelCarrier": 1,
+          "bezelInsert": 1,
+          "pip": 1,
+          "hands": 1,
+          "dial": 1,
+          "dateDisc": 1,
+          "calendar": 1,
+          "movement": 1
+        },
+        "explodeRear": {
+          "caseback": 1,
+          "caseGasket": 1,
+          "rotor": 1,
+          "bridges": 1,
+          "gearTrain": 0.7407,
+          "barrel": 0.5499,
+          "escapement": 0.2593,
+          "balance": 0.0486
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            251,
+            252,
+            253
+          ],
+          [
+            251,
+            252,
+            253
+          ],
+          [
+            247,
+            249,
+            251
+          ],
+          [
+            251,
+            252,
+            253
+          ]
+        ],
+        "center": [
+          147,
+          159,
+          170
+        ],
+        "centerLuma": 145,
+        "topHalfLuma": 199,
+        "bottomHalfLuma": 168
+      }
+    },
+    {
+      "p": 0.55,
+      "name": "rear-reverse-separation",
+      "file": "captures\\desktop\\550_rear-reverse-separation.png",
+      "state": {
+        "p": 0.55,
+        "chapter": 6,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2474,
+          0,
+          0.9689
+        ],
+        "camPos": [
+          -0.052,
+          0.008,
+          -0.1
+        ],
+        "camTarget": [
+          0,
+          0,
+          -0.006
+        ],
+        "camFov": 34,
+        "bg": "#f9f9fb",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.504,
+        "rim": {
+          "intensity": 0.716,
+          "color": "#9c9c9c"
+        },
+        "rearIntensity": 1.6,
+        "exposure": 1.0493,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 1,
+          "cyclops": 1,
+          "bezelCarrier": 1,
+          "bezelInsert": 1,
+          "pip": 1,
+          "hands": 1,
+          "dial": 1,
+          "dateDisc": 1,
+          "calendar": 0.972,
+          "movement": 0.8437
+        },
+        "explodeRear": {
+          "caseback": 1,
+          "caseGasket": 1,
+          "rotor": 0.8569,
+          "bridges": 0.9446,
+          "gearTrain": 0.9934,
+          "barrel": 0.9745,
+          "escapement": 0.9934,
+          "balance": 1
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            249,
+            249,
+            251
+          ],
+          [
+            249,
+            249,
+            251
+          ],
+          [
+            249,
+            249,
+            251
+          ],
+          [
+            249,
+            249,
+            251
+          ]
+        ],
+        "center": [
+          137,
+          146,
+          155
+        ],
+        "centerLuma": 150,
+        "topHalfLuma": 201,
+        "bottomHalfLuma": 192
+      }
+    },
+    {
+      "p": 0.58,
+      "name": "rear-all-parts-seated",
+      "file": "captures\\desktop\\580_rear-all-parts-seated.png",
+      "state": {
+        "p": 0.58,
+        "chapter": 6,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2474,
+          0,
+          0.9689
+        ],
+        "camPos": [
+          0.1665,
+          0.0001,
+          -0.014
+        ],
+        "camTarget": [
+          0.0034,
+          -0.0001,
+          -0.002
+        ],
+        "camFov": 37,
+        "bg": "#f7f8fa",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5003,
+        "rim": {
+          "intensity": 0.7011,
+          "color": "#7d7d7d"
+        },
+        "rearIntensity": 1.5114,
+        "exposure": 1.05,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "center": [
+          52,
+          67,
+          82
+        ],
+        "centerLuma": 92,
+        "topHalfLuma": 230,
+        "bottomHalfLuma": 230
+      }
+    },
+    {
+      "p": 0.59,
+      "name": "lume-side-rest-bright",
+      "file": "captures\\desktop\\590_lume-side-rest-bright.png",
+      "state": {
+        "p": 0.59,
+        "chapter": 7,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.7071,
+          0,
+          0.7071
+        ],
+        "camPos": [
+          0.172,
+          0,
+          0.03
+        ],
+        "camTarget": [
+          0.004,
+          0,
+          0
+        ],
+        "camFov": 38,
+        "bg": "#f7f8fa",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5,
+        "rim": {
+          "intensity": 0.7,
+          "color": "#717171"
+        },
+        "rearIntensity": 0.9703,
+        "exposure": 1.05,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ],
+          [
+            247,
+            248,
+            250
+          ]
+        ],
+        "center": [
+          41,
+          58,
+          74
+        ],
+        "centerLuma": 67,
+        "topHalfLuma": 233,
+        "bottomHalfLuma": 233
+      }
+    },
+    {
+      "p": 0.63,
+      "name": "lume-faceon-halfway-dim",
+      "file": "captures\\desktop\\630_lume-faceon-halfway-dim.png",
+      "state": {
+        "p": 0.63,
+        "chapter": 7,
+        "watchPos": [
+          0,
+          0.0045,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0,
+          0.004,
+          0.14
+        ],
+        "camTarget": [
+          0,
+          0,
+          0.002
+        ],
+        "camFov": 30,
+        "bg": "#656f78",
+        "fog": {
+          "color": "#b6b6b8",
+          "density": 0
+        },
+        "envIntensity": 0.45,
+        "key": {
+          "intensity": 0.75,
+          "color": "#bcbcbd"
+        },
+        "fillIntensity": 0.26,
+        "rim": {
+          "intensity": 0.365,
+          "color": "#3c3c3c"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.85,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            101,
+            111,
+            120
+          ],
+          [
+            101,
+            111,
+            120
+          ],
+          [
+            101,
+            111,
+            120
+          ],
+          [
+            101,
+            111,
+            120
+          ]
+        ],
+        "center": [
+          16,
+          25,
+          34
+        ],
+        "centerLuma": 29,
+        "topHalfLuma": 92,
+        "bottomHalfLuma": 97
+      }
+    },
+    {
+      "p": 0.67,
+      "name": "lume-black-blue-lume",
+      "file": "captures\\desktop\\670_lume-black-blue-lume.png",
+      "state": {
+        "p": 0.67,
+        "chapter": 7,
+        "watchPos": [
+          0,
+          0.0134,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          -0.001,
+          0.0032,
+          0.143
+        ],
+        "camTarget": [
+          0,
+          -0.0205,
+          0.0037
+        ],
+        "camFov": 30,
+        "bg": "#02060a",
+        "fog": {
+          "color": "#02060a",
+          "density": 0
+        },
+        "envIntensity": 0.06,
+        "key": {
+          "intensity": 0.04,
+          "color": "#0a1420"
+        },
+        "fillIntensity": 0.02,
+        "rim": {
+          "intensity": 0.03,
+          "color": "#000000"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.34,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 1,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            2,
+            7,
+            11
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            10
+          ]
+        ],
+        "center": [
+          3,
+          9,
+          12
+        ],
+        "centerLuma": 8,
+        "topHalfLuma": 13,
+        "bottomHalfLuma": 6
+      }
+    },
+    {
+      "p": 0.7,
+      "name": "lume-hold-seconds-moving",
+      "file": "captures\\desktop\\700_lume-hold-seconds-moving.png",
+      "state": {
+        "p": 0.7,
+        "chapter": 7,
+        "watchPos": [
+          0,
+          0.0187,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0,
+          0.003,
+          0.145
+        ],
+        "camTarget": [
+          0,
+          0,
+          0.002
+        ],
+        "camFov": 30,
+        "bg": "#02060a",
+        "fog": {
+          "color": "#575d62",
+          "density": 0
+        },
+        "envIntensity": 0.05,
+        "key": {
+          "intensity": 0.02,
+          "color": "#a6b6c3"
+        },
+        "fillIntensity": 0.0589,
+        "rim": {
+          "intensity": 0.0754,
+          "color": "#192b3a"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.3,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 1,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            2,
+            7,
+            11
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            10
+          ]
+        ],
+        "center": [
+          20,
+          38,
+          40
+        ],
+        "centerLuma": 40,
+        "topHalfLuma": 17,
+        "bottomHalfLuma": 7
+      }
+    },
+    {
+      "p": 0.72,
+      "name": "predive-bright-studio-returns",
+      "file": "captures\\desktop\\720_predive-bright-studio-returns.png",
+      "state": {
+        "p": 0.72,
+        "chapter": 8,
+        "watchPos": [
+          0,
+          0.02,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.0394,
+          0.02,
+          0.1506
+        ],
+        "camTarget": [
+          0,
+          0.0085,
+          0.0012
+        ],
+        "camFov": 33.2,
+        "bg": "#28343c",
+        "fog": {
+          "color": "#848d94",
+          "density": 0
+        },
+        "envIntensity": 0.22,
+        "key": {
+          "intensity": 0.18,
+          "color": "#c9dcec"
+        },
+        "fillIntensity": 0.08,
+        "rim": {
+          "intensity": 0.1,
+          "color": "#2c465c"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.55,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.5968,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            40,
+            52,
+            60
+          ],
+          [
+            40,
+            52,
+            60
+          ],
+          [
+            40,
+            52,
+            60
+          ],
+          [
+            40,
+            52,
+            60
+          ]
+        ],
+        "center": [
+          37,
+          68,
+          73
+        ],
+        "centerLuma": 37,
+        "topHalfLuma": 47,
+        "bottomHalfLuma": 49
+      }
+    },
+    {
+      "p": 0.75,
+      "name": "predive-wide-side-view",
+      "file": "captures\\desktop\\750_predive-wide-side-view.png",
+      "state": {
+        "p": 0.75,
+        "chapter": 8,
+        "watchPos": [
+          0,
+          0.058,
+          0
+        ],
+        "watchQuat": [
+          0.0849,
+          0.4312,
+          -0.0078,
+          0.8982
+        ],
+        "camPos": [
+          0.115,
+          0.045,
+          0.15
+        ],
+        "camTarget": [
+          0,
+          0.02,
+          0
+        ],
+        "camFov": 38,
+        "bg": "#9cb1c1",
+        "fog": {
+          "color": "#b6c2cb",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.6,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5,
+        "rim": {
+          "intensity": 0.8,
+          "color": "#436887"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.05,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.12,
+        "water": {
+          "reveal": 0.104,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            156,
+            177,
+            193
+          ],
+          [
+            156,
+            177,
+            193
+          ],
+          [
+            151,
+            172,
+            189
+          ],
+          [
+            151,
+            172,
+            189
+          ]
+        ],
+        "center": [
+          153,
+          174,
+          190
+        ],
+        "centerLuma": 167,
+        "topHalfLuma": 165,
+        "bottomHalfLuma": 169
+      }
+    },
+    {
+      "p": 0.77,
+      "name": "predive-water-plane-revealed",
+      "file": "captures\\desktop\\770_predive-water-plane-revealed.png",
+      "state": {
+        "p": 0.77,
+        "chapter": 8,
+        "watchPos": [
+          0,
+          0.058,
+          0
+        ],
+        "watchQuat": [
+          0.0849,
+          0.4312,
+          -0.0078,
+          0.8982
+        ],
+        "camPos": [
+          0.12,
+          0.03,
+          0.145
+        ],
+        "camTarget": [
+          0,
+          0.008,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#dae8f2",
+        "fog": {
+          "color": "#ccdae3",
+          "density": 0
+        },
+        "envIntensity": 0.9802,
+        "key": {
+          "intensity": 1.5504,
+          "color": "#f9fbfd"
+        },
+        "fillIntensity": 0.4852,
+        "rim": {
+          "intensity": 0.7778,
+          "color": "#507a9e"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0426,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.06,
+        "water": {
+          "reveal": 1,
+          "calm": 0.4204,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            218,
+            232,
+            242
+          ],
+          [
+            218,
+            232,
+            242
+          ],
+          [
+            104,
+            126,
+            149
+          ],
+          [
+            105,
+            126,
+            150
+          ]
+        ],
+        "center": [
+          127,
+          145,
+          165
+        ],
+        "centerLuma": 146,
+        "topHalfLuma": 200,
+        "bottomHalfLuma": 131
+      }
+    },
+    {
+      "p": 0.8,
+      "name": "predive-dry-watch-above-surface",
+      "file": "captures\\desktop\\800_predive-dry-watch-above-surface.png",
+      "state": {
+        "p": 0.8,
+        "chapter": 9,
+        "watchPos": [
+          0,
+          0.058,
+          0
+        ],
+        "watchQuat": [
+          0.0849,
+          0.4312,
+          -0.0078,
+          0.8982
+        ],
+        "camPos": [
+          0.15,
+          0.008,
+          0.108
+        ],
+        "camTarget": [
+          0,
+          0.002,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#c6dae9",
+        "fog": {
+          "color": "#dae8f2",
+          "density": 0
+        },
+        "envIntensity": 0.9198,
+        "key": {
+          "intensity": 1.3996,
+          "color": "#e0ecf7"
+        },
+        "fillIntensity": 0.4248,
+        "rim": {
+          "intensity": 0.6872,
+          "color": "#5f91ba"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0124,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 1,
+          "calm": 0.55,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            198,
+            218,
+            233
+          ],
+          [
+            198,
+            218,
+            233
+          ],
+          [
+            116,
+            137,
+            158
+          ],
+          [
+            117,
+            137,
+            159
+          ]
+        ],
+        "center": [
+          162,
+          181,
+          199
+        ],
+        "centerLuma": 179,
+        "topHalfLuma": 199,
+        "bottomHalfLuma": 143
+      }
+    },
+    {
+      "p": 0.82,
+      "name": "impact-first-contact",
+      "file": "captures\\desktop\\820_impact-first-contact.png",
+      "state": {
+        "p": 0.82,
+        "chapter": 9,
+        "watchPos": [
+          0,
+          -0.05,
+          0
+        ],
+        "watchQuat": [
+          0.0694,
+          0.4097,
+          -0.0044,
+          0.9095
+        ],
+        "camPos": [
+          0.16,
+          -0.01,
+          0.06
+        ],
+        "camTarget": [
+          0,
+          -0.01,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#b3cde1",
+        "fog": {
+          "color": "#c6d5e2",
+          "density": 0
+        },
+        "envIntensity": 0.9,
+        "key": {
+          "intensity": 1.35,
+          "color": "#c9dff1"
+        },
+        "fillIntensity": 0.3752,
+        "rim": {
+          "intensity": 0.6128,
+          "color": "#669cc8"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.9876,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 1,
+          "calm": 1,
+          "splash": 0.7407,
+          "underwater": 0.05,
+          "caustics": 0,
+          "bubbles": 0.0741
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            179,
+            205,
+            225
+          ],
+          [
+            179,
+            205,
+            225
+          ],
+          [
+            125,
+            144,
+            165
+          ],
+          [
+            127,
+            146,
+            166
+          ]
+        ],
+        "center": [
+          160,
+          174,
+          178
+        ],
+        "centerLuma": 165,
+        "topHalfLuma": 201,
+        "bottomHalfLuma": 145
+      }
+    },
+    {
+      "p": 0.84,
+      "name": "impact-partial-immersion",
+      "file": "captures\\desktop\\840_impact-partial-immersion.png",
+      "state": {
+        "p": 0.84,
+        "chapter": 9,
+        "watchPos": [
+          0,
+          -0.078,
+          0
+        ],
+        "watchQuat": [
+          0.0538,
+          0.3879,
+          -0.0011,
+          0.9201
+        ],
+        "camPos": [
+          0.16,
+          -0.045,
+          0.056
+        ],
+        "camTarget": [
+          0,
+          -0.05,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#a2bed5",
+        "fog": {
+          "color": "#90a3bc",
+          "density": 0
+        },
+        "envIntensity": 0.7768,
+        "key": {
+          "intensity": 1.1388,
+          "color": "#b0d2ec"
+        },
+        "fillIntensity": 0.3313,
+        "rim": {
+          "intensity": 0.5469,
+          "color": "#6ca3d2"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.9656,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 1,
+          "calm": 0.9352,
+          "splash": 0.7875,
+          "underwater": 0.498,
+          "caustics": 0.078,
+          "bubbles": 0.9259
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            162,
+            190,
+            213
+          ],
+          [
+            162,
+            190,
+            213
+          ],
+          [
+            135,
+            153,
+            172
+          ],
+          [
+            132,
+            151,
+            170
+          ]
+        ],
+        "center": [
+          145,
+          158,
+          166
+        ],
+        "centerLuma": 174,
+        "topHalfLuma": 183,
+        "bottomHalfLuma": 173
+      }
+    },
+    {
+      "p": 0.87,
+      "name": "impact-complete-immersion",
+      "file": "captures\\desktop\\870_impact-complete-immersion.png",
+      "state": {
+        "p": 0.87,
+        "chapter": 10,
+        "watchPos": [
+          0,
+          -0.118,
+          0
+        ],
+        "watchQuat": [
+          0.0409,
+          0.3516,
+          -0.0047,
+          0.9352
+        ],
+        "camPos": [
+          0.15,
+          -0.12,
+          0.05
+        ],
+        "camTarget": [
+          0,
+          -0.115,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#07518a",
+        "fog": {
+          "color": "#07518a",
+          "density": 1.2
+        },
+        "envIntensity": 0.55,
+        "key": {
+          "intensity": 0.75,
+          "color": "#9cc8e8"
+        },
+        "fillIntensity": 0.3,
+        "rim": {
+          "intensity": 0.5,
+          "color": "#6fa8d8"
+        },
+        "rearIntensity": 0.4641,
+        "exposure": 0.95,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 1,
+          "calm": 0.7685,
+          "splash": 0.2755,
+          "underwater": 1,
+          "caustics": 0.672,
+          "bubbles": 0.7949
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            86,
+            125,
+            165
+          ],
+          [
+            83,
+            123,
+            163
+          ],
+          [
+            7,
+            81,
+            138
+          ],
+          [
+            7,
+            81,
+            138
+          ]
+        ],
+        "center": [
+          88,
+          149,
+          183
+        ],
+        "centerLuma": 139,
+        "topHalfLuma": 115,
+        "bottomHalfLuma": 80
+      }
+    },
+    {
+      "p": 0.9,
+      "name": "depth-text-fades-in",
+      "file": "captures\\desktop\\900_depth-text-fades-in.png",
+      "state": {
+        "p": 0.9,
+        "chapter": 10,
+        "watchPos": [
+          0,
+          -0.16,
+          0
+        ],
+        "watchQuat": [
+          0.0363,
+          0.3298,
+          -0.0053,
+          0.9433
+        ],
+        "camPos": [
+          0.09,
+          -0.22,
+          0.078
+        ],
+        "camTarget": [
+          0,
+          -0.2,
+          0
+        ],
+        "camFov": 38,
+        "bg": "#053d68",
+        "fog": {
+          "color": "#053d68",
+          "density": 2.6
+        },
+        "envIntensity": 0.5184,
+        "key": {
+          "intensity": 0.7365,
+          "color": "#9ac7e7"
+        },
+        "fillIntensity": 0.2973,
+        "rim": {
+          "intensity": 0.4932,
+          "color": "#6da6d7"
+        },
+        "rearIntensity": 0.5463,
+        "exposure": 0.82,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.32,
+        "water": {
+          "reveal": 1,
+          "calm": 0.7389,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 0.838,
+          "bubbles": 0.5481
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0.3762
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            32,
+            78,
+            120
+          ],
+          [
+            31,
+            77,
+            119
+          ],
+          [
+            5,
+            61,
+            104
+          ],
+          [
+            5,
+            61,
+            104
+          ]
+        ],
+        "center": [
+          56,
+          111,
+          152
+        ],
+        "centerLuma": 101,
+        "topHalfLuma": 85,
+        "bottomHalfLuma": 54
+      }
+    },
+    {
+      "p": 0.93,
+      "name": "depth-soft-caustics",
+      "file": "captures\\desktop\\930_depth-soft-caustics.png",
+      "state": {
+        "p": 0.93,
+        "chapter": 10,
+        "watchPos": [
+          0,
+          -0.24,
+          0
+        ],
+        "watchQuat": [
+          0.0258,
+          0.2799,
+          -0.0066,
+          0.9597
+        ],
+        "camPos": [
+          0.058,
+          -0.3,
+          0.092
+        ],
+        "camTarget": [
+          0,
+          -0.3,
+          0
+        ],
+        "camFov": 38,
+        "bg": "#031b2c",
+        "fog": {
+          "color": "#031b2c",
+          "density": 3
+        },
+        "envIntensity": 0.4656,
+        "key": {
+          "intensity": 0.7058,
+          "color": "#96c4e5"
+        },
+        "fillIntensity": 0.2912,
+        "rim": {
+          "intensity": 0.4779,
+          "color": "#68a3d5"
+        },
+        "rearIntensity": 0.5312,
+        "exposure": 0.8265,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.2811,
+        "water": {
+          "reveal": 1,
+          "calm": 0.6936,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 1,
+          "bubbles": 0.1856
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 1
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            17,
+            41,
+            61
+          ],
+          [
+            17,
+            41,
+            61
+          ],
+          [
+            3,
+            27,
+            44
+          ],
+          [
+            3,
+            27,
+            44
+          ]
+        ],
+        "center": [
+          3,
+          27,
+          44
+        ],
+        "centerLuma": 23,
+        "topHalfLuma": 43,
+        "bottomHalfLuma": 23
+      }
+    },
+    {
+      "p": 0.95,
+      "name": "finale-begin-frontal-rotation",
+      "file": "captures\\desktop\\950_finale-begin-frontal-rotation.png",
+      "state": {
+        "p": 0.95,
+        "chapter": 11,
+        "watchPos": [
+          0,
+          -0.32,
+          0
+        ],
+        "watchQuat": [
+          0.0241,
+          0.2715,
+          -0.0068,
+          0.9621
+        ],
+        "camPos": [
+          0.02,
+          -0.33,
+          0.13
+        ],
+        "camTarget": [
+          0,
+          -0.32,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#031b2c",
+        "fog": {
+          "color": "#031b2c",
+          "density": 3
+        },
+        "envIntensity": 0.45,
+        "key": {
+          "intensity": 0.683,
+          "color": "#93c1e3"
+        },
+        "fillIntensity": 0.2866,
+        "rim": {
+          "intensity": 0.4665,
+          "color": "#64a0d3"
+        },
+        "rearIntensity": 0.5188,
+        "exposure": 0.835,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.26,
+        "water": {
+          "reveal": 1,
+          "calm": 0.6564,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 0.9703,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            13,
+            40,
+            61
+          ],
+          [
+            14,
+            40,
+            61
+          ],
+          [
+            3,
+            27,
+            44
+          ],
+          [
+            3,
+            27,
+            44
+          ]
+        ],
+        "center": [
+          99,
+          165,
+          201
+        ],
+        "centerLuma": 151,
+        "topHalfLuma": 53,
+        "bottomHalfLuma": 44
+      }
+    },
+    {
+      "p": 0.97,
+      "name": "finale-halfway-to-front",
+      "file": "captures\\desktop\\970_finale-halfway-to-front.png",
+      "state": {
+        "p": 0.97,
+        "chapter": 11,
+        "watchPos": [
+          0,
+          -0.32,
+          0
+        ],
+        "watchQuat": [
+          0.0121,
+          0.137,
+          -0.0034,
+          0.9905
+        ],
+        "camPos": [
+          0,
+          -0.32,
+          0.185
+        ],
+        "camTarget": [
+          0,
+          -0.32,
+          0
+        ],
+        "camFov": 42,
+        "bg": "#031b2c",
+        "fog": {
+          "color": "#031b2c",
+          "density": 2.4074
+        },
+        "envIntensity": 0.4676,
+        "key": {
+          "intensity": 0.6635,
+          "color": "#91bfe1"
+        },
+        "fillIntensity": 0.2827,
+        "rim": {
+          "intensity": 0.4568,
+          "color": "#619ed1"
+        },
+        "rearIntensity": 0.5078,
+        "exposure": 0.8435,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.0718,
+        "water": {
+          "reveal": 1,
+          "calm": 0.6234,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 0.909,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0.5,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            16,
+            41,
+            61
+          ],
+          [
+            16,
+            41,
+            61
+          ],
+          [
+            3,
+            27,
+            44
+          ],
+          [
+            3,
+            27,
+            44
+          ]
+        ],
+        "center": [
+          90,
+          152,
+          185
+        ],
+        "centerLuma": 138,
+        "topHalfLuma": 46,
+        "bottomHalfLuma": 32
+      }
+    },
+    {
+      "p": 0.99,
+      "name": "finale-upright-title-begins",
+      "file": "captures\\desktop\\990_finale-upright-title-begins.png",
+      "state": {
+        "p": 0.99,
+        "chapter": 11,
+        "watchPos": [
+          0,
+          -0.32,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0,
+          -0.32,
+          0.21
+        ],
+        "camTarget": [
+          0,
+          -0.32,
+          0
+        ],
+        "camFov": 42,
+        "bg": "#031b2c",
+        "fog": {
+          "color": "#031b2c",
+          "density": 2.1
+        },
+        "envIntensity": 0.4948,
+        "key": {
+          "intensity": 0.6517,
+          "color": "#8fbee0"
+        },
+        "fillIntensity": 0.2803,
+        "rim": {
+          "intensity": 0.4508,
+          "color": "#5e9cd0"
+        },
+        "rearIntensity": 0.501,
+        "exposure": 0.8492,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.0176,
+        "water": {
+          "reveal": 1,
+          "calm": 0.603,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 0.8583,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 1,
+          "finaleSub": 0.67,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            16,
+            41,
+            61
+          ],
+          [
+            16,
+            41,
+            61
+          ],
+          [
+            3,
+            27,
+            44
+          ],
+          [
+            3,
+            27,
+            44
+          ]
+        ],
+        "center": [
+          86,
+          147,
+          179
+        ],
+        "centerLuma": 125,
+        "topHalfLuma": 44,
+        "bottomHalfLuma": 30
+      }
+    },
+    {
+      "p": 1,
+      "name": "finale-final-composition",
+      "file": "captures\\desktop\\1000_finale-final-composition.png",
+      "state": {
+        "p": 1,
+        "chapter": 11,
+        "watchPos": [
+          0,
+          -0.32,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0,
+          -0.32,
+          0.215
+        ],
+        "camTarget": [
+          0,
+          -0.32,
+          0
+        ],
+        "camFov": 42,
+        "bg": "#031b2c",
+        "fog": {
+          "color": "#031b2c",
+          "density": 2
+        },
+        "envIntensity": 0.5,
+        "key": {
+          "intensity": 0.65,
+          "color": "#8fbee0"
+        },
+        "fillIntensity": 0.28,
+        "rim": {
+          "intensity": 0.45,
+          "color": "#5e9cd0"
+        },
+        "rearIntensity": 0.5,
+        "exposure": 0.85,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 1,
+          "calm": 0.6,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 0.85,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 1,
+          "finaleSub": 1,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            16,
+            41,
+            61
+          ],
+          [
+            16,
+            41,
+            61
+          ],
+          [
+            3,
+            27,
+            44
+          ],
+          [
+            3,
+            27,
+            44
+          ]
+        ],
+        "center": [
+          87,
+          147,
+          180
+        ],
+        "centerLuma": 124,
+        "topHalfLuma": 44,
+        "bottomHalfLuma": 30
+      }
+    }
+  ],
+  "mobile": [
+    {
+      "p": 0.06,
+      "name": "ch01-arrival",
+      "file": "captures\\mobile\\060_ch01-arrival.png",
+      "state": {
+        "p": 0.06,
+        "chapter": 1,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          -0.4865,
+          0.1234,
+          0.1054,
+          0.8585
+        ],
+        "camPos": [
+          0,
+          0.01,
+          0.15
+        ],
+        "camTarget": [
+          0,
+          0.003,
+          0
+        ],
+        "camFov": 30,
+        "bg": "#e9f0f5",
+        "fog": {
+          "color": "#cacdd2",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#f5f9fd"
+        },
+        "fillIntensity": 0.4472,
+        "rim": {
+          "intensity": 1.0112,
+          "color": "#dde8f5"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0014,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 0,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 1,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            233,
+            240,
+            245
+          ],
+          [
+            233,
+            240,
+            245
+          ],
+          [
+            233,
+            240,
+            245
+          ],
+          [
+            233,
+            240,
+            245
+          ]
+        ],
+        "center": [
+          51,
+          83,
+          113
+        ],
+        "centerLuma": 84,
+        "topHalfLuma": 193,
+        "bottomHalfLuma": 143
+      }
+    },
+    {
+      "p": 0.14,
+      "name": "ch02-date",
+      "file": "captures\\mobile\\140_ch02-date.png",
+      "state": {
+        "p": 0.14,
+        "chapter": 2,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.0437,
+          0.0015,
+          0.0596
+        ],
+        "camTarget": [
+          0.0182,
+          -0.001,
+          0.0116
+        ],
+        "camFov": 26,
+        "bg": "#2d557b",
+        "fog": {
+          "color": "#23354c",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#e3eef8"
+        },
+        "fillIntensity": 0.3519,
+        "rim": {
+          "intensity": 1.3924,
+          "color": "#82b3e0"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0071,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 0.432,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            147,
+            175,
+            193
+          ],
+          [
+            22,
+            13,
+            1
+          ],
+          [
+            23,
+            52,
+            90
+          ],
+          [
+            135,
+            131,
+            115
+          ]
+        ],
+        "center": [
+          37,
+          54,
+          75
+        ],
+        "centerLuma": 53,
+        "topHalfLuma": 62,
+        "bottomHalfLuma": 51
+      }
+    },
+    {
+      "p": 0.26,
+      "name": "ch03-crown",
+      "file": "captures\\mobile\\260_ch03-crown.png",
+      "state": {
+        "p": 0.26,
+        "chapter": 3,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.058,
+          0.001,
+          0.034
+        ],
+        "camTarget": [
+          0.022,
+          0,
+          0
+        ],
+        "camFov": 24,
+        "bg": "#081c30",
+        "fog": {
+          "color": "#bcbec2",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#cfe2f2"
+        },
+        "fillIntensity": 0.4571,
+        "rim": {
+          "intensity": 1.6,
+          "color": "#d1e0f1"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0206,
+        "crown": {
+          "unscrew": 1,
+          "pull": 1,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": false,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            222,
+            222,
+            223
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            34,
+            39,
+            44
+          ],
+          [
+            8,
+            28,
+            48
+          ]
+        ],
+        "center": [
+          82,
+          64,
+          29
+        ],
+        "centerLuma": 67,
+        "topHalfLuma": 79,
+        "bottomHalfLuma": 49
+      }
+    },
+    {
+      "p": 0.32,
+      "name": "ch04-bezel",
+      "file": "captures\\mobile\\320_ch04-bezel.png",
+      "state": {
+        "p": 0.32,
+        "chapter": 4,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.0501,
+          0.0442,
+          0.0594
+        ],
+        "camTarget": [
+          -0.001,
+          0.004,
+          0.001
+        ],
+        "camFov": 30,
+        "bg": "#758c9d",
+        "fog": {
+          "color": "#eceef0",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ddeaf5"
+        },
+        "fillIntensity": 0.531,
+        "rim": {
+          "intensity": 1.4185,
+          "color": "#f6f9fc"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0282,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": -0.084,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            117,
+            140,
+            157
+          ],
+          [
+            63,
+            67,
+            72
+          ],
+          [
+            117,
+            140,
+            157
+          ],
+          [
+            87,
+            104,
+            118
+          ]
+        ],
+        "center": [
+          30,
+          57,
+          87
+        ],
+        "centerLuma": 57,
+        "topHalfLuma": 87,
+        "bottomHalfLuma": 64
+      }
+    },
+    {
+      "p": 0.46,
+      "name": "ch05-front-explosion",
+      "file": "captures\\mobile\\460_ch05-front-explosion.png",
+      "state": {
+        "p": 0.46,
+        "chapter": 5,
+        "watchPos": [
+          0.0023,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2393,
+          0,
+          0.971
+        ],
+        "camPos": [
+          0.03,
+          0.015,
+          0.115
+        ],
+        "camTarget": [
+          0,
+          0,
+          0.002
+        ],
+        "camFov": 36,
+        "bg": "#ffffff",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5299,
+        "rim": {
+          "intensity": 0.8195,
+          "color": "#e1e1e1"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0438,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 1,
+          "cyclops": 1,
+          "bezelCarrier": 1,
+          "bezelInsert": 1,
+          "pip": 1,
+          "hands": 1,
+          "dial": 1,
+          "dateDisc": 1,
+          "calendar": 0.957,
+          "movement": 0.6836
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ],
+        "center": [
+          32,
+          62,
+          91
+        ],
+        "centerLuma": 59,
+        "topHalfLuma": 141,
+        "bottomHalfLuma": 126
+      }
+    },
+    {
+      "p": 0.52,
+      "name": "ch06-rear-architecture",
+      "file": "captures\\mobile\\520_ch06-rear-architecture.png",
+      "state": {
+        "p": 0.52,
+        "chapter": 6,
+        "watchPos": [
+          0.0003,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2474,
+          0,
+          0.9689
+        ],
+        "camPos": [
+          -0.082,
+          0.016,
+          -0.068
+        ],
+        "camTarget": [
+          0.001,
+          0.002,
+          -0.008
+        ],
+        "camFov": 30,
+        "bg": "#fbfcfd",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5111,
+        "rim": {
+          "intensity": 0.7443,
+          "color": "#b7b7b7"
+        },
+        "rearIntensity": 1.6,
+        "exposure": 1.0481,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 1,
+          "cyclops": 1,
+          "bezelCarrier": 1,
+          "bezelInsert": 1,
+          "pip": 1,
+          "hands": 1,
+          "dial": 1,
+          "dateDisc": 1,
+          "calendar": 1,
+          "movement": 1
+        },
+        "explodeRear": {
+          "caseback": 1,
+          "caseGasket": 1,
+          "rotor": 1,
+          "bridges": 1,
+          "gearTrain": 0.7407,
+          "barrel": 0.5499,
+          "escapement": 0.2593,
+          "balance": 0.0486
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            196,
+            209,
+            222
+          ],
+          [
+            250,
+            251,
+            252
+          ],
+          [
+            26,
+            29,
+            33
+          ],
+          [
+            251,
+            252,
+            253
+          ]
+        ],
+        "center": [
+          148,
+          160,
+          171
+        ],
+        "centerLuma": 154,
+        "topHalfLuma": 168,
+        "bottomHalfLuma": 75
+      }
+    },
+    {
+      "p": 0.67,
+      "name": "ch07-lume",
+      "file": "captures\\mobile\\670_ch07-lume.png",
+      "state": {
+        "p": 0.67,
+        "chapter": 7,
+        "watchPos": [
+          0,
+          0.0134,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          -0.001,
+          0.0032,
+          0.143
+        ],
+        "camTarget": [
+          0,
+          -0.0205,
+          0.0037
+        ],
+        "camFov": 30,
+        "bg": "#02060a",
+        "fog": {
+          "color": "#02060a",
+          "density": 0
+        },
+        "envIntensity": 0.06,
+        "key": {
+          "intensity": 0.04,
+          "color": "#0a1420"
+        },
+        "fillIntensity": 0.02,
+        "rim": {
+          "intensity": 0.03,
+          "color": "#000000"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.34,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 1,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            8,
+            22,
+            24
+          ],
+          [
+            4,
+            12,
+            16
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            10
+          ]
+        ],
+        "center": [
+          3,
+          8,
+          12
+        ],
+        "centerLuma": 7,
+        "topHalfLuma": 25,
+        "bottomHalfLuma": 6
+      }
+    },
+    {
+      "p": 0.8,
+      "name": "ch08-predive",
+      "file": "captures\\mobile\\800_ch08-predive.png",
+      "state": {
+        "p": 0.8,
+        "chapter": 9,
+        "watchPos": [
+          0,
+          0.058,
+          0
+        ],
+        "watchQuat": [
+          0.0849,
+          0.4312,
+          -0.0078,
+          0.8982
+        ],
+        "camPos": [
+          0.15,
+          0.008,
+          0.108
+        ],
+        "camTarget": [
+          0,
+          0.002,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#c6dae9",
+        "fog": {
+          "color": "#dae8f2",
+          "density": 0
+        },
+        "envIntensity": 0.9198,
+        "key": {
+          "intensity": 1.3996,
+          "color": "#e0ecf7"
+        },
+        "fillIntensity": 0.4248,
+        "rim": {
+          "intensity": 0.6872,
+          "color": "#5f91ba"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0124,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 1,
+          "calm": 0.55,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            198,
+            218,
+            233
+          ],
+          [
+            198,
+            218,
+            233
+          ],
+          [
+            114,
+            134,
+            156
+          ],
+          [
+            112,
+            132,
+            155
+          ]
+        ],
+        "center": [
+          153,
+          172,
+          190
+        ],
+        "centerLuma": 179,
+        "topHalfLuma": 165,
+        "bottomHalfLuma": 142
+      }
+    },
+    {
+      "p": 0.84,
+      "name": "ch09-impact",
+      "file": "captures\\mobile\\840_ch09-impact.png",
+      "state": {
+        "p": 0.84,
+        "chapter": 9,
+        "watchPos": [
+          0,
+          -0.078,
+          0
+        ],
+        "watchQuat": [
+          0.0538,
+          0.3879,
+          -0.0011,
+          0.9201
+        ],
+        "camPos": [
+          0.16,
+          -0.045,
+          0.056
+        ],
+        "camTarget": [
+          0,
+          -0.05,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#a2bed5",
+        "fog": {
+          "color": "#90a3bc",
+          "density": 0
+        },
+        "envIntensity": 0.7768,
+        "key": {
+          "intensity": 1.1388,
+          "color": "#b0d2ec"
+        },
+        "fillIntensity": 0.3313,
+        "rim": {
+          "intensity": 0.5469,
+          "color": "#6ca3d2"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.9656,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 1,
+          "calm": 0.9352,
+          "splash": 0.7875,
+          "underwater": 0.498,
+          "caustics": 0.078,
+          "bubbles": 0.9259
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            162,
+            190,
+            213
+          ],
+          [
+            162,
+            190,
+            213
+          ],
+          [
+            128,
+            147,
+            167
+          ],
+          [
+            129,
+            148,
+            168
+          ]
+        ],
+        "center": [
+          140,
+          150,
+          154
+        ],
+        "centerLuma": 167,
+        "topHalfLuma": 180,
+        "bottomHalfLuma": 172
+      }
+    },
+    {
+      "p": 0.9,
+      "name": "ch10-depth",
+      "file": "captures\\mobile\\900_ch10-depth.png",
+      "state": {
+        "p": 0.9,
+        "chapter": 10,
+        "watchPos": [
+          0,
+          -0.16,
+          0
+        ],
+        "watchQuat": [
+          0.0363,
+          0.3298,
+          -0.0053,
+          0.9433
+        ],
+        "camPos": [
+          0.09,
+          -0.22,
+          0.078
+        ],
+        "camTarget": [
+          0,
+          -0.2,
+          0
+        ],
+        "camFov": 38,
+        "bg": "#053d68",
+        "fog": {
+          "color": "#053d68",
+          "density": 2.6
+        },
+        "envIntensity": 0.5184,
+        "key": {
+          "intensity": 0.7365,
+          "color": "#9ac7e7"
+        },
+        "fillIntensity": 0.2973,
+        "rim": {
+          "intensity": 0.4932,
+          "color": "#6da6d7"
+        },
+        "rearIntensity": 0.5463,
+        "exposure": 0.82,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.32,
+        "water": {
+          "reveal": 1,
+          "calm": 0.7389,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 0.838,
+          "bubbles": 0.5481
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0.3762
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            38,
+            87,
+            129
+          ],
+          [
+            127,
+            204,
+            243
+          ],
+          [
+            5,
+            61,
+            104
+          ],
+          [
+            5,
+            61,
+            104
+          ]
+        ],
+        "center": [
+          25,
+          71,
+          112
+        ],
+        "centerLuma": 116,
+        "topHalfLuma": 129,
+        "bottomHalfLuma": 55
+      }
+    },
+    {
+      "p": 1,
+      "name": "ch11-finale",
+      "file": "captures\\mobile\\1000_ch11-finale.png",
+      "state": {
+        "p": 1,
+        "chapter": 11,
+        "watchPos": [
+          0,
+          -0.32,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0,
+          -0.32,
+          0.215
+        ],
+        "camTarget": [
+          0,
+          -0.32,
+          0
+        ],
+        "camFov": 42,
+        "bg": "#031b2c",
+        "fog": {
+          "color": "#031b2c",
+          "density": 2
+        },
+        "envIntensity": 0.5,
+        "key": {
+          "intensity": 0.65,
+          "color": "#8fbee0"
+        },
+        "fillIntensity": 0.28,
+        "rim": {
+          "intensity": 0.45,
+          "color": "#5e9cd0"
+        },
+        "rearIntensity": 0.5,
+        "exposure": 0.85,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 1,
+          "calm": 0.6,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 0.85,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 1,
+          "finaleSub": 1,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1080,
+          1920
+        ],
+        "corners": [
+          [
+            14,
+            40,
+            61
+          ],
+          [
+            15,
+            40,
+            61
+          ],
+          [
+            3,
+            27,
+            44
+          ],
+          [
+            3,
+            27,
+            44
+          ]
+        ],
+        "center": [
+          98,
+          164,
+          198
+        ],
+        "centerLuma": 134,
+        "topHalfLuma": 55,
+        "bottomHalfLuma": 41
+      }
+    }
+  ],
+  "plates": [
+    {
+      "p": 0.42,
+      "name": "plate-white-studio",
+      "file": "captures\\plates\\420_plate-white-studio.png",
+      "state": {
+        "p": 0.42,
+        "chapter": 5,
+        "watchPos": [
+          0.0038,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0.2114,
+          0,
+          0.9774
+        ],
+        "camPos": [
+          0.07,
+          0.02,
+          0.106
+        ],
+        "camTarget": [
+          0,
+          0,
+          0.004
+        ],
+        "camFov": 36,
+        "bg": "#fdfdfe",
+        "fog": {
+          "color": "#f7f8fa",
+          "density": 0
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#ffffff"
+        },
+        "fillIntensity": 0.5416,
+        "rim": {
+          "intensity": 0.8663,
+          "color": "#f4f4f4"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0399,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 1,
+          "cyclops": 1,
+          "bezelCarrier": 1,
+          "bezelInsert": 0.957,
+          "pip": 0.957,
+          "hands": 0.6836,
+          "dial": 0.3164,
+          "dateDisc": 0.043,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            253,
+            253,
+            254
+          ],
+          [
+            253,
+            253,
+            254
+          ],
+          [
+            253,
+            253,
+            254
+          ],
+          [
+            253,
+            253,
+            254
+          ]
+        ],
+        "center": [
+          253,
+          253,
+          254
+        ],
+        "centerLuma": 253,
+        "topHalfLuma": 253,
+        "bottomHalfLuma": 253
+      }
+    },
+    {
+      "p": 0.22,
+      "name": "plate-dry-navy-studio",
+      "file": "captures\\plates\\220_plate-dry-navy-studio.png",
+      "state": {
+        "p": 0.22,
+        "chapter": 3,
+        "watchPos": [
+          0,
+          0,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          0.0608,
+          0.0018,
+          0.0303
+        ],
+        "camTarget": [
+          0.0322,
+          0,
+          -0.0036
+        ],
+        "camFov": 24,
+        "bg": "#081c30",
+        "fog": {
+          "color": "#888c93",
+          "density": 0.8
+        },
+        "envIntensity": 1,
+        "key": {
+          "intensity": 1.7,
+          "color": "#cfe2f2"
+        },
+        "fillIntensity": 0.4019,
+        "rim": {
+          "intensity": 1.6,
+          "color": "#adcae9"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0157,
+        "crown": {
+          "unscrew": 1,
+          "pull": 0.5,
+          "spin": 0
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ],
+          [
+            8,
+            28,
+            48
+          ]
+        ],
+        "center": [
+          8,
+          28,
+          48
+        ],
+        "centerLuma": 25,
+        "topHalfLuma": 25,
+        "bottomHalfLuma": 25
+      }
+    },
+    {
+      "p": 0.675,
+      "name": "plate-black-lume",
+      "file": "captures\\plates\\675_plate-black-lume.png",
+      "state": {
+        "p": 0.675,
+        "chapter": 7,
+        "watchPos": [
+          0,
+          0.0145,
+          0
+        ],
+        "watchQuat": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "camPos": [
+          -0.0009,
+          0.0031,
+          0.1434
+        ],
+        "camTarget": [
+          0,
+          -0.0207,
+          0.0038
+        ],
+        "camFov": 30,
+        "bg": "#02060a",
+        "fog": {
+          "color": "#0c1014",
+          "density": 0
+        },
+        "envIntensity": 0.0593,
+        "key": {
+          "intensity": 0.0385,
+          "color": "#262e36"
+        },
+        "fillIntensity": 0.0217,
+        "rim": {
+          "intensity": 0.032,
+          "color": "#010204"
+        },
+        "rearIntensity": 0,
+        "exposure": 0.337,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 1,
+        "water": {
+          "reveal": 0,
+          "calm": 0.35,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            10
+          ]
+        ],
+        "center": [
+          2,
+          6,
+          10
+        ],
+        "centerLuma": 5,
+        "topHalfLuma": 5,
+        "bottomHalfLuma": 5
+      }
+    },
+    {
+      "p": 0.78,
+      "name": "plate-split-air-water",
+      "file": "captures\\plates\\780_plate-split-air-water.png",
+      "state": {
+        "p": 0.78,
+        "chapter": 8,
+        "watchPos": [
+          0,
+          0.058,
+          0
+        ],
+        "watchQuat": [
+          0.0849,
+          0.4312,
+          -0.0078,
+          0.8982
+        ],
+        "camPos": [
+          0.1287,
+          0.0221,
+          0.1357
+        ],
+        "camTarget": [
+          0,
+          0.0059,
+          0
+        ],
+        "camFov": 40,
+        "bg": "#d7e6f1",
+        "fog": {
+          "color": "#d4e1eb",
+          "density": 0
+        },
+        "envIntensity": 0.9606,
+        "key": {
+          "intensity": 1.5016,
+          "color": "#f3f7fc"
+        },
+        "fillIntensity": 0.4687,
+        "rim": {
+          "intensity": 0.7531,
+          "color": "#5582a9"
+        },
+        "rearIntensity": 0,
+        "exposure": 1.0344,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.0188,
+        "water": {
+          "reveal": 1,
+          "calm": 0.4796,
+          "splash": 0,
+          "underwater": 0,
+          "caustics": 0,
+          "bubbles": 0
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            215,
+            230,
+            241
+          ],
+          [
+            215,
+            230,
+            241
+          ],
+          [
+            110,
+            131,
+            154
+          ],
+          [
+            110,
+            130,
+            153
+          ]
+        ],
+        "center": [
+          132,
+          150,
+          169
+        ],
+        "centerLuma": 160,
+        "topHalfLuma": 218,
+        "bottomHalfLuma": 135
+      }
+    },
+    {
+      "p": 0.9,
+      "name": "plate-underwater-depth",
+      "file": "captures\\plates\\900_plate-underwater-depth.png",
+      "state": {
+        "p": 0.9,
+        "chapter": 10,
+        "watchPos": [
+          0,
+          -0.16,
+          0
+        ],
+        "watchQuat": [
+          0.0363,
+          0.3298,
+          -0.0053,
+          0.9433
+        ],
+        "camPos": [
+          0.09,
+          -0.22,
+          0.078
+        ],
+        "camTarget": [
+          0,
+          -0.2,
+          0
+        ],
+        "camFov": 38,
+        "bg": "#053d68",
+        "fog": {
+          "color": "#053d68",
+          "density": 2.6
+        },
+        "envIntensity": 0.5184,
+        "key": {
+          "intensity": 0.7365,
+          "color": "#9ac7e7"
+        },
+        "fillIntensity": 0.2973,
+        "rim": {
+          "intensity": 0.4932,
+          "color": "#6da6d7"
+        },
+        "rearIntensity": 0.5463,
+        "exposure": 0.82,
+        "crown": {
+          "unscrew": 0,
+          "pull": 0,
+          "spin": 3
+        },
+        "bezelRot": 0,
+        "dateIndex": 2,
+        "secondsRunning": true,
+        "explodeFront": {
+          "crystal": 0,
+          "cyclops": 0,
+          "bezelCarrier": 0,
+          "bezelInsert": 0,
+          "pip": 0,
+          "hands": 0,
+          "dial": 0,
+          "dateDisc": 0,
+          "calendar": 0,
+          "movement": 0
+        },
+        "explodeRear": {
+          "caseback": 0,
+          "caseGasket": 0,
+          "rotor": 0,
+          "bridges": 0,
+          "gearTrain": 0,
+          "barrel": 0,
+          "escapement": 0,
+          "balance": 0
+        },
+        "lumeGlow": 0.32,
+        "water": {
+          "reveal": 1,
+          "calm": 0.7389,
+          "splash": 0,
+          "underwater": 1,
+          "caustics": 0.838,
+          "bubbles": 0.5481
+        },
+        "ui": {
+          "heroTitle": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "depthText": 0.3762
+        }
+      },
+      "samples": {
+        "size": [
+          1920,
+          1080
+        ],
+        "corners": [
+          [
+            31,
+            77,
+            119
+          ],
+          [
+            32,
+            78,
+            120
+          ],
+          [
+            5,
+            61,
+            104
+          ],
+          [
+            5,
+            61,
+            104
+          ]
+        ],
+        "center": [
+          22,
+          67,
+          109
+        ],
+        "centerLuma": 61,
+        "topHalfLuma": 64,
+        "bottomHalfLuma": 54
+      }
+    }
+  ]
+}
