@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import * as THREE from 'three';
 import { Canvas } from '@react-three/fiber';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -39,7 +40,10 @@ declare global {
 function detectWebGL2(): boolean {
   try {
     const canvas = document.createElement('canvas');
-    return Boolean(window.WebGL2RenderingContext && canvas.getContext('webgl2'));
+    const ctx = window.WebGL2RenderingContext ? canvas.getContext('webgl2') : null;
+    if (!ctx) return false;
+    ctx.getExtension('WEBGL_lose_context')?.loseContext();
+    return true;
   } catch {
     return false;
   }
@@ -289,7 +293,7 @@ export function App() {
       {/* Persistent WebGL2 Canvas */}
       <div className="canvas-stage">
         <Canvas
-          shadows
+          shadows={{ type: THREE.PCFShadowMap }}
           frameloop={qaFrozen ? 'demand' : 'always'}
           dpr={dprRange}
           gl={{

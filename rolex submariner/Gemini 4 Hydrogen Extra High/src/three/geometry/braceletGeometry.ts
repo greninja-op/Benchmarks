@@ -90,23 +90,23 @@ function mergeList(geos: THREE.BufferGeometry[]): THREE.BufferGeometry {
 }
 
 export function createBraceletGeometries(): BraceletGeometries {
-  // 1. Flush Solid End Links (SEL) seated snugly inside the 21mm lug pocket and tucking under the bezel
+  // 1. Flush Curved Solid End Links (SEL) seated snugly inside the 21mm lug pocket
   const endSteelParts: THREE.BufferGeometry[] = [];
   const endGoldParts: THREE.BufferGeometry[] = [];
 
   for (const sy of [1, -1] as const) {
-    const yPos = sy * 0.0209;
-    const tilt = sy * -0.22;
+    const yPos = sy * 0.0194;
+    const tilt = sy * -0.34;
     for (const sx of [-1, 1] as const) {
-      const wing = roundedLinkBlock(0.00595, 0.0068, 0.0038, 0.00032);
-      wing.translate(sx * 0.00745, 0, 0);
+      const wing = roundedLinkBlock(0.00585, 0.0056, 0.0035, 0.00032);
+      wing.translate(sx * 0.00740, 0, 0);
       wing.rotateX(tilt);
-      wing.translate(0, yPos, -0.0021);
+      wing.translate(0, yPos, -0.0025);
       endSteelParts.push(wing);
     }
-    const center = roundedLinkBlock(0.0091, 0.0071, 0.0041, 0.00034);
+    const center = roundedLinkBlock(0.0090, 0.0058, 0.0038, 0.00036);
     center.rotateX(tilt);
-    center.translate(0, yPos, -0.00195);
+    center.translate(0, yPos, -0.0023);
     endGoldParts.push(center);
   }
   const endLinksSteel = mergeList(endSteelParts);
@@ -114,39 +114,44 @@ export function createBraceletGeometries(): BraceletGeometries {
   endSteelParts.forEach((g) => g.dispose());
   endGoldParts.forEach((g) => g.dispose());
 
-  // 2. Unit Oyster Link (17 articulated links per side -> flush overlapping joints, zero visible air gaps)
-  const leftOuter = roundedLinkBlock(0.00580, 0.0053, 0.0030, 0.00036);
-  leftOuter.translate(-0.00742, 0, 0);
-  const rightOuter = roundedLinkBlock(0.00580, 0.0053, 0.0030, 0.00036);
-  rightOuter.translate(0.00742, 0, 0);
-  const pinL = new THREE.CylinderGeometry(0.00040, 0.00040, 0.0004, 12);
+  // 2. Unit Oyster Link (14 articulated links per side -> crisp inter-link bevel grooves + recessed joint pin)
+  const leftOuter = roundedLinkBlock(0.00575, 0.00428, 0.00295, 0.00038);
+  leftOuter.translate(-0.00745, 0, 0);
+  const rightOuter = roundedLinkBlock(0.00575, 0.00428, 0.00295, 0.00038);
+  rightOuter.translate(0.00745, 0, 0);
+  const pinL = new THREE.CylinderGeometry(0.00028, 0.00028, 0.00018, 12);
   pinL.rotateZ(Math.PI / 2);
-  pinL.translate(-0.0103, 0, 0);
-  const pinR = new THREE.CylinderGeometry(0.00040, 0.00040, 0.0004, 12);
+  pinL.translate(-0.01028, 0, 0);
+  const pinR = new THREE.CylinderGeometry(0.00028, 0.00028, 0.00018, 12);
   pinR.rotateZ(Math.PI / 2);
-  pinR.translate(0.0103, 0, 0);
+  pinR.translate(0.01028, 0, 0);
+  // Recessed inner joint barrel blocks light leaks while creating a realistic dark shadow seam between links
+  const jointPin = new THREE.CylinderGeometry(0.00084, 0.00084, 0.0188, 12);
+  jointPin.rotateZ(Math.PI / 2);
+  jointPin.translate(0, 0.00252, 0);
 
-  const outerSteelLinksUnit = mergeList([leftOuter, rightOuter, pinL, pinR]);
+  const outerSteelLinksUnit = mergeList([leftOuter, rightOuter, pinL, pinR, jointPin]);
   leftOuter.dispose();
   rightOuter.dispose();
   pinL.dispose();
   pinR.dispose();
+  jointPin.dispose();
 
-  const centerGoldLinkUnit = roundedLinkBlock(0.0091, 0.0054, 0.0032, 0.00038);
+  const centerGoldLinkUnit = roundedLinkBlock(0.0090, 0.00438, 0.00322, 0.00040);
 
-  // 3. Graceful Closed Wrist Loop Curve (96mm overall height so 5+ tapered links read cleanly in front & dive shots)
+  // 3. Natural Contoured Wrist Loop Curve (78mm height, 48mm depth -> heroic watch-to-bracelet proportion)
   const loopCurve = new THREE.CatmullRomCurve3(
     [
-      new THREE.Vector3(0, 0.0236, -0.0029),
-      new THREE.Vector3(0, 0.0368, -0.0082),
-      new THREE.Vector3(0, 0.0452, -0.0205),
-      new THREE.Vector3(0, 0.0402, -0.0365),
-      new THREE.Vector3(0, 0.0220, -0.0446),
-      new THREE.Vector3(0, -0.0220, -0.0446),
-      new THREE.Vector3(0, -0.0402, -0.0365),
-      new THREE.Vector3(0, -0.0452, -0.0205),
-      new THREE.Vector3(0, -0.0368, -0.0082),
-      new THREE.Vector3(0, -0.0236, -0.0029),
+      new THREE.Vector3(0, 0.0222, -0.0034),
+      new THREE.Vector3(0, 0.0324, -0.0086),
+      new THREE.Vector3(0, 0.0388, -0.0208),
+      new THREE.Vector3(0, 0.0342, -0.0368),
+      new THREE.Vector3(0, 0.0190, -0.0478),
+      new THREE.Vector3(0, -0.0190, -0.0478),
+      new THREE.Vector3(0, -0.0342, -0.0368),
+      new THREE.Vector3(0, -0.0388, -0.0208),
+      new THREE.Vector3(0, -0.0324, -0.0086),
+      new THREE.Vector3(0, -0.0222, -0.0034),
     ],
     false,
     'catmullrom',
@@ -154,14 +159,14 @@ export function createBraceletGeometries(): BraceletGeometries {
   );
 
   const linkTransforms: LinkTransform[] = [];
-  const perSide = 17;
+  const perSide = 14;
   for (let i = 0; i < perSide; i++) {
-    const t = THREE.MathUtils.lerp(0.008, 0.426, i / (perSide - 1));
+    const t = THREE.MathUtils.lerp(0.014, 0.398, i / (perSide - 1));
     const pt = loopCurve.getPointAt(t);
     const tan = loopCurve.getTangentAt(t);
     const rotX = Math.atan2(tan.z, tan.y);
-    const distFromEnds = 1 - Math.abs(t - 0.5) * 2;
-    const widthScale = THREE.MathUtils.lerp(0.99, 0.81, distFromEnds);
+    const distFromEnds = Math.pow(1 - Math.abs(t - 0.5) * 2, 0.85);
+    const widthScale = THREE.MathUtils.lerp(1.0, 0.78, distFromEnds);
     linkTransforms.push({
       position: [pt.x, pt.y, pt.z],
       rotationX: rotX,
@@ -170,12 +175,12 @@ export function createBraceletGeometries(): BraceletGeometries {
     });
   }
   for (let i = 0; i < perSide; i++) {
-    const t = THREE.MathUtils.lerp(0.574, 0.992, i / (perSide - 1));
+    const t = THREE.MathUtils.lerp(0.602, 0.986, i / (perSide - 1));
     const pt = loopCurve.getPointAt(t);
     const tan = loopCurve.getTangentAt(t);
     const rotX = Math.atan2(tan.z, tan.y);
-    const distFromEnds = 1 - Math.abs(t - 0.5) * 2;
-    const widthScale = THREE.MathUtils.lerp(0.99, 0.81, distFromEnds);
+    const distFromEnds = Math.pow(1 - Math.abs(t - 0.5) * 2, 0.85);
+    const widthScale = THREE.MathUtils.lerp(1.0, 0.78, distFromEnds);
     linkTransforms.push({
       position: [pt.x, pt.y, pt.z],
       rotationX: rotX,
@@ -184,28 +189,30 @@ export function createBraceletGeometries(): BraceletGeometries {
     });
   }
 
-  // 4. Sleek Flush Oysterlock Clasp (length along Y=28mm, thin Z=3.1mm profile flush with back of loop)
-  const claspBody = roundedLinkBlock(0.0170, 0.028, 0.0031, 0.00022);
-  const safetyCatch = roundedLinkBlock(0.0166, 0.0068, 0.0033, 0.00018);
-  safetyCatch.translate(0, 0.011, -0.0003);
-  const glidelockRail = roundedLinkBlock(0.0130, 0.022, 0.0010, 0.00008);
+  // 4. Sleek Flush Tapered Oysterlock Clasp (sized dynamically to bridge t=0.398..0.602 with zero gap!)
+  const claspTopPt = loopCurve.getPointAt(0.398);
+  const claspSpan = Math.abs(claspTopPt.y) * 2 + 0.0028;
+  const claspBody = roundedLinkBlock(0.0156, claspSpan, 0.0031, 0.00022);
+  const safetyCatch = roundedLinkBlock(0.0152, 0.0068, 0.0033, 0.00018);
+  safetyCatch.translate(0, claspSpan * 0.38, -0.0003);
+  const glidelockRail = roundedLinkBlock(0.0124, claspSpan * 0.82, 0.0010, 0.00008);
   glidelockRail.translate(0, 0, 0.0017);
   const claspSteel = mergeList([claspBody, safetyCatch, glidelockRail]);
   claspBody.dispose();
   safetyCatch.dispose();
   glidelockRail.dispose();
 
-  const claspGoldStrip = roundedLinkBlock(0.0074, 0.0285, 0.0033, 0.00022);
-  const claspCrest = roundedLinkBlock(0.0026, 0.0026, 0.0004, 0.00006);
-  claspCrest.translate(0, 0.011, -0.0019);
+  const claspGoldStrip = roundedLinkBlock(0.0068, claspSpan + 0.0006, 0.0033, 0.00022);
+  const claspCrest = roundedLinkBlock(0.0024, 0.0024, 0.0004, 0.00006);
+  claspCrest.translate(0, claspSpan * 0.38, -0.0019);
   const claspGold = mergeList([claspGoldStrip, claspCrest]);
   claspGoldStrip.dispose();
   claspCrest.dispose();
 
-  // 5. Folding Oysterlock Deployant Scissor Blade (anchored at y=0, extending +0.0235m along +Y)
-  const bladeBody = roundedLinkBlock(0.0136, 0.0235, 0.0011, 0.00008);
-  bladeBody.translate(0, 0.01175, 0);
-  const hingePin = new THREE.CylinderGeometry(0.00065, 0.00065, 0.0156, 14);
+  // 5. Folding Oysterlock Deployant Blade (tucked cleanly inside clasp curve)
+  const bladeBody = roundedLinkBlock(0.0124, 0.020, 0.0010, 0.00008);
+  bladeBody.translate(0, 0.010, 0);
+  const hingePin = new THREE.CylinderGeometry(0.00055, 0.00055, 0.0140, 14);
   hingePin.rotateZ(Math.PI / 2);
   const deployantBladeUnit = mergeList([bladeBody, hingePin]);
   bladeBody.dispose();

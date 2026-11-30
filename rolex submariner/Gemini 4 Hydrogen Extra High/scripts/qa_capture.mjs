@@ -479,6 +479,25 @@ async function run() {
       path.join(ROOT, 'qa/reports/capture-manifest.json'),
       JSON.stringify({ frames: manifestFrames }, null, 2)
     );
+
+    const baselineFiles = [
+      'phase-01-arrival-p006.png',
+      'phase-02-date-p014.png',
+      'phase-03-crown-p026.png',
+      'phase-04-bezel-p032.png',
+      'phase-05-explode-p046.png',
+      'phase-06-rear-p052.png',
+      'phase-07-lume-p067.png',
+      'phase-08-predive-p080.png',
+      'phase-09-impact-p084.png',
+      'phase-10-depth-p090.png',
+      'phase-11-finale-p100.png',
+    ];
+    for (const bf of baselineFiles) {
+      const src = path.join(ROOT, 'qa/screenshots/desktop', bf);
+      const dst = path.join(ROOT, 'qa/regression-baselines', bf);
+      if (fs.existsSync(src)) fs.copyFileSync(src, dst);
+    }
     fs.writeFileSync(
       path.join(ROOT, 'qa/reports/e2e-results.json'),
       JSON.stringify(

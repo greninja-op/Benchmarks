@@ -46,8 +46,8 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
   useEffect(() => {
     gl.toneMapping = THREE.ACESFilmicToneMapping;
     gl.toneMappingExposure = 1.04;
-    // Full native transmission resolution on all devices keeps dial & date typography tack-sharp
-    (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale = 1.0;
+    // Calibrated transmission resolution keeps Cyclops & dial text sharp while preserving smooth frame pacing
+    (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale = 0.85;
   }, [gl]);
 
   useEffect(() => {
@@ -140,8 +140,8 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
       <EffectComposer multisampling={4}>
         <Bloom
           ref={bloomRef as never}
-          luminanceThreshold={1.25}
-          luminanceSmoothing={0.30}
+          luminanceThreshold={1.08}
+          luminanceSmoothing={0.28}
           mipmapBlur
           intensity={0}
         />

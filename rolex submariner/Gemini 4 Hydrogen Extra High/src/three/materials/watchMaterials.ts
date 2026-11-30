@@ -17,6 +17,7 @@ export interface SharedShaderUniforms {
   uCausticIntensity: { value: number };
   uUnderwaterTint: { value: number };
   uDialSheen: { value: number };
+  uCrystalRimBoost: { value: number };
   uCausticMap: { value: THREE.DataTexture };
 }
 
@@ -87,11 +88,11 @@ float watchWaveHeight(vec2 xz) {
 }
 
 float causticNetwork(vec2 p, float t) {
-  vec2 uv1 = p * 8.5 + vec2(t * 0.045, -t * 0.032);
-  vec2 uv2 = p * 12.2 - vec2(t * 0.036, t * 0.041);
+  vec2 uv1 = p * 26.0 + vec2(t * 0.055, -t * 0.038);
+  vec2 uv2 = p * 37.5 - vec2(t * 0.044, t * 0.052);
   float cA = texture2D(uCausticMap, uv1).r;
   float cB = texture2D(uCausticMap, uv2).r;
-  return clamp(cA * 0.68 + cB * 0.52, 0.0, 1.0);
+  return clamp(cA * 0.62 + cB * 0.50, 0.0, 1.0);
 }
 `;
 
@@ -99,14 +100,15 @@ const WATER_FRAGMENT_OUT = /* glsl */ `
 if (uWaterActive > 0.5) {
   float surfY = watchWaveHeight(vWatchWorldPos.xz);
   if (vWatchWorldPos.y < surfY) {
-    float subDepth = clamp((surfY - vWatchWorldPos.y) * 6.5, 0.0, 1.0);
-    float upFacing = clamp(dot(normalize(vWatchWorldNormal), vec3(0.0, 0.90, 0.42)), 0.0, 1.0);
-    float cVal = causticNetwork(vWatchWorldPos.xz + vWatchWorldPos.y * 0.34, uTime);
-    vec3 absTint = mix(vec3(1.0), vec3(0.58, 0.82, 0.98), subDepth * 0.40 * max(uUnderwaterTint, 0.45));
+    float subDepth = clamp((surfY - vWatchWorldPos.y) * 5.8, 0.0, 1.0);
+    float upFacing = clamp(dot(normalize(vWatchWorldNormal), vec3(0.0, 0.82, 0.56)), 0.0, 1.0);
+    float cVal = causticNetwork(vWatchWorldPos.xz + vWatchWorldPos.y * 0.26, uTime);
+    vec3 absTint = mix(vec3(1.0), vec3(0.50, 0.79, 0.98), subDepth * 0.46 * max(uUnderwaterTint, 0.45));
     outgoingLight *= absTint;
-    outgoingLight += vec3(0.24, 0.74, 1.0) * cVal * (0.12 + 0.56 * upFacing) * uCausticIntensity * uCausticMaterialGain;
+    float cRibbon = pow(smoothstep(0.40, 0.96, cVal), 2.15);
+    outgoingLight += vec3(0.28, 0.80, 1.0) * cRibbon * (0.14 + 0.72 * upFacing) * uCausticIntensity * uCausticMaterialGain;
     float meniscus = exp(-abs(vWatchWorldPos.y - surfY) * 820.0);
-    outgoingLight += vec3(0.58, 0.88, 1.0) * meniscus * 0.24;
+    outgoingLight += vec3(0.72, 0.94, 1.0) * meniscus * 0.34;
   }
 }
 `;
@@ -159,6 +161,7 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     uCausticIntensity: { value: 0 },
     uUnderwaterTint: { value: 0 },
     uDialSheen: { value: 1 },
+    uCrystalRimBoost: { value: 0 },
     uCausticMap: { value: causticTex },
   };
 
@@ -189,39 +192,39 @@ export function createWatchMaterials(): WatchMaterialLibrary {
 
   // 1. 904L Oystersteel Brushed (satin directional grain, authentic silver-platinum metallic sheen)
   const oystersteelBrushed = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#d7dde3'),
+    color: new THREE.Color('#c8d0da'),
     metalness: 1.0,
     roughness: 0.25,
     roughnessMap: brushedTex.roughnessMap,
     bumpMap: brushedTex.bumpMap,
-    bumpScale: 0.000040,
-    anisotropy: 0.72,
+    bumpScale: 0.000052,
+    anisotropy: 0.80,
     anisotropyRotation: Math.PI / 2,
-    envMapIntensity: 1.0,
+    envMapIntensity: 1.15,
   });
 
   // 2. 904L Oystersteel Mirror Polished (flanks, chamfers, crown guards, bezel retaining lip)
   const oystersteelPolished = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#e3e8ee'),
+    color: new THREE.Color('#dce2e9'),
     metalness: 1.0,
-    roughness: 0.06,
-    envMapIntensity: 1.05,
+    roughness: 0.075,
+    envMapIntensity: 1.16,
   });
 
   // 3. 18ct Yellow Gold Polished (warm liquid Rolex Rolesor gold)
   const yellowGoldPolished = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#ebc05a'),
+    color: new THREE.Color('#f2c456'),
     metalness: 1.0,
-    roughness: 0.085,
-    envMapIntensity: 1.06,
+    roughness: 0.070,
+    envMapIntensity: 1.18,
   });
 
   // 4. 18ct Yellow Gold Fluted (crown side grooves & bezel coin valleys)
   const yellowGoldFluted = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#dba93d'),
+    color: new THREE.Color('#e5b240'),
     metalness: 1.0,
-    roughness: 0.15,
-    envMapIntensity: 1.04,
+    roughness: 0.13,
+    envMapIntensity: 1.16,
   });
 
   // 5. Deep Royal Blue Cerachrom Ceramic Bezel Insert with PVD gold graduations
@@ -230,13 +233,13 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     metalnessMap: bezelTex.metalnessMap,
     roughnessMap: bezelTex.roughnessMap,
     bumpMap: bezelTex.bumpMap,
-    bumpScale: 0.00014,
+    bumpScale: 0.00018,
     metalness: 1.0, // modulated by metalnessMap (0.0 ceramic, 1.0 gold marks)
-    roughness: 1.0, // modulated by roughnessMap (~0.05 ceramic, ~0.22 gold)
-    clearcoat: 0.72,
-    clearcoatRoughness: 0.025,
-    reflectivity: 0.84,
-    envMapIntensity: 0.40,
+    roughness: 1.0, // modulated by roughnessMap (~0.04 ceramic, ~0.18 gold)
+    clearcoat: 0.65,
+    clearcoatRoughness: 0.018,
+    reflectivity: 0.88,
+    envMapIntensity: 0.64,
   });
 
   // 6. Royal Blue Sunray Dial (custom radial sunray specular fan shader)
@@ -244,12 +247,12 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     map: dialTex.map,
     roughnessMap: dialTex.roughnessMap,
     bumpMap: dialTex.bumpMap,
-    bumpScale: 0.000032,
-    metalness: 0.64,
-    roughness: 0.24,
-    clearcoat: 0.20,
-    clearcoatRoughness: 0.045,
-    envMapIntensity: 0.42,
+    bumpScale: 0.000042,
+    metalness: 0.62,
+    roughness: 0.20,
+    clearcoat: 0.10,
+    clearcoatRoughness: 0.04,
+    envMapIntensity: 0.50,
   });
 
   // 7. Inner Engraved Rehaut Ring
@@ -257,49 +260,135 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     map: rehautTex,
     metalness: 0.96,
     roughness: 0.14,
-    envMapIntensity: 1.12,
+    envMapIntensity: 1.16,
   });
 
-  // 8. AR-coated Dielectric Sapphire Crystal (IOR 1.76, crisp native resolution, delicate icy bevel glint)
+  // 8. AR-coated Dielectric Sapphire Crystal (IOR 1.76, crisp optical clarity, exploded icy bevel edge)
   const sapphire = new THREE.MeshPhysicalMaterial({
     color: new THREE.Color('#ffffff'),
     metalness: 0.0,
     roughness: 0.0,
     transmission: 0.996,
     ior: 1.76,
-    thickness: 0.00058,
-    specularIntensity: 0.72,
-    clearcoat: 0.64,
-    clearcoatRoughness: 0.015,
-    attenuationColor: new THREE.Color('#7bc0f2'),
-    attenuationDistance: 0.014,
-    envMapIntensity: 0.56,
+    thickness: 0.00075,
+    specularIntensity: 0.34,
+    clearcoat: 0.24,
+    clearcoatRoughness: 0.02,
+    attenuationColor: new THREE.Color('#e6f4ff'),
+    attenuationDistance: 0.85,
+    envMapIntensity: 0.38,
     depthWrite: false,
   });
 
-  // 9. Optical Convex Cyclops Lens (IOR 1.76, calibrated volume refraction thickness for true ~2.1x date magnification)
+  sapphire.customProgramCacheKey = () => 'submariner-sapphire-rim-v2';
+  sapphire.onBeforeCompile = (shader) => {
+    shader.uniforms.uCrystalRimBoost = sharedUniforms.uCrystalRimBoost;
+    shader.vertexShader = shader.vertexShader
+      .replace('#include <common>', `#include <common>\nvarying vec3 vSapphireLocalPos;`)
+      .replace('#include <begin_vertex>', `#include <begin_vertex>\nvSapphireLocalPos = position;`);
+    shader.fragmentShader = shader.fragmentShader
+      .replace(
+        '#include <common>',
+        `#include <common>\nuniform float uCrystalRimBoost;\nvarying vec3 vSapphireLocalPos;`
+      )
+      .replace(
+        '#include <opaque_fragment>',
+        /* glsl */ `
+        if (uCrystalRimBoost > 0.01) {
+          float rNorm = clamp(length(vSapphireLocalPos.xy) / 0.01556, 0.0, 1.0);
+          float bevelBand = smoothstep(0.88, 0.99, rNorm);
+          float faceTint = smoothstep(0.65, 0.98, rNorm) * 0.08 + 0.02;
+          float ndv = clamp(abs(dot(normal, normalize(vViewPosition))), 0.0, 1.0);
+          float fresRim = pow(1.0 - ndv, 2.6);
+          // Crisp optical sapphire bevel edge contrast against #FFFFFF engineering background without milky disc
+          vec3 glassEdgeCol = mix(vec3(0.76, 0.86, 0.95), vec3(0.22, 0.40, 0.60), bevelBand * 0.85 + fresRim * 0.45);
+          outgoingLight = mix(outgoingLight, glassEdgeCol, clamp((faceTint + bevelBand * 0.72 + fresRim * 0.34) * uCrystalRimBoost, 0.0, 0.88));
+        }
+        #include <opaque_fragment>
+        `
+      );
+  };
+
+  // 9. Optical Convex Cyclops Lens (IOR 1.76, AR-coated Snell-law plano-convex ray convergence for ~2.1x date magnification)
   const sapphireCyclops = new THREE.MeshPhysicalMaterial({
     color: new THREE.Color('#ffffff'),
     metalness: 0.0,
     roughness: 0.0,
-    transmission: 0.997,
+    transmission: 0.996,
     ior: 1.76,
-    thickness: 0.0108,
-    specularIntensity: 0.38,
-    clearcoat: 0.62,
-    clearcoatRoughness: 0.01,
+    thickness: 0.0028,
+    specularIntensity: 0.22,
+    clearcoat: 0.16,
+    clearcoatRoughness: 0.015,
     attenuationColor: new THREE.Color('#eef7ff'),
-    attenuationDistance: 0.45,
-    envMapIntensity: 0.34,
+    attenuationDistance: 0.90,
+    envMapIntensity: 0.28,
     depthWrite: false,
   });
 
-  // 10. Chromalight Luminous Inserts (#56CFFF emissive gated strictly to dark phases)
+  sapphireCyclops.customProgramCacheKey = () => 'submariner-cyclops-snell-v5';
+  sapphireCyclops.onBeforeCompile = (shader) => {
+    shader.uniforms.uCrystalRimBoost = sharedUniforms.uCrystalRimBoost;
+    shader.vertexShader = shader.vertexShader
+      .replace(
+        '#include <common>',
+        `#include <common>\nvarying vec3 vCycLocalPos;\nvarying vec3 vCycLocalNormal;\nvarying vec3 vCycCamLocal;`
+      )
+      .replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>\nvCycLocalPos = position;\nvCycLocalNormal = normal;\nvCycCamLocal = (inverse(modelMatrix) * vec4(cameraPosition, 1.0)).xyz;`
+      );
+    const patchedTransmissionPars = THREE.ShaderChunk.transmission_pars_fragment.replace(
+      'vec3 transmissionRay = getVolumeTransmissionRay( n, v, thickness, ior, modelMatrix );',
+      /* glsl */ `
+      // Optical Snell-law ray convergence onto date plane behind Cyclops (~2.1x true optical magnification)
+      vec3 viewLocal = normalize(vCycCamLocal - vCycLocalPos);
+      float radialNorm = length(vec2(vCycLocalPos.x / 0.00265, vCycLocalPos.y / 0.00196));
+      float bevelZone = smoothstep(0.82, 0.99, radialNorm);
+      float frontalWeight = smoothstep(0.30, 0.72, abs(viewLocal.z));
+      // Plano-convex upper optical curvature (effective R_curv ~2.6mm inside lens dome)
+      vec3 domeNorm = normalize(vec3(vCycLocalPos.x * 380.0, vCycLocalPos.y * 380.0, 1.0));
+      vec3 effNorm = normalize(mix(domeNorm, normalize(vCycLocalNormal), bevelZone));
+      vec3 refrLocal = refract(-viewLocal, effNorm, 1.0 / ior);
+      if (length(refrLocal) < 0.01) refrLocal = -viewLocal;
+      float distToDatePlane = (-0.00285 - vCycLocalPos.z) / min(-0.38, refrLocal.z);
+      distToDatePlane = clamp(distToDatePlane, 0.0, 0.0046);
+      vec3 localExit = vCycLocalPos + refrLocal * distToDatePlane;
+      // Keep refracted samples inside crisp 3.22x1.80mm date window from frontal views; smoothly transition at steep grazing angles
+      float maxRx = mix(0.00144, 0.00134, bevelZone);
+      float maxRy = mix(0.00080, 0.00072, bevelZone);
+      vec3 clampedExit = vec3(clamp(localExit.x, -maxRx, maxRx), clamp(localExit.y, -maxRy, maxRy), localExit.z);
+      vec3 grazingExit = vCycLocalPos - viewLocal * 0.0014;
+      vec3 finalExit = mix(grazingExit, clampedExit, frontalWeight);
+      vec3 worldExit = (modelMatrix * vec4(finalExit, 1.0)).xyz;
+      vec3 transmissionRay = worldExit - position;
+      `
+    );
+    shader.fragmentShader = shader.fragmentShader
+      .replace(
+        '#include <common>',
+        `#include <common>\nuniform float uCrystalRimBoost;\nvarying vec3 vCycLocalPos;\nvarying vec3 vCycLocalNormal;\nvarying vec3 vCycCamLocal;`
+      )
+      .replace('#include <transmission_pars_fragment>', patchedTransmissionPars)
+      .replace(
+        '#include <opaque_fragment>',
+        /* glsl */ `
+        float rEdge = length(vec2(vCycLocalPos.x / 0.00265, vCycLocalPos.y / 0.00196));
+        float cycBevel = smoothstep(0.84, 0.99, rEdge);
+        if (uCrystalRimBoost > 0.01) {
+          outgoingLight = mix(outgoingLight, vec3(0.42, 0.60, 0.78), cycBevel * 0.65 * uCrystalRimBoost);
+        }
+        #include <opaque_fragment>
+        `
+      );
+  };
+
+  // 10. Chromalight Luminous Inserts (#56CFFF emissive calibrated so ACESFilmic retains vivid ice-blue hue)
   const chromalight = new THREE.MeshStandardMaterial({
-    color: new THREE.Color('#edf5fc'),
-    emissive: new THREE.Color('#28baff'),
+    color: new THREE.Color('#eef7ff'),
+    emissive: new THREE.Color('#0ca6ff'),
     emissiveIntensity: 0,
-    roughness: 0.26,
+    roughness: 0.24,
     metalness: 0.0,
   });
 
@@ -307,58 +396,57 @@ export function createWatchMaterials(): WatchMaterialLibrary {
   const dateWheel = new THREE.MeshStandardMaterial({
     map: dateTex,
     color: new THREE.Color('#ffffff'),
-    roughness: 0.52,
+    roughness: 0.50,
     metalness: 0.04,
   });
 
   // 12. Black Viton/Rubber Seals & Gaskets
   const gasketRubber = new THREE.MeshStandardMaterial({
-    color: new THREE.Color('#14171c'),
-    roughness: 0.62,
-    metalness: 0.06,
+    color: new THREE.Color('#13161b'),
+    roughness: 0.60,
+    metalness: 0.08,
   });
 
   // 13. Movement Materials (Calibre 3235 representative finish)
   const rhodiumPerlage = new THREE.MeshStandardMaterial({
-    color: new THREE.Color('#cfd6de'),
+    color: new THREE.Color('#d2dae4'),
     bumpMap: moveTex.perlageBump,
-    bumpScale: 0.00007,
-    metalness: 0.96,
-    roughness: 0.24,
-    envMapIntensity: 1.25,
+    bumpScale: 0.00010,
+    metalness: 0.95,
+    roughness: 0.22,
+    envMapIntensity: 1.38,
   });
 
   const rhodiumGeneve = new THREE.MeshStandardMaterial({
     map: moveTex.geneveMap,
     bumpMap: moveTex.geneveBump,
-    bumpScale: 0.00006,
-    metalness: 0.96,
-    roughness: 0.2,
-    envMapIntensity: 1.3,
+    bumpScale: 0.00009,
+    metalness: 0.95,
+    roughness: 0.18,
+    envMapIntensity: 1.40,
   });
 
   const steelMovement = new THREE.MeshStandardMaterial({
-    color: new THREE.Color('#cad2db'),
-    metalness: 0.98,
-    roughness: 0.16,
-    envMapIntensity: 1.3,
+    color: new THREE.Color('#cfd7e0'),
+    metalness: 0.96,
+    roughness: 0.15,
+    envMapIntensity: 1.36,
   });
 
   const gearBrass = new THREE.MeshStandardMaterial({
-    color: new THREE.Color('#deb252'),
-    metalness: 0.98,
-    roughness: 0.14,
-    envMapIntensity: 1.35,
+    color: new THREE.Color('#f0c258'),
+    metalness: 0.96,
+    roughness: 0.13,
+    envMapIntensity: 1.38,
   });
 
   const rubyJewel = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#c20d42'),
-    metalness: 0.05,
-    roughness: 0.06,
-    transmission: 0.52,
-    ior: 1.77,
-    thickness: 0.001,
+    color: new THREE.Color('#bd0b3f'),
+    metalness: 0.08,
+    roughness: 0.05,
     clearcoat: 1.0,
+    clearcoatRoughness: 0.02,
+    reflectivity: 0.92,
   });
 
   const bluedHairspring = new THREE.MeshPhysicalMaterial({

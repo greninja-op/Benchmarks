@@ -67,9 +67,9 @@ export function createDialTextures(): DialTextures {
 
   // Deep royal cobalt sunray base (calibrated so directional lighting & IBL produce rich Submariner blue)
   const radGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, radius);
-  radGrad.addColorStop(0, '#09429c');
-  radGrad.addColorStop(0.45, '#042768');
-  radGrad.addColorStop(0.85, '#021747');
+  radGrad.addColorStop(0, '#0f56c6');
+  radGrad.addColorStop(0.36, '#053287');
+  radGrad.addColorStop(0.76, '#021b54');
   radGrad.addColorStop(1, '#010d2d');
   ctx.fillStyle = radGrad;
   ctx.fillRect(0, 0, size, size);
@@ -77,17 +77,18 @@ export function createDialTextures(): DialTextures {
   // Fine radial sunray metallic striations
   ctx.save();
   ctx.translate(cx, cy);
-  const rayCount = 3600;
+  const rayCount = 4800;
   for (let i = 0; i < rayCount; i++) {
     const a = (i / rayCount) * Math.PI * 2;
     const lobe = Math.pow(Math.cos(a * 2 + 0.48), 2);
+    const lobe2 = Math.pow(Math.sin(a * 4 - 0.35), 2);
     const micro = ((i * 73) % 13) / 13;
-    const alphaLight = (0.04 + lobe * 0.16 + micro * 0.05).toFixed(3);
-    const alphaDark = (0.18 - lobe * 0.08).toFixed(3);
+    const alphaLight = (0.06 + lobe * 0.25 + lobe2 * 0.08 + micro * 0.07).toFixed(3);
+    const alphaDark = (0.26 - lobe * 0.12).toFixed(3);
     ctx.strokeStyle =
       i % 2 === 0
-        ? `rgba(68, 150, 245, ${alphaLight})`
-        : `rgba(1, 8, 24, ${alphaDark})`;
+        ? `rgba(88, 176, 255, ${alphaLight})`
+        : `rgba(1, 7, 22, ${alphaDark})`;
     ctx.lineWidth = 1.15;
     ctx.beginPath();
     ctx.moveTo(0, 0);
@@ -123,18 +124,18 @@ export function createDialTextures(): DialTextures {
   }
   ctx.restore();
 
-  // Upper signature typography
-  drawCoronet(ctx, cx, cy - radius * 0.435, 1.8, '#f2f5fa');
+  // Upper signature typography (positioned cleanly above 10:10 hand sweep)
+  drawCoronet(ctx, cx, cy - radius * 0.472, 1.75, '#f4f7fb');
 
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.fillStyle = '#f4f7fb';
 
-  ctx.font = '600 84px "Bodoni Moda", Georgia, serif';
-  ctx.fillText('R O L E X', cx, cy - radius * 0.308);
+  ctx.font = '600 82px "Bodoni Moda", Georgia, serif';
+  ctx.fillText('R O L E X', cx, cy - radius * 0.352);
 
-  ctx.font = '500 31px "Inter", sans-serif';
-  ctx.fillText('O Y S T E R   P E R P E T U A L   D A T E', cx, cy - radius * 0.238);
+  ctx.font = '500 28px "Inter", sans-serif';
+  ctx.fillText('O Y S T E R   P E R P E T U A L   D A T E', cx, cy - radius * 0.282);
 
   // Lower signature typography
   ctx.font = '600 45px "Inter", sans-serif';
@@ -209,16 +210,16 @@ export function createBezelTextures(): BezelTextures {
 
   // Deep glossy royal cobalt Cerachrom (matches PDF pages 1, 4, 6, 17)
   const bg = aCtx.createRadialGradient(cx, cy, rInner, cx, cy, rOuter);
-  bg.addColorStop(0, '#031747');
-  bg.addColorStop(0.5, '#062c75');
-  bg.addColorStop(1, '#021238');
+  bg.addColorStop(0, '#032066');
+  bg.addColorStop(0.5, '#063896');
+  bg.addColorStop(1, '#02174c');
   aCtx.fillStyle = bg;
   aCtx.fillRect(0, 0, size, size);
 
-  // Dielectric ceramic = zero metalness (#000000), mirror polish (#0d0d0d), proud surface (#ebebeb)
+  // Dielectric ceramic = zero metalness (#000000), mirror polish (#0a0a0a), proud surface (#ebebeb)
   mCtx.fillStyle = '#000000';
   mCtx.fillRect(0, 0, size, size);
-  rCtx.fillStyle = '#0d0d0d';
+  rCtx.fillStyle = '#0a0a0a';
   rCtx.fillRect(0, 0, size, size);
   bCtx.fillStyle = '#ebebeb';
   bCtx.fillRect(0, 0, size, size);
@@ -228,14 +229,14 @@ export function createBezelTextures(): BezelTextures {
     mCtx.save();
     rCtx.save();
     bCtx.save();
-    aCtx.fillStyle = '#ebb950';
-    aCtx.strokeStyle = '#ebb950';
+    aCtx.fillStyle = '#f2c75e';
+    aCtx.strokeStyle = '#f2c75e';
     mCtx.fillStyle = '#ffffff';
     mCtx.strokeStyle = '#ffffff';
-    rCtx.fillStyle = '#383838';
-    rCtx.strokeStyle = '#383838';
-    bCtx.fillStyle = '#3c3c3c';
-    bCtx.strokeStyle = '#3c3c3c';
+    rCtx.fillStyle = '#2e2e2e';
+    rCtx.strokeStyle = '#2e2e2e';
+    bCtx.fillStyle = '#323232';
+    bCtx.strokeStyle = '#323232';
 
     drawFn(aCtx);
     drawFn(mCtx);
@@ -252,21 +253,21 @@ export function createBezelTextures(): BezelTextures {
   drawMark((ctx) => {
     ctx.translate(cx, cy - rMid);
     ctx.beginPath();
-    ctx.moveTo(0, 68);
-    ctx.lineTo(-64, -54);
-    ctx.lineTo(64, -54);
+    ctx.moveTo(0, 86);
+    ctx.lineTo(-82, -68);
+    ctx.lineTo(82, -68);
     ctx.closePath();
     ctx.fill();
   });
 
-  // Restore blue ceramic interior of 12 o'clock triangle leaving crisp gold outline
+  // Restore blue ceramic interior of 12 o'clock triangle leaving crisp bold gold outline centered around pip
   aCtx.save();
   aCtx.translate(cx, cy - rMid);
-  aCtx.fillStyle = '#052668';
+  aCtx.fillStyle = '#042874';
   aCtx.beginPath();
-  aCtx.moveTo(0, 48);
-  aCtx.lineTo(-45, -40);
-  aCtx.lineTo(45, -40);
+  aCtx.moveTo(0, 58);
+  aCtx.lineTo(-54, -46);
+  aCtx.lineTo(54, -46);
   aCtx.closePath();
   aCtx.fill();
   aCtx.restore();
@@ -275,20 +276,20 @@ export function createBezelTextures(): BezelTextures {
   mCtx.translate(cx, cy - rMid);
   mCtx.fillStyle = '#000000';
   mCtx.beginPath();
-  mCtx.moveTo(0, 48);
-  mCtx.lineTo(-45, -40);
-  mCtx.lineTo(45, -40);
+  mCtx.moveTo(0, 58);
+  mCtx.lineTo(-54, -46);
+  mCtx.lineTo(54, -46);
   mCtx.closePath();
   mCtx.fill();
   mCtx.restore();
 
   rCtx.save();
   rCtx.translate(cx, cy - rMid);
-  rCtx.fillStyle = '#101010';
+  rCtx.fillStyle = '#0d0d0d';
   rCtx.beginPath();
-  rCtx.moveTo(0, 48);
-  rCtx.lineTo(-45, -40);
-  rCtx.lineTo(45, -40);
+  rCtx.moveTo(0, 58);
+  rCtx.lineTo(-54, -46);
+  rCtx.lineTo(54, -46);
   rCtx.closePath();
   rCtx.fill();
   rCtx.restore();
@@ -365,11 +366,11 @@ export function createDateDiscTexture(): THREE.CanvasTexture {
 
   // Exact 10.2 mm radius matching date window center (0.0102 / 0.0135 * 0.485 = 0.3664)
   const rText = size * 0.3664;
-  ctx.fillStyle = '#0b0e14';
+  ctx.fillStyle = '#0a0d12';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  // Crisp Rolex-proportioned numeral (84px on 2048px disc -> cleanly centered with ample margin inside 1.85mm window)
-  ctx.font = '600 84px "Inter", sans-serif';
+  // Crisp Rolex-proportioned numeral filling ~74% of 1.82mm aperture height (104px on 2048px disc)
+  ctx.font = '600 104px "Inter", sans-serif';
 
   for (let day = 1; day <= 31; day++) {
     const offsetSteps = (day - 28 + 31) % 31;
@@ -437,8 +438,8 @@ export function createBrushedSteelMaps(): {
 
   // Fine directional linear satin brushing (along lug / Oyster bracelet link axis)
   for (let x = 0; x < size; x++) {
-    const wave = Math.sin(x * 0.65) * 8 + Math.cos(x * 1.9) * 6;
-    const v = Math.max(36, Math.min(110, Math.round(62 + wave + ((x * 53 + (x % 7) * 19) % 28))));
+    const wave = Math.sin(x * 0.65) * 12 + Math.cos(x * 1.9) * 9;
+    const v = Math.max(42, Math.min(138, Math.round(74 + wave + ((x * 53 + (x % 7) * 19) % 34))));
     ctx.fillStyle = `rgb(${v},${v},${v})`;
     ctx.fillRect(x, 0, 1, size);
   }
@@ -496,10 +497,10 @@ export function createMovementMaps(): {
   const sw = gSize / stripeCount;
   for (let i = 0; i < stripeCount; i++) {
     const grad = gCtx.createLinearGradient(i * sw, 0, (i + 1) * sw, 0);
-    grad.addColorStop(0, '#8d96a2');
-    grad.addColorStop(0.35, '#dce2ea');
-    grad.addColorStop(0.75, '#b6c0cc');
-    grad.addColorStop(1, '#7f8995');
+    grad.addColorStop(0, '#6c7684');
+    grad.addColorStop(0.32, '#e4eaf2');
+    grad.addColorStop(0.74, '#aab5c4');
+    grad.addColorStop(1, '#606a78');
     gCtx.fillStyle = grad;
     gCtx.fillRect(i * sw, 0, sw, gSize);
   }

@@ -101,20 +101,17 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   }
   dUv.needsUpdate = true;
 
-  // Fine gold chamfered surround around 3 o'clock date aperture
+  // Recessed beveled inner step around 3 o'clock date aperture (no yellow gold frame on 126613LB dial)
   const dfOuter = new THREE.Shape();
-  roundedRectPath(dfOuter, 0.0102, 0, 0.00368, 0.00224, 0.00022, false);
+  roundedRectPath(dfOuter, 0.0102, 0, 0.00342, 0.00198, 0.00020, false);
   const dfInner = new THREE.Path();
   roundedRectPath(dfInner, 0.0102, 0, 0.00322, 0.00180, 0.00016, true);
   dfOuter.holes.push(dfInner);
   const dateFrameGold = new THREE.ExtrudeGeometry(dfOuter, {
-    depth: 0.00018,
-    bevelEnabled: true,
-    bevelSize: 0.00006,
-    bevelThickness: 0.00006,
-    bevelSegments: 2,
+    depth: 0.00024,
+    bevelEnabled: false,
   });
-  dateFrameGold.translate(0, 0, 0.00038);
+  dateFrameGold.translate(0, 0, 0.00012);
 
   // 2. Applied 18ct Gold Hour Markers & Chromalight Lume Inserts
   const goldSurrounds: THREE.BufferGeometry[] = [];
@@ -408,28 +405,26 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   secondsHandLume.rotateX(Math.PI / 2);
   secondsHandLume.translate(0, 0.0098, 0.00008);
 
-  // 4. Flat Beveled Sapphire Crystal (authentic 0.84mm optical profile with crisp multi-step edge bevel)
+  // 4. Flat Beveled Sapphire Crystal (authentic 0.96mm optical profile rising slightly above bezel with crisp chamfer)
   const crysPts: THREE.Vector2[] = [
-    new THREE.Vector2(0.0, -0.00042),
-    new THREE.Vector2(0.01540, -0.00042),
-    new THREE.Vector2(0.01556, -0.00015),
-    new THREE.Vector2(0.01556, 0.00018),
-    new THREE.Vector2(0.01532, 0.00035),
-    new THREE.Vector2(0.01504, 0.00042),
-    new THREE.Vector2(0.0, 0.00042),
+    new THREE.Vector2(0.0, -0.00046),
+    new THREE.Vector2(0.01540, -0.00046),
+    new THREE.Vector2(0.01556, -0.00012),
+    new THREE.Vector2(0.01556, 0.00024),
+    new THREE.Vector2(0.01530, 0.00042),
+    new THREE.Vector2(0.01500, 0.00050),
+    new THREE.Vector2(0.0, 0.00050),
   ];
   const crystal = new THREE.LatheGeometry(crysPts, 128);
   crystal.rotateX(Math.PI / 2);
 
-  // 5. Optical Convex Cyclops Lens (5.6mm x 4.2mm parametric polar-ring spherical cap)
-  // Using a dense radial superellipse grid gives analytical smooth spherical-cap normals
-  // so WebGL2 MeshPhysicalMaterial transmission magnifies the date cleanly (~2.1x) without double-image artifacts.
-  const cycRx = 0.00282;
-  const cycRy = 0.00210;
+  // 5. Optical Convex Cyclops Lens (5.3mm x 3.9mm parametric polar-ring spherical cap)
+  const cycRx = 0.00265;
+  const cycRy = 0.00196;
   const cycRMax = Math.hypot(cycRx, cycRy);
   const cycSphereR = 0.0046;
   const cycRimZ = 0.00012;
-  const cycPeakH = 0.00066;
+  const cycPeakH = 0.00062;
 
   const angSegs = 72;
   const radSegs = 22;

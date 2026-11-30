@@ -113,8 +113,8 @@ describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () 
   it('Phase 08 keeps watch completely dry above water plane with visible air gap before p=0.80', () => {
     const preDive = evaluateTimeline(0.80, 0, 1);
     expect(preDive.waterVisible).toBe(true);
-    // Watch bottom = watchPosition.y - 0.045
-    const lowestBraceletY = preDive.watchPosition[1] - 0.045;
+    // Watch bottom = watchPosition.y - 0.039 (78mm full bracelet half-height)
+    const lowestBraceletY = preDive.watchPosition[1] - 0.039;
     expect(lowestBraceletY).toBeGreaterThan(preDive.waterSurfaceY + 0.01);
     expect(preDive.impactProgress).toBe(0);
     expect(preDive.bubbleDensity).toBe(0);
@@ -129,12 +129,12 @@ describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () 
     const finale = evaluateTimeline(1.0, 0, 1);
     const finaleTick = evaluateTimeline(1.0, 2.0, 1);
 
-    expect(contact.watchPosition[1] - 0.045).toBeCloseTo(contact.waterSurfaceY, 3);
+    expect(contact.watchPosition[1] - 0.039).toBeCloseTo(contact.waterSurfaceY, 3);
     expect(partial.watchPosition[1]).toBeGreaterThan(partial.waterSurfaceY - 0.01);
-    expect(partial.watchPosition[1] - 0.045).toBeLessThan(partial.waterSurfaceY);
-    expect(immersed.watchPosition[1] + 0.048).toBeLessThan(immersed.waterSurfaceY - 0.015);
-    expect(depth.watchPosition[1] + 0.048).toBeLessThan(depth.waterSurfaceY - 0.04);
-    expect(finale.watchPosition[1] + 0.048).toBeLessThan(finale.waterSurfaceY - 0.08);
+    expect(partial.watchPosition[1] - 0.039).toBeLessThan(partial.waterSurfaceY);
+    expect(immersed.watchPosition[1] + 0.039).toBeLessThan(immersed.waterSurfaceY - 0.015);
+    expect(depth.watchPosition[1] + 0.039).toBeLessThan(depth.waterSurfaceY - 0.04);
+    expect(finale.watchPosition[1] + 0.039).toBeLessThan(finale.waterSurfaceY - 0.08);
     expect(depth.depthRatingOpacity).toBeGreaterThan(0.8);
     expect(finale.finaleTitleOpacity).toBeGreaterThan(0.9);
     expect(finale.bubbleDensity).toBe(0);

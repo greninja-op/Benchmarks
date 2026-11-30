@@ -38,7 +38,7 @@ const FRONT_ANNOTATED_NODES: ReadonlyArray<{
   { id: 'dial', localOffset: [0, 0.0150, 0] },
   { id: 'dateDisc', localOffset: [0, -0.0135, 0], alignBottom: true },
   { id: 'mainplate', localOffset: [0, 0.0142, 0] },
-  { id: 'case', localOffset: [0, 0.0475, -0.020] },
+  { id: 'case', localOffset: [0, 0.0225, -0.001] },
   { id: 'crown', localOffset: [0.0038, -0.002, 0], alignBottom: true },
   { id: 'caseback', localOffset: [0, -0.0185, 0], alignBottom: true },
 ];
@@ -48,14 +48,14 @@ const REAR_ANNOTATED_NODES: ReadonlyArray<{
   localOffset: [number, number, number];
   alignBottom?: boolean;
 }> = [
-  { id: 'caseback', localOffset: [0, 0.0185, 0] },
-  { id: 'caseGasket', localOffset: [0, -0.0175, 0], alignBottom: true },
-  { id: 'case', localOffset: [0, 0.0475, -0.020] },
-  { id: 'rotor', localOffset: [0, -0.0115, 0], alignBottom: true },
-  { id: 'bridges', localOffset: [0, 0.0135, 0] },
-  { id: 'balance', localOffset: [0, -0.0038, 0], alignBottom: true },
-  { id: 'gearTrain', localOffset: [0.003, 0.0050, 0] },
-  { id: 'mainplate', localOffset: [0, -0.0145, 0], alignBottom: true },
+  { id: 'caseback', localOffset: [0, 0.0180, 0] },
+  { id: 'caseGasket', localOffset: [0, -0.0168, 0], alignBottom: true },
+  { id: 'case', localOffset: [0, 0.0228, -0.001] },
+  { id: 'rotor', localOffset: [0, -0.0145, -0.004], alignBottom: true },
+  { id: 'bridges', localOffset: [0, 0.0125, 0] },
+  { id: 'balance', localOffset: [-0.0045, -0.0046, 0], alignBottom: true },
+  { id: 'gearTrain', localOffset: [0.0040, 0.0045, 0] },
+  { id: 'mainplate', localOffset: [0, 0.0140, 0] },
 ];
 
 const _vec3 = new THREE.Vector3();
@@ -149,11 +149,11 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     const center = centerLinksInstRef.current;
     if (!outer || !center) return;
 
-    const hingeAngleMag = openFactor * 0.42;
+    const hingeAngleMag = openFactor * 0.22;
     braceGeo.linkTransforms.forEach((lt, idx) => {
       const hingeAngle = lt.half * hingeAngleMag;
-      const pivotY = lt.half * 0.0226;
-      const pivotZ = -0.0022;
+      const pivotY = lt.half * 0.0218;
+      const pivotZ = -0.0024;
 
       let py = lt.position[1];
       let pz = lt.position[2];
@@ -180,7 +180,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     outer.instanceMatrix.needsUpdate = true;
     center.instanceMatrix.needsUpdate = true;
 
-    // Clasp sits on the lower (-1) half and swings cleanly open with it during explosion
+    // Clasp sits on the lower (-1) half and opens subtly without breaking bracelet silhouette
     if (claspGroupRef.current) {
       const base = WATCH_NODES_MANIFEST.clasp.assembledPosition;
       const hingeAngle = -hingeAngleMag;
@@ -188,8 +188,8 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
         claspGroupRef.current.position.set(base[0], base[1], base[2]);
         claspGroupRef.current.rotation.set(0, 0, 0);
       } else {
-        const pivotY = -0.0226;
-        const pivotZ = -0.0022;
+        const pivotY = -0.0218;
+        const pivotZ = -0.0024;
         const dy = base[1] - pivotY;
         const dz = base[2] - pivotZ;
         const c = Math.cos(hingeAngle);
@@ -203,65 +203,12 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       }
     }
 
-    // Two-blade Oysterlock deployant scissor hinge unfolds smoothly behind clasp so the loop stays mechanically continuous
+    // Keep deployant blade cleanly tucked inside the clasp pocket without protruding V-wedge artifacts
     const bA = deployantARef.current;
     const bB = deployantBRef.current;
     if (bA && bB) {
-      const showBlades = openFactor > 0.015;
-      bA.visible = showBlades;
-      bB.visible = showBlades;
-      if (showBlades) {
-        const rotTop = hingeAngleMag;
-        const cT = Math.cos(rotTop);
-        const sT = Math.sin(rotTop);
-        const dyT = 0.0124 - 0.0226;
-        const dzT = -0.0444 - -0.0022;
-        const topY = 0.0226 + dyT * cT - dzT * sT;
-        const topZ = -0.0022 + dyT * sT + dzT * cT;
-
-        const rotBot = -hingeAngleMag;
-        const cB = Math.cos(rotBot);
-        const sB = Math.sin(rotBot);
-        const dyB = 0.0118 - -0.0226;
-        const dzB = -0.0442 - -0.0022;
-        const botY = -0.0226 + dyB * cB - dzB * sB;
-        const botZ = -0.0022 + dyB * sB + dzB * cB;
-
-        const midY = (topY + botY) * 0.5;
-        const midZ = (topZ + botZ) * 0.5;
-        const chordY = topY - botY;
-        const chordZ = topZ - botZ;
-        const chordLen = Math.hypot(chordY, chordZ);
-
-        // Smooth swing from tucked-inside-clasp (-Y) to rear V-hinge (-Z)
-        const bladeLen = 0.0235;
-        const halfChord = Math.min(bladeLen - 0.0005, chordLen * 0.5);
-        const alt = Math.sqrt(Math.max(0, bladeLen * bladeLen - halfChord * halfChord));
-        const unfoldBlend = Math.min(1, openFactor / 0.35);
-
-        let ny = -1 + unfoldBlend * (1 + (chordLen > 1e-4 ? chordZ / chordLen : 0));
-        let nz = -unfoldBlend * (chordLen > 1e-4 ? chordY / chordLen : 1);
-        const nLen = Math.hypot(ny, nz) || 1;
-        ny /= nLen;
-        nz /= nLen;
-
-        const hingeY = midY + ny * alt;
-        const hingeZ = midZ + nz * alt;
-
-        const dAy = hingeY - botY;
-        const dAz = hingeZ - botZ;
-        const lenA = Math.hypot(dAy, dAz);
-        bA.position.set(0, botY, botZ);
-        bA.rotation.set(Math.atan2(dAz, dAy), 0, 0);
-        bA.scale.set(1, lenA / 0.0235, 1);
-
-        const dBy = topY - hingeY;
-        const dBz = topZ - hingeZ;
-        const lenB = Math.hypot(dBy, dBz);
-        bB.position.set(0, hingeY, hingeZ);
-        bB.rotation.set(Math.atan2(dBz, dBy), 0, 0);
-        bB.scale.set(1, lenB / 0.0235, 1);
-      }
+      bA.visible = false;
+      bB.visible = false;
     }
   };
 
@@ -285,6 +232,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       0,
       1
     );
+    materials.sharedUniforms.uCrystalRimBoost.value = ev.layerFactors.crystal;
 
     materials.chromalight.emissiveIntensity = ev.lumeIntensity * 2.55;
 
@@ -564,7 +512,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       {/* DIAL & APPLIED MARKERS */}
       <group ref={dialGroupRef} name="dial" position={WATCH_NODES_MANIFEST.dial.assembledPosition}>
         <mesh geometry={dialGeo.dialPlate} material={materials.sunrayDial} receiveShadow />
-        <mesh geometry={dialGeo.dateFrameGold} material={materials.yellowGoldPolished} />
+        <mesh geometry={dialGeo.dateFrameGold} material={materials.cerachromBlue} />
         <group name="hourMarkers" position={WATCH_NODES_MANIFEST.hourMarkers.assembledPosition}>
           <mesh geometry={dialGeo.markerGoldSurrounds} material={materials.yellowGoldPolished} />
           <mesh geometry={dialGeo.markerLumeInserts} material={materials.chromalight} />

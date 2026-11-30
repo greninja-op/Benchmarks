@@ -68,15 +68,15 @@ export function createCrownGeometries(): CrownGeometries {
   knurl.rotateY(Math.PI / 2);
   knurl.translate(-0.0008, 0, 0);
 
-  // Inner tapered collar & cleanly domed outer plateau (split flat face ring prevents pole artifacts)
+  // Inner tapered collar & cleanly chamfered outer face plateau
   const capPts: THREE.Vector2[] = [
     new THREE.Vector2(0.0018, -0.0017),
     new THREE.Vector2(0.0028, -0.0015),
     new THREE.Vector2(0.00338, -0.0009),
     new THREE.Vector2(0.00346, 0.00125),
-    new THREE.Vector2(0.00305, 0.00168),
-    new THREE.Vector2(0.00245, 0.00182),
-    new THREE.Vector2(0.0, 0.00188),
+    new THREE.Vector2(0.00315, 0.00166),
+    new THREE.Vector2(0.00265, 0.00178),
+    new THREE.Vector2(0.0, 0.00182),
   ];
   const capDome = new THREE.LatheGeometry(capPts, 64);
   capDome.rotateZ(-Math.PI / 2);
@@ -87,51 +87,56 @@ export function createCrownGeometries(): CrownGeometries {
 
   // 2. Sculpted 3D Raised Coronet + 3 Triplock Dots on Crown Outer Face (+X)
   const emblemParts: THREE.BufferGeometry[] = [];
-  const ring = new THREE.TorusGeometry(0.00062, 0.00011, 12, 28);
+  const ring = new THREE.TorusGeometry(0.00084, 0.00015, 14, 32);
   ring.scale(1.0, 0.34, 1.0);
-  ring.translate(0, -0.00056, 0);
+  ring.translate(0, -0.00062, 0);
   emblemParts.push(ring);
 
   const angles = [-0.46, -0.23, 0, 0.23, 0.46];
-  const lengths = [0.00126, 0.00150, 0.00166, 0.00150, 0.00126];
+  const lengths = [0.00168, 0.00202, 0.00222, 0.00202, 0.00168];
   angles.forEach((ang, idx) => {
     const len = lengths[idx]!;
-    const pGeo = new THREE.CylinderGeometry(0.000075, 0.000135, len, 10);
+    const pGeo = new THREE.CylinderGeometry(0.000105, 0.000175, len, 12);
     pGeo.translate(0, len * 0.5, 0);
     pGeo.rotateZ(-ang);
-    pGeo.translate(Math.sin(ang) * 0.00036, -0.00048, 0);
+    pGeo.translate(Math.sin(ang) * 0.00046, -0.00052, 0);
     emblemParts.push(pGeo);
 
-    const tip = new THREE.SphereGeometry(0.00015, 14, 10);
+    const tip = new THREE.SphereGeometry(0.00019, 16, 12);
     tip.translate(
-      Math.sin(ang) * (0.00036 + len),
-      -0.00048 + Math.cos(ang) * len,
+      Math.sin(ang) * (0.00046 + len),
+      -0.00052 + Math.cos(ang) * len,
       0
     );
     emblemParts.push(tip);
   });
 
   // 3 Triplock dots below coronet (equal sized for 18 ct yellow gold Triplock crown)
-  [-0.00062, 0, 0.00062].forEach((dx) => {
-    const dot = new THREE.SphereGeometry(0.000135, 14, 10);
-    dot.translate(dx, -0.00124, 0);
+  [-0.00082, 0, 0.00082].forEach((dx) => {
+    const dot = new THREE.SphereGeometry(0.00018, 16, 12);
+    dot.translate(dx, -0.00152, 0);
     emblemParts.push(dot);
   });
 
   const crownFaceEmblem = mergeList(emblemParts);
   emblemParts.forEach((g) => g.dispose());
   crownFaceEmblem.rotateY(Math.PI / 2);
-  crownFaceEmblem.translate(0.00182, 0.00014, 0);
+  // Orient coronet upright toward dial (+Z) on Phase 01 hero and cleanly sculpted on Phase 03
+  crownFaceEmblem.translate(0.00184, 0.00018, 0);
 
-  // 3. Threaded Steel Crown Tube (exposed during unscrewing & pull)
+  // 3. Precision CNC-Threaded Steel Crown Tube (exposed during unscrewing & pull)
   const tubeParts: THREE.BufferGeometry[] = [];
-  const tubeCore = new THREE.CylinderGeometry(0.00175, 0.00175, 0.0046, 36);
+  const tubeCore = new THREE.CylinderGeometry(0.00168, 0.00168, 0.0046, 40);
   tubeCore.rotateZ(-Math.PI / 2);
   tubeParts.push(tubeCore);
-  for (let i = 0; i < 9; i++) {
-    const rib = new THREE.TorusGeometry(0.00182, 0.000085, 12, 36);
+  const collar = new THREE.CylinderGeometry(0.00192, 0.00202, 0.00075, 40);
+  collar.rotateZ(-Math.PI / 2);
+  collar.translate(-0.0017, 0, 0);
+  tubeParts.push(collar);
+  for (let i = 0; i < 14; i++) {
+    const rib = new THREE.TorusGeometry(0.00176, 0.000052, 10, 40);
     rib.rotateY(Math.PI / 2);
-    rib.translate(-0.00155 + i * 0.00033, 0, 0);
+    rib.translate(-0.00115 + i * 0.00021, 0, 0);
     tubeParts.push(rib);
   }
   const tubeThreaded = mergeList(tubeParts);
@@ -149,10 +154,10 @@ export function createCrownGeometries(): CrownGeometries {
   const stem = new THREE.LatheGeometry(stemPts, 24);
   stem.rotateZ(-Math.PI / 2);
 
-  // 5. Three Triplock O-Ring Seals along tube/stem
+  // 5. Three Seated Triplock Viton O-Ring Seals along tube/stem
   const sealParts: THREE.BufferGeometry[] = [];
-  [-0.0009, 0.0002, 0.0012].forEach((sx) => {
-    const oRing = new THREE.TorusGeometry(0.00188, 0.00018, 14, 36);
+  [-0.0008, 0.0003, 0.0013].forEach((sx) => {
+    const oRing = new THREE.TorusGeometry(0.00178, 0.00011, 14, 36);
     oRing.rotateY(Math.PI / 2);
     oRing.translate(sx, 0, 0);
     sealParts.push(oRing);

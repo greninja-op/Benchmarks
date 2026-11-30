@@ -177,15 +177,15 @@ export const OverlayUI: React.FC<OverlayUIProps> = ({
   const topLum = hexLuminance(ev.bgTopColor);
   const botLum = hexLuminance(ev.bgBottomColor);
   const isDarkBg =
-    topLum < 0.36 ||
+    topLum < 0.28 ||
     ev.environmentMode === 'BLUE_OPTICS' ||
     ev.environmentMode === 'NAVY_CROWN' ||
     ev.environmentMode === 'UNDERWATER_OCEAN' ||
     ev.p >= 0.84;
 
   // Bottom-left caption sits over the dark water zone once water plane enters (p >= 0.765) or whenever lower studio darkens
-  const captionOnDark = isDarkBg || botLum < 0.36 || ev.p >= 0.765;
-  const navOnDark = isDarkBg || (topLum + botLum) * 0.5 < 0.36 || ev.p >= 0.81;
+  const captionOnDark = isDarkBg || botLum < 0.28 || ev.p >= 0.765;
+  const navOnDark = isDarkBg || (topLum + botLum) * 0.5 < 0.28 || ev.p >= 0.81;
 
   const inkColor = isDarkBg ? 'var(--text-ivory)' : 'var(--text-dark)';
   const captionInk = captionOnDark ? 'var(--text-ivory)' : 'var(--text-dark)';

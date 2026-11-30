@@ -11,22 +11,22 @@ export interface BezelGeometries {
 
 export function createBezelGeometries(): BezelGeometries {
   // 1. 120-Tooth Authentic Tapered & Scalloped 18ct Yellow Gold Submariner Bezel Ring
-  // Sculpted 3D loft with inward taper toward the Cerachrom insert and rounded concave finger-grip scallops.
+  // Smooth rounded coin-edge finger-grip scallops matching Submariner 126613LB reference.
   const fluteCount = 120;
-  const stepsPerFlute = 6;
+  const stepsPerFlute = 8;
   const segsAng = fluteCount * stepsPerFlute;
 
   // Cross-section rings: [radiusBase, z, scallopDepthFactor]
-  // Inner bore wall -> bottom chamfer -> sloped scalloped outer grip -> top bezel shoulder -> inner seat
+  // Inner bore wall -> bottom chamfer -> rounded scalloped outer grip -> top bezel shoulder -> inner seat
   const ringProfile: Array<[number, number, number]> = [
     [0.01820, -0.00022, 0.0],
-    [0.01978, -0.00022, 0.15],
-    [0.02042, -0.00004, 0.72],
-    [0.02054,  0.00028, 1.00],
-    [0.02032,  0.00064, 0.92],
-    [0.01982,  0.00086, 0.45],
-    [0.01930,  0.00090, 0.0],
-    [0.01820,  0.00086, 0.0],
+    [0.01980, -0.00022, 0.12],
+    [0.02038, -0.00002, 0.65],
+    [0.02052,  0.00028, 1.00],
+    [0.02034,  0.00062, 0.90],
+    [0.01986,  0.00084, 0.35],
+    [0.01928,  0.00088, 0.0],
+    [0.01820,  0.00084, 0.0],
   ];
 
   const kPositions: number[] = [];
@@ -39,9 +39,9 @@ export function createBezelGeometries(): BezelGeometries {
     const cos = Math.cos(theta);
     const sin = Math.sin(theta);
     const frac = (ia % stepsPerFlute) / stepsPerFlute;
-    // Concave scalloped groove: smooth circular notch flanked by softly rounded polished gold ridges
+    // Smooth sinusoidal concave finger scallop with rounded polished crests (never sharp sawteeth)
     const groove = 0.5 - 0.5 * Math.cos(frac * Math.PI * 2);
-    const notch = Math.pow(groove, 0.75) * 0.00062;
+    const notch = Math.pow(groove, 1.05) * 0.00038;
 
     for (let ir = 0; ir < rpLen; ir++) {
       const [baseR, z, depthFac] = ringProfile[ir]!;
@@ -129,9 +129,9 @@ export function createBezelGeometries(): BezelGeometries {
   cerachromInsert.setIndex(indices);
   cerachromInsert.computeVertexNormals();
 
-  // 3. 12 o'clock Gold Pip Collar & Luminous Chromalight Pearl (compact, cleanly centered inside triangle)
-  const pipGoldFrame = new THREE.TorusGeometry(0.00054, 0.00011, 14, 32);
-  const pipLumePearl = new THREE.SphereGeometry(0.00048, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.58);
+  // 3. 12 o'clock Gold Pip Collar & Luminous Chromalight Pearl (proportioned to fill triangle neatly per PDF p.6)
+  const pipGoldFrame = new THREE.TorusGeometry(0.00072, 0.00013, 16, 36);
+  const pipLumePearl = new THREE.SphereGeometry(0.00064, 28, 18, 0, Math.PI * 2, 0, Math.PI * 0.58);
   pipLumePearl.rotateX(Math.PI / 2);
 
   return {
