@@ -408,46 +408,112 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   secondsHandLume.rotateX(Math.PI / 2);
   secondsHandLume.translate(0, 0.0098, 0.00008);
 
-  // 4. Flat Beveled Sapphire Crystal (authentic 0.84mm optical profile)
+  // 4. Flat Beveled Sapphire Crystal (authentic 0.84mm optical profile with crisp multi-step edge bevel)
   const crysPts: THREE.Vector2[] = [
     new THREE.Vector2(0.0, -0.00042),
-    new THREE.Vector2(0.01542, -0.00042),
+    new THREE.Vector2(0.01540, -0.00042),
+    new THREE.Vector2(0.01556, -0.00015),
     new THREE.Vector2(0.01556, 0.00018),
-    new THREE.Vector2(0.01508, 0.00042),
+    new THREE.Vector2(0.01532, 0.00035),
+    new THREE.Vector2(0.01504, 0.00042),
     new THREE.Vector2(0.0, 0.00042),
   ];
-  const crystal = new THREE.LatheGeometry(crysPts, 96);
+  const crystal = new THREE.LatheGeometry(crysPts, 128);
   crystal.rotateX(Math.PI / 2);
 
-  // 5. Broad Flush-Mounted Convex Cyclops Lens (6.4mm x 4.7mm smooth parabolic lens dome)
-  // Smooth gentle dome curvature avoids cliff-edge lateral UV tearing while magnifying date cleanly
-  const cyclopsShape = new THREE.Shape();
-  roundedRectPath(cyclopsShape, 0, 0, 0.0061, 0.0044, 0.00125, false);
-  const cyclops = new THREE.ExtrudeGeometry(cyclopsShape, {
-    depth: 0.00003,
-    bevelEnabled: true,
-    bevelSegments: 8,
-    steps: 1,
-    bevelSize: 0.00020,
-    bevelThickness: 0.00014,
-    curveSegments: 32,
-  });
-  const cPos = cyclops.attributes.position!;
-  for (let i = 0; i < cPos.count; i++) {
-    const z = cPos.getZ(i);
-    if (z > 0.00002) {
-      const x = cPos.getX(i) / 0.00325;
-      const y = cPos.getY(i) / 0.00240;
-      const r2 = Math.min(1.0, x * x + y * y);
-      // Smooth cosine/parabolic optical cap profile
-      const dome = Math.pow(Math.max(0, 1.0 - r2), 0.92) * 0.00038;
-      cPos.setZ(i, z + dome);
-    } else if (z < 0) {
-      cPos.setZ(i, 0);
+  // 5. Optical Convex Cyclops Lens (5.6mm x 4.2mm parametric polar-ring spherical cap)
+  // Using a dense radial superellipse grid gives analytical smooth spherical-cap normals
+  // so WebGL2 MeshPhysicalMaterial transmission magnifies the date cleanly (~2.1x) without double-image artifacts.
+  const cycRx = 0.00282;
+  const cycRy = 0.00210;
+  const cycRMax = Math.hypot(cycRx, cycRy);
+  const cycSphereR = 0.0046;
+  const cycRimZ = 0.00012;
+  const cycPeakH = 0.00066;
+
+  const angSegs = 72;
+  const radSegs = 22;
+  const cPositions: number[] = [];
+  const cNormals: number[] = [];
+  const cUvs: number[] = [];
+  const cIndices: number[] = [];
+
+  const evalRoundedRectBoundary = (theta: number): [number, number] => {
+    const c = Math.cos(theta);
+    const s = Math.sin(theta);
+    // Smooth squircle/rounded-rectangle boundary matching Rolex Cyclops silhouette
+    const p = 3.2;
+    const denom = Math.pow(Math.pow(Math.abs(c), p) + Math.pow(Math.abs(s), p), 1 / p);
+    return [(c / denom) * cycRx, (s / denom) * cycRy];
+  };
+
+  // Top optical dome + smooth perimeter bevel
+  cPositions.push(0, 0, cycRimZ + cycPeakH);
+  cNormals.push(0, 0, 1);
+  cUvs.push(0.5, 0.5);
+
+  for (let ir = 1; ir <= radSegs; ir++) {
+    const t = ir / radSegs; // 0..1
+    const isBevel = t > 0.90;
+    const domeT = isBevel ? 0.90 : t;
+    const bevelT = isBevel ? (t - 0.90) / 0.10 : 0;
+
+    for (let ia = 0; ia <= angSegs; ia++) {
+      const theta = (ia / angSegs) * Math.PI * 2;
+      const [bx, by] = evalRoundedRectBoundary(theta);
+      const scaleR = isBevel ? THREE.MathUtils.lerp(0.90, 1.0, bevelT) : domeT;
+      const px = bx * scaleR;
+      const py = by * scaleR;
+      const r2 = (px * px + py * py) / (cycRMax * cycRMax);
+      const domeZ = cycRimZ + cycPeakH * Math.max(0, 1.0 - r2 * 0.92);
+
+      let pz = domeZ;
+      let nx = (2 * cycPeakH * 0.92 * px) / (cycRMax * cycRMax);
+      let ny = (2 * cycPeakH * 0.92 * py) / (cycRMax * cycRMax);
+      let nz = 1.0;
+
+      if (isBevel) {
+        // Gentle rounded edge bevel down to sapphire crystal face without sharp rim aliasing
+        const drop = Math.pow(bevelT, 1.45);
+        pz = THREE.MathUtils.lerp(domeZ, 0.0, drop);
+        const edgeDir = Math.hypot(bx, by) || 1;
+        nx = THREE.MathUtils.lerp(nx, (bx / edgeDir) * 0.36, bevelT);
+        ny = THREE.MathUtils.lerp(ny, (by / edgeDir) * 0.36, bevelT);
+        nz = THREE.MathUtils.lerp(1.0, 0.93, bevelT);
+      }
+
+      const nLen = Math.hypot(nx, ny, nz) || 1;
+      cPositions.push(px, py, pz);
+      cNormals.push(nx / nLen, ny / nLen, nz / nLen);
+      cUvs.push(0.5 + (px / cycRx) * 0.5, 0.5 + (py / cycRy) * 0.5);
     }
   }
-  cPos.needsUpdate = true;
-  cyclops.computeVertexNormals();
+
+  const ringStride = angSegs + 1;
+  // Center fan
+  for (let ia = 0; ia < angSegs; ia++) {
+    cIndices.push(0, 1 + ia, 1 + ia + 1);
+  }
+  // Radial rings
+  for (let ir = 1; ir < radSegs; ir++) {
+    const r0 = 1 + (ir - 1) * ringStride;
+    const r1 = 1 + ir * ringStride;
+    for (let ia = 0; ia < angSegs; ia++) {
+      const a = r0 + ia;
+      const b = r0 + ia + 1;
+      const c = r1 + ia + 1;
+      const d = r1 + ia;
+      cIndices.push(a, d, c, a, c, b);
+    }
+  }
+  void cycSphereR;
+
+  const cyclops = new THREE.BufferGeometry();
+  cyclops.setAttribute('position', new THREE.Float32BufferAttribute(cPositions, 3));
+  cyclops.setAttribute('normal', new THREE.Float32BufferAttribute(cNormals, 3));
+  cyclops.setAttribute('uv', new THREE.Float32BufferAttribute(cUvs, 2));
+  cyclops.setIndex(cIndices);
+  cyclops.computeBoundingSphere();
 
   return {
     dialPlate,

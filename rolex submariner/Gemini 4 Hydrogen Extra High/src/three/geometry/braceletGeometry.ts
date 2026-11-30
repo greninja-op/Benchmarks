@@ -15,6 +15,7 @@ export interface BraceletGeometries {
   linkTransforms: LinkTransform[];
   claspSteel: THREE.BufferGeometry;
   claspGold: THREE.BufferGeometry;
+  deployantBladeUnit: THREE.BufferGeometry;
   dispose: () => void;
 }
 
@@ -201,6 +202,15 @@ export function createBraceletGeometries(): BraceletGeometries {
   claspGoldStrip.dispose();
   claspCrest.dispose();
 
+  // 5. Folding Oysterlock Deployant Scissor Blade (anchored at y=0, extending +0.0235m along +Y)
+  const bladeBody = roundedLinkBlock(0.0136, 0.0235, 0.0011, 0.00008);
+  bladeBody.translate(0, 0.01175, 0);
+  const hingePin = new THREE.CylinderGeometry(0.00065, 0.00065, 0.0156, 14);
+  hingePin.rotateZ(Math.PI / 2);
+  const deployantBladeUnit = mergeList([bladeBody, hingePin]);
+  bladeBody.dispose();
+  hingePin.dispose();
+
   return {
     endLinksSteel,
     endLinksGold,
@@ -209,6 +219,7 @@ export function createBraceletGeometries(): BraceletGeometries {
     linkTransforms,
     claspSteel,
     claspGold,
+    deployantBladeUnit,
     dispose: () => {
       endLinksSteel.dispose();
       endLinksGold.dispose();
@@ -216,6 +227,7 @@ export function createBraceletGeometries(): BraceletGeometries {
       centerGoldLinkUnit.dispose();
       claspSteel.dispose();
       claspGold.dispose();
+      deployantBladeUnit.dispose();
     },
   };
 }

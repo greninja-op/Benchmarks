@@ -37,8 +37,10 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
   const { camera, size, gl, invalidate } = useThree();
   const elapsedClockRef = useRef<number>(0);
   const waterClockRef = useRef<number>(0);
+  const hideParticlesRef = useRef<boolean>(false);
   const watchHolderRef = useRef<THREE.Group>(null);
   const bloomRef = useRef<{ intensity: number } | null>(null);
+  const lastHudSigRef = useRef<string>('');
   const lastHudSyncRef = useRef<number>(0);
 
   useEffect(() => {
@@ -83,6 +85,7 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
     if (watchHolderRef.current) {
       watchHolderRef.current.visible = !ctrl.hideWatchForPlate;
     }
+    hideParticlesRef.current = ctrl.hideWatchForPlate;
 
     const persp = camera as THREE.PerspectiveCamera;
     persp.position.set(ev.cameraPosition[0], ev.cameraPosition[1], ev.cameraPosition[2]);
@@ -97,9 +100,18 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
     }
 
     const now = performance.now();
-    if (now - lastHudSyncRef.current > 24 || ctrl.deterministicClock !== null) {
+    const anchorSig =
+      ctrl.showAnnotations && ev.annotationsOpacity > 0.02
+        ? anchorsOutRef.current.map((a) => `${a.id}:${Math.round(a.x)},${Math.round(a.y)}`).join(';')
+        : '';
+    const hudSig = `${ev.phase}|${ev.bgTopColor}|${ev.bgBottomColor}|${Math.round(ev.heroTitleOpacity * 50)}|${Math.round(ev.chapterCardOpacity * 50)}|${Math.round(ev.depthRatingOpacity * 50)}|${Math.round(ev.finaleTitleOpacity * 50)}|${Math.round(ev.annotationsOpacity * 50)}|${ctrl.showAnnotations}|${ctrl.hideWatchForPlate}|${anchorSig}`;
+    if (
+      hudSig !== lastHudSigRef.current &&
+      (now - lastHudSyncRef.current > 16 || ctrl.deterministicClock !== null)
+    ) {
+      lastHudSigRef.current = hudSig;
       lastHudSyncRef.current = now;
-      onHudTick(ev, ctrl.showAnnotations ? anchorsOutRef.current : []);
+      onHudTick(ev, ctrl.showAnnotations && !ctrl.hideWatchForPlate ? anchorsOutRef.current : []);
     }
   });
 
@@ -121,6 +133,7 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
       <WaterSystem
         timelineRef={timelineOutRef}
         elapsedClockRef={waterClockRef}
+        hideParticlesRef={hideParticlesRef}
       />
 
       {/* Persistent MSAA EffectComposer pre-warmed at mount to prevent mid-scroll frame spikes */}

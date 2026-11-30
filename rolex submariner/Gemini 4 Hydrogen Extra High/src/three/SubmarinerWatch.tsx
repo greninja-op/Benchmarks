@@ -34,13 +34,13 @@ const FRONT_ANNOTATED_NODES: ReadonlyArray<{
 }> = [
   { id: 'crystal', localOffset: [0, 0.0155, 0] },
   { id: 'bezelInsert', localOffset: [0, 0.0190, 0] },
-  { id: 'secondsHand', localOffset: [0, -0.0125, 0.019], alignBottom: true },
+  { id: 'secondsHand', localOffset: [0, -0.0085, 0.019], alignBottom: true },
   { id: 'dial', localOffset: [0, 0.0150, 0] },
   { id: 'dateDisc', localOffset: [0, -0.0135, 0], alignBottom: true },
   { id: 'mainplate', localOffset: [0, 0.0142, 0] },
-  { id: 'case', localOffset: [0, 0.0205, 0] },
-  { id: 'crown', localOffset: [0.002, -0.004, 0], alignBottom: true },
-  { id: 'caseback', localOffset: [0, -0.017, 0], alignBottom: true },
+  { id: 'case', localOffset: [0, 0.0475, -0.020] },
+  { id: 'crown', localOffset: [0.0038, -0.002, 0], alignBottom: true },
+  { id: 'caseback', localOffset: [0, -0.0185, 0], alignBottom: true },
 ];
 
 const REAR_ANNOTATED_NODES: ReadonlyArray<{
@@ -48,14 +48,14 @@ const REAR_ANNOTATED_NODES: ReadonlyArray<{
   localOffset: [number, number, number];
   alignBottom?: boolean;
 }> = [
-  { id: 'caseback', localOffset: [0, 0.017, 0] },
-  { id: 'caseGasket', localOffset: [0, -0.0165, 0], alignBottom: true },
-  { id: 'case', localOffset: [0, 0.0205, 0] },
-  { id: 'rotor', localOffset: [0, -0.011, 0], alignBottom: true },
-  { id: 'bridges', localOffset: [0, 0.0130, 0] },
+  { id: 'caseback', localOffset: [0, 0.0185, 0] },
+  { id: 'caseGasket', localOffset: [0, -0.0175, 0], alignBottom: true },
+  { id: 'case', localOffset: [0, 0.0475, -0.020] },
+  { id: 'rotor', localOffset: [0, -0.0115, 0], alignBottom: true },
+  { id: 'bridges', localOffset: [0, 0.0135, 0] },
   { id: 'balance', localOffset: [0, -0.0038, 0], alignBottom: true },
-  { id: 'gearTrain', localOffset: [0.003, 0.0045, 0] },
-  { id: 'mainplate', localOffset: [0, -0.0142, 0], alignBottom: true },
+  { id: 'gearTrain', localOffset: [0.003, 0.0050, 0] },
+  { id: 'mainplate', localOffset: [0, -0.0145, 0], alignBottom: true },
 ];
 
 const _vec3 = new THREE.Vector3();
@@ -140,6 +140,8 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
 
   const outerLinksInstRef = useRef<THREE.InstancedMesh>(null);
   const centerLinksInstRef = useRef<THREE.InstancedMesh>(null);
+  const deployantARef = useRef<THREE.Mesh>(null);
+  const deployantBRef = useRef<THREE.Mesh>(null);
   const lastBraceletOpenRef = useRef<number>(-1);
 
   const updateBraceletMatrices = (openFactor: number) => {
@@ -198,6 +200,67 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
           pivotZ + dy * s + dz * c
         );
         claspGroupRef.current.rotation.set(hingeAngle, 0, 0);
+      }
+    }
+
+    // Two-blade Oysterlock deployant scissor hinge unfolds smoothly behind clasp so the loop stays mechanically continuous
+    const bA = deployantARef.current;
+    const bB = deployantBRef.current;
+    if (bA && bB) {
+      const showBlades = openFactor > 0.015;
+      bA.visible = showBlades;
+      bB.visible = showBlades;
+      if (showBlades) {
+        const rotTop = hingeAngleMag;
+        const cT = Math.cos(rotTop);
+        const sT = Math.sin(rotTop);
+        const dyT = 0.0124 - 0.0226;
+        const dzT = -0.0444 - -0.0022;
+        const topY = 0.0226 + dyT * cT - dzT * sT;
+        const topZ = -0.0022 + dyT * sT + dzT * cT;
+
+        const rotBot = -hingeAngleMag;
+        const cB = Math.cos(rotBot);
+        const sB = Math.sin(rotBot);
+        const dyB = 0.0118 - -0.0226;
+        const dzB = -0.0442 - -0.0022;
+        const botY = -0.0226 + dyB * cB - dzB * sB;
+        const botZ = -0.0022 + dyB * sB + dzB * cB;
+
+        const midY = (topY + botY) * 0.5;
+        const midZ = (topZ + botZ) * 0.5;
+        const chordY = topY - botY;
+        const chordZ = topZ - botZ;
+        const chordLen = Math.hypot(chordY, chordZ);
+
+        // Smooth swing from tucked-inside-clasp (-Y) to rear V-hinge (-Z)
+        const bladeLen = 0.0235;
+        const halfChord = Math.min(bladeLen - 0.0005, chordLen * 0.5);
+        const alt = Math.sqrt(Math.max(0, bladeLen * bladeLen - halfChord * halfChord));
+        const unfoldBlend = Math.min(1, openFactor / 0.35);
+
+        let ny = -1 + unfoldBlend * (1 + (chordLen > 1e-4 ? chordZ / chordLen : 0));
+        let nz = -unfoldBlend * (chordLen > 1e-4 ? chordY / chordLen : 1);
+        const nLen = Math.hypot(ny, nz) || 1;
+        ny /= nLen;
+        nz /= nLen;
+
+        const hingeY = midY + ny * alt;
+        const hingeZ = midZ + nz * alt;
+
+        const dAy = hingeY - botY;
+        const dAz = hingeZ - botZ;
+        const lenA = Math.hypot(dAy, dAz);
+        bA.position.set(0, botY, botZ);
+        bA.rotation.set(Math.atan2(dAz, dAy), 0, 0);
+        bA.scale.set(1, lenA / 0.0235, 1);
+
+        const dBy = topY - hingeY;
+        const dBz = topZ - hingeZ;
+        const lenB = Math.hypot(dBy, dBz);
+        bB.position.set(0, hingeY, hingeZ);
+        bB.rotation.set(Math.atan2(dBz, dBy), 0, 0);
+        bB.scale.set(1, lenB / 0.0235, 1);
       }
     }
   };
@@ -404,6 +467,19 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
           <mesh geometry={braceGeo.claspSteel} material={materials.oystersteelBrushed} castShadow />
           <mesh geometry={braceGeo.claspGold} material={materials.yellowGoldPolished} castShadow />
         </group>
+
+        <mesh
+          ref={deployantARef}
+          geometry={braceGeo.deployantBladeUnit}
+          material={materials.oystersteelPolished}
+          visible={false}
+        />
+        <mesh
+          ref={deployantBRef}
+          geometry={braceGeo.deployantBladeUnit}
+          material={materials.oystersteelPolished}
+          visible={false}
+        />
       </group>
 
       {/* CASEBACK & GASKET */}

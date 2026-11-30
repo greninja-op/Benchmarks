@@ -5,6 +5,9 @@
   "resizeCanvasResponsive": true,
   "reducedMotionBarVisible": true,
   "reducedMotionChapterJumpWorks": true,
+  "ambientTicksInLume": true,
+  "ambientTicksInFinale": true,
+  "secondsHaltedInSetting": true,
   "consoleErrorCount": 0,
   "pageErrorCount": 0
 }

@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { useFrame, useThree } from '@react-three/fiber';
 import { Environment, Lightformer } from '@react-three/drei';
 import { TimelineEvaluation } from '../../timeline/masterTimeline';
+import { createCausticTexture } from '../textures/proceduralTextures';
 
 interface StudioEnvironmentsProps {
   timelineRef: React.MutableRefObject<TimelineEvaluation>;
@@ -94,8 +95,8 @@ void main() {
 }
 `;
 
-// High-contrast luxury watch photography HDR dome (deep graphite-slate negative space + smooth bright softbox ribbons)
-// Eliminates both chalky overexposed steel AND hard-edged checkerboard link banding.
+// Balanced luxury watch photography HDR light-tent (neutral silver-pearl studio dome + crisp dark architectural contrast stripes)
+// Produces true brushed Oystersteel silver and warm 18ct yellow gold without navy-blue steel tint or blown-out white edges.
 const ENV_DOME_VERT = /* glsl */ `
 varying vec3 vLocalDir;
 void main() {
@@ -109,28 +110,40 @@ varying vec3 vLocalDir;
 void main() {
   vec3 d = normalize(vLocalDir);
 
-  // Deep luxury studio charcoal-slate backdrop so 904L steel reflects rich dark-to-silver contrast
-  vec3 col = mix(vec3(0.024, 0.036, 0.056), vec3(0.085, 0.125, 0.175), smoothstep(-0.35, 0.85, d.y));
+  // Neutral silver-studio base gradient (mid-warm silver below, soft bright pearl-silver canopy above)
+  vec3 col = mix(vec3(0.24, 0.27, 0.30), vec3(0.62, 0.65, 0.69), smoothstep(-0.35, 0.85, d.y));
 
-  // Crisp overhead softbox canopy strip (high-exponent smooth lobe)
-  float topArc = pow(max(0.0001, smoothstep(0.35, 0.98, d.y)), 2.2);
-  col += vec3(1.48, 1.58, 1.70) * topArc;
+  // Crisp studio horizon contrast band (dark charcoal architectural baffle gives metallic edge definition)
+  float horizonDark = exp(-pow((d.y + 0.04) * 5.2, 2.0));
+  col = mix(col, vec3(0.065, 0.082, 0.105), horizonDark * 0.62);
 
-  // Elevated front-left cool silver softbox strip (avoids blowing out side bracelet walls)
-  float leftLobe = pow(max(0.0001, dot(d, normalize(vec3(-0.54, 0.68, 0.50)))), 14.0);
-  col += vec3(0.88, 1.08, 1.32) * leftLobe * 1.15;
+  // Secondary vertical black-flag contrast strips for classic Rolex lug/bracelet specular slicing
+  float sideFlag = exp(-pow((abs(d.x) - 0.72) * 4.5, 2.0)) * smoothstep(-0.4, 0.5, d.y);
+  col = mix(col, vec3(0.09, 0.11, 0.14), sideFlag * 0.45);
 
-  // Elevated front-right warm champagne-gold accent strip for 18 ct yellow gold
-  float rightLobe = pow(max(0.0001, dot(d, normalize(vec3(0.56, 0.62, 0.54)))), 14.0);
-  col += vec3(1.36, 1.04, 0.56) * rightLobe * 1.25;
+  // Overhead studio softbox canopy
+  float topArc = pow(max(0.0001, smoothstep(0.32, 0.96, d.y)), 1.8);
+  col += vec3(0.74, 0.78, 0.82) * topArc;
 
-  // Restrained front fill glow (keeps dial rich royal blue while catching crisp hand edges)
-  float frontCard = pow(max(0.0001, dot(d, normalize(vec3(0.0, 0.08, 1.0)))), 10.0);
-  col += vec3(0.30, 0.38, 0.48) * frontCard * 0.45;
+  // Front-left cool silver diffuser panel (catches brushed Oystersteel bracelet & lug chamfers)
+  float leftLobe = pow(max(0.0001, dot(d, normalize(vec3(-0.56, 0.54, 0.63)))), 5.0);
+  col += vec3(0.64, 0.72, 0.80) * leftLobe * 0.75;
 
-  // Gentle studio tabletop bounce below horizon so horizontal lugs & crown guards read clean silver-slate
-  float tableBounce = pow(max(0.0001, dot(d, normalize(vec3(0.0, -0.82, 0.58)))), 6.0);
-  col += vec3(0.24, 0.32, 0.42) * tableBounce * 0.55;
+  // Front-right warm champagne softbox (catches 18ct yellow gold bezel, crown & center links)
+  float rightLobe = pow(max(0.0001, dot(d, normalize(vec3(0.56, 0.52, 0.64)))), 5.0);
+  col += vec3(0.92, 0.76, 0.48) * rightLobe * 0.78;
+
+  // Dedicated studio lens-aperture baffle along +Z so flat sapphire crystal, blue dial & ceramic reflect deep contrast
+  float frontLensHole = pow(max(0.0001, dot(d, normalize(vec3(0.0, 0.04, 1.0)))), 3.2);
+  col = mix(col, vec3(0.045, 0.062, 0.088), frontLensHole * 0.80);
+
+  // Subtle warm champagne fill just off camera-axis so Phase 01 fluted crown & hands glow rich 18ct gold
+  float crownRimFill = pow(max(0.0001, dot(d, normalize(vec3(0.28, 0.36, 0.89)))), 5.0);
+  col += vec3(0.72, 0.62, 0.42) * crownRimFill * 0.65;
+
+  // Soft studio tabletop bounce below horizon
+  float tableBounce = pow(max(0.0001, dot(d, normalize(vec3(0.0, -0.82, 0.58)))), 3.0);
+  col += vec3(0.32, 0.38, 0.44) * tableBounce * 0.55;
 
   gl_FragColor = vec4(col, 1.0);
 }
@@ -149,20 +162,23 @@ uniform float uOpacity;
 uniform float uTime;
 uniform float uExposure;
 uniform vec3 uBaseColor;
+uniform sampler2D uCausticMap;
 varying vec2 vUv;
 
 void main() {
   if (uOpacity <= 0.005) discard;
   vec2 p = (vUv - 0.5) * 2.0;
-  float radial = 1.0 - smoothstep(0.45, 0.98, length(p));
-  vec2 cUv = p * 15.0;
-  float c1 = sin(cUv.x * 1.45 + uTime * 0.28 + cos(cUv.y * 1.65));
-  float c2 = cos(cUv.y * 1.35 - uTime * 0.22 + sin(cUv.x * 1.55));
-  float pat = pow(clamp(0.5 + 0.5 * c1 * c2, 0.0, 1.0), 4.2);
-  float shadow = smoothstep(0.06, 0.42, length(p * vec2(0.75, 1.45)));
-  vec3 col = mix(uBaseColor * 0.90, vec3(1.85, 1.92, 2.0), pat * 0.72 + 0.28 * shadow);
-  col = mix(col, uBaseColor * 0.62, (1.0 - shadow) * 0.44);
-  gl_FragColor = vec4(col, radial * uOpacity);
+  float radial = 1.0 - smoothstep(0.38, 0.96, length(p));
+  vec2 cUv1 = p * 3.4 + vec2(uTime * 0.015, -uTime * 0.010);
+  vec2 cUv2 = p * 5.2 - vec2(uTime * 0.012, uTime * 0.014);
+  float cA = texture2D(uCausticMap, cUv1).r;
+  float cB = texture2D(uCausticMap, cUv2).r;
+  float pat = pow(clamp(cA * 0.62 + cB * 0.48, 0.0, 1.0), 1.45);
+  // Subtle contact shadow directly beneath horizontal watch case & bracelet
+  float contactShadow = 1.0 - smoothstep(0.02, 0.16, length(p * vec2(0.85, 2.1)));
+  vec3 studioFloor = mix(vec3(0.84, 0.90, 0.96), vec3(1.06, 1.08, 1.10), pat);
+  studioFloor = mix(studioFloor, vec3(0.46, 0.54, 0.64), contactShadow * 0.52);
+  gl_FragColor = vec4(studioFloor, radial * uOpacity);
   #include <colorspace_fragment>
 }
 `;
@@ -193,14 +209,17 @@ export const StudioEnvironments: React.FC<StudioEnvironmentsProps> = ({
     []
   );
 
+  const floorCausticTex = useMemo(() => createCausticTexture(), []);
+
   const floorUniforms = useMemo(
     () => ({
       uOpacity: { value: 1.0 },
       uTime: { value: 0 },
       uExposure: { value: 1.02 },
       uBaseColor: { value: new THREE.Color('#C4DCEB') },
+      uCausticMap: { value: floorCausticTex },
     }),
-    []
+    [floorCausticTex]
   );
 
   const backdropMat = useMemo(
@@ -239,11 +258,12 @@ export const StudioEnvironments: React.FC<StudioEnvironmentsProps> = ({
 
   useEffect(() => {
     return () => {
+      floorCausticTex.dispose();
       backdropMat.dispose();
       envDomeMat.dispose();
       floorCausticMat.dispose();
     };
-  }, [backdropMat, envDomeMat, floorCausticMat]);
+  }, [floorCausticTex, backdropMat, envDomeMat, floorCausticMat]);
 
   useFrame(() => {
     const ev = timelineRef.current;
@@ -280,9 +300,9 @@ export const StudioEnvironments: React.FC<StudioEnvironmentsProps> = ({
         rimLightRef.current.color.set('#ffe0a2');
         rimLightRef.current.position.set(0.16, 0.09, -0.22);
       } else if (ev.p >= 0.59 && ev.p <= 0.72) {
-        // Keep dark-phase steel rim restrained strictly below Bloom threshold so ONLY Chromalight blooms
-        rimLightRef.current.intensity = ev.rimLightIntensity * 0.56;
-        rimLightRef.current.color.set('#5fa4e0');
+        // Keep dark-phase steel/gold rim restrained strictly below Bloom threshold so ONLY Chromalight blooms
+        rimLightRef.current.intensity = ev.rimLightIntensity * 0.68;
+        rimLightRef.current.color.set('#74b4e8');
         rimLightRef.current.position.set(0.22, 0.14, -0.32);
       } else if (ev.p >= 0.85) {
         rimLightRef.current.intensity = ev.rimLightIntensity * 1.32;
@@ -316,31 +336,31 @@ export const StudioEnvironments: React.FC<StudioEnvironmentsProps> = ({
           {/* Crisp focused overhead strip for authentic watch crystal & bezel edge glint */}
           <Lightformer
             form="rect"
-            intensity={1.15}
+            intensity={0.72}
             color="#ffffff"
             position={[0, 8.2, 2.2]}
             rotation={[Math.PI / 2.2, 0, 0]}
-            scale={[10, 1.8, 1]}
+            scale={[10, 2.4, 1]}
           />
 
           {/* Focused warm right accent strip for 18 ct yellow gold */}
           <Lightformer
             form="rect"
-            intensity={0.78}
-            color="#ffdf9e"
+            intensity={0.56}
+            color="#ffe2a8"
             position={[6.2, 4.4, 3.8]}
             rotation={[0.35, -Math.PI / 2.6, 0]}
-            scale={[2.6, 5.2, 1]}
+            scale={[3.2, 5.8, 1]}
           />
 
           {/* Focused cool left accent strip */}
           <Lightformer
             form="rect"
-            intensity={0.70}
-            color="#dceeff"
+            intensity={0.52}
+            color="#e2f0fc"
             position={[-6.4, 4.2, 3.8]}
             rotation={[0.35, Math.PI / 2.6, 0]}
-            scale={[2.6, 5.2, 1]}
+            scale={[3.2, 5.8, 1]}
           />
         </group>
       </Environment>
@@ -356,7 +376,7 @@ export const StudioEnvironments: React.FC<StudioEnvironmentsProps> = ({
         rotation={[-Math.PI / 2, 0, 0]}
         material={floorCausticMat}
       >
-        <planeGeometry args={[0.38, 0.26]} />
+        <planeGeometry args={[1.1, 0.85]} />
       </mesh>
 
       {/* Engineering White Studio Shadow Catcher */}

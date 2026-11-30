@@ -99,12 +99,12 @@ const WATER_FRAGMENT_OUT = /* glsl */ `
 if (uWaterActive > 0.5) {
   float surfY = watchWaveHeight(vWatchWorldPos.xz);
   if (vWatchWorldPos.y < surfY) {
-    float subDepth = clamp((surfY - vWatchWorldPos.y) * 7.5, 0.0, 1.0);
+    float subDepth = clamp((surfY - vWatchWorldPos.y) * 6.5, 0.0, 1.0);
     float upFacing = clamp(dot(normalize(vWatchWorldNormal), vec3(0.0, 0.90, 0.42)), 0.0, 1.0);
     float cVal = causticNetwork(vWatchWorldPos.xz + vWatchWorldPos.y * 0.34, uTime);
-    vec3 absTint = mix(vec3(1.0), vec3(0.56, 0.80, 0.97), subDepth * 0.46 * max(uUnderwaterTint, 0.42));
+    vec3 absTint = mix(vec3(1.0), vec3(0.58, 0.82, 0.98), subDepth * 0.40 * max(uUnderwaterTint, 0.45));
     outgoingLight *= absTint;
-    outgoingLight += vec3(0.24, 0.74, 1.0) * cVal * (0.14 + 0.62 * upFacing) * uCausticIntensity * 0.78;
+    outgoingLight += vec3(0.24, 0.74, 1.0) * cVal * (0.12 + 0.56 * upFacing) * uCausticIntensity * uCausticMaterialGain;
     float meniscus = exp(-abs(vWatchWorldPos.y - surfY) * 820.0);
     outgoingLight += vec3(0.58, 0.88, 1.0) * meniscus * 0.24;
   }
@@ -114,10 +114,13 @@ if (uWaterActive > 0.5) {
 function attachUnderwaterShader(
   material: THREE.Material,
   sharedUniforms: SharedShaderUniforms,
+  causticGain = 0.72,
   extraOnBeforeCompile?: (shader: THREE.WebGLProgramParametersWithUniforms) => void
 ) {
   material.customProgramCacheKey = () =>
-    extraOnBeforeCompile ? 'submariner-water-sunray-v3' : 'submariner-water-v3';
+    extraOnBeforeCompile
+      ? `submariner-water-sunray-v4-${causticGain}`
+      : `submariner-water-v4-${causticGain}`;
 
   material.onBeforeCompile = (shader) => {
     shader.uniforms.uWaterActive = sharedUniforms.uWaterActive;
@@ -127,13 +130,17 @@ function attachUnderwaterShader(
     shader.uniforms.uCausticIntensity = sharedUniforms.uCausticIntensity;
     shader.uniforms.uUnderwaterTint = sharedUniforms.uUnderwaterTint;
     shader.uniforms.uCausticMap = sharedUniforms.uCausticMap;
+    shader.uniforms.uCausticMaterialGain = { value: causticGain };
 
     shader.vertexShader = shader.vertexShader
       .replace('#include <common>', `#include <common>\n${WATER_VERTEX_PARS}`)
       .replace('#include <project_vertex>', `#include <project_vertex>\n${WATER_VERTEX_MAIN}`);
 
     shader.fragmentShader = shader.fragmentShader
-      .replace('#include <common>', `#include <common>\n${WATER_FRAGMENT_PARS}`)
+      .replace(
+        '#include <common>',
+        `#include <common>\nuniform float uCausticMaterialGain;\n${WATER_FRAGMENT_PARS}`
+      )
       .replace('#include <opaque_fragment>', `${WATER_FRAGMENT_OUT}\n#include <opaque_fragment>`);
 
     if (extraOnBeforeCompile) {
@@ -180,41 +187,41 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     moveTex.geneveBump,
   ];
 
-  // 1. 904L Oystersteel Brushed (satin directional grain, rich silver-to-graphite metallic range)
+  // 1. 904L Oystersteel Brushed (satin directional grain, authentic silver-platinum metallic sheen)
   const oystersteelBrushed = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#ced7e0'),
+    color: new THREE.Color('#d7dde3'),
     metalness: 1.0,
-    roughness: 0.28,
+    roughness: 0.25,
     roughnessMap: brushedTex.roughnessMap,
     bumpMap: brushedTex.bumpMap,
-    bumpScale: 0.000042,
-    anisotropy: 0.80,
+    bumpScale: 0.000040,
+    anisotropy: 0.72,
     anisotropyRotation: Math.PI / 2,
-    envMapIntensity: 1.08,
+    envMapIntensity: 1.0,
   });
 
   // 2. 904L Oystersteel Mirror Polished (flanks, chamfers, crown guards, bezel retaining lip)
   const oystersteelPolished = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#dce4ec'),
+    color: new THREE.Color('#e3e8ee'),
     metalness: 1.0,
-    roughness: 0.052,
-    envMapIntensity: 1.18,
+    roughness: 0.06,
+    envMapIntensity: 1.05,
   });
 
   // 3. 18ct Yellow Gold Polished (warm liquid Rolex Rolesor gold)
   const yellowGoldPolished = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#e0ae42'),
+    color: new THREE.Color('#ebc05a'),
     metalness: 1.0,
-    roughness: 0.078,
-    envMapIntensity: 1.16,
+    roughness: 0.085,
+    envMapIntensity: 1.06,
   });
 
   // 4. 18ct Yellow Gold Fluted (crown side grooves & bezel coin valleys)
   const yellowGoldFluted = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#cf982e'),
+    color: new THREE.Color('#dba93d'),
     metalness: 1.0,
-    roughness: 0.14,
-    envMapIntensity: 1.12,
+    roughness: 0.15,
+    envMapIntensity: 1.04,
   });
 
   // 5. Deep Royal Blue Cerachrom Ceramic Bezel Insert with PVD gold graduations
@@ -229,7 +236,7 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     clearcoat: 0.72,
     clearcoatRoughness: 0.025,
     reflectivity: 0.84,
-    envMapIntensity: 0.58,
+    envMapIntensity: 0.40,
   });
 
   // 6. Royal Blue Sunray Dial (custom radial sunray specular fan shader)
@@ -238,11 +245,11 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     roughnessMap: dialTex.roughnessMap,
     bumpMap: dialTex.bumpMap,
     bumpScale: 0.000032,
-    metalness: 0.66,
-    roughness: 0.25,
+    metalness: 0.64,
+    roughness: 0.24,
     clearcoat: 0.20,
-    clearcoatRoughness: 0.05,
-    envMapIntensity: 0.54,
+    clearcoatRoughness: 0.045,
+    envMapIntensity: 0.42,
   });
 
   // 7. Inner Engraved Rehaut Ring
@@ -250,40 +257,40 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     map: rehautTex,
     metalness: 0.96,
     roughness: 0.14,
-    envMapIntensity: 1.25,
+    envMapIntensity: 1.12,
   });
 
-  // 8. AR-coated Dielectric Sapphire Crystal (IOR 1.76, crisp native resolution, delicate cut sapphire edge glint)
+  // 8. AR-coated Dielectric Sapphire Crystal (IOR 1.76, crisp native resolution, delicate icy bevel glint)
   const sapphire = new THREE.MeshPhysicalMaterial({
     color: new THREE.Color('#ffffff'),
     metalness: 0.0,
     roughness: 0.0,
     transmission: 0.996,
     ior: 1.76,
-    thickness: 0.00034,
-    specularIntensity: 0.65,
-    clearcoat: 0.72,
+    thickness: 0.00058,
+    specularIntensity: 0.72,
+    clearcoat: 0.64,
     clearcoatRoughness: 0.015,
-    attenuationColor: new THREE.Color('#a4cff8'),
-    attenuationDistance: 0.036,
-    envMapIntensity: 0.78,
+    attenuationColor: new THREE.Color('#7bc0f2'),
+    attenuationDistance: 0.014,
+    envMapIntensity: 0.56,
     depthWrite: false,
   });
 
-  // 9. Broad Flush-Mounted Convex Cyclops Lens (IOR 1.76, crisp optical magnification without split double-image)
+  // 9. Optical Convex Cyclops Lens (IOR 1.76, calibrated volume refraction thickness for true ~2.1x date magnification)
   const sapphireCyclops = new THREE.MeshPhysicalMaterial({
     color: new THREE.Color('#ffffff'),
     metalness: 0.0,
     roughness: 0.0,
     transmission: 0.997,
     ior: 1.76,
-    thickness: 0.00088,
-    specularIntensity: 0.36,
-    clearcoat: 0.78,
+    thickness: 0.0108,
+    specularIntensity: 0.38,
+    clearcoat: 0.62,
     clearcoatRoughness: 0.01,
-    attenuationColor: new THREE.Color('#f4f9ff'),
-    attenuationDistance: 1.0,
-    envMapIntensity: 0.36,
+    attenuationColor: new THREE.Color('#eef7ff'),
+    attenuationDistance: 0.45,
+    envMapIntensity: 0.34,
     depthWrite: false,
   });
 
@@ -362,7 +369,7 @@ export function createWatchMaterials(): WatchMaterialLibrary {
   });
 
   // Dynamic radial sunray anisotropy + underwater split shader on dial (uDialSheen fades out in Chromalight darkness)
-  attachUnderwaterShader(sunrayDial, sharedUniforms, (shader) => {
+  attachUnderwaterShader(sunrayDial, sharedUniforms, 0.22, (shader) => {
     shader.uniforms.uDialSheen = sharedUniforms.uDialSheen;
     shader.vertexShader = shader.vertexShader
       .replace('#include <common>', `#include <common>\nvarying vec2 vDialLocalXY;`)
@@ -399,7 +406,7 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     chromalight,
     dateWheel,
   ];
-  waterAffected.forEach((m) => attachUnderwaterShader(m, sharedUniforms));
+  waterAffected.forEach((m) => attachUnderwaterShader(m, sharedUniforms, 0.78));
 
   const allMaterials: THREE.Material[] = [
     oystersteelBrushed,

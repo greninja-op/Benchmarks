@@ -186,7 +186,7 @@ async function run() {
         },
         { p: cp.p, entrance: cp.entrance }
       );
-      await waitFrames(page, 4);
+      await waitFrames(page, 6);
       const state = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState());
       const outPath = path.join(ROOT, 'qa/screenshots/desktop', cp.file);
       await page.screenshot({ path: outPath, animations: 'disabled' });
@@ -308,11 +308,43 @@ async function run() {
         })
     );
 
+    // 5b. LIVE AMBIENT CLOCK TICKING & TIME-SETTING HALT VERIFICATION
+    await page.evaluate(() => {
+      window.__SUBMARINER_DEBUG__.seekTo(0.67, 1.0);
+    });
+    await waitFrames(page, 3);
+    const lumeT0 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+    await new Promise((r) => setTimeout(r, 450));
+    const lumeT1 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+
+    await page.evaluate(() => {
+      window.__SUBMARINER_DEBUG__.seekTo(1.0, 1.0);
+    });
+    await waitFrames(page, 3);
+    const finaleT0 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+    await new Promise((r) => setTimeout(r, 450));
+    const finaleT1 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+
+    await page.evaluate(() => {
+      window.__SUBMARINER_DEBUG__.seekTo(0.255, 1.0);
+    });
+    await waitFrames(page, 3);
+    const haltT0 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+    await new Promise((r) => setTimeout(r, 350));
+    const haltT1 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+
+    const ambientTicksInLume = lumeT0 !== lumeT1;
+    const ambientTicksInFinale = finaleT0 !== finaleT1;
+    const secondsHaltedInSetting = haltT0 === haltT1;
+
     console.log(
       JSON.stringify(
         {
           capturedDesktop: manifestFrames.length,
           perfStats,
+          ambientTicksInLume,
+          ambientTicksInFinale,
+          secondsHaltedInSetting,
         },
         null,
         2
@@ -457,6 +489,9 @@ async function run() {
           resizeCanvasResponsive: resizeCanvasOk,
           reducedMotionBarVisible: hasReducedBar,
           reducedMotionChapterJumpWorks: rmFinaleVisible,
+          ambientTicksInLume,
+          ambientTicksInFinale,
+          secondsHaltedInSetting,
           consoleErrorCount: consoleErrors.length,
           pageErrorCount: pageErrors.length,
         },

@@ -10,43 +10,66 @@ export interface BezelGeometries {
 }
 
 export function createBezelGeometries(): BezelGeometries {
-  // 1. 120-Tooth Authentic Rolex Scalloped 18ct Yellow Gold Bezel Edge
-  // 8 samples per flute produces smooth concave scallops + crisp flat-topped lands (never jagged triangles)
-  const teethShape = new THREE.Shape();
+  // 1. 120-Tooth Authentic Tapered & Scalloped 18ct Yellow Gold Submariner Bezel Ring
+  // Sculpted 3D loft with inward taper toward the Cerachrom insert and rounded concave finger-grip scallops.
   const fluteCount = 120;
-  const rOuter = 0.02058;
-  const rValley = 0.01978;
-  const stepsPerFlute = 8;
-  const totalPts = fluteCount * stepsPerFlute;
+  const stepsPerFlute = 6;
+  const segsAng = fluteCount * stepsPerFlute;
 
-  for (let i = 0; i < totalPts; i++) {
-    const frac = (i % stepsPerFlute) / stepsPerFlute;
-    const ang = (i / totalPts) * Math.PI * 2;
-    // Scalloped profile: wide smooth concave groove with slightly flattened gold crest
-    const cosWave = 0.5 + 0.68 * Math.cos(frac * Math.PI * 2);
-    const plateau = THREE.MathUtils.clamp(cosWave, 0, 1);
-    const smoothCrest = plateau * plateau * (3 - 2 * plateau);
-    const r = THREE.MathUtils.lerp(rValley, rOuter, smoothCrest);
-    const x = Math.cos(ang) * r;
-    const y = Math.sin(ang) * r;
-    if (i === 0) teethShape.moveTo(x, y);
-    else teethShape.lineTo(x, y);
+  // Cross-section rings: [radiusBase, z, scallopDepthFactor]
+  // Inner bore wall -> bottom chamfer -> sloped scalloped outer grip -> top bezel shoulder -> inner seat
+  const ringProfile: Array<[number, number, number]> = [
+    [0.01820, -0.00022, 0.0],
+    [0.01978, -0.00022, 0.15],
+    [0.02042, -0.00004, 0.72],
+    [0.02054,  0.00028, 1.00],
+    [0.02032,  0.00064, 0.92],
+    [0.01982,  0.00086, 0.45],
+    [0.01930,  0.00090, 0.0],
+    [0.01820,  0.00086, 0.0],
+  ];
+
+  const kPositions: number[] = [];
+  const kUvs: number[] = [];
+  const kIndices: number[] = [];
+  const rpLen = ringProfile.length;
+
+  for (let ia = 0; ia <= segsAng; ia++) {
+    const theta = (ia / segsAng) * Math.PI * 2;
+    const cos = Math.cos(theta);
+    const sin = Math.sin(theta);
+    const frac = (ia % stepsPerFlute) / stepsPerFlute;
+    // Concave scalloped groove: smooth circular notch flanked by softly rounded polished gold ridges
+    const groove = 0.5 - 0.5 * Math.cos(frac * Math.PI * 2);
+    const notch = Math.pow(groove, 0.75) * 0.00062;
+
+    for (let ir = 0; ir < rpLen; ir++) {
+      const [baseR, z, depthFac] = ringProfile[ir]!;
+      const r = baseR - notch * depthFac;
+      const x = cos * r;
+      const y = sin * r;
+      kPositions.push(x, y, z);
+      kUvs.push(0.5 + x * 24, 0.5 + y * 24);
+    }
   }
-  teethShape.closePath();
 
-  const innerHole = new THREE.Path();
-  innerHole.absarc(0, 0, 0.0182, 0, Math.PI * 2, true);
-  teethShape.holes.push(innerHole);
+  for (let ia = 0; ia < segsAng; ia++) {
+    for (let ir = 0; ir < rpLen; ir++) {
+      const nr = (ir + 1) % rpLen;
+      const a = ia * rpLen + ir;
+      const b = (ia + 1) * rpLen + ir;
+      const c = (ia + 1) * rpLen + nr;
+      const d = ia * rpLen + nr;
+      kIndices.push(a, b, c, a, c, d);
+    }
+  }
 
-  const carrierKnurledGold = new THREE.ExtrudeGeometry(teethShape, {
-    depth: 0.00105,
-    bevelEnabled: true,
-    bevelSegments: 4,
-    steps: 1,
-    bevelSize: 0.00022,
-    bevelThickness: 0.00028,
-  });
-  carrierKnurledGold.translate(0, 0, -0.00022);
+  const carrierKnurledGold = new THREE.BufferGeometry();
+  carrierKnurledGold.setAttribute('position', new THREE.Float32BufferAttribute(kPositions, 3));
+  carrierKnurledGold.setAttribute('uv', new THREE.Float32BufferAttribute(kUvs, 2));
+  carrierKnurledGold.setIndex(kIndices);
+  carrierKnurledGold.computeVertexNormals();
+  carrierKnurledGold.computeBoundingSphere();
 
   // Inner Oystersteel bezel retaining ring
   const carrierPts: THREE.Vector2[] = [

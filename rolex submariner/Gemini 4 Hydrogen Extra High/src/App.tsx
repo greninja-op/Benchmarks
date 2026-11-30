@@ -76,10 +76,12 @@ export function App() {
     ev: TimelineEvaluation;
     anchors: ProjectedAnchor[];
     showAnnotations: boolean;
+    cleanPlate: boolean;
   }>(() => ({
     ev: timelineRef.current,
     anchors: [],
     showAnnotations: true,
+    cleanPlate: false,
   }));
 
   // Listen for OS prefers-reduced-motion changes
@@ -149,6 +151,7 @@ export function App() {
         ev: timelineRef.current,
         anchors: ctrl.showAnnotations && !ctrl.hideWatchForPlate ? [...anchorsRef.current] : [],
         showAnnotations: ctrl.showAnnotations && !ctrl.hideWatchForPlate,
+        cleanPlate: ctrl.hideWatchForPlate,
       });
     });
   }, []);
@@ -241,6 +244,7 @@ export function App() {
       ev,
       anchors: showAnn ? anchors : [],
       showAnnotations: showAnn,
+      cleanPlate: controlRef.current.hideWatchForPlate,
     });
   }, []);
 
@@ -324,6 +328,7 @@ export function App() {
         ev={hudState.ev}
         anchors={hudState.anchors}
         showAnnotations={hudState.showAnnotations}
+        cleanPlate={hudState.cleanPlate}
         reducedMotion={reducedMotion}
         onSelectProgress={handleSelectProgress}
       />

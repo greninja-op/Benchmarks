@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import * as THREE from 'three';
 import { WATCH_NODES_MANIFEST } from '../config/watchSpec';
 import { evaluateTimeline, PHASE_RANGES } from './masterTimeline';
 
@@ -131,7 +132,9 @@ describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () 
     expect(contact.watchPosition[1] - 0.045).toBeCloseTo(contact.waterSurfaceY, 3);
     expect(partial.watchPosition[1]).toBeGreaterThan(partial.waterSurfaceY - 0.01);
     expect(partial.watchPosition[1] - 0.045).toBeLessThan(partial.waterSurfaceY);
-    expect(immersed.watchPosition[1] + 0.045).toBeLessThan(immersed.waterSurfaceY);
+    expect(immersed.watchPosition[1] + 0.048).toBeLessThan(immersed.waterSurfaceY - 0.015);
+    expect(depth.watchPosition[1] + 0.048).toBeLessThan(depth.waterSurfaceY - 0.04);
+    expect(finale.watchPosition[1] + 0.048).toBeLessThan(finale.waterSurfaceY - 0.08);
     expect(depth.depthRatingOpacity).toBeGreaterThan(0.8);
     expect(finale.finaleTitleOpacity).toBeGreaterThan(0.9);
     expect(finale.bubbleDensity).toBe(0);
@@ -172,5 +175,16 @@ describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () 
       expect(ev.lumeIntensity).toBe(0);
       expect(ev.bloomIntensity).toBe(0);
     }
+  });
+
+  it('Orbits rear architecture clearly toward camera in Phase 06 and hides caption before p=0.87', () => {
+    const rear = evaluateTimeline(0.525, 0, 1);
+    const q = new THREE.Quaternion(...rear.watchQuaternion);
+    const rearNormal = new THREE.Vector3(0, 0, -1).applyQuaternion(q);
+    // Rear -Z normal must face noticeably toward +Z camera (> 40 deg off edge-on)
+    expect(rearNormal.z).toBeGreaterThan(0.60);
+
+    const p87 = evaluateTimeline(0.87, 0, 1);
+    expect(p87.chapterCardOpacity).toBe(0);
   });
 });

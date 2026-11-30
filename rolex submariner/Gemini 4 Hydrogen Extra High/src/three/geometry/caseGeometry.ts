@@ -148,16 +148,16 @@ function buildSingleLugGeometry(
     const yAbs = THREE.MathUtils.lerp(0.0106, 0.0244, t);
     const y = sideY * yAbs;
 
-    // Graceful downward Oyster lug arch matching real Submariner 41mm profile
-    const zTop = THREE.MathUtils.lerp(0.00228, -0.00165, Math.pow(t, 1.38));
-    const zBot = THREE.MathUtils.lerp(-0.00440, -0.00512, Math.pow(t, 1.12));
+      // Smooth tapered Oyster lug arch matching Submariner 41mm silhouette
+    const zTop = THREE.MathUtils.lerp(0.00222, -0.00125, Math.pow(t, 1.32));
+    const zBot = THREE.MathUtils.lerp(-0.00440, -0.00500, Math.pow(t, 1.12));
 
     // Smooth tangent transition from circular 20.45mm case wall down to tapered 24.9mm lug tips
     const caseTangentX = Math.sqrt(Math.max(0, 0.02042 * 0.02042 - yAbs * yAbs));
     const tipRound = t > 0.88 ? Math.pow((t - 0.88) / 0.12, 2) * 0.00038 : 0;
-    const rawOuterMid = THREE.MathUtils.lerp(caseTangentX, 0.01245, Math.pow(t, 0.86)) - tipRound;
-    const xOuterMid = sideX * Math.max(0.0119, rawOuterMid);
-    const xOuterTop = sideX * (Math.abs(xOuterMid) - 0.00046);
+    const rawOuterMid = THREE.MathUtils.lerp(caseTangentX, 0.01225, Math.pow(t, 0.88)) - tipRound;
+    const xOuterMid = sideX * Math.max(0.0117, rawOuterMid);
+    const xOuterTop = sideX * (Math.abs(xOuterMid) - 0.00044);
 
     // Smooth inner lug wall transition (circular case shoulder into 21.0mm strap pocket)
     const wallR = Math.sqrt(Math.max(0, 0.0174 * 0.0174 - yAbs * yAbs));
@@ -231,30 +231,30 @@ function buildCrownGuardsGeometry(): THREE.BufferGeometry {
 
     for (let iu = 0; iu <= uSegs; iu++) {
       const u = iu / uSegs; // 0 = tucked cleanly inside case shoulder, 1 = rounded crown guard tip
-      // Taper Y from 11.4mm (merged in case wall) to 4.45mm (hugging 3.86mm crown radius)
-      const yAbs = THREE.MathUtils.lerp(0.0114, 0.0045, Math.pow(u, 0.85));
+      // Taper Y smoothly from 11.8mm (blended flush in middleCase wall) to 4.35mm (hugging 3.88mm crown)
+      const yAbs = THREE.MathUtils.lerp(0.0118, 0.00435, Math.pow(u, 0.90));
       const y = side * yAbs;
 
       // Case wall radius at this y
       const caseWallX = Math.sqrt(Math.max(0, 0.0199 * 0.0199 - yAbs * yAbs));
-      // Smooth bell-shaped protrusion peaking at u ~ 0.76, then softly rounding in at u = 1
-      const bullNose = Math.sin(u * Math.PI * 0.82);
-      const tipTuck = u > 0.85 ? Math.pow((u - 0.85) / 0.15, 2) * 0.0014 : 0;
-      const xOuter = Math.max(caseWallX, 0.0176 + bullNose * 0.0056 - tipTuck);
-      const xInner = Math.max(0.0168, caseWallX - 0.0009);
+      // Sleek sculpted shoulder peaking cleanly without puffy overhang
+      const bullNose = Math.sin(u * Math.PI * 0.85);
+      const tipTuck = u > 0.86 ? Math.pow((u - 0.86) / 0.14, 2) * 0.0012 : 0;
+      const xOuter = Math.max(caseWallX, 0.0178 + bullNose * 0.0049 - tipTuck);
+      const xInner = Math.max(0.0170, caseWallX - 0.0008);
 
-      // Z thickness narrows cleanly as the shoulder sweeps forward around the crown
-      const zCenter = -0.0008;
-      const halfThick = THREE.MathUtils.lerp(0.00285, 0.00175, Math.pow(u, 0.9)) * (u > 0.92 ? 0.78 : 1.0);
+      // Sloped Oyster crown-guard Z profile (matches case flank at base, tapers neatly at crown tip)
+      const zCenter = THREE.MathUtils.lerp(-0.0007, -0.00105, u);
+      const halfThick = THREE.MathUtils.lerp(0.00245, 0.00155, Math.pow(u, 0.95)) * (u > 0.92 ? 0.82 : 1.0);
 
       for (let iv = 0; iv <= vSegs; iv++) {
         const theta = (iv / vSegs) * Math.PI * 2;
         const c = Math.cos(theta); // -1 = inner case side, +1 = outer tip
         const s = Math.sin(theta); // -1 = bottom, +1 = top
 
-        // Rounded squircle cross-section for sculpted metallic shoulder highlights
-        const cx = c >= 0 ? Math.pow(c, 0.78) : -Math.pow(-c, 0.78);
-        const sz = s >= 0 ? Math.pow(s, 0.78) : -Math.pow(-s, 0.78);
+        // Crisp beveled shoulder cross-section (flat top/bottom plateau with smooth chamfered flank)
+        const cx = c >= 0 ? Math.pow(c, 0.65) : -Math.pow(-c, 0.65);
+        const sz = s >= 0 ? Math.pow(s, 0.60) : -Math.pow(-s, 0.60);
         const px = THREE.MathUtils.lerp(xInner, xOuter, cx * 0.5 + 0.5);
         const pz = zCenter + sz * halfThick;
 

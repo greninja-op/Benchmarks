@@ -6,6 +6,7 @@ interface OverlayUIProps {
   ev: TimelineEvaluation;
   anchors: ProjectedAnchor[];
   showAnnotations: boolean;
+  cleanPlate?: boolean;
   reducedMotion: boolean;
   onSelectProgress: (p: number) => void;
 }
@@ -76,18 +77,28 @@ interface PlacedAnnotation extends ProjectedAnchor {
   edgeY: number;
 }
 
+function hexLuminance(hex: string): number {
+  const clean = hex.replace('#', '');
+  if (clean.length !== 6) return 1;
+  const r = parseInt(clean.slice(0, 2), 16) / 255;
+  const g = parseInt(clean.slice(2, 4), 16) / 255;
+  const b = parseInt(clean.slice(4, 6), 16) / 255;
+  const lin = (c: number) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4));
+  return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+}
+
 function resolveAnnotationCollisions(
   anchors: ProjectedAnchor[],
   vw: number,
   vh: number
 ): PlacedAnnotation[] {
   const isCompact = vw < 1200;
-  const maxCardW = isCompact ? 156 : 210;
-  const baseStem = isCompact ? 46 : 56;
+  const maxCardW = isCompact ? 152 : 210;
+  const baseStem = isCompact ? 50 : 62;
   const placed: PlacedAnnotation[] = [];
 
   const visible = anchors.filter((a) => a.visible);
-  // Process top group and bottom group left-to-right for deterministic stable layout
+  // Process left-to-right for deterministic stable layout
   visible.sort((a, b) => a.x - b.x);
 
   for (const a of visible) {
@@ -95,7 +106,7 @@ function resolveAnnotationCollisions(
       maxCardW,
       Math.max(126, a.label.length * 7.6 + 24, a.subtitle.length * 5.6 + 22)
     );
-    const estH = a.subtitle ? (isCompact && a.subtitle.length > 24 ? 50 : 42) : 28;
+    const estH = a.subtitle ? (isCompact && a.subtitle.length > 22 ? 52 : 44) : 28;
     const isBottom = Boolean(a.alignBottom);
 
     let cx = Math.min(vw - estW / 2 - 14, Math.max(estW / 2 + 14, a.x));
@@ -103,24 +114,38 @@ function resolveAnnotationCollisions(
 
     const overlapsAny = (x: number, y: number) =>
       placed.some((p) => {
-        const padX = 12;
-        const padY = 10;
+        const padX = 14;
+        const padY = 12;
         return (
           Math.abs(x - p.cardX) < (estW + p.cardW) / 2 + padX &&
           Math.abs(y - p.cardY) < (estH + p.cardH) / 2 + padY
         );
       });
 
-    // Try pushing vertically away from watch first, then nudge horizontally if near edge
-    for (let iter = 0; iter < 8 && overlapsAny(cx, cy); iter++) {
-      const nextY = isBottom ? cy + (estH + 14) : cy - (estH + 14);
-      if (nextY - estH / 2 >= 18 && nextY + estH / 2 <= vh - 18) {
-        cy = nextY;
-      } else {
-        // Shift sideways toward open side if vertical space exhausted
-        const shift = (iter % 2 === 0 ? 1 : -1) * (estW * 0.65);
-        cx = Math.min(vw - estW / 2 - 14, Math.max(estW / 2 + 14, cx + shift));
+    // Resolve any collision cleanly: try vertical outward steps first, then alternate horizontal + vertical slots
+    for (let iter = 0; iter < 18 && overlapsAny(cx, cy); iter++) {
+      const stepY = (iter % 3 + 1) * (estH + 16);
+      const candY = isBottom ? cy + (estH + 16) : cy - (estH + 16);
+      if (candY - estH / 2 >= 18 && candY + estH / 2 <= vh - 18 && !overlapsAny(cx, candY)) {
+        cy = candY;
+        break;
       }
+      const dirX = cx > vw * 0.55 ? -1 : 1;
+      const shiftX = dirX * ((Math.floor(iter / 2) + 1) * (estW * 0.58));
+      const candX = Math.min(vw - estW / 2 - 14, Math.max(estW / 2 + 14, a.x + shiftX));
+      if (!overlapsAny(candX, cy)) {
+        cx = candX;
+        break;
+      }
+      const candY2 = isBottom
+        ? Math.min(vh - estH / 2 - 14, a.y + baseStem + stepY + estH / 2)
+        : Math.max(estH / 2 + 14, a.y - baseStem - stepY - estH / 2);
+      if (!overlapsAny(candX, candY2)) {
+        cx = candX;
+        cy = candY2;
+        break;
+      }
+      cy = candY2;
     }
 
     cy = Math.min(vh - estH / 2 - 14, Math.max(estH / 2 + 14, cy));
@@ -143,20 +168,24 @@ export const OverlayUI: React.FC<OverlayUIProps> = ({
   ev,
   anchors,
   showAnnotations,
+  cleanPlate = false,
   reducedMotion,
   onSelectProgress,
 }) => {
+  if (cleanPlate) return null;
   const copy = PHASE_COPY[ev.phase];
+  const topLum = hexLuminance(ev.bgTopColor);
+  const botLum = hexLuminance(ev.bgBottomColor);
   const isDarkBg =
+    topLum < 0.36 ||
     ev.environmentMode === 'BLUE_OPTICS' ||
     ev.environmentMode === 'NAVY_CROWN' ||
-    (ev.environmentMode === 'CHROMALIGHT_DARK' && ev.lumeIntensity > 0.25) ||
     ev.environmentMode === 'UNDERWATER_OCEAN' ||
-    ev.p >= 0.85;
+    ev.p >= 0.84;
 
-  // Bottom-left caption sits over the dark water zone once water plane enters (p >= 0.765)
-  const captionOnDark = isDarkBg || ev.p >= 0.765;
-  const navOnDark = isDarkBg || ev.p >= 0.81;
+  // Bottom-left caption sits over the dark water zone once water plane enters (p >= 0.765) or whenever lower studio darkens
+  const captionOnDark = isDarkBg || botLum < 0.36 || ev.p >= 0.765;
+  const navOnDark = isDarkBg || (topLum + botLum) * 0.5 < 0.36 || ev.p >= 0.81;
 
   const inkColor = isDarkBg ? 'var(--text-ivory)' : 'var(--text-dark)';
   const captionInk = captionOnDark ? 'var(--text-ivory)' : 'var(--text-dark)';
@@ -175,9 +204,9 @@ export const OverlayUI: React.FC<OverlayUIProps> = ({
 
   const showEditorialCaption =
     ev.p >= 0.105 &&
-    ev.p < 0.89 &&
+    ev.p < 0.865 &&
     !(ev.p >= 0.39 && ev.p <= 0.57) &&
-    !(ev.p >= 0.64 && ev.p <= 0.715);
+    !(ev.p >= 0.635 && ev.p <= 0.715);
 
   return (
     <div className="overlay-root" style={{ color: inkColor }}>

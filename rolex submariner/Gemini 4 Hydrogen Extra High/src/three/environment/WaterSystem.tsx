@@ -7,6 +7,7 @@ import { createCausticTexture } from '../textures/proceduralTextures';
 interface WaterSystemProps {
   timelineRef: React.MutableRefObject<TimelineEvaluation>;
   elapsedClockRef: React.MutableRefObject<number>;
+  hideParticlesRef?: React.MutableRefObject<boolean>;
 }
 
 const WATER_VERT = /* glsl */ `
@@ -95,15 +96,20 @@ void main() {
   vec3 shallowWater = vec3(0.022, 0.215, 0.385);
   vec3 bodyCol = mix(deepWater, shallowWater, 1.0 - fresnel);
 
-  // Underwater Snell's window brightness near overhead zenith
+  // Underwater Snell's window brightness near overhead zenith + realistic deep ocean distance fog attenuation
+  float viewDist = length(cameraPosition - vWorldPos);
   if (uSubmergedView > 0.5) {
-    float snell = smoothstep(0.16, 0.72, cosTheta);
-    vec3 snellBright = mix(vec3(0.012, 0.13, 0.26), vec3(0.14, 0.54, 0.84), snell);
-    bodyCol = mix(bodyCol, snellBright, 0.78);
-    skyReflect = mix(vec3(0.05, 0.32, 0.58), vec3(0.45, 0.82, 0.98), skyGrad);
+    float snell = smoothstep(0.18, 0.72, cosTheta);
+    vec3 snellBright = mix(vec3(0.010, 0.11, 0.24), vec3(0.12, 0.48, 0.78), snell);
+    bodyCol = mix(bodyCol, snellBright, 0.76);
+    skyReflect = mix(vec3(0.04, 0.24, 0.46), vec3(0.32, 0.70, 0.90), skyGrad);
   }
 
-  vec3 col = mix(bodyCol, skyReflect, fresnel * 0.72) + vec3(0.86, 0.97, 1.0) * spec * 1.15;
+  vec3 col = mix(bodyCol, skyReflect, fresnel * 0.68) + vec3(0.86, 0.97, 1.0) * spec * 1.10;
+  if (uSubmergedView > 0.5) {
+    float uwFog = 1.0 - exp(-viewDist * 1.45);
+    col = mix(col, vec3(0.012, 0.135, 0.275), uwFog * 0.88);
+  }
 
   // Airy specular meniscus crest on impact splash (only after physical contact imp >= 0.285)
   float crestFoam = smoothstep(0.0020, 0.0072, vSplashHeight) * step(0.285, uImpactProgress) * (1.0 - smoothstep(0.75, 0.95, uImpactProgress));
@@ -111,8 +117,8 @@ void main() {
 
   float edgeFade = 1.0 - smoothstep(1.4, 2.8, length(vWorldPos.xz));
   // Keep looking-down transparency crisp so submerged watch details stay vivid during entry
-  float baseAlpha = uSubmergedView > 0.5 ? mix(0.32, 0.85, fresnel) : mix(0.18, 0.68, fresnel);
-  float alpha = clamp(baseAlpha + crestFoam * 0.25, 0.0, 0.92) * edgeFade;
+  float baseAlpha = uSubmergedView > 0.5 ? mix(0.26, 0.78, fresnel) : mix(0.18, 0.68, fresnel);
+  float alpha = clamp(baseAlpha + crestFoam * 0.25, 0.0, 0.90) * edgeFade;
   gl_FragColor = vec4(col, alpha);
   #include <colorspace_fragment>
 }
@@ -150,13 +156,13 @@ void main() {
   vec3 N = normalize(vNormalW);
   vec3 V = normalize(cameraPosition - vWorldPos);
   float ndv = clamp(abs(dot(N, V)), 0.0, 1.0);
-  float rim = pow(1.0 - ndv, 2.1);
+  float rim = pow(1.0 - ndv, uTopFade > 0.5 ? 3.6 : 2.1);
   vec3 H1 = normalize(normalize(vec3(0.35, 0.9, 0.4)) + V);
   vec3 H2 = normalize(normalize(vec3(-0.4, -0.5, 0.6)) + V);
   float spec = pow(clamp(dot(N, H1), 0.0, 1.0), 84.0) * 1.65 + pow(clamp(dot(N, H2), 0.0, 1.0), 32.0) * 0.45;
   vec3 col = mix(uCoreColor, uRimColor, rim) + vec3(1.0) * spec;
-  float edgeFade = uTopFade > 0.5 ? sin(clamp(vUv.y, 0.0, 1.0) * 3.14159265) : 1.0;
-  float alpha = clamp(uBaseAlpha + rim * 0.78 + spec * 0.85, 0.0, 0.96) * edgeFade;
+  float edgeFade = uTopFade > 0.5 ? pow(sin(clamp(vUv.y, 0.0, 1.0) * 3.14159265), 1.35) : 1.0;
+  float alpha = clamp(uBaseAlpha + rim * (uTopFade > 0.5 ? 0.85 : 0.78) + spec * 0.80, 0.0, 0.94) * edgeFade;
   gl_FragColor = vec4(col, alpha);
   #include <colorspace_fragment>
 }
@@ -220,6 +226,7 @@ const _dummy = new THREE.Object3D();
 export const WaterSystem: React.FC<WaterSystemProps> = ({
   timelineRef,
   elapsedClockRef,
+  hideParticlesRef,
 }) => {
   const { gl, scene, camera } = useThree();
   const waterGroupRef = useRef<THREE.Group>(null);
@@ -313,18 +320,19 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
 
   const splashCrownGeo = useMemo(() => {
     const segsR = 256;
-    const segsH = 20;
-    const geo = new THREE.CylinderGeometry(0.036, 0.023, 0.012, segsR, segsH, true);
-    geo.translate(0, 0.006, 0);
+    const segsH = 16;
+    const geo = new THREE.CylinderGeometry(0.025, 0.018, 0.0068, segsR, segsH, true);
+    geo.translate(0, 0.0034, 0);
     const pos = geo.attributes.position!;
     for (let i = 0; i < pos.count; i++) {
       const x = pos.getX(i);
       const y = pos.getY(i);
       const z = pos.getZ(i);
       const ang = Math.atan2(z, x);
-      const tH = Math.max(0, Math.min(1, y / 0.012));
-      const wave = 0.84 + 0.16 * Math.sin(ang * 7.0) + 0.09 * Math.cos(ang * 13.0 + 1.1);
-      const flare = 1.0 + Math.pow(tH, 1.35) * 0.36;
+      const tH = Math.max(0, Math.min(1, y / 0.0068));
+      const lobes = 0.55 + 0.45 * Math.sin(ang * 11.0 + 0.4) * Math.cos(ang * 5.0 - 0.8);
+      const wave = 0.55 + 0.75 * Math.pow(Math.max(0, lobes), 1.35);
+      const flare = 1.0 + Math.pow(tH, 1.5) * 0.24;
       pos.setXYZ(i, x * flare, Math.max(0, y) * wave, z * flare);
     }
     geo.computeVertexNormals();
@@ -336,9 +344,9 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     () =>
       new THREE.ShaderMaterial({
         uniforms: {
-          uCoreColor: { value: new THREE.Color('#73c4ef') },
+          uCoreColor: { value: new THREE.Color('#7fcdf7') },
           uRimColor: { value: new THREE.Color('#ffffff') },
-          uBaseAlpha: { value: 0.08 },
+          uBaseAlpha: { value: 0.0 },
           uTopFade: { value: 1 },
         },
         vertexShader: BUBBLE_VERT,
@@ -427,13 +435,13 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
 
     if (splashCrownRef.current) {
       const imp = ev.impactProgress;
-      const showCrown = imp >= 0.285 && imp < 0.88;
+      const showCrown = imp >= 0.285 && imp < 0.85 && !hideParticlesRef?.current;
       splashCrownRef.current.visible = showCrown;
       if (showCrown) {
-        const crownNorm = THREE.MathUtils.clamp((imp - 0.285) / 0.595, 0, 1);
+        const crownNorm = THREE.MathUtils.clamp((imp - 0.285) / 0.565, 0, 1);
         const hScale = Math.sin(crownNorm * Math.PI);
-        const rScale = 0.88 + crownNorm * 0.48;
-        splashCrownRef.current.position.set(0, ev.waterSurfaceY - 0.0015, 0);
+        const rScale = 0.85 + crownNorm * 0.26;
+        splashCrownRef.current.position.set(0, ev.waterSurfaceY - 0.001, 0);
         splashCrownRef.current.scale.set(rScale, hScale, rScale);
       }
     }
@@ -446,17 +454,19 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
 
     const bMesh = bubblesRef.current;
     if (bMesh) {
-      bMesh.visible = ev.bubbleDensity > 0.01;
+      bMesh.visible = ev.bubbleDensity > 0.01 && !hideParticlesRef?.current;
       if (bMesh.visible) {
         const watchY = ev.watchPosition[1];
         for (let i = 0; i < BUBBLE_COUNT; i++) {
           const s = bubbleSeeds[i]!;
-          const wakeSpan = (0.012 + s.phase * 0.078) * ev.bubbleDensity;
+          // Clustered organic wake trailing upward behind the descending watch (avoid flat circular halo)
+          const wakeBias = Math.pow(s.phase, 1.35);
+          const wakeSpan = (0.004 + wakeBias * 0.095) * (0.45 + 0.55 * ev.bubbleDensity);
           const by = Math.min(
-            ev.waterSurfaceY - 0.002,
-            watchY - 0.016 + wakeSpan + Math.sin(t * 2.2 + s.phase * 12) * 0.0018
+            ev.waterSurfaceY - 0.0025,
+            watchY - 0.022 + wakeSpan + Math.sin(t * 2.2 + s.phase * 12) * 0.0016
           );
-          const radial = s.radius * (0.65 + 0.55 * ev.bubbleDensity);
+          const radial = s.radius * (0.55 + 0.55 * wakeBias) * (0.7 + 0.45 * ev.bubbleDensity);
           const bx =
             ev.watchPosition[0] +
             Math.cos(s.angle + t * 0.3) * radial +
@@ -465,7 +475,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
             ev.watchPosition[2] +
             Math.sin(s.angle + t * 0.3) * radial +
             s.driftZ * ev.impactProgress;
-          const sc = s.scale * ev.bubbleDensity * (by < ev.waterSurfaceY - 0.002 ? 1 : 0);
+          const sc = s.scale * ev.bubbleDensity * (by < ev.waterSurfaceY - 0.0025 ? 1 : 0);
           _dummy.position.set(bx, by, bz);
           _dummy.scale.setScalar(sc);
           _dummy.updateMatrix();
@@ -478,7 +488,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     const dMesh = dropletsRef.current;
     if (dMesh) {
       const imp = ev.impactProgress;
-      const showDrops = imp >= 0.285 && imp < 0.90;
+      const showDrops = imp >= 0.285 && imp < 0.88 && !hideParticlesRef?.current;
       dMesh.visible = showDrops;
       if (showDrops) {
         const localT = THREE.MathUtils.clamp((imp - 0.285) / 0.615, 0, 1);

@@ -179,8 +179,8 @@ const Q_HERO_HORIZONTAL = new THREE.Quaternion()
 const Q_UPRIGHT = new THREE.Quaternion(0, 0, 0, 1);
 // Negative Y rotation (-54 deg) points +Z crystal left-front (matching PDF p.7) and keeps +X crown/stem/seals prominently front-right!
 const Q_SIDE_3Q_EXPLODE = eulerXYZ(0, -54, 0);
-// Continuing around the 3 o'clock side to -114 deg exposes -Z rear architecture (caseback, gasket, rotor, bridges, balance) unobstructed!
-const Q_REAR_3Q = eulerXYZ(10, -114, 0);
+// Continuing around the 3 o'clock side to -134 deg exposes -Z rear architecture (caseback, gasket, rotor, bridges, balance) ~44 deg face-on!
+const Q_REAR_3Q = eulerXYZ(10, -134, 0);
 const Q_PRE_DIVE = eulerXYZ(-4, 24, -8);
 const Q_IMPACT_TILT = eulerXYZ(6, 22, -16);
 const Q_DEPTH_3Q = eulerXYZ(4, 24, -10);
@@ -200,9 +200,9 @@ const DESKTOP_KEY_POSES: KeyPose[] = [
   { p: 0.06, camPos: [0, 0.025, 0.077], camTarget: [0, -0.0005, 0.002], fov: 27, watchPos: [0, 0, 0], watchQuat: Q_HERO_HORIZONTAL },
   // Orbit toward upright full dial
   { p: 0.10, camPos: [0, 0.002, 0.096], camTarget: [0, 0, 0], fov: 32, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
-  // Phase 02: Date & Sapphire Optics macro
-  { p: 0.125, camPos: [0.0080, -0.0006, 0.043], camTarget: [0.0080, -0.0008, 0.0016], fov: 28, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
-  { p: 0.165, camPos: [0.0092, -0.0006, 0.036], camTarget: [0.0090, -0.0008, 0.0016], fov: 28, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
+  // Phase 02: Date & Sapphire Optics macro (Cyclops comfortably framed slightly right-upper of bottom-left editorial copy)
+  { p: 0.125, camPos: [0.0072, -0.0014, 0.044], camTarget: [0.0070, -0.0016, 0.0016], fov: 28, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
+  { p: 0.165, camPos: [0.0086, -0.0014, 0.0375], camTarget: [0.0082, -0.0016, 0.0016], fov: 28, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
   // Orbit toward crown side while keeping hands visible
   { p: 0.18, camPos: [0.036, 0.0045, 0.054], camTarget: [0.012, 0, 0], fov: 30, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
   // Phase 03: Crown & time setting macro (tight framing on fluted gold crown + dial hands)
@@ -215,11 +215,11 @@ const DESKTOP_KEY_POSES: KeyPose[] = [
   { p: 0.36, camPos: [0.0, 0.008, 0.236], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.010, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
   // Phase 05: Front Exploded View (full axial stack + crown + bracelet cleanly framed)
   { p: 0.42, camPos: [0.0, 0.010, 0.256], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.010, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
-  { p: 0.465, camPos: [0.0, 0.012, 0.270], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.012, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
-  // Phase 06: Rear Architecture & Reassembly (continuous orbit around 3 o'clock to -114 deg rear 3/4 view)
-  { p: 0.49, camPos: [0.006, 0.014, 0.262], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.002, 0, 0], watchQuat: eulerXYZ(6, -94, 0) },
-  { p: 0.525, camPos: [0.0, 0.016, 0.256], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [-0.005, 0, 0], watchQuat: Q_REAR_3Q },
-  { p: 0.56, camPos: [0.0, 0.010, 0.232], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.002, 0, 0], watchQuat: eulerXYZ(3, -84, 0) },
+  { p: 0.465, camPos: [0.0, 0.012, 0.274], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.012, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
+  // Phase 06: Rear Architecture & Reassembly (continuous orbit around 3 o'clock to -134 deg rear 3/4 view)
+  { p: 0.49, camPos: [0.006, 0.014, 0.266], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.002, 0, 0], watchQuat: eulerXYZ(6, -98, 0) },
+  { p: 0.525, camPos: [0.0, 0.018, 0.264], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [-0.012, 0, 0], watchQuat: Q_REAR_3Q },
+  { p: 0.56, camPos: [0.0, 0.010, 0.236], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.002, 0, 0], watchQuat: eulerXYZ(4, -90, 0) },
   { p: 0.59, camPos: [0.0, 0.006, 0.208], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.006, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
   // Phase 07: Chromalight (59.5%: face-on bright straight-on medium framing, steady hold)
   { p: 0.596, camPos: [0.0, 0.0, 0.132], camTarget: [0.0, 0.0, 0.0], fov: 33, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
@@ -230,13 +230,13 @@ const DESKTOP_KEY_POSES: KeyPose[] = [
   // Phase 09: Moment of Impact (waterline at y = -0.036; watch bottom at y - 0.045 -> first contact at y = +0.009)
   { p: 0.82, camPos: [0.0, -0.016, 0.248], camTarget: [0.0, -0.018, 0.0], fov: 35, watchPos: [0, 0.009, 0], watchQuat: Q_IMPACT_TILT },
   { p: 0.84, camPos: [0.0, -0.030, 0.242], camTarget: [0.0, -0.034, 0.0], fov: 35, watchPos: [0, -0.034, 0], watchQuat: Q_IMPACT_TILT },
-  { p: 0.87, camPos: [0.0, -0.072, 0.232], camTarget: [0.0, -0.080, 0.0], fov: 34, watchPos: [0, -0.092, 0], watchQuat: Q_DEPTH_3Q },
-  // Phase 10: Underwater Depth & Performance (watch framed left-of-center, full bracelet uncropped)
-  { p: 0.905, camPos: [0.022, -0.108, 0.214], camTarget: [0.022, -0.114, 0.0], fov: 34, watchPos: [0, -0.116, 0], watchQuat: Q_DEPTH_3Q },
-  { p: 0.95, camPos: [0.022, -0.132, 0.208], camTarget: [0.022, -0.138, 0.0], fov: 34, watchPos: [0, -0.140, 0], watchQuat: Q_DEPTH_3Q },
-  // Phase 11: Final Signature (perfectly upright front-on, full bracelet cleanly framed with margin top & bottom)
-  { p: 0.988, camPos: [0.022, -0.146, 0.206], camTarget: [0.022, -0.148, 0.0], fov: 33, watchPos: [0, -0.148, 0], watchQuat: Q_UPRIGHT },
-  { p: 1.00, camPos: [0.022, -0.146, 0.206], camTarget: [0.022, -0.148, 0.0], fov: 33, watchPos: [0, -0.148, 0], watchQuat: Q_UPRIGHT },
+  { p: 0.87, camPos: [0.0, -0.094, 0.236], camTarget: [0.0, -0.100, 0.0], fov: 34, watchPos: [0, -0.106, 0], watchQuat: Q_DEPTH_3Q },
+  // Phase 10: Underwater Depth & Performance (deep below surface -0.036, watch framed left-of-center, full bracelet uncropped)
+  { p: 0.905, camPos: [0.022, -0.136, 0.218], camTarget: [0.022, -0.142, 0.0], fov: 34, watchPos: [0, -0.148, 0], watchQuat: Q_DEPTH_3Q },
+  { p: 0.95, camPos: [0.022, -0.168, 0.212], camTarget: [0.022, -0.174, 0.0], fov: 34, watchPos: [0, -0.178, 0], watchQuat: Q_DEPTH_3Q },
+  // Phase 11: Final Signature (deep ocean, perfectly upright front-on, full bracelet cleanly framed with margin top & bottom)
+  { p: 0.988, camPos: [0.022, -0.188, 0.208], camTarget: [0.022, -0.192, 0.0], fov: 33, watchPos: [0, -0.195, 0], watchQuat: Q_UPRIGHT },
+  { p: 1.00, camPos: [0.022, -0.188, 0.208], camTarget: [0.022, -0.192, 0.0], fov: 33, watchPos: [0, -0.195, 0], watchQuat: Q_UPRIGHT },
 ];
 
 const _qA = new THREE.Quaternion();
@@ -335,7 +335,15 @@ export function evaluateTimeline(
     const portraitFactor = clamp01((1.15 - aspect) / 0.6);
     const distBoost = lerp(
       1.0,
-      p >= 0.35 && p <= 0.60 ? 1.94 : p >= 0.87 ? 1.74 : p >= 0.72 ? 1.58 : 1.50,
+      p >= 0.35 && p <= 0.60
+        ? 1.98
+        : p >= 0.87
+          ? 1.76
+          : p >= 0.72
+            ? 1.60
+            : p >= 0.10 && p <= 0.295
+              ? 1.78
+              : 1.50,
       portraitFactor
     );
     const dx = camPos[0] - camTarget[0];
@@ -507,10 +515,10 @@ export function evaluateTimeline(
       bgBottomColor = lerpColorHex('#010306', '#B9D4E7', risePhase);
     }
     const darkFactor = clamp01(dimPhase * (1 - risePhase));
-    studioLightIntensity = lerp(1.12, 0.018, darkFactor);
-    rimLightIntensity = lerp(0.45, 0.36, darkFactor);
-    envIntensity = lerp(1.08, 0.055, darkFactor);
-    exposure = lerp(1.04, 0.84, darkFactor);
+    studioLightIntensity = lerp(1.12, 0.032, darkFactor);
+    rimLightIntensity = lerp(0.45, 0.56, darkFactor);
+    envIntensity = lerp(1.08, 0.135, darkFactor);
+    exposure = lerp(1.04, 0.86, darkFactor);
   } else if (p < 0.80) {
     const t = smoothstep(0.72, 0.74, p);
     bgTopColor = lerpColorHex('#DAE8F2', '#DCEAF4', t);
@@ -531,9 +539,9 @@ export function evaluateTimeline(
     const t = smoothstep(0.87, 0.97, p);
     bgTopColor = lerpColorHex('#07518A', '#053A66', t);
     bgBottomColor = lerpColorHex('#042742', '#031B2C', t);
-    studioLightIntensity = lerp(0.88, 0.84, t);
+    studioLightIntensity = lerp(0.88, 0.76, t);
     rimLightIntensity = lerp(0.82, 0.98, t);
-    envIntensity = lerp(0.84, 0.78, t);
+    envIntensity = lerp(0.80, 0.58, t);
     exposure = 1.0;
   }
 
@@ -565,8 +573,8 @@ export function evaluateTimeline(
   const heroTitleOpacity = ent * (1 - smoothstep(0.065, 0.095, p));
   const chapterCardOpacity =
     smoothstep(0.105, 0.12, p) *
-    (1 - smoothstep(0.63, 0.655, p) * (1 - smoothstep(0.718, 0.735, p))) *
-    (1 - smoothstep(0.862, 0.875, p));
+    (1 - smoothstep(0.625, 0.650, p) * (1 - smoothstep(0.718, 0.735, p))) *
+    (1 - smoothstep(0.848, 0.862, p));
   const depthRatingOpacity = smoothstep(0.885, 0.905, p) * (1 - smoothstep(0.945, 0.968, p));
   const finaleTitleOpacity = smoothstep(0.972, 0.990, p);
 
