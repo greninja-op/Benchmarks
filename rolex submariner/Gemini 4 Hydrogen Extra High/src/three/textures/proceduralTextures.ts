@@ -1,0 +1,527 @@
+import * as THREE from 'three';
+
+function createCanvas(size: number): [HTMLCanvasElement, CanvasRenderingContext2D] {
+  const canvas = document.createElement('canvas');
+  canvas.width = size;
+  canvas.height = size;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) throw new Error('Could not create 2D canvas context');
+  return [canvas, ctx];
+}
+
+function drawCoronet(
+  ctx: CanvasRenderingContext2D,
+  cx: number,
+  cy: number,
+  scale: number,
+  color: string
+) {
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.scale(scale, scale);
+  ctx.fillStyle = color;
+  ctx.strokeStyle = color;
+
+  // Base oval ring
+  ctx.beginPath();
+  ctx.ellipse(0, 14, 15, 3.9, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Five tapered prongs radiating upward
+  const angles = [-0.46, -0.23, 0, 0.23, 0.46];
+  const lengths = [34, 41, 45, 41, 34];
+  angles.forEach((ang, idx) => {
+    const len = lengths[idx]!;
+    const tipX = Math.sin(ang) * len;
+    const tipY = 12 - Math.cos(ang) * len;
+    const baseX = Math.sin(ang) * 10.5;
+    ctx.beginPath();
+    ctx.moveTo(baseX - 2.1, 12);
+    ctx.lineTo(tipX - 1.0, tipY + 2.4);
+    ctx.lineTo(tipX + 1.0, tipY + 2.4);
+    ctx.lineTo(baseX + 2.1, 12);
+    ctx.closePath();
+    ctx.fill();
+
+    // Tip pearl
+    ctx.beginPath();
+    ctx.arc(tipX, tipY, 2.8, 0, Math.PI * 2);
+    ctx.fill();
+  });
+
+  ctx.restore();
+}
+
+export interface DialTextures {
+  map: THREE.CanvasTexture;
+  roughnessMap: THREE.CanvasTexture;
+  bumpMap: THREE.CanvasTexture;
+}
+
+export function createDialTextures(): DialTextures {
+  const size = 2048;
+  const [canvas, ctx] = createCanvas(size);
+  const cx = size / 2;
+  const cy = size / 2;
+  const radius = size * 0.48;
+
+  // Deep royal cobalt sunray base (calibrated so directional lighting & IBL produce rich Submariner blue)
+  const radGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, radius);
+  radGrad.addColorStop(0, '#0a3a82');
+  radGrad.addColorStop(0.45, '#05255a');
+  radGrad.addColorStop(0.85, '#03173d');
+  radGrad.addColorStop(1, '#020e28');
+  ctx.fillStyle = radGrad;
+  ctx.fillRect(0, 0, size, size);
+
+  // Fine radial sunray metallic striations
+  ctx.save();
+  ctx.translate(cx, cy);
+  const rayCount = 3200;
+  for (let i = 0; i < rayCount; i++) {
+    const a = (i / rayCount) * Math.PI * 2;
+    const lobe = Math.pow(Math.cos(a * 2 + 0.48), 2);
+    const micro = ((i * 73) % 13) / 13;
+    const alphaLight = (0.04 + lobe * 0.14 + micro * 0.05).toFixed(3);
+    const alphaDark = (0.14 - lobe * 0.06).toFixed(3);
+    ctx.strokeStyle =
+      i % 2 === 0
+        ? `rgba(72, 152, 245, ${alphaLight})`
+        : `rgba(1, 10, 28, ${alphaDark})`;
+    ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.lineTo(Math.cos(a) * radius * 1.04, Math.sin(a) * radius * 1.04);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  // Subtle vignette under rehaut wall
+  const edgeGrad = ctx.createRadialGradient(cx, cy, radius * 0.88, cx, cy, radius);
+  edgeGrad.addColorStop(0, 'rgba(0,0,0,0)');
+  edgeGrad.addColorStop(1, 'rgba(1,8,22,0.55)');
+  ctx.fillStyle = edgeGrad;
+  ctx.beginPath();
+  ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Minute track ticks (skip 6 o'clock SWISS MADE region slightly)
+  ctx.save();
+  ctx.translate(cx, cy);
+  for (let m = 0; m < 60; m++) {
+    if (m === 30) continue;
+    const angle = (m / 60) * Math.PI * 2 - Math.PI / 2;
+    const isFive = m % 5 === 0;
+    const r0 = radius * (isFive ? 0.904 : 0.922);
+    const r1 = radius * 0.968;
+    ctx.strokeStyle = '#f2f5fa';
+    ctx.lineWidth = isFive ? 4.6 : 2.5;
+    ctx.beginPath();
+    ctx.moveTo(Math.cos(angle) * r0, Math.sin(angle) * r0);
+    ctx.lineTo(Math.cos(angle) * r1, Math.sin(angle) * r1);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  // Upper signature typography
+  drawCoronet(ctx, cx, cy - radius * 0.435, 1.8, '#f2f5fa');
+
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#f4f7fb';
+
+  ctx.font = '600 84px "Bodoni Moda", Georgia, serif';
+  ctx.fillText('R O L E X', cx, cy - radius * 0.308);
+
+  ctx.font = '500 31px "Inter", sans-serif';
+  ctx.fillText('O Y S T E R   P E R P E T U A L   D A T E', cx, cy - radius * 0.238);
+
+  // Lower signature typography
+  ctx.font = '600 45px "Inter", sans-serif';
+  ctx.fillText('S U B M A R I N E R', cx, cy + radius * 0.295);
+
+  ctx.font = 'italic 400 37px "Inter", sans-serif';
+  ctx.fillText('1000 ft = 300 m', cx, cy + radius * 0.358);
+
+  ctx.font = '500 24px "Inter", sans-serif';
+  ctx.fillText('SUPERLATIVE CHRONOMETER', cx, cy + radius * 0.422);
+  ctx.fillText('OFFICIALLY CERTIFIED', cx, cy + radius * 0.466);
+
+  // 6 o'clock SWISS [crown] MADE
+  ctx.font = '500 20px "Inter", sans-serif';
+  ctx.fillText('SWISS', cx - 64, cy + radius * 0.938);
+  ctx.fillText('MADE', cx + 62, cy + radius * 0.938);
+  drawCoronet(ctx, cx, cy + radius * 0.941, 0.44, '#f2f5fa');
+
+  const map = new THREE.CanvasTexture(canvas);
+  map.colorSpace = THREE.SRGBColorSpace;
+  map.anisotropy = 16;
+  map.needsUpdate = true;
+
+  // Radial roughness & bump maps for realistic sunray brushing
+  const [rCanvas, rCtx] = createCanvas(1024);
+  rCtx.fillStyle = '#3c3c3c';
+  rCtx.fillRect(0, 0, 1024, 1024);
+  rCtx.save();
+  rCtx.translate(512, 512);
+  for (let i = 0; i < 2000; i++) {
+    const a = (i / 2000) * Math.PI * 2;
+    const g = 46 + ((i * 41) % 42);
+    rCtx.strokeStyle = `rgb(${g},${g},${g})`;
+    rCtx.lineWidth = 1.1;
+    rCtx.beginPath();
+    rCtx.moveTo(0, 0);
+    rCtx.lineTo(Math.cos(a) * 512, Math.sin(a) * 512);
+    rCtx.stroke();
+  }
+  rCtx.restore();
+
+  const roughnessMap = new THREE.CanvasTexture(rCanvas);
+  roughnessMap.anisotropy = 16;
+  roughnessMap.needsUpdate = true;
+
+  const bumpMap = new THREE.CanvasTexture(rCanvas);
+  bumpMap.anisotropy = 16;
+  bumpMap.needsUpdate = true;
+
+  return { map, roughnessMap, bumpMap };
+}
+
+export interface BezelTextures {
+  map: THREE.CanvasTexture;
+  metalnessMap: THREE.CanvasTexture;
+  roughnessMap: THREE.CanvasTexture;
+  bumpMap: THREE.CanvasTexture;
+}
+
+export function createBezelTextures(): BezelTextures {
+  const size = 2048;
+  const [albedoC, aCtx] = createCanvas(size);
+  const [metalC, mCtx] = createCanvas(size);
+  const [roughC, rCtx] = createCanvas(size);
+  const [bumpC, bCtx] = createCanvas(size);
+
+  const cx = size / 2;
+  const cy = size / 2;
+  const rOuter = size * 0.485;
+  const rInner = size * 0.392;
+  const rMid = (rOuter + rInner) * 0.5;
+
+  // Deep glossy royal cobalt Cerachrom (matches PDF pages 1, 4, 6, 17)
+  const bg = aCtx.createRadialGradient(cx, cy, rInner, cx, cy, rOuter);
+  bg.addColorStop(0, '#041f54');
+  bg.addColorStop(0.5, '#083685');
+  bg.addColorStop(1, '#031944');
+  aCtx.fillStyle = bg;
+  aCtx.fillRect(0, 0, size, size);
+
+  // Dielectric ceramic = zero metalness (#000000), mirror polish (#101010), proud surface (#e8e8e8)
+  mCtx.fillStyle = '#000000';
+  mCtx.fillRect(0, 0, size, size);
+  rCtx.fillStyle = '#101010';
+  rCtx.fillRect(0, 0, size, size);
+  bCtx.fillStyle = '#ebebeb';
+  bCtx.fillRect(0, 0, size, size);
+
+  const drawMark = (drawFn: (ctx: CanvasRenderingContext2D) => void) => {
+    aCtx.save();
+    mCtx.save();
+    rCtx.save();
+    bCtx.save();
+    aCtx.fillStyle = '#e0b354';
+    aCtx.strokeStyle = '#e0b354';
+    mCtx.fillStyle = '#ffffff';
+    mCtx.strokeStyle = '#ffffff';
+    rCtx.fillStyle = '#383838';
+    rCtx.strokeStyle = '#383838';
+    bCtx.fillStyle = '#3c3c3c';
+    bCtx.strokeStyle = '#3c3c3c';
+
+    drawFn(aCtx);
+    drawFn(mCtx);
+    drawFn(rCtx);
+    drawFn(bCtx);
+
+    aCtx.restore();
+    mCtx.restore();
+    rCtx.restore();
+    bCtx.restore();
+  };
+
+  // 12 o'clock inverted triangle recess (pip gold frame sits cleanly centered inside at rMid)
+  drawMark((ctx) => {
+    ctx.translate(cx, cy - rMid);
+    ctx.beginPath();
+    ctx.moveTo(0, 62);
+    ctx.lineTo(-56, -50);
+    ctx.lineTo(56, -50);
+    ctx.closePath();
+    ctx.fill();
+  });
+
+  // Restore blue ceramic interior of 12 o'clock triangle leaving crisp gold outline
+  aCtx.save();
+  aCtx.translate(cx, cy - rMid);
+  aCtx.fillStyle = '#083582';
+  aCtx.beginPath();
+  aCtx.moveTo(0, 48);
+  aCtx.lineTo(-43, -40);
+  aCtx.lineTo(43, -40);
+  aCtx.closePath();
+  aCtx.fill();
+  aCtx.restore();
+
+  mCtx.save();
+  mCtx.translate(cx, cy - rMid);
+  mCtx.fillStyle = '#000000';
+  mCtx.beginPath();
+  mCtx.moveTo(0, 48);
+  mCtx.lineTo(-43, -40);
+  mCtx.lineTo(43, -40);
+  mCtx.closePath();
+  mCtx.fill();
+  mCtx.restore();
+
+  rCtx.save();
+  rCtx.translate(cx, cy - rMid);
+  rCtx.fillStyle = '#101010';
+  rCtx.beginPath();
+  rCtx.moveTo(0, 48);
+  rCtx.lineTo(-43, -40);
+  rCtx.lineTo(43, -40);
+  rCtx.closePath();
+  rCtx.fill();
+  rCtx.restore();
+
+  // Minute hash marks 1..14 (skip 0, 5, 10)
+  for (let m = 1; m <= 14; m++) {
+    if (m === 5 || m === 10) continue;
+    const ang = (m / 60) * Math.PI * 2 - Math.PI / 2;
+    drawMark((ctx) => {
+      ctx.translate(cx, cy);
+      ctx.rotate(ang + Math.PI / 2);
+      ctx.fillRect(-5, -rMid - 28, 10, 56);
+    });
+  }
+
+  // Baton rectangles at 5, 15, 25, 35, 45, 55
+  [5, 15, 25, 35, 45, 55].forEach((m) => {
+    const ang = (m / 60) * Math.PI * 2 - Math.PI / 2;
+    drawMark((ctx) => {
+      ctx.translate(cx, cy);
+      ctx.rotate(ang + Math.PI / 2);
+      ctx.fillRect(-13, -rMid - 34, 26, 68);
+    });
+  });
+
+  // Engraved Arabic numerals: 10, 20, 30, 40, 50
+  [10, 20, 30, 40, 50].forEach((m) => {
+    const ang = (m / 60) * Math.PI * 2;
+    drawMark((ctx) => {
+      ctx.translate(cx, cy);
+      ctx.rotate(ang);
+      ctx.font = '700 88px "Inter", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(String(m), 0, -rMid);
+    });
+  });
+
+  const makeTex = (canvas: HTMLCanvasElement, srgb: boolean) => {
+    const t = new THREE.CanvasTexture(canvas);
+    t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace;
+    t.anisotropy = 16;
+    t.needsUpdate = true;
+    return t;
+  };
+
+  return {
+    map: makeTex(albedoC, true),
+    metalnessMap: makeTex(metalC, false),
+    roughnessMap: makeTex(roughC, false),
+    bumpMap: makeTex(bumpC, false),
+  };
+}
+
+export function createDateDiscTexture(): THREE.CanvasTexture {
+  const size = 2048;
+  const [canvas, ctx] = createCanvas(size);
+  const cx = size / 2;
+  const cy = size / 2;
+
+  ctx.fillStyle = '#f6f5f0';
+  ctx.fillRect(0, 0, size, size);
+
+  // Subtle concentric ring bevel shading
+  const ringGrad = ctx.createRadialGradient(cx, cy, size * 0.29, cx, cy, size * 0.49);
+  ringGrad.addColorStop(0, '#dfded7');
+  ringGrad.addColorStop(0.16, '#faf9f5');
+  ringGrad.addColorStop(0.84, '#f8f7f2');
+  ringGrad.addColorStop(1, '#dcdbd4');
+  ctx.fillStyle = ringGrad;
+  ctx.beginPath();
+  ctx.arc(cx, cy, size * 0.49, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Exact 10.2 mm radius matching date window center (0.0102 / 0.0135 * 0.485 = 0.3664)
+  const rText = size * 0.3664;
+  ctx.fillStyle = '#0b0e14';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  // Bold Rolex-proportioned date numeral (~1.45 mm tall on 27 mm disc -> fills window cleanly under Cyclops)
+  ctx.font = '600 110px "Inter", sans-serif';
+
+  for (let day = 1; day <= 31; day++) {
+    const offsetSteps = (day - 28 + 31) % 31;
+    const threeTheta = (offsetSteps / 31) * Math.PI * 2;
+    const px = cx + Math.cos(threeTheta) * rText;
+    const py = cy - Math.sin(threeTheta) * rText;
+
+    ctx.save();
+    ctx.translate(px, py);
+    ctx.rotate(-threeTheta);
+    ctx.fillText(String(day), 0, 2);
+    ctx.restore();
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = 16;
+  tex.needsUpdate = true;
+  return tex;
+}
+
+export function createRehautTexture(): THREE.CanvasTexture {
+  const w = 2048;
+  const h = 128;
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d')!;
+
+  ctx.fillStyle = '#9aa5b2';
+  ctx.fillRect(0, 0, w, h);
+
+  // Fine vertical brushed sheen
+  for (let x = 0; x < w; x += 2) {
+    ctx.fillStyle = x % 4 === 0 ? 'rgba(255,255,255,0.09)' : 'rgba(20,30,45,0.09)';
+    ctx.fillRect(x, 0, 1, h);
+  }
+
+  // Subtle engraved repeating R O L E X around inner bezel wall
+  ctx.fillStyle = 'rgba(25, 36, 50, 0.62)';
+  ctx.font = '600 32px "Inter", sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  const repeats = 12;
+  for (let i = 0; i < repeats; i++) {
+    const x = ((i + 0.5) / repeats) * w;
+    ctx.fillText('R O L E X', x, h * 0.52);
+  }
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = 8;
+  return tex;
+}
+
+export function createBrushedSteelMaps(): {
+  roughnessMap: THREE.CanvasTexture;
+  bumpMap: THREE.CanvasTexture;
+} {
+  const size = 512;
+  const [canvas, ctx] = createCanvas(size);
+  ctx.fillStyle = '#505050';
+  ctx.fillRect(0, 0, size, size);
+
+  // Fine directional linear satin brushing (along lug / Oyster bracelet link axis)
+  for (let x = 0; x < size; x++) {
+    const wave = Math.sin(x * 0.65) * 8 + Math.cos(x * 1.9) * 6;
+    const v = Math.max(36, Math.min(110, Math.round(62 + wave + ((x * 53 + (x % 7) * 19) % 28))));
+    ctx.fillStyle = `rgb(${v},${v},${v})`;
+    ctx.fillRect(x, 0, 1, size);
+  }
+
+  const roughnessMap = new THREE.CanvasTexture(canvas);
+  roughnessMap.wrapS = THREE.RepeatWrapping;
+  roughnessMap.wrapT = THREE.RepeatWrapping;
+  roughnessMap.repeat.set(3, 3);
+  roughnessMap.anisotropy = 16;
+
+  const bumpMap = new THREE.CanvasTexture(canvas);
+  bumpMap.wrapS = THREE.RepeatWrapping;
+  bumpMap.wrapT = THREE.RepeatWrapping;
+  bumpMap.repeat.set(3, 3);
+  bumpMap.anisotropy = 16;
+
+  return { roughnessMap, bumpMap };
+}
+
+export function createMovementMaps(): {
+  perlageBump: THREE.CanvasTexture;
+  geneveMap: THREE.CanvasTexture;
+  geneveBump: THREE.CanvasTexture;
+} {
+  // 1. Perlage engine-turned circular graining
+  const pSize = 512;
+  const [pCanvas, pCtx] = createCanvas(pSize);
+  pCtx.fillStyle = '#909090';
+  pCtx.fillRect(0, 0, pSize, pSize);
+  for (let y = 0; y <= pSize; y += 22) {
+    for (let x = 0; x <= pSize; x += 22) {
+      const ox = (y / 22) % 2 === 0 ? x : x + 11;
+      const g = pCtx.createRadialGradient(ox, y, 2, ox, y, 15);
+      g.addColorStop(0, '#dfdfdf');
+      g.addColorStop(0.5, '#686868');
+      g.addColorStop(1, '#c8c8c8');
+      pCtx.strokeStyle = g;
+      pCtx.lineWidth = 1.8;
+      for (let r = 3; r <= 14; r += 3) {
+        pCtx.beginPath();
+        pCtx.arc(ox, y, r, 0, Math.PI * 2);
+        pCtx.stroke();
+      }
+    }
+  }
+  const perlageBump = new THREE.CanvasTexture(pCanvas);
+  perlageBump.wrapS = THREE.RepeatWrapping;
+  perlageBump.wrapT = THREE.RepeatWrapping;
+  perlageBump.anisotropy = 8;
+
+  // 2. Côtes de Genève stripes
+  const gSize = 512;
+  const [gCanvas, gCtx] = createCanvas(gSize);
+  const stripeCount = 12;
+  const sw = gSize / stripeCount;
+  for (let i = 0; i < stripeCount; i++) {
+    const grad = gCtx.createLinearGradient(i * sw, 0, (i + 1) * sw, 0);
+    grad.addColorStop(0, '#8d96a2');
+    grad.addColorStop(0.35, '#dce2ea');
+    grad.addColorStop(0.75, '#b6c0cc');
+    grad.addColorStop(1, '#7f8995');
+    gCtx.fillStyle = grad;
+    gCtx.fillRect(i * sw, 0, sw, gSize);
+  }
+  gCtx.strokeStyle = 'rgba(255,255,255,0.14)';
+  gCtx.lineWidth = 1;
+  for (let y = -gSize; y < gSize * 2; y += 3) {
+    gCtx.beginPath();
+    gCtx.moveTo(0, y);
+    gCtx.lineTo(gSize, y - gSize * 0.25);
+    gCtx.stroke();
+  }
+
+  const geneveMap = new THREE.CanvasTexture(gCanvas);
+  geneveMap.colorSpace = THREE.SRGBColorSpace;
+  geneveMap.wrapS = THREE.RepeatWrapping;
+  geneveMap.wrapT = THREE.RepeatWrapping;
+  geneveMap.anisotropy = 8;
+
+  const geneveBump = new THREE.CanvasTexture(gCanvas);
+  geneveBump.wrapS = THREE.RepeatWrapping;
+  geneveBump.wrapT = THREE.RepeatWrapping;
+  geneveBump.anisotropy = 8;
+
+  return { perlageBump, geneveMap, geneveBump };
+}

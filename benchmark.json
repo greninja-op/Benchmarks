@@ -161,6 +161,12 @@
           "revision": "4c3f9a5d7fa4b8a912278f612129730ae0d4f526df4e3624191fcd232ab7a376"
         }
       }
+    },
+    {
+      "path": "rolex submariner/Gemini 4 Hydrogen Extra High",
+      "key": "rolex-submariner",
+      "modelKey": "gemini-4-hydrogen-extra-high",
+      "screenshot": "rolex submariner/Gemini 4 Hydrogen Extra High/qa/screenshots/desktop/phase-01-arrival-p010.png"
     }
   ]
 }

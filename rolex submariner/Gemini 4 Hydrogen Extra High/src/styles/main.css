@@ -1,0 +1,524 @@
+@import '@fontsource/bodoni-moda/400.css';
+@import '@fontsource/bodoni-moda/500.css';
+@import '@fontsource/bodoni-moda/600.css';
+@import '@fontsource/inter/300.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+
+:root {
+  --font-serif: 'Bodoni Moda', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --studio-white: #f7f8fa;
+  --ice-blue: #c4dceb;
+  --dry-navy: #081c30;
+  --engineering-white: #ffffff;
+  --charcoal: #101820;
+  --lume-black: #02060a;
+  --chromalight-blue: #56cfff;
+  --ocean-blue: #07518a;
+  --ocean-depths: #031b2c;
+  --text-dark: #10283b;
+  --text-ivory: #f4f5f2;
+  --gold-accent: #cba66a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: var(--studio-white);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.experience-container {
+  position: relative;
+  width: 100%;
+  height: 1400vh;
+}
+
+.experience-container.reduced-motion {
+  height: auto;
+  min-height: 100vh;
+}
+
+.canvas-stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.canvas-stage canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.overlay-root {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Campaign Hero Title (Phase 01) */
+.hero-title-layer {
+  position: absolute;
+  top: clamp(2.5rem, 8vh, 5.5rem);
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: min(92vw, 1100px);
+  pointer-events: none;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-sans);
+  font-size: clamp(0.625rem, 0.8vw, 0.78rem);
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--text-dark);
+  opacity: 0.74;
+  margin-bottom: 0.65rem;
+}
+
+.hero-wordmark {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 5.4vw, 4.9rem);
+  letter-spacing: 0.22em;
+  line-height: 1.05;
+  text-indent: 0.22em;
+  margin: 0;
+  color: var(--text-dark);
+  text-transform: uppercase;
+}
+
+.hero-subline {
+  font-family: var(--font-sans);
+  font-size: clamp(0.68rem, 0.85vw, 0.82rem);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  margin-top: 0.9rem;
+  color: var(--text-dark);
+  opacity: 0.7;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: clamp(1.5rem, 4vh, 2.75rem);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--text-dark);
+}
+
+.scroll-cue-line {
+  width: 1px;
+  height: 28px;
+  background: currentColor;
+  opacity: 0.45;
+}
+
+/* Minimal Chapter Editorial Caption */
+.chapter-caption {
+  position: absolute;
+  left: clamp(1.5rem, 4.5vw, 4.25rem);
+  bottom: clamp(2rem, 6vh, 4.5rem);
+  max-width: min(360px, 78vw);
+  transition: color 0.3s ease;
+}
+
+.chapter-caption.on-dark {
+  text-shadow: 0 2px 14px rgba(2, 12, 24, 0.58);
+}
+
+.chapter-index {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-accent);
+  margin-bottom: 0.45rem;
+}
+
+.chapter-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.3vw, 2.05rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.03em;
+  margin: 0 0 0.5rem 0;
+}
+
+.chapter-body {
+  font-size: clamp(0.78rem, 0.92vw, 0.88rem);
+  line-height: 1.55;
+  font-weight: 400;
+  margin: 0;
+  opacity: 0.88;
+}
+
+/* Exploded View Projected 3D Annotations (Phase 05-06) */
+.annotations-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.annotations-leaders {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.annotation-card-wrap {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.annotation-card {
+  text-align: center;
+  padding: 0.25rem 0.52rem;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(16, 40, 59, 0.12);
+  border-radius: 2px;
+}
+
+.annotation-title {
+  font-family: var(--font-sans);
+  font-size: clamp(0.66rem, 0.8vw, 0.78rem);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--text-dark);
+  line-height: 1.22;
+}
+
+.annotation-sub {
+  font-family: var(--font-sans);
+  font-size: clamp(0.56rem, 0.68vw, 0.65rem);
+  font-weight: 400;
+  color: #3f576a;
+  margin-top: 0.12rem;
+  line-height: 1.2;
+}
+
+/* Phase 10 Depth Rating (300 m / 1,000 ft) */
+.depth-rating-layer {
+  position: absolute;
+  right: clamp(1.5rem, 6vw, 6.5rem);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-ivory);
+  max-width: min(380px, 44vw);
+  text-align: left;
+  text-shadow: 0 2px 16px rgba(2, 12, 24, 0.5);
+}
+
+.depth-metric {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: clamp(2.6rem, 5.2vw, 4.6rem);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin: 0;
+}
+
+.depth-metric span {
+  font-size: 0.46em;
+  font-weight: 400;
+  margin-left: 0.2em;
+  letter-spacing: 0.05em;
+}
+
+.depth-submetric {
+  font-size: clamp(1.05rem, 1.8vw, 1.55rem);
+  font-weight: 300;
+  letter-spacing: 0.06em;
+  opacity: 0.9;
+  margin: 0.35rem 0 0.75rem 0;
+}
+
+.depth-kicker {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--gold-accent);
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid rgba(244, 245, 242, 0.24);
+  margin-bottom: 1.35rem;
+}
+
+.depth-specs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.depth-specs-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.depth-spec-name {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-ivory);
+}
+
+.depth-spec-desc {
+  font-size: 0.78rem;
+  font-weight: 300;
+  color: rgba(244, 245, 242, 0.84);
+}
+
+/* Phase 11 Final Signature */
+.finale-layer {
+  position: absolute;
+  right: clamp(1.5rem, 6vw, 6.5rem);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-ivory);
+  text-align: left;
+  max-width: min(520px, 48vw);
+  text-shadow: 0 2px 18px rgba(2, 12, 24, 0.55);
+}
+
+.finale-ref {
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold-accent);
+  margin-bottom: 0.75rem;
+}
+
+.finale-wordmark {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4.4vw, 3.85rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1.08;
+  color: var(--text-ivory);
+}
+
+.finale-meta {
+  font-size: clamp(0.75rem, 0.95vw, 0.92rem);
+  font-weight: 300;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(244, 245, 242, 0.86);
+  margin-top: 1.15rem;
+}
+
+/* Side Chapter Rail */
+.chapter-nav {
+  position: fixed;
+  right: clamp(0.75rem, 2vw, 1.75rem);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  pointer-events: auto;
+}
+
+.chapter-dot-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  color: inherit;
+}
+
+.chapter-dot-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateX(4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.chapter-dot-btn:hover .chapter-dot-label,
+.chapter-dot-btn:focus-visible .chapter-dot-label,
+.chapter-dot-btn[aria-current='step'] .chapter-dot-label {
+  opacity: 0.92;
+  transform: translateX(0);
+}
+
+.chapter-dot-pip {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  background: transparent;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.chapter-dot-btn[aria-current='step'] .chapter-dot-pip {
+  background: var(--gold-accent);
+  border-color: var(--gold-accent);
+  transform: scale(1.35);
+}
+
+.chapter-dot-btn:focus-visible {
+  outline: 2px solid var(--gold-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Reduced Motion Bar */
+.reduced-motion-bar {
+  position: fixed;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.5rem 0.75rem;
+  background: rgba(16, 24, 32, 0.88);
+  color: var(--text-ivory);
+  border-radius: 6px;
+  max-width: 94vw;
+}
+
+.reduced-motion-btn {
+  appearance: none;
+  border: 1px solid rgba(244, 245, 242, 0.25);
+  background: transparent;
+  color: var(--text-ivory);
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.reduced-motion-btn[aria-current='step'] {
+  background: var(--gold-accent);
+  border-color: var(--gold-accent);
+  color: var(--dry-navy);
+  font-weight: 600;
+}
+
+/* Accessible Scroll Landmarks */
+.sr-only-chapters {
+  position: relative;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Responsive Tablet & Mobile */
+@media (max-width: 1120px) {
+  .depth-rating-layer,
+  .finale-layer {
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: clamp(2.2rem, 6vh, 4.2rem);
+    transform: translateX(-50%);
+    text-align: center;
+    max-width: 88vw;
+    width: 88vw;
+  }
+
+  .depth-specs-list {
+    display: none;
+  }
+
+  .chapter-nav {
+    display: none;
+  }
+
+  .chapter-caption {
+    left: 1.5rem;
+    bottom: 2rem;
+    max-width: calc(100vw - 3rem);
+  }
+}
+
+/* WebGL fallback */
+.webgl-fallback {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 3rem 1.5rem;
+  background: linear-gradient(180deg, #f7f8fa 0%, #c4dceb 100%);
+  color: var(--text-dark);
+  text-align: center;
+}
+
+.webgl-fallback-card {
+  max-width: 620px;
+}
+
+.webgl-fallback-card h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  letter-spacing: 0.2em;
+  margin-bottom: 0.75rem;
+}

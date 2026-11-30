@@ -1,0 +1,79 @@
+[
+  {
+    "id": "phase-01-hero",
+    "title": "Phase 01 \u00b7 Arrival (6%) vs PDF Page 3",
+    "reference": "references/keyframes/phase-01-arrival-hero.png",
+    "render": "qa/screenshots/desktop/phase-01-arrival-p006.png",
+    "comparisonImage": "qa/reference-comparisons/phase-01-hero-comparison.png"
+  },
+  {
+    "id": "phase-02-date",
+    "title": "Phase 02 \u00b7 Date Optics (14%) vs PDF Page 4",
+    "reference": "references/keyframes/phase-02-date-cyclops.png",
+    "render": "qa/screenshots/desktop/phase-02-date-p014.png",
+    "comparisonImage": "qa/reference-comparisons/phase-02-date-comparison.png"
+  },
+  {
+    "id": "phase-03-crown",
+    "title": "Phase 03 \u00b7 Crown Setting (26%) vs PDF Page 5",
+    "reference": "references/keyframes/phase-03-crown-setting.png",
+    "render": "qa/screenshots/desktop/phase-03-crown-p026.png",
+    "comparisonImage": "qa/reference-comparisons/phase-03-crown-comparison.png"
+  },
+  {
+    "id": "phase-04-bezel",
+    "title": "Phase 04 \u00b7 Bezel (32%) vs PDF Page 6",
+    "reference": "references/keyframes/phase-04-bezel-rotation.png",
+    "render": "qa/screenshots/desktop/phase-04-bezel-p032.png",
+    "comparisonImage": "qa/reference-comparisons/phase-04-bezel-comparison.png"
+  },
+  {
+    "id": "phase-05-explode",
+    "title": "Phase 05 \u00b7 Front Exploded (46%) vs PDF Page 7",
+    "reference": "references/keyframes/phase-05-front-exploded.png",
+    "render": "qa/screenshots/desktop/phase-05-explode-p046.png",
+    "comparisonImage": "qa/reference-comparisons/phase-05-explode-comparison.png"
+  },
+  {
+    "id": "phase-06-rear",
+    "title": "Phase 06 \u00b7 Rear Architecture (52%) vs PDF Page 8",
+    "reference": "references/mechanical-details/phase-06-anatomy-poster.png",
+    "render": "qa/screenshots/desktop/phase-06-rear-p052.png",
+    "comparisonImage": "qa/reference-comparisons/phase-06-rear-comparison.png"
+  },
+  {
+    "id": "phase-07-lume",
+    "title": "Phase 07 \u00b7 Chromalight (67%) vs PDF Page 9",
+    "reference": "references/keyframes/phase-07-chromalight-lume.jpg",
+    "render": "qa/screenshots/desktop/phase-07-lume-p067.png",
+    "comparisonImage": "qa/reference-comparisons/phase-07-lume-comparison.png"
+  },
+  {
+    "id": "phase-08-predive",
+    "title": "Phase 08 \u00b7 Dry Pre-Dive (80%) vs PDF Page 10",
+    "reference": "references/keyframes/phase-08-pre-dive-orientation.png",
+    "render": "qa/screenshots/desktop/phase-08-predive-p080.png",
+    "comparisonImage": "qa/reference-comparisons/phase-08-predive-comparison.png"
+  },
+  {
+    "id": "phase-09-impact",
+    "title": "Phase 09 \u00b7 Water Impact (84%) vs PDF Page 11",
+    "reference": "references/keyframes/phase-09-water-impact.png",
+    "render": "qa/screenshots/desktop/phase-09-impact-p084.png",
+    "comparisonImage": "qa/reference-comparisons/phase-09-impact-comparison.png"
+  },
+  {
+    "id": "phase-10-depth",
+    "title": "Phase 10 \u00b7 Depth Rating (90%) vs PDF Page 12",
+    "reference": "references/keyframes/phase-10-depth-performance.png",
+    "render": "qa/screenshots/desktop/phase-10-depth-p090.png",
+    "comparisonImage": "qa/reference-comparisons/phase-10-depth-comparison.png"
+  },
+  {
+    "id": "phase-11-finale",
+    "title": "Phase 11 \u00b7 Final Signature (100%) vs PDF Page 13",
+    "reference": "references/keyframes/phase-11-final-signature.png",
+    "render": "qa/screenshots/desktop/phase-11-finale-p100.png",
+    "comparisonImage": "qa/reference-comparisons/phase-11-finale-comparison.png"
+  }
+]

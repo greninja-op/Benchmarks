@@ -1,0 +1,15 @@
+{
+  "desktopSweep": {
+    "samples": 59,
+    "avgFrameMs": 40.41,
+    "maxFrameMs": 735.3,
+    "estimatedFps": 24.7,
+    "reverseConsistencyCheck": true
+  },
+  "reducedMotionBarVisible": true,
+  "debugExposedInProduction": false,
+  "consoleErrorCount": 0,
+  "pageErrorCount": 0,
+  "consoleErrors": [],
+  "pageErrors": []
+}

@@ -1,0 +1,10 @@
+{
+  "debugExposedInProduction": false,
+  "midPageAnnotationsVisibleAfterScroll": true,
+  "chapterNavFinaleJumpVisible": true,
+  "resizeCanvasResponsive": true,
+  "reducedMotionBarVisible": true,
+  "reducedMotionChapterJumpWorks": true,
+  "consoleErrorCount": 0,
+  "pageErrorCount": 0
+}
