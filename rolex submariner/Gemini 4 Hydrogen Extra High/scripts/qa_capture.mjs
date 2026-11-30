@@ -259,9 +259,9 @@ async function run() {
       });
     }
 
-    // 4. WATER ENTRY MOTION SEQUENCE (for motion sheet inspection)
-    for (let i = 0; i <= 10; i++) {
-      const p = 0.80 + (i / 10) * 0.07;
+    // 4. WATER ENTRY MOTION SEQUENCE (12 frames filling 4x3 motion sheet)
+    for (let i = 0; i < 12; i++) {
+      const p = 0.80 + (i / 11) * 0.075;
       await page.evaluate((pv) => window.__SUBMARINER_DEBUG__.seekTo(pv, 1.0), p);
       await waitFrames(page, 3);
       await page.screenshot({

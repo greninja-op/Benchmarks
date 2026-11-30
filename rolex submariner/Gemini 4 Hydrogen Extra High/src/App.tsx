@@ -147,8 +147,8 @@ export function App() {
       invalidateRef.current?.();
       setHudState({
         ev: timelineRef.current,
-        anchors: ctrl.showAnnotations ? [...anchorsRef.current] : [],
-        showAnnotations: ctrl.showAnnotations,
+        anchors: ctrl.showAnnotations && !ctrl.hideWatchForPlate ? [...anchorsRef.current] : [],
+        showAnnotations: ctrl.showAnnotations && !ctrl.hideWatchForPlate,
       });
     });
   }, []);
@@ -236,10 +236,11 @@ export function App() {
   }, [syncImmediate]);
 
   const handleHudTick = useCallback((ev: TimelineEvaluation, anchors: ProjectedAnchor[]) => {
+    const showAnn = controlRef.current.showAnnotations && !controlRef.current.hideWatchForPlate;
     setHudState({
       ev,
-      anchors,
-      showAnnotations: controlRef.current.showAnnotations,
+      anchors: showAnn ? anchors : [],
+      showAnnotations: showAnn,
     });
   }, []);
 

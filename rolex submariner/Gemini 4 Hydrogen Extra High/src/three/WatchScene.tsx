@@ -1,7 +1,8 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import * as THREE from 'three';
 import { useFrame, useThree } from '@react-three/fiber';
-import { EffectComposer, Bloom } from '@react-three/postprocessing';
+import { EffectComposer, Bloom, ToneMapping } from '@react-three/postprocessing';
+import { ToneMappingMode } from 'postprocessing';
 import { evaluateTimeline, TimelineEvaluation } from '../timeline/masterTimeline';
 import { ProjectedAnchor, SubmarinerWatch } from './SubmarinerWatch';
 import { StudioEnvironments } from './environment/StudioEnvironments';
@@ -37,17 +38,15 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
   const elapsedClockRef = useRef<number>(0);
   const waterClockRef = useRef<number>(0);
   const watchHolderRef = useRef<THREE.Group>(null);
-  const [bloomActive, setBloomActive] = useState(false);
-  const bloomActiveRef = useRef(false);
-  const bloomIntensityRef = useRef(0);
+  const bloomRef = useRef<{ intensity: number } | null>(null);
   const lastHudSyncRef = useRef<number>(0);
 
   useEffect(() => {
     gl.toneMapping = THREE.ACESFilmicToneMapping;
     gl.toneMappingExposure = 1.04;
-    (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale =
-      size.width < 1200 ? 0.65 : 1.0;
-  }, [gl, size.width]);
+    // Full native transmission resolution on all devices keeps dial & date typography tack-sharp
+    (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale = 1.0;
+  }, [gl]);
 
   useEffect(() => {
     invalidateRef.current = invalidate;
@@ -93,11 +92,8 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
       persp.updateProjectionMatrix();
     }
 
-    bloomIntensityRef.current = ev.bloomIntensity;
-    const shouldBloom = ctrl.qualityTier === 'high' && ev.bloomIntensity > 0.015;
-    if (shouldBloom !== bloomActiveRef.current) {
-      bloomActiveRef.current = shouldBloom;
-      setBloomActive(shouldBloom);
+    if (bloomRef.current) {
+      bloomRef.current.intensity = ctrl.qualityTier === 'high' ? ev.bloomIntensity : 0;
     }
 
     const now = performance.now();
@@ -127,16 +123,17 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
         elapsedClockRef={waterClockRef}
       />
 
-      {bloomActive && (
-        <EffectComposer multisampling={0}>
-          <Bloom
-            luminanceThreshold={1.15}
-            luminanceSmoothing={0.22}
-            mipmapBlur
-            intensity={timelineOutRef.current.bloomIntensity}
-          />
-        </EffectComposer>
-      )}
+      {/* Persistent MSAA EffectComposer pre-warmed at mount to prevent mid-scroll frame spikes */}
+      <EffectComposer multisampling={4}>
+        <Bloom
+          ref={bloomRef as never}
+          luminanceThreshold={1.25}
+          luminanceSmoothing={0.30}
+          mipmapBlur
+          intensity={0}
+        />
+        <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
+      </EffectComposer>
     </>
   );
 };

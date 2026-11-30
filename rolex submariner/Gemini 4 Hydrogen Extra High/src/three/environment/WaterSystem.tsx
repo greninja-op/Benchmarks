@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
-import { useFrame } from '@react-three/fiber';
+import { useFrame, useThree } from '@react-three/fiber';
 import { TimelineEvaluation } from '../../timeline/masterTimeline';
+import { createCausticTexture } from '../textures/proceduralTextures';
 
 interface WaterSystemProps {
   timelineRef: React.MutableRefObject<TimelineEvaluation>;
@@ -17,22 +18,23 @@ varying float vSplashHeight;
 
 float computeWave(vec2 xz, float time, float imp) {
   float r = length(xz);
-  float swell = sin(dot(xz, vec2(42.0, 26.0)) + time * 1.8) * 0.00075;
-  swell += sin(dot(xz, vec2(-33.0, 49.0)) - time * 1.45) * 0.00055;
-  swell += sin(dot(xz, vec2(74.0, -58.0)) + time * 2.2) * 0.00032;
+  float swell = sin(dot(xz, vec2(42.0, 26.0)) + time * 1.8) * 0.00070;
+  swell += sin(dot(xz, vec2(-33.0, 49.0)) - time * 1.45) * 0.00050;
+  swell += sin(dot(xz, vec2(74.0, -58.0)) + time * 2.2) * 0.00028;
 
   float ripple = 0.0;
   float crown = 0.0;
-  if (imp > 0.06 && imp < 0.98) {
-    float pNorm = clamp((imp - 0.06) / 0.92, 0.0, 1.0);
+  // Ripples & splash deformation begin ONLY upon physical water contact (p >= 0.82 -> imp >= 0.285)
+  if (imp >= 0.285 && imp < 0.99) {
+    float pNorm = clamp((imp - 0.285) / 0.705, 0.0, 1.0);
     float r1 = pNorm * 0.16;
-    float r2 = max(0.0, pNorm - 0.14) * 0.13;
+    float r2 = max(0.0, pNorm - 0.12) * 0.13;
     ripple += sin((r - r1) * 185.0) * exp(-pow((r - r1) * 24.0, 2.0)) * 0.0044 * (1.0 - pNorm * 0.65);
     ripple += sin((r - r2) * 235.0) * exp(-pow((r - r2) * 30.0, 2.0)) * 0.0026 * (1.0 - pNorm * 0.65);
-    float crownEnv = sin(clamp((imp - 0.16) / 0.65, 0.0, 1.0) * 3.14159265);
-    float ringDist = abs(r - (0.018 + pNorm * 0.026));
-    float azim = 0.72 + 0.28 * sin(atan(xz.y, xz.x) * 14.0 + time * 3.0);
-    crown = exp(-pow(ringDist * 85.0, 2.0)) * 0.015 * crownEnv * azim;
+    float crownEnv = sin(clamp((imp - 0.285) / 0.56, 0.0, 1.0) * 3.14159265);
+    float ringDist = abs(r - (0.022 + pNorm * 0.026));
+    float azim = 0.78 + 0.22 * sin(atan(xz.y, xz.x) * 10.0 + time * 2.6);
+    crown = exp(-pow(ringDist * 65.0, 2.0)) * 0.011 * crownEnv * azim;
   }
   return swell + ripple + crown;
 }
@@ -68,7 +70,6 @@ float microWave(vec2 xz, float t) {
 }
 
 void main() {
-  // Perturb normal analytically per-pixel for silky liquid ripples with zero vertex striping
   vec2 xz = vWorldPos.xz;
   float me = 0.001;
   float mh0 = microWave(xz, uTime);
@@ -87,35 +88,37 @@ void main() {
 
   vec3 R = reflect(-V, Nf);
   float skyGrad = clamp(R.y * 0.5 + 0.5, 0.0, 1.0);
-  vec3 skyReflect = mix(vec3(0.32, 0.58, 0.78), vec3(0.86, 0.94, 0.99), skyGrad);
-  float spec = pow(clamp(dot(R, normalize(vec3(0.28, 0.88, 0.42))), 0.0, 1.0), 110.0);
+  vec3 skyReflect = mix(vec3(0.08, 0.30, 0.50), vec3(0.76, 0.90, 0.98), skyGrad);
+  float spec = pow(clamp(dot(R, normalize(vec3(0.28, 0.88, 0.42))), 0.0, 1.0), 120.0);
 
-  vec3 deepWater = vec3(0.008, 0.09, 0.18);
-  vec3 shallowWater = vec3(0.025, 0.22, 0.39);
+  vec3 deepWater = vec3(0.006, 0.068, 0.145);
+  vec3 shallowWater = vec3(0.022, 0.215, 0.385);
   vec3 bodyCol = mix(deepWater, shallowWater, 1.0 - fresnel);
 
-  // Underwater Snell's window brightness near overhead zenith (rich oceanic turquoise-blue)
+  // Underwater Snell's window brightness near overhead zenith
   if (uSubmergedView > 0.5) {
     float snell = smoothstep(0.16, 0.72, cosTheta);
-    vec3 snellBright = mix(vec3(0.015, 0.14, 0.28), vec3(0.16, 0.56, 0.86), snell);
+    vec3 snellBright = mix(vec3(0.012, 0.13, 0.26), vec3(0.14, 0.54, 0.84), snell);
     bodyCol = mix(bodyCol, snellBright, 0.78);
-    skyReflect = mix(vec3(0.06, 0.34, 0.60), vec3(0.45, 0.82, 0.98), skyGrad);
+    skyReflect = mix(vec3(0.05, 0.32, 0.58), vec3(0.45, 0.82, 0.98), skyGrad);
   }
 
-  vec3 col = mix(bodyCol, skyReflect, fresnel * 0.75) + vec3(0.82, 0.95, 1.0) * spec * 0.9;
+  vec3 col = mix(bodyCol, skyReflect, fresnel * 0.72) + vec3(0.86, 0.97, 1.0) * spec * 1.15;
 
-  // Airy specular meniscus crest on impact splash
-  float crestFoam = smoothstep(0.0028, 0.0085, vSplashHeight) * step(0.15, uImpactProgress) * (1.0 - smoothstep(0.75, 0.95, uImpactProgress));
-  col = mix(col, vec3(0.88, 0.96, 1.0), clamp(crestFoam * 0.78, 0.0, 0.78));
+  // Airy specular meniscus crest on impact splash (only after physical contact imp >= 0.285)
+  float crestFoam = smoothstep(0.0020, 0.0072, vSplashHeight) * step(0.285, uImpactProgress) * (1.0 - smoothstep(0.75, 0.95, uImpactProgress));
+  col = mix(col, vec3(0.92, 0.98, 1.0), clamp(crestFoam * 0.78, 0.0, 0.78));
 
-  float edgeFade = 1.0 - smoothstep(0.85, 1.32, length(vWorldPos.xz));
-  float alpha = mix(0.38, 0.92, fresnel) * edgeFade;
+  float edgeFade = 1.0 - smoothstep(1.4, 2.8, length(vWorldPos.xz));
+  // Keep looking-down transparency crisp so submerged watch details stay vivid during entry
+  float baseAlpha = uSubmergedView > 0.5 ? mix(0.32, 0.85, fresnel) : mix(0.18, 0.68, fresnel);
+  float alpha = clamp(baseAlpha + crestFoam * 0.25, 0.0, 0.92) * edgeFade;
   gl_FragColor = vec4(col, alpha);
   #include <colorspace_fragment>
 }
 `;
 
-// Translucent Fresnel Glass/Air Bubble Shader (crisp bright rim + specular dot, zero polka-dot fill)
+// Photorealistic Refractive Air Bubble / Droplet Shader (dark optical core + bright rim + sharp pinpoint highlight)
 const BUBBLE_VERT = /* glsl */ `
 varying vec3 vNormalW;
 varying vec3 vWorldPos;
@@ -147,12 +150,13 @@ void main() {
   vec3 N = normalize(vNormalW);
   vec3 V = normalize(cameraPosition - vWorldPos);
   float ndv = clamp(abs(dot(N, V)), 0.0, 1.0);
-  float rim = pow(1.0 - ndv, 2.4);
-  vec3 H = normalize(normalize(vec3(0.35, 0.9, 0.4)) + V);
-  float spec = pow(clamp(dot(N, H), 0.0, 1.0), 48.0);
-  vec3 col = mix(uCoreColor, uRimColor, rim) + vec3(1.0) * spec * 1.1;
+  float rim = pow(1.0 - ndv, 2.1);
+  vec3 H1 = normalize(normalize(vec3(0.35, 0.9, 0.4)) + V);
+  vec3 H2 = normalize(normalize(vec3(-0.4, -0.5, 0.6)) + V);
+  float spec = pow(clamp(dot(N, H1), 0.0, 1.0), 84.0) * 1.65 + pow(clamp(dot(N, H2), 0.0, 1.0), 32.0) * 0.45;
+  vec3 col = mix(uCoreColor, uRimColor, rim) + vec3(1.0) * spec;
   float edgeFade = uTopFade > 0.5 ? sin(clamp(vUv.y, 0.0, 1.0) * 3.14159265) : 1.0;
-  float alpha = clamp(uBaseAlpha + rim * 0.72 + spec * 0.85, 0.0, 0.95) * edgeFade;
+  float alpha = clamp(uBaseAlpha + rim * 0.78 + spec * 0.85, 0.0, 0.96) * edgeFade;
   gl_FragColor = vec4(col, alpha);
   #include <colorspace_fragment>
 }
@@ -170,46 +174,20 @@ void main() {
 const CAUSTIC_FLOOR_FRAG = /* glsl */ `
 uniform float uTime;
 uniform float uIntensity;
+uniform sampler2D uCausticMap;
 varying vec3 vWp;
-
-vec2 hash22(vec2 p) {
-  vec3 p3 = fract(vec3(p.xyx) * vec3(0.1031, 0.1030, 0.0973));
-  p3 += dot(p3, p3.yzx + 33.33);
-  return fract((p3.xx + p3.yz) * p3.zy);
-}
-
-float voronoiCaustic(vec2 x, float t) {
-  vec2 n = floor(x);
-  vec2 f = fract(x);
-  float m1 = 8.0;
-  float m2 = 8.0;
-  for (int j = -1; j <= 1; j++) {
-    for (int i = -1; i <= 1; i++) {
-      vec2 g = vec2(float(i), float(j));
-      vec2 o = hash22(n + g);
-      o = 0.5 + 0.45 * sin(t * 1.1 + 6.2831 * o);
-      vec2 r = g - f + o;
-      float d = dot(r, r);
-      if (d < m1) {
-        m2 = m1;
-        m1 = d;
-      } else if (d < m2) {
-        m2 = d;
-      }
-    }
-  }
-  float edge = sqrt(m2) - sqrt(m1);
-  return pow(clamp(1.0 - smoothstep(0.0, 0.30, edge), 0.0, 1.0), 2.3);
-}
 
 void main() {
   if (uIntensity <= 0.01) discard;
   float d = length(vWp.xz);
-  float radial = exp(-d * d * 16.0);
-  vec2 uv = vWp.xz * 26.0;
-  float c = clamp(voronoiCaustic(uv, uTime) * 0.72 + voronoiCaustic(uv * 1.4 + 2.1, uTime * 1.15) * 0.45, 0.0, 1.0);
-  vec3 col = mix(vec3(0.015, 0.10, 0.19), vec3(0.32, 0.78, 1.0), c);
-  gl_FragColor = vec4(col, radial * (0.14 + c * 0.65) * uIntensity);
+  float radial = exp(-d * d * 1.5);
+  vec2 uv1 = vWp.xz * 2.1 + vec2(uTime * 0.028, -uTime * 0.020);
+  vec2 uv2 = vWp.xz * 3.2 - vec2(uTime * 0.022, uTime * 0.026);
+  float cA = texture2D(uCausticMap, uv1).r;
+  float cB = texture2D(uCausticMap, uv2).r;
+  float c = clamp(cA * 0.62 + cB * 0.46, 0.0, 1.0);
+  vec3 col = mix(vec3(0.008, 0.055, 0.115), vec3(0.24, 0.72, 0.98), c);
+  gl_FragColor = vec4(col, radial * (0.04 + c * 0.42) * uIntensity);
   #include <colorspace_fragment>
 }
 `;
@@ -235,14 +213,15 @@ interface ParticleSeed {
   phase: number;
 }
 
-const BUBBLE_COUNT = 150;
-const DROPLET_COUNT = 72;
+const BUBBLE_COUNT = 160;
+const DROPLET_COUNT = 84;
 const _dummy = new THREE.Object3D();
 
 export const WaterSystem: React.FC<WaterSystemProps> = ({
   timelineRef,
   elapsedClockRef,
 }) => {
+  const { gl, scene, camera } = useThree();
   const waterGroupRef = useRef<THREE.Group>(null);
   const waterPlaneRef = useRef<THREE.Mesh>(null);
   const splashCrownRef = useRef<THREE.Mesh>(null);
@@ -259,12 +238,15 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     []
   );
 
+  const causticTex = useMemo(() => createCausticTexture(), []);
+
   const causticUniforms = useMemo(
     () => ({
       uTime: { value: 0 },
       uIntensity: { value: 0 },
+      uCausticMap: { value: causticTex },
     }),
-    []
+    [causticTex]
   );
 
   const waterMat = useMemo(
@@ -299,9 +281,9 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     () =>
       new THREE.ShaderMaterial({
         uniforms: {
-          uCoreColor: { value: new THREE.Color('#2d7db0') },
+          uCoreColor: { value: new THREE.Color('#042847') },
           uRimColor: { value: new THREE.Color('#dff6ff') },
-          uBaseAlpha: { value: 0.08 },
+          uBaseAlpha: { value: 0.16 },
           uTopFade: { value: 0 },
         },
         vertexShader: BUBBLE_VERT,
@@ -316,9 +298,9 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     () =>
       new THREE.ShaderMaterial({
         uniforms: {
-          uCoreColor: { value: new THREE.Color('#a4dcfa') },
+          uCoreColor: { value: new THREE.Color('#7cc9f2') },
           uRimColor: { value: new THREE.Color('#ffffff') },
-          uBaseAlpha: { value: 0.16 },
+          uBaseAlpha: { value: 0.24 },
           uTopFade: { value: 0 },
         },
         vertexShader: BUBBLE_VERT,
@@ -329,11 +311,10 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     []
   );
 
-  // Smooth curved fluid splash collar with high radial resolution and safe non-negative Math.pow
   const splashCrownGeo = useMemo(() => {
-    const segsR = 128;
-    const segsH = 12;
-    const geo = new THREE.CylinderGeometry(0.028, 0.018, 0.012, segsR, segsH, true);
+    const segsR = 256;
+    const segsH = 20;
+    const geo = new THREE.CylinderGeometry(0.036, 0.023, 0.012, segsR, segsH, true);
     geo.translate(0, 0.006, 0);
     const pos = geo.attributes.position!;
     for (let i = 0; i < pos.count; i++) {
@@ -342,8 +323,8 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
       const z = pos.getZ(i);
       const ang = Math.atan2(z, x);
       const tH = Math.max(0, Math.min(1, y / 0.012));
-      const wave = 0.84 + 0.16 * Math.sin(ang * 7.0) + 0.08 * Math.cos(ang * 11.0 + 1.1);
-      const flare = 1.0 + Math.pow(tH, 1.4) * 0.35;
+      const wave = 0.84 + 0.16 * Math.sin(ang * 7.0) + 0.09 * Math.cos(ang * 13.0 + 1.1);
+      const flare = 1.0 + Math.pow(tH, 1.35) * 0.36;
       pos.setXYZ(i, x * flare, Math.max(0, y) * wave, z * flare);
     }
     geo.computeVertexNormals();
@@ -355,9 +336,9 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     () =>
       new THREE.ShaderMaterial({
         uniforms: {
-          uCoreColor: { value: new THREE.Color('#69bceb') },
+          uCoreColor: { value: new THREE.Color('#73c4ef') },
           uRimColor: { value: new THREE.Color('#ffffff') },
-          uBaseAlpha: { value: 0.18 },
+          uBaseAlpha: { value: 0.08 },
           uTopFade: { value: 1 },
         },
         vertexShader: BUBBLE_VERT,
@@ -375,11 +356,11 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     for (let i = 0; i < BUBBLE_COUNT; i++) {
       bSeeds.push({
         angle: rng() * Math.PI * 2,
-        radius: 0.005 + rng() * 0.036,
+        radius: 0.005 + rng() * 0.034,
         speedY: 0.014 + rng() * 0.045,
         driftX: (rng() - 0.5) * 0.012,
         driftZ: (rng() - 0.5) * 0.012,
-        scale: 0.4 + rng() * 1.35,
+        scale: 0.45 + rng() * 1.45,
         phase: rng(),
       });
     }
@@ -387,11 +368,11 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     for (let i = 0; i < DROPLET_COUNT; i++) {
       dSeeds.push({
         angle: rng() * Math.PI * 2,
-        radius: 0.015 + rng() * 0.022,
-        speedY: 0.028 + rng() * 0.046,
+        radius: 0.018 + rng() * 0.024,
+        speedY: 0.032 + rng() * 0.052,
         driftX: (rng() - 0.5) * 0.01,
         driftZ: (rng() - 0.5) * 0.01,
-        scale: 0.45 + rng() * 1.15,
+        scale: 0.50 + rng() * 1.25,
         phase: rng() * 0.35,
       });
     }
@@ -399,7 +380,25 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
   }, []);
 
   useEffect(() => {
+    // Pre-compile water, bubble, droplet, splash, and caustic shaders on mount to eliminate mid-scroll frame hitches
+    const grp = waterGroupRef.current;
+    if (grp) {
+      const prevVisMap = new Map<THREE.Object3D, boolean>();
+      grp.traverse((obj) => {
+        prevVisMap.set(obj, obj.visible);
+        obj.visible = true;
+      });
+      try {
+        gl.compile(scene, camera);
+      } catch {
+        // Ignore if context unavailable during unmount
+      }
+      prevVisMap.forEach((v, obj) => {
+        obj.visible = v;
+      });
+    }
     return () => {
+      causticTex.dispose();
       waterMat.dispose();
       causticFloorMat.dispose();
       particleGeo.dispose();
@@ -408,7 +407,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
       splashCrownGeo.dispose();
       splashCrownMat.dispose();
     };
-  }, [waterMat, causticFloorMat, particleGeo, bubbleMat, dropletMat, splashCrownGeo, splashCrownMat]);
+  }, [gl, scene, camera, causticTex, waterMat, causticFloorMat, particleGeo, bubbleMat, dropletMat, splashCrownGeo, splashCrownMat]);
 
   useFrame(() => {
     const ev = timelineRef.current;
@@ -428,13 +427,13 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
 
     if (splashCrownRef.current) {
       const imp = ev.impactProgress;
-      const showCrown = imp > 0.16 && imp < 0.82;
+      const showCrown = imp >= 0.285 && imp < 0.88;
       splashCrownRef.current.visible = showCrown;
       if (showCrown) {
-        const crownNorm = THREE.MathUtils.clamp((imp - 0.16) / 0.66, 0, 1);
+        const crownNorm = THREE.MathUtils.clamp((imp - 0.285) / 0.595, 0, 1);
         const hScale = Math.sin(crownNorm * Math.PI);
-        const rScale = 0.85 + crownNorm * 0.55;
-        splashCrownRef.current.position.set(0, ev.waterSurfaceY - 0.002, 0);
+        const rScale = 0.88 + crownNorm * 0.48;
+        splashCrownRef.current.position.set(0, ev.waterSurfaceY - 0.0015, 0);
         splashCrownRef.current.scale.set(rScale, hScale, rScale);
       }
     }
@@ -442,7 +441,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     if (causticFloorRef.current) {
       causticFloorRef.current.visible = ev.causticIntensity > 0.01;
       causticUniforms.uTime.value = t;
-      causticUniforms.uIntensity.value = ev.causticIntensity * 0.92;
+      causticUniforms.uIntensity.value = ev.causticIntensity * 0.65;
     }
 
     const bMesh = bubblesRef.current;
@@ -479,17 +478,17 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     const dMesh = dropletsRef.current;
     if (dMesh) {
       const imp = ev.impactProgress;
-      const showDrops = imp > 0.16 && imp < 0.86;
+      const showDrops = imp >= 0.285 && imp < 0.90;
       dMesh.visible = showDrops;
       if (showDrops) {
-        const localT = THREE.MathUtils.clamp((imp - 0.16) / 0.70, 0, 1);
+        const localT = THREE.MathUtils.clamp((imp - 0.285) / 0.615, 0, 1);
         for (let i = 0; i < DROPLET_COUNT; i++) {
           const s = dropletSeeds[i]!;
           const arcT = THREE.MathUtils.clamp(localT - s.phase * 0.25, 0, 1);
           const v0 = s.speedY;
           const g = 0.11;
           const dy = Math.max(0, v0 * arcT - 0.5 * g * arcT * arcT);
-          const dist = s.radius + arcT * 0.044;
+          const dist = s.radius + arcT * 0.046;
           const dx = Math.cos(s.angle) * dist;
           const dz = Math.sin(s.angle) * dist;
           const fade = Math.sin(arcT * Math.PI);
@@ -505,7 +504,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
 
   return (
     <group ref={waterGroupRef} visible={false}>
-      {/* Shared World-Space Water Plane (high-density mesh eliminating vertex aliasing) */}
+      {/* Shared Seamless World-Space Water Plane */}
       <mesh
         ref={waterPlaneRef}
         position={[0, -0.036, 0]}
@@ -513,7 +512,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
         material={waterMat}
         renderOrder={5}
       >
-        <planeGeometry args={[2.6, 2.6, 200, 200]} />
+        <planeGeometry args={[5.8, 5.8, 160, 160]} />
       </mesh>
 
       {/* Deterministic Impact Splash Crown */}
@@ -525,15 +524,15 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
         renderOrder={6}
       />
 
-      {/* Underwater Seabed Caustic Projection */}
+      {/* Deep Abyssal Ocean Caustic Projection */}
       <mesh
         ref={causticFloorRef}
-        position={[0, -0.215, -0.02]}
+        position={[0, -0.56, -0.02]}
         rotation={[-Math.PI / 2, 0, 0]}
         material={causticFloorMat}
         visible={false}
       >
-        <planeGeometry args={[1.1, 1.1]} />
+        <planeGeometry args={[5.2, 5.2]} />
       </mesh>
 
       {/* Deterministic Fresnel Bubbles */}

@@ -83,7 +83,7 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   const dialShape = new THREE.Shape();
   dialShape.absarc(0, 0, dialR, 0, Math.PI * 2, false);
   const dateHole = new THREE.Path();
-  roundedRectPath(dateHole, 0.0102, 0, 0.00335, 0.00235, 0.0002, true);
+  roundedRectPath(dateHole, 0.0102, 0, 0.00325, 0.00182, 0.00018, true);
   dialShape.holes.push(dateHole);
 
   const dialPlate = new THREE.ExtrudeGeometry(dialShape, {
@@ -103,9 +103,9 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
 
   // Fine gold chamfered surround around 3 o'clock date aperture
   const dfOuter = new THREE.Shape();
-  roundedRectPath(dfOuter, 0.0102, 0, 0.00375, 0.00275, 0.00024, false);
+  roundedRectPath(dfOuter, 0.0102, 0, 0.00368, 0.00224, 0.00022, false);
   const dfInner = new THREE.Path();
-  roundedRectPath(dfInner, 0.0102, 0, 0.00332, 0.00232, 0.00018, true);
+  roundedRectPath(dfInner, 0.0102, 0, 0.00322, 0.00180, 0.00016, true);
   dfOuter.holes.push(dfInner);
   const dateFrameGold = new THREE.ExtrudeGeometry(dfOuter, {
     depth: 0.00018,
@@ -219,15 +219,15 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   goldSurrounds.forEach((g) => g.dispose());
   lumeInserts.forEach((g) => g.dispose());
 
-  // 3. Hands (built pointing along +Y at angle 0)
+  // 3. Hands (built pointing along +Y at angle 0, with open gold frames so Chromalight inlays sit cleanly exposed)
   // 3a. Mercedes Hour Hand
   const hhShaft = new THREE.Shape();
   hhShaft.absarc(0, 0, 0.00125, 0, Math.PI * 2, false);
   const hhShaftExtr = new THREE.ExtrudeGeometry(hhShaft, {
-    depth: 0.00022,
+    depth: 0.00020,
     bevelEnabled: true,
-    bevelSize: 0.00005,
-    bevelThickness: 0.00005,
+    bevelSize: 0.00004,
+    bevelThickness: 0.00004,
     curveSegments: 24,
   });
 
@@ -237,11 +237,18 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   hhArm.lineTo(0.00055, 0.0053);
   hhArm.lineTo(0.00048, 0.0006);
   hhArm.closePath();
+  const hhArmHole = new THREE.Path();
+  hhArmHole.moveTo(-0.00027, 0.0014);
+  hhArmHole.lineTo(0.00027, 0.0014);
+  hhArmHole.lineTo(0.00027, 0.0049);
+  hhArmHole.lineTo(-0.00027, 0.0049);
+  hhArmHole.closePath();
+  hhArm.holes.push(hhArmHole);
   const hhArmExtr = new THREE.ExtrudeGeometry(hhArm, {
-    depth: 0.00018,
+    depth: 0.00017,
     bevelEnabled: true,
-    bevelSize: 0.00004,
-    bevelThickness: 0.00004,
+    bevelSize: 0.000035,
+    bevelThickness: 0.000035,
   });
 
   const mercRing = new THREE.Shape();
@@ -250,18 +257,18 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   mercHole.absarc(0, 0.0067, 0.00135, 0, Math.PI * 2, true);
   mercRing.holes.push(mercHole);
   const mercRingExtr = new THREE.ExtrudeGeometry(mercRing, {
-    depth: 0.00018,
+    depth: 0.00017,
     bevelEnabled: true,
-    bevelSize: 0.00004,
-    bevelThickness: 0.00004,
+    bevelSize: 0.000035,
+    bevelThickness: 0.000035,
     curveSegments: 32,
   });
 
   const spokeGeos: THREE.BufferGeometry[] = [];
   for (let k = 0; k < 3; k++) {
     const a = (k / 3) * Math.PI * 2 + Math.PI / 2;
-    const sp = new THREE.BoxGeometry(0.00017, 0.00142, 0.0002);
-    sp.translate(0, 0.00071, 0.0001);
+    const sp = new THREE.BoxGeometry(0.00016, 0.00142, 0.00020);
+    sp.translate(0, 0.00071, 0.00010);
     sp.rotateZ(a - Math.PI / 2);
     sp.translate(0, 0.0067, 0);
     spokeGeos.push(sp);
@@ -272,11 +279,17 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   hhTip.lineTo(0, 0.0102);
   hhTip.lineTo(0.00062, 0.0080);
   hhTip.closePath();
+  const hhTipHole = new THREE.Path();
+  hhTipHole.moveTo(-0.00034, 0.00825);
+  hhTipHole.lineTo(0.00034, 0.00825);
+  hhTipHole.lineTo(0, 0.00955);
+  hhTipHole.closePath();
+  hhTip.holes.push(hhTipHole);
   const hhTipExtr = new THREE.ExtrudeGeometry(hhTip, {
-    depth: 0.00018,
+    depth: 0.00017,
     bevelEnabled: true,
-    bevelSize: 0.00004,
-    bevelThickness: 0.00004,
+    bevelSize: 0.000035,
+    bevelThickness: 0.000035,
   });
 
   const hourHandGold = mergeList([hhShaftExtr, hhArmExtr, mercRingExtr, hhTipExtr, ...spokeGeos]);
@@ -286,59 +299,77 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   hhTipExtr.dispose();
   spokeGeos.forEach((g) => g.dispose());
 
-  const hhLume1 = new THREE.CylinderGeometry(0.00133, 0.00133, 0.00014, 28);
+  const hhLume1 = new THREE.CylinderGeometry(0.00136, 0.00136, 0.00015, 28);
   hhLume1.rotateX(Math.PI / 2);
-  hhLume1.translate(0, 0.0067, 0.00008);
-  const hhLume2 = new THREE.BoxGeometry(0.00054, 0.0038, 0.00014);
-  hhLume2.translate(0, 0.0032, 0.00008);
-  const hhLume3 = new THREE.ConeGeometry(0.00036, 0.00125, 3);
-  hhLume3.scale(1, 1, 0.12);
-  hhLume3.translate(0, 0.00885, 0.00008);
+  hhLume1.translate(0, 0.0067, 0.00009);
+  const hhLume2Shape = new THREE.Shape();
+  hhLume2Shape.moveTo(-0.00028, 0.0014);
+  hhLume2Shape.lineTo(0.00028, 0.0014);
+  hhLume2Shape.lineTo(0.00028, 0.0049);
+  hhLume2Shape.lineTo(-0.00028, 0.0049);
+  hhLume2Shape.closePath();
+  const hhLume2 = new THREE.ExtrudeGeometry(hhLume2Shape, { depth: 0.00015, bevelEnabled: false });
+  hhLume2.translate(0, 0, 0.00002);
+  const hhLume3Shape = new THREE.Shape();
+  hhLume3Shape.moveTo(-0.00035, 0.00825);
+  hhLume3Shape.lineTo(0.00035, 0.00825);
+  hhLume3Shape.lineTo(0, 0.00955);
+  hhLume3Shape.closePath();
+  const hhLume3 = new THREE.ExtrudeGeometry(hhLume3Shape, { depth: 0.00015, bevelEnabled: false });
+  hhLume3.translate(0, 0, 0.00002);
   const hourHandLume = mergeList([hhLume1, hhLume2, hhLume3]);
   hhLume1.dispose();
   hhLume2.dispose();
   hhLume3.dispose();
 
-  // 3b. Minute Hand (tapered sword gold frame + tapered matching lume insert)
-  const mhHub = new THREE.CylinderGeometry(0.00095, 0.00095, 0.00026, 24);
+  // 3b. Minute Hand (tapered sword gold frame WITH open cutout + luminous sword inlay)
+  const mhHub = new THREE.CylinderGeometry(0.00095, 0.00095, 0.00024, 24);
   mhHub.rotateX(Math.PI / 2);
-  mhHub.translate(0, 0, 0.00012);
+  mhHub.translate(0, 0, 0.00011);
   const mhBody = new THREE.Shape();
   mhBody.moveTo(-0.00044, -0.0022);
-  mhBody.lineTo(-0.0006, 0.0015);
-  mhBody.lineTo(-0.0005, 0.0114);
+  mhBody.lineTo(-0.00062, 0.0015);
+  mhBody.lineTo(-0.00052, 0.0114);
   mhBody.lineTo(0, 0.0141);
-  mhBody.lineTo(0.0005, 0.0114);
-  mhBody.lineTo(0.0006, 0.0015);
+  mhBody.lineTo(0.00052, 0.0114);
+  mhBody.lineTo(0.00062, 0.0015);
   mhBody.lineTo(0.00044, -0.0022);
   mhBody.closePath();
+  const mhCutout = new THREE.Path();
+  mhCutout.moveTo(-0.00033, 0.0023);
+  mhCutout.lineTo(0.00033, 0.0023);
+  mhCutout.lineTo(0.00027, 0.0111);
+  mhCutout.lineTo(0, 0.0128);
+  mhCutout.lineTo(-0.00027, 0.0111);
+  mhCutout.closePath();
+  mhBody.holes.push(mhCutout);
   const mhBodyExtr = new THREE.ExtrudeGeometry(mhBody, {
     depth: 0.00016,
     bevelEnabled: true,
-    bevelSize: 0.00004,
-    bevelThickness: 0.00004,
+    bevelSize: 0.000035,
+    bevelThickness: 0.000035,
   });
   const minuteHandGold = mergeList([mhHub, mhBodyExtr]);
   mhHub.dispose();
   mhBodyExtr.dispose();
 
   const mhLumeShape = new THREE.Shape();
-  mhLumeShape.moveTo(-0.00032, 0.0024);
-  mhLumeShape.lineTo(-0.00027, 0.0111);
-  mhLumeShape.lineTo(0, 0.0127);
-  mhLumeShape.lineTo(0.00027, 0.0111);
-  mhLumeShape.lineTo(0.00032, 0.0024);
+  mhLumeShape.moveTo(-0.00034, 0.0023);
+  mhLumeShape.lineTo(-0.00028, 0.0111);
+  mhLumeShape.lineTo(0, 0.0128);
+  mhLumeShape.lineTo(0.00028, 0.0111);
+  mhLumeShape.lineTo(0.00034, 0.0023);
   mhLumeShape.closePath();
   const minuteHandLume = new THREE.ExtrudeGeometry(mhLumeShape, {
-    depth: 0.00013,
+    depth: 0.00015,
     bevelEnabled: false,
   });
-  minuteHandLume.translate(0, 0, 0.00006);
+  minuteHandLume.translate(0, 0, 0.00002);
 
   // 3c. Seconds Hand (Lollipop needle + counterbalance + center cap)
-  const shCap = new THREE.CylinderGeometry(0.00056, 0.00064, 0.00032, 24);
+  const shCap = new THREE.CylinderGeometry(0.00056, 0.00064, 0.00028, 24);
   shCap.rotateX(Math.PI / 2);
-  shCap.translate(0, 0, 0.00014);
+  shCap.translate(0, 0, 0.00013);
 
   const shNeedle = new THREE.Shape();
   shNeedle.moveTo(-0.00024, -0.0042);
@@ -357,7 +388,7 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   const shDotRing = new THREE.Shape();
   shDotRing.absarc(0, 0.0098, 0.0009, 0, Math.PI * 2, false);
   const shDotHole = new THREE.Path();
-  shDotHole.absarc(0, 0.0098, 0.0007, 0, Math.PI * 2, true);
+  shDotHole.absarc(0, 0.0098, 0.00068, 0, Math.PI * 2, true);
   shDotRing.holes.push(shDotHole);
   const shDotExtr = new THREE.ExtrudeGeometry(shDotRing, {
     depth: 0.00014,
@@ -373,41 +404,44 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   shCounter.dispose();
   shDotExtr.dispose();
 
-  const secondsHandLume = new THREE.CylinderGeometry(0.00071, 0.00071, 0.00014, 24);
+  const secondsHandLume = new THREE.CylinderGeometry(0.00070, 0.00070, 0.00015, 24);
   secondsHandLume.rotateX(Math.PI / 2);
   secondsHandLume.translate(0, 0.0098, 0.00008);
 
-  // 4. Flat Beveled Sapphire Crystal
+  // 4. Flat Beveled Sapphire Crystal (authentic 0.84mm optical profile)
   const crysPts: THREE.Vector2[] = [
-    new THREE.Vector2(0.0, -0.0009),
-    new THREE.Vector2(0.0154, -0.0009),
-    new THREE.Vector2(0.0156, 0.00045),
-    new THREE.Vector2(0.01515, 0.0009),
-    new THREE.Vector2(0.0, 0.0009),
+    new THREE.Vector2(0.0, -0.00042),
+    new THREE.Vector2(0.01542, -0.00042),
+    new THREE.Vector2(0.01556, 0.00018),
+    new THREE.Vector2(0.01508, 0.00042),
+    new THREE.Vector2(0.0, 0.00042),
   ];
   const crystal = new THREE.LatheGeometry(crysPts, 96);
   crystal.rotateX(Math.PI / 2);
 
-  // 5. Sleek Low-Profile Convex Cyclops Lens (smooth spherical cap curvature without grazing-angle bevel artifacts)
+  // 5. Broad Flush-Mounted Convex Cyclops Lens (6.4mm x 4.7mm smooth parabolic lens dome)
+  // Smooth gentle dome curvature avoids cliff-edge lateral UV tearing while magnifying date cleanly
   const cyclopsShape = new THREE.Shape();
-  roundedRectPath(cyclopsShape, 0, 0, 0.0048, 0.0036, 0.0010, false);
+  roundedRectPath(cyclopsShape, 0, 0, 0.0061, 0.0044, 0.00125, false);
   const cyclops = new THREE.ExtrudeGeometry(cyclopsShape, {
-    depth: 0.00006,
+    depth: 0.00003,
     bevelEnabled: true,
-    bevelSegments: 5,
+    bevelSegments: 8,
     steps: 1,
-    bevelSize: 0.00042,
-    bevelThickness: 0.00024,
-    curveSegments: 28,
+    bevelSize: 0.00020,
+    bevelThickness: 0.00014,
+    curveSegments: 32,
   });
   const cPos = cyclops.attributes.position!;
   for (let i = 0; i < cPos.count; i++) {
     const z = cPos.getZ(i);
-    if (z > 0.00006) {
-      const x = cPos.getX(i) / 0.0026;
-      const y = cPos.getY(i) / 0.0021;
+    if (z > 0.00002) {
+      const x = cPos.getX(i) / 0.00325;
+      const y = cPos.getY(i) / 0.00240;
       const r2 = Math.min(1.0, x * x + y * y);
-      cPos.setZ(i, z + Math.pow(Math.max(0, 1.0 - r2), 0.78) * 0.0005);
+      // Smooth cosine/parabolic optical cap profile
+      const dome = Math.pow(Math.max(0, 1.0 - r2), 0.92) * 0.00038;
+      cPos.setZ(i, z + dome);
     } else if (z < 0) {
       cPos.setZ(i, 0);
     }

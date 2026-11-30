@@ -10,19 +10,23 @@ export interface BezelGeometries {
 }
 
 export function createBezelGeometries(): BezelGeometries {
-  // 1. 120-Tooth Authentic Rolex Coined 18ct Yellow Gold Bezel Edge
+  // 1. 120-Tooth Authentic Rolex Scalloped 18ct Yellow Gold Bezel Edge
+  // 8 samples per flute produces smooth concave scallops + crisp flat-topped lands (never jagged triangles)
   const teethShape = new THREE.Shape();
   const fluteCount = 120;
-  const rOuter = 0.02055;
-  const rValley = 0.01972;
-  const stepsPerFlute = 4;
+  const rOuter = 0.02058;
+  const rValley = 0.01978;
+  const stepsPerFlute = 8;
   const totalPts = fluteCount * stepsPerFlute;
 
   for (let i = 0; i < totalPts; i++) {
     const frac = (i % stepsPerFlute) / stepsPerFlute;
     const ang = (i / totalPts) * Math.PI * 2;
-    const wave = 0.5 + 0.5 * Math.cos(frac * Math.PI * 2);
-    const r = THREE.MathUtils.lerp(rValley, rOuter, Math.pow(wave, 0.65));
+    // Scalloped profile: wide smooth concave groove with slightly flattened gold crest
+    const cosWave = 0.5 + 0.68 * Math.cos(frac * Math.PI * 2);
+    const plateau = THREE.MathUtils.clamp(cosWave, 0, 1);
+    const smoothCrest = plateau * plateau * (3 - 2 * plateau);
+    const r = THREE.MathUtils.lerp(rValley, rOuter, smoothCrest);
     const x = Math.cos(ang) * r;
     const y = Math.sin(ang) * r;
     if (i === 0) teethShape.moveTo(x, y);
@@ -35,14 +39,14 @@ export function createBezelGeometries(): BezelGeometries {
   teethShape.holes.push(innerHole);
 
   const carrierKnurledGold = new THREE.ExtrudeGeometry(teethShape, {
-    depth: 0.00115,
+    depth: 0.00105,
     bevelEnabled: true,
-    bevelSegments: 2,
+    bevelSegments: 4,
     steps: 1,
-    bevelSize: 0.00018,
-    bevelThickness: 0.00022,
+    bevelSize: 0.00022,
+    bevelThickness: 0.00028,
   });
-  carrierKnurledGold.translate(0, 0, -0.00028);
+  carrierKnurledGold.translate(0, 0, -0.00022);
 
   // Inner Oystersteel bezel retaining ring
   const carrierPts: THREE.Vector2[] = [
@@ -103,8 +107,8 @@ export function createBezelGeometries(): BezelGeometries {
   cerachromInsert.computeVertexNormals();
 
   // 3. 12 o'clock Gold Pip Collar & Luminous Chromalight Pearl (compact, cleanly centered inside triangle)
-  const pipGoldFrame = new THREE.TorusGeometry(0.00056, 0.00011, 14, 32);
-  const pipLumePearl = new THREE.SphereGeometry(0.00049, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.58);
+  const pipGoldFrame = new THREE.TorusGeometry(0.00054, 0.00011, 14, 32);
+  const pipLumePearl = new THREE.SphereGeometry(0.00048, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.58);
   pipLumePearl.rotateX(Math.PI / 2);
 
   return {

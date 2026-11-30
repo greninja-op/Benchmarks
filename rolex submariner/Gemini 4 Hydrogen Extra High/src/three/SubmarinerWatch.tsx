@@ -27,20 +27,35 @@ interface SubmarinerWatchProps {
   anchorsOutRef?: React.MutableRefObject<ProjectedAnchor[]>;
 }
 
-const ANNOTATED_NODES: ReadonlyArray<{
+const FRONT_ANNOTATED_NODES: ReadonlyArray<{
   id: WatchNodeId;
   localOffset: [number, number, number];
   alignBottom?: boolean;
 }> = [
-  { id: 'crystal', localOffset: [0, 0.016, 0] },
-  { id: 'bezelInsert', localOffset: [0, 0.0205, 0] },
-  { id: 'dial', localOffset: [0, 0.0155, 0] },
-  { id: 'dateDisc', localOffset: [0, -0.014, 0], alignBottom: true },
-  { id: 'balance', localOffset: [0, -0.006, 0], alignBottom: true },
-  { id: 'mainplate', localOffset: [0, 0.015, 0] },
-  { id: 'rotor', localOffset: [0, -0.0145, 0], alignBottom: true },
-  { id: 'case', localOffset: [0, 0.024, 0] },
-  { id: 'caseback', localOffset: [0, -0.0185, 0], alignBottom: true },
+  { id: 'crystal', localOffset: [0, 0.0155, 0] },
+  { id: 'bezelInsert', localOffset: [0, 0.0190, 0] },
+  { id: 'secondsHand', localOffset: [0, -0.0125, 0.019], alignBottom: true },
+  { id: 'dial', localOffset: [0, 0.0150, 0] },
+  { id: 'dateDisc', localOffset: [0, -0.0135, 0], alignBottom: true },
+  { id: 'mainplate', localOffset: [0, 0.0142, 0] },
+  { id: 'case', localOffset: [0, 0.0205, 0] },
+  { id: 'crown', localOffset: [0.002, -0.004, 0], alignBottom: true },
+  { id: 'caseback', localOffset: [0, -0.017, 0], alignBottom: true },
+];
+
+const REAR_ANNOTATED_NODES: ReadonlyArray<{
+  id: WatchNodeId;
+  localOffset: [number, number, number];
+  alignBottom?: boolean;
+}> = [
+  { id: 'caseback', localOffset: [0, 0.017, 0] },
+  { id: 'caseGasket', localOffset: [0, -0.0165, 0], alignBottom: true },
+  { id: 'case', localOffset: [0, 0.0205, 0] },
+  { id: 'rotor', localOffset: [0, -0.011, 0], alignBottom: true },
+  { id: 'bridges', localOffset: [0, 0.0130, 0] },
+  { id: 'balance', localOffset: [0, -0.0038, 0], alignBottom: true },
+  { id: 'gearTrain', localOffset: [0.003, 0.0045, 0] },
+  { id: 'mainplate', localOffset: [0, -0.0142, 0], alignBottom: true },
 ];
 
 const _vec3 = new THREE.Vector3();
@@ -132,11 +147,11 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     const center = centerLinksInstRef.current;
     if (!outer || !center) return;
 
-    const hingeAngleMag = openFactor * 0.56;
+    const hingeAngleMag = openFactor * 0.42;
     braceGeo.linkTransforms.forEach((lt, idx) => {
       const hingeAngle = lt.half * hingeAngleMag;
-      const pivotY = lt.half * 0.0235;
-      const pivotZ = -0.003;
+      const pivotY = lt.half * 0.0226;
+      const pivotZ = -0.0022;
 
       let py = lt.position[1];
       let pz = lt.position[2];
@@ -171,8 +186,8 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
         claspGroupRef.current.position.set(base[0], base[1], base[2]);
         claspGroupRef.current.rotation.set(0, 0, 0);
       } else {
-        const pivotY = -0.0235;
-        const pivotZ = -0.003;
+        const pivotY = -0.0226;
+        const pivotZ = -0.0022;
         const dy = base[1] - pivotY;
         const dz = base[2] - pivotZ;
         const c = Math.cos(hingeAngle);
@@ -208,7 +223,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       1
     );
 
-    materials.chromalight.emissiveIntensity = ev.lumeIntensity * 2.8;
+    materials.chromalight.emissiveIntensity = ev.lumeIntensity * 2.55;
 
     const root = watchRootRef.current;
     if (!root) return;
@@ -302,19 +317,26 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     if (anchorsOutRef) {
       if (ev.annotationsOpacity > 0.01) {
         root.updateWorldMatrix(true, true);
-        const nodeMap: Record<string, THREE.Object3D | null> = {
+        const nodeMap: Partial<Record<WatchNodeId, THREE.Object3D | null>> = {
           crystal: crystalGroupRef.current,
           bezelInsert: bezelCarrierRef.current,
+          // Anchor Hands Set from non-rotating dialGroupRef + axial offset so rotation doesn't flip Y upward
+          secondsHand: dialGroupRef.current,
           dial: dialGroupRef.current,
           dateDisc: dateDiscRef.current,
           balance: balanceRef.current,
+          gearTrain: gearTrainRef.current,
           mainplate: mainplateRef.current,
+          bridges: bridgesRef.current,
           rotor: rotorRef.current,
           case: caseGroupRef.current,
+          caseGasket: caseGasketRef.current,
           caseback: casebackRef.current,
+          crown: crownRef.current,
         };
+        const activeNodes = ev.p < 0.495 ? FRONT_ANNOTATED_NODES : REAR_ANNOTATED_NODES;
         const projected: ProjectedAnchor[] = [];
-        for (const item of ANNOTATED_NODES) {
+        for (const item of activeNodes) {
           const obj = nodeMap[item.id];
           const spec = WATCH_NODES_MANIFEST[item.id];
           if (!obj) continue;

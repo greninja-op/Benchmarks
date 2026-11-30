@@ -67,28 +67,28 @@ export function createDialTextures(): DialTextures {
 
   // Deep royal cobalt sunray base (calibrated so directional lighting & IBL produce rich Submariner blue)
   const radGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, radius);
-  radGrad.addColorStop(0, '#0a3a82');
-  radGrad.addColorStop(0.45, '#05255a');
-  radGrad.addColorStop(0.85, '#03173d');
-  radGrad.addColorStop(1, '#020e28');
+  radGrad.addColorStop(0, '#09429c');
+  radGrad.addColorStop(0.45, '#042768');
+  radGrad.addColorStop(0.85, '#021747');
+  radGrad.addColorStop(1, '#010d2d');
   ctx.fillStyle = radGrad;
   ctx.fillRect(0, 0, size, size);
 
   // Fine radial sunray metallic striations
   ctx.save();
   ctx.translate(cx, cy);
-  const rayCount = 3200;
+  const rayCount = 3600;
   for (let i = 0; i < rayCount; i++) {
     const a = (i / rayCount) * Math.PI * 2;
     const lobe = Math.pow(Math.cos(a * 2 + 0.48), 2);
     const micro = ((i * 73) % 13) / 13;
-    const alphaLight = (0.04 + lobe * 0.14 + micro * 0.05).toFixed(3);
-    const alphaDark = (0.14 - lobe * 0.06).toFixed(3);
+    const alphaLight = (0.04 + lobe * 0.16 + micro * 0.05).toFixed(3);
+    const alphaDark = (0.18 - lobe * 0.08).toFixed(3);
     ctx.strokeStyle =
       i % 2 === 0
-        ? `rgba(72, 152, 245, ${alphaLight})`
-        : `rgba(1, 10, 28, ${alphaDark})`;
-    ctx.lineWidth = 1.2;
+        ? `rgba(68, 150, 245, ${alphaLight})`
+        : `rgba(1, 8, 24, ${alphaDark})`;
+    ctx.lineWidth = 1.15;
     ctx.beginPath();
     ctx.moveTo(0, 0);
     ctx.lineTo(Math.cos(a) * radius * 1.04, Math.sin(a) * radius * 1.04);
@@ -209,16 +209,16 @@ export function createBezelTextures(): BezelTextures {
 
   // Deep glossy royal cobalt Cerachrom (matches PDF pages 1, 4, 6, 17)
   const bg = aCtx.createRadialGradient(cx, cy, rInner, cx, cy, rOuter);
-  bg.addColorStop(0, '#041f54');
-  bg.addColorStop(0.5, '#083685');
-  bg.addColorStop(1, '#031944');
+  bg.addColorStop(0, '#031747');
+  bg.addColorStop(0.5, '#062c75');
+  bg.addColorStop(1, '#021238');
   aCtx.fillStyle = bg;
   aCtx.fillRect(0, 0, size, size);
 
-  // Dielectric ceramic = zero metalness (#000000), mirror polish (#101010), proud surface (#e8e8e8)
+  // Dielectric ceramic = zero metalness (#000000), mirror polish (#0d0d0d), proud surface (#ebebeb)
   mCtx.fillStyle = '#000000';
   mCtx.fillRect(0, 0, size, size);
-  rCtx.fillStyle = '#101010';
+  rCtx.fillStyle = '#0d0d0d';
   rCtx.fillRect(0, 0, size, size);
   bCtx.fillStyle = '#ebebeb';
   bCtx.fillRect(0, 0, size, size);
@@ -228,8 +228,8 @@ export function createBezelTextures(): BezelTextures {
     mCtx.save();
     rCtx.save();
     bCtx.save();
-    aCtx.fillStyle = '#e0b354';
-    aCtx.strokeStyle = '#e0b354';
+    aCtx.fillStyle = '#ebb950';
+    aCtx.strokeStyle = '#ebb950';
     mCtx.fillStyle = '#ffffff';
     mCtx.strokeStyle = '#ffffff';
     rCtx.fillStyle = '#383838';
@@ -252,9 +252,9 @@ export function createBezelTextures(): BezelTextures {
   drawMark((ctx) => {
     ctx.translate(cx, cy - rMid);
     ctx.beginPath();
-    ctx.moveTo(0, 62);
-    ctx.lineTo(-56, -50);
-    ctx.lineTo(56, -50);
+    ctx.moveTo(0, 68);
+    ctx.lineTo(-64, -54);
+    ctx.lineTo(64, -54);
     ctx.closePath();
     ctx.fill();
   });
@@ -262,11 +262,11 @@ export function createBezelTextures(): BezelTextures {
   // Restore blue ceramic interior of 12 o'clock triangle leaving crisp gold outline
   aCtx.save();
   aCtx.translate(cx, cy - rMid);
-  aCtx.fillStyle = '#083582';
+  aCtx.fillStyle = '#052668';
   aCtx.beginPath();
   aCtx.moveTo(0, 48);
-  aCtx.lineTo(-43, -40);
-  aCtx.lineTo(43, -40);
+  aCtx.lineTo(-45, -40);
+  aCtx.lineTo(45, -40);
   aCtx.closePath();
   aCtx.fill();
   aCtx.restore();
@@ -276,8 +276,8 @@ export function createBezelTextures(): BezelTextures {
   mCtx.fillStyle = '#000000';
   mCtx.beginPath();
   mCtx.moveTo(0, 48);
-  mCtx.lineTo(-43, -40);
-  mCtx.lineTo(43, -40);
+  mCtx.lineTo(-45, -40);
+  mCtx.lineTo(45, -40);
   mCtx.closePath();
   mCtx.fill();
   mCtx.restore();
@@ -287,8 +287,8 @@ export function createBezelTextures(): BezelTextures {
   rCtx.fillStyle = '#101010';
   rCtx.beginPath();
   rCtx.moveTo(0, 48);
-  rCtx.lineTo(-43, -40);
-  rCtx.lineTo(43, -40);
+  rCtx.lineTo(-45, -40);
+  rCtx.lineTo(45, -40);
   rCtx.closePath();
   rCtx.fill();
   rCtx.restore();
@@ -368,8 +368,8 @@ export function createDateDiscTexture(): THREE.CanvasTexture {
   ctx.fillStyle = '#0b0e14';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  // Bold Rolex-proportioned date numeral (~1.45 mm tall on 27 mm disc -> fills window cleanly under Cyclops)
-  ctx.font = '600 110px "Inter", sans-serif';
+  // Crisp Rolex-proportioned numeral (84px on 2048px disc -> cleanly centered with ample margin inside 1.85mm window)
+  ctx.font = '600 84px "Inter", sans-serif';
 
   for (let day = 1; day <= 31; day++) {
     const offsetSteps = (day - 28 + 31) % 31;
@@ -380,7 +380,7 @@ export function createDateDiscTexture(): THREE.CanvasTexture {
     ctx.save();
     ctx.translate(px, py);
     ctx.rotate(-threeTheta);
-    ctx.fillText(String(day), 0, 2);
+    ctx.fillText(String(day), 0, 1);
     ctx.restore();
   }
 
@@ -399,18 +399,18 @@ export function createRehautTexture(): THREE.CanvasTexture {
   canvas.height = h;
   const ctx = canvas.getContext('2d')!;
 
-  ctx.fillStyle = '#9aa5b2';
+  ctx.fillStyle = '#cfd7e0';
   ctx.fillRect(0, 0, w, h);
 
-  // Fine vertical brushed sheen
+  // Subtle vertical brushed sheen
   for (let x = 0; x < w; x += 2) {
-    ctx.fillStyle = x % 4 === 0 ? 'rgba(255,255,255,0.09)' : 'rgba(20,30,45,0.09)';
+    ctx.fillStyle = x % 4 === 0 ? 'rgba(255,255,255,0.10)' : 'rgba(25,38,54,0.06)';
     ctx.fillRect(x, 0, 1, h);
   }
 
-  // Subtle engraved repeating R O L E X around inner bezel wall
-  ctx.fillStyle = 'rgba(25, 36, 50, 0.62)';
-  ctx.font = '600 32px "Inter", sans-serif';
+  // Fine laser-engraved repeating R O L E X around mirror steel rehaut wall
+  ctx.fillStyle = 'rgba(42, 56, 72, 0.36)';
+  ctx.font = '500 22px "Inter", sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   const repeats = 12;
@@ -524,4 +524,80 @@ export function createMovementMaps(): {
   geneveBump.anisotropy = 8;
 
   return { perlageBump, geneveMap, geneveBump };
+}
+
+/**
+ * Seamless periodic 256x256 domain-warped organic water caustic map
+ * (flowing wave-refraction ribbons rather than straight polygonal Voronoi lines).
+ */
+export function createCausticTexture(): THREE.DataTexture {
+  const size = 256;
+  const cells = 6;
+  const data = new Uint8Array(size * size * 4);
+
+  const pts: Array<[number, number]> = [];
+  for (let cy = 0; cy < cells; cy++) {
+    for (let cx = 0; cx < cells; cx++) {
+      const h1 = Math.sin(cx * 127.1 + cy * 311.7) * 43758.5453;
+      const h2 = Math.sin(cx * 269.5 + cy * 183.3) * 43758.5453;
+      pts.push([cx + 0.18 + 0.64 * (h1 - Math.floor(h1)), cy + 0.18 + 0.64 * (h2 - Math.floor(h2))]);
+    }
+  }
+
+  const twoPi = Math.PI * 2;
+  for (let py = 0; py < size; py++) {
+    const v = py / size;
+    for (let px = 0; px < size; px++) {
+      const u = px / size;
+      // Smooth periodic domain warp bends Voronoi cells into natural undulating water caustics
+      const warpX = 0.24 * Math.sin(v * twoPi * 2.0 + Math.cos(u * twoPi)) + 0.11 * Math.cos(u * twoPi * 3.0);
+      const warpY = 0.24 * Math.cos(u * twoPi * 2.0 - Math.sin(v * twoPi)) + 0.11 * Math.sin(v * twoPi * 3.0);
+      const gx = (((u * cells + warpX) % cells) + cells) % cells;
+      const gy = (((v * cells + warpY) % cells) + cells) % cells;
+      const cx0 = Math.floor(gx);
+      const cy0 = Math.floor(gy);
+
+      let m1 = 99;
+      let m2 = 99;
+      for (let dy = -1; dy <= 1; dy++) {
+        const ny = ((cy0 + dy) % cells + cells) % cells;
+        const wy = cy0 + dy - ny;
+        for (let dx = -1; dx <= 1; dx++) {
+          const nx = ((cx0 + dx) % cells + cells) % cells;
+          const wx = cx0 + dx - nx;
+          const pt = pts[ny * cells + nx]!;
+          const rx = pt[0] + wx - gx;
+          const ry = pt[1] + wy - gy;
+          const d = rx * rx + ry * ry;
+          if (d < m1) {
+            m2 = m1;
+            m1 = d;
+          } else if (d < m2) {
+            m2 = d;
+          }
+        }
+      }
+
+      const edge = Math.sqrt(m2) - Math.sqrt(m1);
+      const t = Math.max(0, Math.min(1, 1 - edge / 0.34));
+      const softRibbon = Math.pow(t * t * (3 - 2 * t), 1.85);
+      // Subtle secondary shimmer interference
+      const shimmer = 0.5 + 0.5 * Math.sin(u * twoPi * 4.0 + v * twoPi * 3.0 + warpX * 4.0);
+      const val = Math.round(Math.min(1, softRibbon * 0.85 + Math.pow(shimmer, 4.0) * 0.18) * 255);
+      const idx = (py * size + px) * 4;
+      data[idx] = val;
+      data[idx + 1] = val;
+      data[idx + 2] = val;
+      data[idx + 3] = 255;
+    }
+  }
+
+  const tex = new THREE.DataTexture(data, size, size, THREE.RGBAFormat);
+  tex.wrapS = THREE.RepeatWrapping;
+  tex.wrapT = THREE.RepeatWrapping;
+  tex.magFilter = THREE.LinearFilter;
+  tex.minFilter = THREE.LinearMipmapLinearFilter;
+  tex.generateMipmaps = true;
+  tex.needsUpdate = true;
+  return tex;
 }

@@ -161,6 +161,14 @@ export function createMovementGeometries(): MovementGeometries {
     bevelThickness: 0.00006,
     curveSegments: 56,
   });
+  {
+    const p = calendarPlate.attributes.position!;
+    const u = calendarPlate.attributes.uv!;
+    for (let i = 0; i < p.count; i++) {
+      u.setXY(i, 0.5 + p.getX(i) * 40, 0.5 + p.getY(i) * 40);
+    }
+    u.needsUpdate = true;
+  }
 
   const cGear1 = buildGearGeometry(0.0036, 0.0028, 31, 0.00036, 5);
   cGear1.translate(0.0074, -0.0024, 0.00042);
@@ -200,6 +208,14 @@ export function createMovementGeometries(): MovementGeometries {
   const mainplate = mergeList([mpCore, mpRim]);
   mpCore.dispose();
   mpRim.dispose();
+  {
+    const p = mainplate.attributes.position!;
+    const u = mainplate.attributes.uv!;
+    for (let i = 0; i < p.count; i++) {
+      u.setXY(i, 0.5 + p.getX(i) * 42, 0.5 + p.getY(i) * 42);
+    }
+    u.needsUpdate = true;
+  }
 
   // 5. Mainspring Barrel + Ratchet Wheel
   const barrelDrum = new THREE.CylinderGeometry(0.0049, 0.0049, 0.0012, 48);
@@ -310,6 +326,14 @@ export function createMovementGeometries(): MovementGeometries {
   const bridges = mergeList([trainBridge, balBridge]);
   trainBridge.dispose();
   balBridge.dispose();
+  {
+    const p = bridges.attributes.position!;
+    const u = bridges.attributes.uv!;
+    for (let i = 0; i < p.count; i++) {
+      u.setXY(i, 0.5 + p.getX(i) * 42, 0.5 + p.getY(i) * 42);
+    }
+    u.needsUpdate = true;
+  }
 
   // 10. Perpetual Winding Rotor (Sleek smooth crescent weight + 7 ball bearings + gold arc)
   const rotShape = new THREE.Shape();

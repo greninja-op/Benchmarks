@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { WATCH_NODES_MANIFEST } from '../config/watchSpec';
 import { evaluateTimeline, PHASE_RANGES } from './masterTimeline';
 
 describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () => {
@@ -143,5 +144,33 @@ describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () 
     const sOneStep = evaluateTimeline(0.06, 0.13, 1);
     expect(sHalfStep.secondsHandAngleRad).toBe(s0.secondsHandAngleRad);
     expect(sOneStep.secondsHandAngleRad).not.toBe(s0.secondsHandAngleRad);
+  });
+
+  it('Maintains monotonic axial explosion separation between rear and front watch assemblies', () => {
+    const zOrder = [
+      WATCH_NODES_MANIFEST.caseback.explodedOffset[2],
+      WATCH_NODES_MANIFEST.caseGasket.explodedOffset[2],
+      WATCH_NODES_MANIFEST.case.explodedOffset[2],
+      WATCH_NODES_MANIFEST.rotor.explodedOffset[2],
+      WATCH_NODES_MANIFEST.bridges.explodedOffset[2],
+      WATCH_NODES_MANIFEST.mainplate.explodedOffset[2],
+      WATCH_NODES_MANIFEST.calendar.explodedOffset[2],
+      WATCH_NODES_MANIFEST.dateDisc.explodedOffset[2],
+      WATCH_NODES_MANIFEST.dial.explodedOffset[2],
+      WATCH_NODES_MANIFEST.secondsHand.explodedOffset[2],
+      WATCH_NODES_MANIFEST.bezelCarrier.explodedOffset[2],
+      WATCH_NODES_MANIFEST.crystal.explodedOffset[2],
+    ];
+    for (let i = 1; i < zOrder.length; i++) {
+      expect(zOrder[i]!).toBeGreaterThan(zOrder[i - 1]!);
+    }
+  });
+
+  it('Confines bloom & lume strictly away from dry studio and pre-dive phases', () => {
+    for (const p of [0.0, 0.06, 0.14, 0.26, 0.32, 0.46, 0.52, 0.75, 0.80, 0.84]) {
+      const ev = evaluateTimeline(p, 1.25, 1);
+      expect(ev.lumeIntensity).toBe(0);
+      expect(ev.bloomIntensity).toBe(0);
+    }
   });
 });

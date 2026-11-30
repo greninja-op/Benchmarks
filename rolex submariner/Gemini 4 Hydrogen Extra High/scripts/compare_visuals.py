@@ -62,7 +62,7 @@ def main():
         })
 
     # Also stitch a 3x4 motion contact sheet for water entry
-    dive_frames = [f"qa/motion-recordings/dive-seq-{i:02d}.png" for i in range(11)]
+    dive_frames = [f"qa/motion-recordings/dive-seq-{i:02d}.png" for i in range(12)]
     existing_dive = [p for p in dive_frames if os.path.exists(p)]
     if existing_dive:
         cols, rows = 4, 3
