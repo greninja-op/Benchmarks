@@ -44,3 +44,26 @@ testing — documented as a limitation rather than extrapolated.)
 node scripts/shot.mjs --tag=perf 0 0.06 0.13 0.21 0.32 0.46 0.52 0.70 0.84 0.91 1.0
 # each capture logs state.fps / draws / tris; qa/screenshots/desktop/manifest-perf.json
 ```
+
+
+## Benchmark Run Telemetry & Token Usage
+
+| Metric | Value |
+| :--- | :--- |
+| **Model** | Gemini 3.8 Flash High (gemini-3.8-flash-high) |
+| **Provider / Effort** | Gemini API / High |
+| **Total Input Tokens** | 565,509 |
+| **Total Output Tokens** | 100,655 |
+| **Cache Read Tokens** | 6,750,125 |
+| **Cache Write Tokens** | 0 |
+| **Total Tokens Processed** | 7,416,289 |
+| **Total Tool Invocations** | 74 |
+| **Start Timestamp** | 2026-11-29T18:13:00.000Z |
+| **Completion Timestamp** | 2026-11-30T04:29:02.000Z |
+| **Wall-Clock Time** | 10h 16m 02s (includes overnight run and quota reset window) |
+| **Prompt / Question Reference** | PROMPT.md (60,496 characters verbatim) |
+| **Detailed JSON Telemetry** | TELEMETRY.json / BENCHMARK-RUN.json |
+
+### Component Token Breakdown
+- **Orchestrator**: 525,453 input tokens, 77,550 output tokens, 6,733,370 cache read tokens, 73 tool calls.
+- **Subagent (DeepCoder)**: 40,056 input tokens, 23,105 output tokens, 16,755 cache read tokens, 1 tool call.

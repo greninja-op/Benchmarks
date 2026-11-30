@@ -1,0 +1,49 @@
+{
+  "benchmark": "rolex-submariner",
+  "category": "rolex submariner",
+  "model": "Gemini 3.8 Flash High",
+  "resolvedModel": "gemini-3.8-flash-high",
+  "provider": "gemini",
+  "effort": "high",
+  "runId": "6f7d4fbf-ff61-434a-8164-8fe60ac357e0",
+  "subagentId": "6b976d66-e3ef-4f69-be5e-156dfa818f55",
+  "timestamps": {
+    "startedAt": "2026-11-29T18:13:00.000Z",
+    "completedAt": "2026-11-30T04:29:02.000Z",
+    "elapsedMs": 36962000,
+    "elapsedFormatted": "10h 16m 02s (includes overnight run and quota reset window)"
+  },
+  "usage": {
+    "inputTokens": 565509,
+    "outputTokens": 100655,
+    "cacheReadTokens": 6750125,
+    "cacheWriteTokens": 0,
+    "totalTokens": 7416289,
+    "reasoningTokens": "Included in outputTokens / thinking trace",
+    "toolCalls": 74
+  },
+  "breakdown": {
+    "orchestrator": {
+      "model": "gemini-3.8-flash-high",
+      "inputTokens": 525453,
+      "outputTokens": 77550,
+      "cacheReadTokens": 6733370,
+      "cacheWriteTokens": 0,
+      "toolCalls": 73
+    },
+    "subagent": {
+      "model": "gemini-3.8-flash-high",
+      "inputTokens": 40056,
+      "outputTokens": 23105,
+      "cacheReadTokens": 16755,
+      "cacheWriteTokens": 0,
+      "toolCalls": 1
+    }
+  },
+  "deliverables": {
+    "websiteUrl": "https://github.com/greninja-op/Benchmarks/tree/main/rolex%20submariner/Gemini%203.8%20Flash%20High",
+    "commit": "ecff6d627cbf03411eaabc5572a5c3f7c83bdbd4",
+    "screenshot": "rolex submariner/Gemini 3.8 Flash High/qa/screenshots/desktop/p0000-final.png",
+    "acceptanceReport": "rolex submariner/Gemini 3.8 Flash High/qa/reports/acceptance-report.md"
+  }
+}

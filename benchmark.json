@@ -104,7 +104,19 @@
       "path": "rolex submariner/Gemini 3.8 Flash High",
       "key": "rolex-submariner",
       "modelKey": "gemini-3-8-flash-high",
-      "screenshot": "rolex submariner/Gemini 3.8 Flash High/qa/screenshots/desktop/p0000-final.png"
+      "provider": "gemini",
+      "configuredModel": "Gemini 3.8 Flash High",
+      "resolvedModel": "gemini-3.8-flash-high",
+      "effort": "high",
+      "screenshot": "rolex submariner/Gemini 3.8 Flash High/qa/screenshots/desktop/p0000-final.png",
+      "usage": {
+        "inputTokens": 565509,
+        "outputTokens": 100655,
+        "cacheReadTokens": 6750125,
+        "cacheWriteTokens": 0,
+        "elapsedMs": 36962000,
+        "toolCalls": 74
+      }
     },
     {
       "path": "rolex submariner/GLM 5.3 Flash Max",
