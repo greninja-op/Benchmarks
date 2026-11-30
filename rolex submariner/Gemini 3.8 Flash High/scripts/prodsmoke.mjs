@@ -1,0 +1,16 @@
+﻿import { chromium } from '@playwright/test'
+const browser = await chromium.launch({ headless: false })
+const page = await browser.newPage({ viewport: { width: 1600, height: 900 } })
+const errors = []
+page.on('pageerror', (e) => errors.push(String(e)))
+page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()) })
+await page.goto('http://localhost:4174', { waitUntil: 'networkidle' })
+await page.waitForFunction(() => window.__sub && window.__sub.state().draws > 0, null, { timeout: 30000 })
+await page.evaluate(() => { window.__sub.freeze(true); window.__sub.setClock(10 * 3600 + 10 * 60 + 31) })
+await page.evaluate(() => window.__sub.seek(0.46))
+await page.waitForTimeout(800)
+const s = await page.evaluate(() => window.__sub.state())
+console.log('PROD state:', JSON.stringify({ p: s.p, mech: s.mechanicalState, fps: s.fps, draws: s.draws }))
+console.log('errors:', errors.length === 0 ? 'none' : errors.slice(0, 4).join(' | '))
+await page.screenshot({ path: 'qa/screenshots/desktop/prod-smoke-p046.png' })
+await browser.close()

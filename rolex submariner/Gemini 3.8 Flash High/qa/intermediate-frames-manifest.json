@@ -1,0 +1,3171 @@
+{
+  "project": "PROJECT SUBMARINER — intermediate frame manifest",
+  "generated": "2026-11-29T19:42:17.487Z",
+  "source": "production renderer (Vite build/dev), deterministic frozen captures",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "note": "Frames are verification artifacts rendered by the same scene that drives the website (brief section 17). Clock frozen at 10:10:31; scroll frozen at the listed progress.",
+  "frames": [
+    {
+      "frameId": "frame-000",
+      "pdfPage": 3,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0,
+      "cameraPosition": [
+        0.002,
+        0.012,
+        0.095
+      ],
+      "cameraTarget": [
+        0,
+        -0.002,
+        0
+      ],
+      "cameraFov": 35,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.29155482079491407,
+        0.291554820794914,
+        -0.6442016659953974,
+        0.6442016659953974
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#eef4f8",
+          "bottom": "#c9dcea",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.22,
+          "exposure": 1
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 1,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "01 · Arrival"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0000-final.png"
+    },
+    {
+      "frameId": "frame-001",
+      "pdfPage": 3,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.03,
+      "cameraPosition": [
+        0.002,
+        0.012,
+        0.095
+      ],
+      "cameraTarget": [
+        0,
+        -0.002,
+        0
+      ],
+      "cameraFov": 35,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.29155482079491407,
+        0.291554820794914,
+        -0.6442016659953974,
+        0.6442016659953974
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#eef4f8",
+          "bottom": "#c9dcea",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.22,
+          "exposure": 1
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 1,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "01 · Arrival"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0030-final.png"
+    },
+    {
+      "frameId": "frame-002",
+      "pdfPage": 3,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.06,
+      "cameraPosition": [
+        0.002,
+        0.012,
+        0.095
+      ],
+      "cameraTarget": [
+        0,
+        -0.002,
+        0
+      ],
+      "cameraFov": 35,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.29155482079491407,
+        0.291554820794914,
+        -0.6442016659953974,
+        0.6442016659953974
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#eef4f8",
+          "bottom": "#c9dcea",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.22,
+          "exposure": 1
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 1,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "01 · Arrival"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0060-final.png"
+    },
+    {
+      "frameId": "frame-003",
+      "pdfPage": 4,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.1,
+      "cameraPosition": [
+        0.01,
+        0.014,
+        0.07
+      ],
+      "cameraTarget": [
+        0.002,
+        0.002,
+        0
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.22020359048706978,
+        -0.21284600371046872,
+        -0.5876991424629069,
+        0.7488769427545825
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#eef4f8",
+          "bottom": "#c9dcea",
+          "waterActive": 0,
+          "split": -0.033320995878247196,
+          "caustic": 0.22,
+          "exposure": 1
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 1,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "02 · Date & sapphire"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0100-final.png"
+    },
+    {
+      "frameId": "frame-004",
+      "pdfPage": 4,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.13,
+      "cameraPosition": [
+        0.038,
+        0.006,
+        0.048
+      ],
+      "cameraTarget": [
+        0.0093,
+        0.0005,
+        0.0028
+      ],
+      "cameraFov": 24,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.06988690051983523,
+        -0.0027969678961453333,
+        -0.03989140031733958,
+        0.9967530658528422
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#16355c",
+          "bottom": "#0c2540",
+          "waterActive": 0,
+          "split": -0.027400547994654526,
+          "caustic": 0.28,
+          "exposure": 0.9
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0.07407407407407418,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "02 · Date & sapphire"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0130-final.png"
+    },
+    {
+      "frameId": "frame-005",
+      "pdfPage": 4,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.14,
+      "cameraPosition": [
+        0.038,
+        0.006,
+        0.048
+      ],
+      "cameraTarget": [
+        0.0093,
+        0.0005,
+        0.0028
+      ],
+      "cameraFov": 24,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.06886016643300988,
+        -0.002506223260632752,
+        -0.03574469178295292,
+        0.9969826043282439
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#16355c",
+          "bottom": "#0c2540",
+          "waterActive": 0,
+          "split": -0.027400547994654526,
+          "caustic": 0.28,
+          "exposure": 0.9
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "02 · Date & sapphire"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0140-final.png"
+    },
+    {
+      "frameId": "frame-006",
+      "pdfPage": 4,
+      "phase": "DATE_SETTING",
+      "scrollProgress": 0.16,
+      "cameraPosition": [
+        0.038,
+        0.006,
+        0.048
+      ],
+      "cameraTarget": [
+        0.0093,
+        0.0005,
+        0.0028
+      ],
+      "cameraFov": 24,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.06346935991548519,
+        -0.0009847771254721006,
+        -0.01404525900697906,
+        0.9978844628840348
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#16355c",
+          "bottom": "#0c2540",
+          "waterActive": 0,
+          "split": -0.027400547994654526,
+          "caustic": 0.28,
+          "exposure": 0.9
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "02 · Date & sapphire"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0160-final.png"
+    },
+    {
+      "frameId": "frame-007",
+      "pdfPage": 5,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.18,
+      "cameraPosition": [
+        0.036,
+        0.005,
+        0.026
+      ],
+      "cameraTarget": [
+        0.016,
+        0.0005,
+        0
+      ],
+      "cameraFov": 26,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.059964006479444595,
+        0,
+        0,
+        0.9982005399352042
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#16355c",
+          "bottom": "#0c2540",
+          "waterActive": 0,
+          "split": -0.026660348374597947,
+          "caustic": 0.28,
+          "exposure": 0.9
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "03 · Crown & time"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0180-final.png"
+    },
+    {
+      "frameId": "frame-008",
+      "pdfPage": 5,
+      "phase": "CROWN_DEMO",
+      "scrollProgress": 0.21,
+      "cameraPosition": [
+        0.052,
+        0.012,
+        0.03
+      ],
+      "cameraTarget": [
+        0.02,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.0745283092009527,
+        -0.0870444218994008,
+        0.007855218522708252,
+        0.9933816463403209
+      ],
+      "mechanicalState": "CROWN_DEMO",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "03 · Crown & time"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0210-final.png"
+    },
+    {
+      "frameId": "frame-009",
+      "pdfPage": 5,
+      "phase": "CROWN_DEMO",
+      "scrollProgress": 0.23,
+      "cameraPosition": [
+        0.0513,
+        0.0113,
+        0.02859
+      ],
+      "cameraTarget": [
+        0.02018,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.08647642677462834,
+        -0.16067936845583095,
+        0.01450031516976501,
+        0.9831041191170471
+      ],
+      "mechanicalState": "CROWN_DEMO",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.03132012518888671,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "03 · Crown & time"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0230-final.png"
+    },
+    {
+      "frameId": "frame-010",
+      "pdfPage": 5,
+      "phase": "TIME_SETTING",
+      "scrollProgress": 0.26,
+      "cameraPosition": [
+        0.05,
+        0.01,
+        0.026
+      ],
+      "cameraTarget": [
+        0.0205,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.08480748807531165,
+        -0.16454530410836543,
+        0.014304216538230002,
+        0.9826128038304146
+      ],
+      "mechanicalState": "TIME_SETTING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.03036103806897298,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "03 · Crown & time"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0260-final.png"
+    },
+    {
+      "frameId": "frame-011",
+      "pdfPage": 5,
+      "phase": "CROWN_DEMO",
+      "scrollProgress": 0.28,
+      "cameraPosition": [
+        0.04,
+        0.011,
+        0.031
+      ],
+      "cameraTarget": [
+        0.01525,
+        0.002,
+        0
+      ],
+      "cameraFov": 28.499999999999996,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.07791755450899826,
+        -0.1480525259527652,
+        0.011803929876450474,
+        0.9858346572817449
+      ],
+      "mechanicalState": "CROWN_DEMO",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.03110107944198155,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "03 · Crown & time"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0280-final.png"
+    },
+    {
+      "frameId": "frame-012",
+      "pdfPage": 6,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.3,
+      "cameraPosition": [
+        0.03,
+        0.012,
+        0.036
+      ],
+      "cameraTarget": [
+        0.01,
+        0.004,
+        0
+      ],
+      "cameraFov": 27,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.07419659473299983,
+        -0.13915083356778246,
+        0.010455924732219365,
+        0.9874323189390818
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "04 · Bezel"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0300-final.png"
+    },
+    {
+      "frameId": "frame-013",
+      "pdfPage": 6,
+      "phase": "BEZEL_ADJUSTMENT",
+      "scrollProgress": 0.32,
+      "cameraPosition": [
+        0.02,
+        0.044,
+        0.054
+      ],
+      "cameraTarget": [
+        0.001,
+        0.013,
+        0.001
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.035347874048532825,
+        -0.07008844501414471,
+        0.004277292775004408,
+        0.9969051321175275
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.05549850524571683,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "04 · Bezel"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0320-final.png"
+    },
+    {
+      "frameId": "frame-014",
+      "pdfPage": 7,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.36,
+      "cameraPosition": [
+        0.062,
+        0.02,
+        0.038
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#d8d9db",
+          "bottom": "#cdd0d3",
+          "waterActive": 0,
+          "split": -0.03775982150050245,
+          "caustic": 0.09492187500000022,
+          "exposure": 0.9935546874999999
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "05 · Anatomy"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0360-final.png"
+    },
+    {
+      "frameId": "frame-015",
+      "pdfPage": 7,
+      "phase": "EXPLODED_INSPECTION",
+      "scrollProgress": 0.39,
+      "cameraPosition": [
+        0.07044,
+        0.02675,
+        0.04475
+      ],
+      "cameraTarget": [
+        0,
+        0.00169,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.002060692986539037,
+        0,
+        0,
+        0.9999978767699538
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0.6064139941690961,
+          "bezel": 0.1982507288629743,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.04275171282590677,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "05 · Anatomy"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0390-final.png"
+    },
+    {
+      "frameId": "frame-016",
+      "pdfPage": 7,
+      "phase": "EXPLODED_INSPECTION",
+      "scrollProgress": 0.42,
+      "cameraPosition": [
+        0.07278,
+        0.02852,
+        0.04652
+      ],
+      "cameraTarget": [
+        0,
+        0.002,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.007144022495907058,
+        0,
+        0,
+        0.999974481145683
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 0.3935860058309024,
+          "dial": 0.3935860058309024,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.04405925979227802,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "05 · Anatomy"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0420-final.png"
+    },
+    {
+      "frameId": "frame-017",
+      "pdfPage": 7,
+      "phase": "EXPLODED_INSPECTION",
+      "scrollProgress": 0.46,
+      "cameraPosition": [
+        0.075,
+        0.03,
+        0.048
+      ],
+      "cameraTarget": [
+        0,
+        0.002,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.015773980515474992,
+        0,
+        0,
+        0.9998755830295574
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 1,
+          "dial": 1,
+          "date": 1,
+          "calendar": 0.925925925925926,
+          "rotor": 0.10400000000000044,
+          "caseback": 0,
+          "crown": 0.976709241172051
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.04515447125628309,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "05 · Anatomy"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0460-final.png"
+    },
+    {
+      "frameId": "frame-018",
+      "pdfPage": 8,
+      "phase": "EXPLODED_INSPECTION",
+      "scrollProgress": 0.49,
+      "cameraPosition": [
+        0.04,
+        0.01,
+        -0.01
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.021497653644260668,
+        0,
+        0,
+        0.9997688987399995
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 1,
+          "dial": 1,
+          "date": 1,
+          "calendar": 1,
+          "rotor": 1,
+          "caseback": 1,
+          "crown": 1
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.03036103806897298,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "06 · Rear & reassembly"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0490-final.png"
+    },
+    {
+      "frameId": "frame-019",
+      "pdfPage": 8,
+      "phase": "EXPLODED_INSPECTION",
+      "scrollProgress": 0.52,
+      "cameraPosition": [
+        0.014,
+        0.008,
+        -0.052
+      ],
+      "cameraTarget": [
+        0,
+        -0.001,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.024748159757146584,
+        0,
+        0,
+        0.9996937173897986
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 1,
+          "dial": 1,
+          "date": 1,
+          "calendar": 1,
+          "rotor": 1,
+          "caseback": 1,
+          "crown": 1
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.028880856330944765,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "06 · Rear & reassembly"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0520-final.png"
+    },
+    {
+      "frameId": "frame-020",
+      "pdfPage": 8,
+      "phase": "EXPLODED_INSPECTION",
+      "scrollProgress": 0.55,
+      "cameraPosition": [
+        0.024,
+        0.01,
+        -0.046
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.01851770085798593,
+        0,
+        0,
+        0.9998285326769457
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 1,
+          "dial": 1,
+          "date": 1,
+          "calendar": 1,
+          "rotor": 0.9803240740740738,
+          "caseback": 0.8959999999999991,
+          "crown": 0.8787704446453511
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.03036103806897298,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "06 · Rear & reassembly"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0550-final.png"
+    },
+    {
+      "frameId": "frame-021",
+      "pdfPage": 8,
+      "phase": "EXPLODED_INSPECTION",
+      "scrollProgress": 0.58,
+      "cameraPosition": [
+        0.04594,
+        0.00663,
+        0.008
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.0018516986433318608,
+        0,
+        0,
+        0.9999982856045976
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0.896,
+          "bezel": 0.41700960219478733,
+          "hands": 0.09017934257989191,
+          "dial": 0.09017934257989191,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.027863157558150706,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "06 · Rear & reassembly"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0580-final.png"
+    },
+    {
+      "frameId": "frame-022",
+      "pdfPage": 9,
+      "phase": "EXPLODED_INSPECTION",
+      "scrollProgress": 0.59,
+      "cameraPosition": [
+        0.05,
+        0.006,
+        0.018
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0.352,
+          "bezel": 0.01564802113498953,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.027400547994654526,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "07 · Chromalight"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0590-final.png"
+    },
+    {
+      "frameId": "frame-023",
+      "pdfPage": 9,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.63,
+      "cameraPosition": [
+        0.018,
+        0.004,
+        0.062
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 33,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#f0f0f0",
+          "bottom": "#e4e7ea",
+          "waterActive": 0,
+          "split": -0.025920119532300962,
+          "caustic": 0,
+          "exposure": 0.9666117969821674
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "07 · Chromalight"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0630-final.png"
+    },
+    {
+      "frameId": "frame-024",
+      "pdfPage": 9,
+      "phase": "LUME_DISPLAY",
+      "scrollProgress": 0.67,
+      "cameraPosition": [
+        0,
+        0.003,
+        0.075
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 33,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#02060a",
+          "bottom": "#02060a",
+          "waterActive": 0,
+          "split": -0.025179862277280304,
+          "caustic": 0,
+          "exposure": 0.32
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "07 · Chromalight"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0670-final.png"
+    },
+    {
+      "frameId": "frame-025",
+      "pdfPage": 9,
+      "phase": "LUME_DISPLAY",
+      "scrollProgress": 0.7,
+      "cameraPosition": [
+        0,
+        0.003,
+        0.075
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 33,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#02060a",
+          "bottom": "#02060a",
+          "waterActive": 0,
+          "split": -0.025179862277280304,
+          "caustic": 0,
+          "exposure": 0.32
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "07 · Chromalight"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0700-final.png"
+    },
+    {
+      "frameId": "frame-026",
+      "pdfPage": 10,
+      "phase": "LUME_DISPLAY",
+      "scrollProgress": 0.72,
+      "cameraPosition": [
+        0,
+        0.003,
+        0.075
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 33,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#02060a",
+          "bottom": "#02060a",
+          "waterActive": 0,
+          "split": -0.025179862277280304,
+          "caustic": 0,
+          "exposure": 0.32
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "08 · Pre-dive"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0720-final.png"
+    },
+    {
+      "frameId": "frame-027",
+      "pdfPage": 10,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.75,
+      "cameraPosition": [
+        0.01688,
+        0.00553,
+        0.11297
+      ],
+      "cameraTarget": [
+        0,
+        -0.00337,
+        0
+      ],
+      "cameraFov": 38.90625,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.04073848469709288,
+        -0.22969453731143227,
+        0.011494307051593006,
+        0.972341851562132
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#e2ecf4",
+          "bottom": "#a4c1d8",
+          "waterActive": 0,
+          "split": -0.02705358311270383,
+          "caustic": 0.23615160349854228,
+          "exposure": 0.9812244897959184
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "08 · Pre-dive"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0750-final.png"
+    },
+    {
+      "frameId": "frame-028",
+      "pdfPage": 10,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.77,
+      "cameraPosition": [
+        0.02094,
+        0.00725,
+        0.12469
+      ],
+      "cameraTarget": [
+        0,
+        -0.00244,
+        0
+      ],
+      "cameraFov": 40,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        -0.04960304804106219,
+        -0.27118603738441854,
+        0.013995431325396702,
+        0.9611460860112728
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#e8f2fa",
+          "bottom": "#a8c6dd",
+          "waterActive": 0,
+          "split": -0.028325755193012715,
+          "caustic": 0.25,
+          "exposure": 1.02
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 0,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "08 · Pre-dive"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0770-final.png"
+    },
+    {
+      "frameId": "frame-029",
+      "pdfPage": 11,
+      "phase": "PRE_DIVE",
+      "scrollProgress": 0.8,
+      "cameraPosition": [
+        0.026,
+        0.014,
+        0.15
+      ],
+      "cameraTarget": [
+        0,
+        0.006,
+        0
+      ],
+      "cameraFov": 40,
+      "watchPosition": [
+        0,
+        0.04,
+        0
+      ],
+      "watchQuaternion": [
+        -0.057710870786560405,
+        -0.27105829908734275,
+        0.016283042287109684,
+        0.9606933519197527
+      ],
+      "mechanicalState": "PRE_DIVE",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#e8f2fa",
+          "bottom": "#a8c6dd",
+          "waterActive": 1,
+          "split": -0.033320995878247196,
+          "caustic": 0.25,
+          "exposure": 1.02
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 0,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "09 · Impact"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0800-final.png"
+    },
+    {
+      "frameId": "frame-030",
+      "pdfPage": 11,
+      "phase": "PRE_DIVE",
+      "scrollProgress": 0.82,
+      "cameraPosition": [
+        0.032,
+        -0.027,
+        0.14
+      ],
+      "cameraTarget": [
+        0,
+        -0.006,
+        0
+      ],
+      "cameraFov": 40,
+      "watchPosition": [
+        0,
+        0.02776,
+        0
+      ],
+      "watchQuaternion": [
+        -0.05593949030510991,
+        -0.26154855523510934,
+        0.015268487496605174,
+        0.9634469367683918
+      ],
+      "mechanicalState": "PRE_DIVE",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#d7e4f1",
+          "bottom": "#9cbad3",
+          "waterActive": 1,
+          "split": -0.0029629542922436753,
+          "caustic": 0.33593749999999933,
+          "exposure": 1.0012500000000002
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 0.04859259259259171,
+          "underwaterMix": 0,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 0.04859259259259171,
+        "underwaterMix": 0,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "09 · Impact"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0820-final.png"
+    },
+    {
+      "frameId": "frame-031",
+      "pdfPage": 11,
+      "phase": "NORMAL_TIMEKEEPING",
+      "scrollProgress": 0.84,
+      "cameraPosition": [
+        0.032,
+        -0.02946,
+        0.13648
+      ],
+      "cameraTarget": [
+        0,
+        -0.01726,
+        0
+      ],
+      "cameraFov": 39.296,
+      "watchPosition": [
+        0,
+        -0.026,
+        0
+      ],
+      "watchQuaternion": [
+        -0.05227473335129694,
+        -0.24188659860798165,
+        0.013174900863622902,
+        0.9688057842798761
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#abbfdb",
+          "bottom": "#7b9aba",
+          "waterActive": 1,
+          "split": -0.0011377772868125325,
+          "caustic": 0.5249999999999995,
+          "exposure": 0.9600000000000002
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 0.3519999999999988,
+          "underwaterMix": 0.028000000000000004,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 0.3519999999999988,
+        "underwaterMix": 0.028000000000000004,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "09 · Impact"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0840-final.png"
+    },
+    {
+      "frameId": "frame-032",
+      "pdfPage": 12,
+      "phase": "UNDERWATER",
+      "scrollProgress": 0.87,
+      "cameraPosition": [
+        0.032,
+        -0.034,
+        0.13
+      ],
+      "cameraTarget": [
+        0,
+        -0.038,
+        0
+      ],
+      "cameraFov": 38,
+      "watchPosition": [
+        0,
+        -0.042,
+        0
+      ],
+      "watchQuaternion": [
+        -0.048719399681258456,
+        -0.2228275372748544,
+        0.011150670638347763,
+        0.9735758682665858
+      ],
+      "mechanicalState": "UNDERWATER",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#3776b8",
+          "bottom": "#255a8f",
+          "waterActive": 1,
+          "split": 0.0019354850793884308,
+          "caustic": 0.7763671875,
+          "exposure": 0.90515625
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 0.8959999999999998,
+          "underwaterMix": 0.7839999999999999,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 0.8959999999999998,
+        "underwaterMix": 0.7839999999999999,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "10 · Depth"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0870-final.png"
+    },
+    {
+      "frameId": "frame-033",
+      "pdfPage": 12,
+      "phase": "UNDERWATER",
+      "scrollProgress": 0.9,
+      "cameraPosition": [
+        0.03,
+        -0.052,
+        0.12
+      ],
+      "cameraTarget": [
+        0,
+        -0.058,
+        0
+      ],
+      "cameraFov": 36,
+      "watchPosition": [
+        0,
+        -0.05,
+        0
+      ],
+      "watchQuaternion": [
+        -0.04416144660636566,
+        -0.1862063012177761,
+        0.008569432596964355,
+        0.9814802824536998
+      ],
+      "mechanicalState": "UNDERWATER",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0c5e9e",
+          "bottom": "#064474",
+          "waterActive": 1,
+          "split": 0.013548801618612136,
+          "caustic": 0.7472000000000001,
+          "exposure": 0.83664
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 1,
+        "underwaterMix": 1,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0.648,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "10 · Depth"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0900-final.png"
+    },
+    {
+      "frameId": "frame-034",
+      "pdfPage": 12,
+      "phase": "UNDERWATER",
+      "scrollProgress": 0.93,
+      "cameraPosition": [
+        0.02611,
+        -0.05459,
+        0.11676
+      ],
+      "cameraTarget": [
+        0,
+        -0.0593,
+        0
+      ],
+      "cameraFov": 34.70399999999999,
+      "watchPosition": [
+        0,
+        -0.058,
+        0
+      ],
+      "watchQuaternion": [
+        -0.03954029706966288,
+        -0.14931859790683769,
+        0.005975931419713265,
+        0.9879801665369835
+      ],
+      "mechanicalState": "UNDERWATER",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.015221232912068896,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 0
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 1,
+        "underwaterMix": 1,
+        "calm": 0
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 1,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "10 · Depth"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0930-final.png"
+    },
+    {
+      "frameId": "frame-035",
+      "pdfPage": 13,
+      "phase": "UNDERWATER",
+      "scrollProgress": 0.95,
+      "cameraPosition": [
+        0.024,
+        -0.056,
+        0.115
+      ],
+      "cameraTarget": [
+        0,
+        -0.06,
+        0
+      ],
+      "cameraFov": 34,
+      "watchPosition": [
+        0,
+        -0.058396501457725944,
+        0
+      ],
+      "watchQuaternion": [
+        -0.024788942852391534,
+        -0.10475760148420497,
+        0.0032914819682348722,
+        0.9941833429453495
+      ],
+      "mechanicalState": "UNDERWATER",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.01612973165629139,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 0.2592592592592576
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 1,
+        "underwaterMix": 1,
+        "calm": 0.2592592592592576
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 1,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "11 · Signature"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0950-final.png"
+    },
+    {
+      "frameId": "frame-036",
+      "pdfPage": 13,
+      "phase": "FINALE",
+      "scrollProgress": 0.97,
+      "cameraPosition": [
+        0.01555,
+        -0.05635,
+        0.11958
+      ],
+      "cameraTarget": [
+        0,
+        -0.06,
+        0
+      ],
+      "cameraFov": 33.647999999999996,
+      "watchPosition": [
+        0,
+        -0.05921282798833819,
+        0
+      ],
+      "watchQuaternion": [
+        -0.009981839033427217,
+        -0.05996100830410554,
+        0.000599630070843336,
+        0.9981506303241229
+      ],
+      "mechanicalState": "FINALE",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.016356858393399603,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 0.7407407407407399
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 1,
+        "underwaterMix": 1,
+        "calm": 0.7407407407407399
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0.15625,
+        "finaleTitle": 0,
+        "finaleSub": 0,
+        "phaseLabel": "11 · Signature"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0970-final.png"
+    },
+    {
+      "frameId": "frame-037",
+      "pdfPage": 13,
+      "phase": "FINALE",
+      "scrollProgress": 0.99,
+      "cameraPosition": [
+        0.0025,
+        -0.0569,
+        0.12665
+      ],
+      "cameraTarget": [
+        0,
+        -0.06,
+        0
+      ],
+      "cameraFov": 33.104,
+      "watchPosition": [
+        0,
+        -0.059889212827988335,
+        0
+      ],
+      "watchQuaternion": [
+        -0.0025893733653085172,
+        -0.01555439206540535,
+        0.00015554910565880893,
+        0.9998756581883201
+      ],
+      "mechanicalState": "FINALE",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.016707874105699544,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 1
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 1,
+        "underwaterMix": 1,
+        "calm": 1
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 0.84375,
+        "finaleSub": 0.25925925925925924,
+        "phaseLabel": "11 · Signature"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p0990-final.png"
+    },
+    {
+      "frameId": "frame-038",
+      "pdfPage": 13,
+      "phase": "FINALE",
+      "scrollProgress": 1,
+      "cameraPosition": [
+        0,
+        -0.057,
+        0.128
+      ],
+      "cameraTarget": [
+        0,
+        -0.06,
+        0
+      ],
+      "cameraFov": 33,
+      "watchPosition": [
+        0,
+        -0.06,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "FINALE",
+      "componentTransforms": {
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        }
+      },
+      "lightingState": {
+        "envKey": "blended",
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.016774980283790975,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      },
+      "environmentState": {
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 1
+        }
+      },
+      "waterState": {
+        "hasWater": 1,
+        "waterY": -0.031,
+        "impactQ": 1,
+        "underwaterMix": 1,
+        "calm": 1
+      },
+      "typographyState": {
+        "heroTitle": 0,
+        "depthRating": 0,
+        "finaleTitle": 1,
+        "finaleSub": 1,
+        "phaseLabel": "11 · Signature"
+      },
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "qa/screenshots/desktop/p1000-final.png"
+    }
+  ]
+}

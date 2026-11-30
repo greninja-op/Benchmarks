@@ -1,0 +1,19 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+12
+12 / 87–95%
+Depth / performance
+Visual reference • generated concept, not a validated CAD render.
+Descend with a controlled three-quarter orientation.
+Follow with camera, preserve legibility, reduce bubble
+density and show moving caustics on steel, gold and
+crystal. Reveal “300 m / 1,000 ft” and “Water
+resistance” as HTML. This is a cinematic
+representation of the rating, not a pressure test.
+Environment Ocean blue #07518A → deep navy
+#031B2C, volumetric-style light and distance fog. No
+excessive particles.
+Animation checkpoints
+87%: underwater, transient turbulence.
+90%: depth text fades in.
+93%: soft caustics, bubbles dissipate.
+95%: begin frontal rotation.

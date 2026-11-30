@@ -101,6 +101,12 @@
       "screenshot": "rolex submariner/Gemini 4 Neon (high)/qa/reports/prod-verify-desktop.png"
     },
     {
+      "path": "rolex submariner/Gemini 3.8 Flash High",
+      "key": "rolex-submariner",
+      "modelKey": "gemini-3-8-flash-high",
+      "screenshot": "rolex submariner/Gemini 3.8 Flash High/qa/screenshots/desktop/p0000-final.png"
+    },
+    {
       "path": "rolex submariner/GLM 5.3 Flash Max",
       "key": "rolex-submariner",
       "modelKey": "glm-5-3-flash-max",

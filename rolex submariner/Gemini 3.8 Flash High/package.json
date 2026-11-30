@@ -1,0 +1,33 @@
+{
+  "name": "submariner-gemini-38-flash",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PROJECT SUBMARINER — scroll-driven photorealistic 3D showcase for Rolex Submariner Date 126613LB (Gemini 3.8 Flash)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run src/lib/timeline/phases.test.ts",
+    "test:watch": "vitest src/lib/timeline/phases.test.ts",
+    "qa:captures": "node scripts/capture-all.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "gsap": "3.15.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "5.1.4",
+    "typescript": "5.9.3",
+    "vite": "8.4.0",
+    "vitest": "4.1.12"
+  }
+}

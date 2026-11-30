@@ -1,0 +1,252 @@
+﻿/* PROJECT SUBMARINER â€” global styles (typography per brief page 14) */
+
+:root {
+  --studio-white: #f7f8fa;
+  --ice-blue: #c4dceb;
+  --dry-navy: #081c30;
+  --charcoal: #101820;
+  --lume-black: #02060a;
+  --chromalight: #56cfff;
+  --ocean: #07518a;
+  --depths: #031b2c;
+  --ink: #10283b;
+  --ivory: #f4f5f2;
+  --gold: #cba66a;
+  --serif: 'Bodoni Moda', 'Didot', Georgia, serif;
+  --sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1826; }
+html { scrollbar-width: none; }
+html::-webkit-scrollbar { display: none; }
+body {
+  font-family: var(--sans);
+  color: var(--ivory);
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+canvas { display: block; }
+
+main { position: relative; z-index: 1; pointer-events: none; }
+main > * { pointer-events: auto; }
+
+/* ---------- hero title (behind watch, loads with ease) ---------- */
+.hero-title {
+  position: fixed;
+  left: 50%; top: 34%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+  color: var(--ink);
+  will-change: opacity, transform;
+  animation: hero-in 1.6s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+}
+@keyframes hero-in {
+  from { opacity: 0; transform: translate(-50%, calc(-50% + 26px)); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
+}
+.hero-brand {
+  font-family: var(--sans);
+  font-weight: 500;
+  letter-spacing: 0.52em;
+  text-indent: 0.52em;
+  font-size: clamp(10px, 1.1vw, 14px);
+  color: #33475c;
+  margin-bottom: 1.1em;
+}
+.hero-word {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(44px, 8.4vw, 132px);
+  letter-spacing: 0.20em;
+  text-indent: 0.20em;
+  margin: 0;
+  color: #12283e;
+  line-height: 1;
+}
+.hero-rule {
+  width: min(46vw, 520px);
+  height: 1px;
+  margin: 2.2em auto 0;
+  background: linear-gradient(90deg, transparent, #7f97ad, transparent);
+}
+
+/* ---------- depth rating ---------- */
+.depth-block {
+  position: fixed;
+  right: clamp(20px, 7vw, 120px);
+  top: 24%;
+  z-index: 2;
+  text-align: right;
+  opacity: 0;
+  pointer-events: none;
+  color: var(--ivory);
+  will-change: opacity;
+}
+.depth-number {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(38px, 5.6vw, 92px);
+  letter-spacing: 0.06em;
+  line-height: 1.04;
+  color: var(--ivory);
+  text-shadow: 0 0 34px rgba(86, 207, 255, 0.35);
+}
+.depth-number span { color: var(--gold); font-size: 0.62em; padding: 0 0.18em; }
+.depth-caption {
+  margin-top: 0.9em;
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: clamp(10px, 1.05vw, 13px);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: #bcd6e8;
+}
+
+/* ---------- finale signature ---------- */
+.finale {
+  position: fixed;
+  left: 0; right: 0; bottom: 7vh;
+  z-index: 2;
+  text-align: center;
+  pointer-events: none;
+  color: var(--ivory);
+}
+.finale-title { opacity: 0; will-change: opacity; }
+.finale-crown {
+  font-size: clamp(20px, 2.4vw, 34px);
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  margin-bottom: 0.5em;
+}
+.finale-word {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(30px, 4.6vw, 64px);
+  letter-spacing: 0.24em;
+  text-indent: 0.24em;
+  color: var(--ivory);
+}
+.finale-sub {
+  margin-top: 1.4em;
+  display: flex;
+  gap: 2.6em;
+  justify-content: center;
+  opacity: 0;
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: clamp(10px, 1vw, 13px);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #b9cfe0;
+  will-change: opacity, transform;
+}
+.finale-depth { color: var(--gold); }
+
+/* ---------- HUD ---------- */
+.hud {
+  position: fixed;
+  left: 22px; bottom: 18px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: var(--sans);
+}
+.hud-phase {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(244, 245, 242, 0.85);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+.hud-jumps { display: flex; gap: 6px; flex-wrap: wrap; max-width: 46vw; }
+.hud-jump {
+  appearance: none;
+  border: 1px solid rgba(244, 245, 242, 0.28);
+  background: rgba(6, 14, 24, 0.42);
+  color: rgba(244, 245, 242, 0.85);
+  font: 500 10px/1 var(--sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 6px 9px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.hud-jump:hover, .hud-jump:focus-visible { border-color: var(--gold); color: #fff; outline: none; }
+
+/* ---------- annotations ---------- */
+.anno-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.anno {
+  position: absolute;
+  top: 0; left: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  will-change: transform, opacity;
+}
+.anno-dot {
+  width: 7px; height: 7px;
+  border: 1.4px solid var(--gold);
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  flex: none;
+}
+.anno-text {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: #10283b;
+  background: rgba(255, 255, 255, 0.82);
+  padding: 5px 9px;
+  border-radius: 2px;
+  box-shadow: 0 1px 8px rgba(16, 40, 59, 0.14);
+}
+.anno-line {
+  position: absolute;
+  top: 0; left: 0;
+  height: 1px;
+  background: rgba(16, 40, 59, 0.55);
+  transform-origin: 0 0;
+}
+
+/* ---------- fallback ---------- */
+.webgl-fallback {
+  max-width: 620px;
+  margin: 16vh auto;
+  padding: 0 24px;
+  color: #10283b;
+  background: #f7f8fa;
+  min-height: 100vh;
+}
+.webgl-fallback h1 { font-family: var(--serif); letter-spacing: 0.12em; }
+
+/* ---------- a11y / reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hero-title { animation: none; opacity: 1; }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+

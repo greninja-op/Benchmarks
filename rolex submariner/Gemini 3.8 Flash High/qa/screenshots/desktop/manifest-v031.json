@@ -1,0 +1,83 @@
+{
+  "tag": "v031",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "positions": [
+    0.32
+  ],
+  "manifest": [
+    {
+      "p": 0.32,
+      "file": "p0320-v031.png",
+      "state": {
+        "p": 0.32,
+        "mechanicalState": "BEZEL_ADJUSTMENT",
+        "dateDay": 30,
+        "fps": 1,
+        "draws": 669,
+        "tris": 512700,
+        "camera": {
+          "pos": [
+            0.02,
+            0.044,
+            0.054
+          ],
+          "fov": 30,
+          "target": [
+            0.001,
+            0.013,
+            0.001
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.035347874048532825,
+            -0.07008844501414471,
+            0.004277292775004408,
+            0.9969051321175275
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "04 · Bezel"
+        },
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.05549850524571683,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      }
+    }
+  ]
+}

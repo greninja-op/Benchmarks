@@ -1,0 +1,155 @@
+{
+  "tag": "v005",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "positions": [
+    0.06,
+    0.13,
+    0.32,
+    0.46,
+    0.7,
+    0.78,
+    0.84,
+    0.91
+  ],
+  "manifest": [
+    {
+      "p": 0.06,
+      "file": "p0060-v005.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 0,
+        "draws": 0,
+        "tris": 0,
+        "camera": null,
+        "watch": null,
+        "explode": null,
+        "water": null,
+        "overlay": null
+      }
+    },
+    {
+      "p": 0.13,
+      "file": "p0130-v005.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 0,
+        "draws": 0,
+        "tris": 0,
+        "camera": null,
+        "watch": null,
+        "explode": null,
+        "water": null,
+        "overlay": null
+      }
+    },
+    {
+      "p": 0.32,
+      "file": "p0320-v005.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 0,
+        "draws": 0,
+        "tris": 0,
+        "camera": null,
+        "watch": null,
+        "explode": null,
+        "water": null,
+        "overlay": null
+      }
+    },
+    {
+      "p": 0.46,
+      "file": "p0460-v005.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 0,
+        "draws": 0,
+        "tris": 0,
+        "camera": null,
+        "watch": null,
+        "explode": null,
+        "water": null,
+        "overlay": null
+      }
+    },
+    {
+      "p": 0.7,
+      "file": "p0700-v005.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 0,
+        "draws": 0,
+        "tris": 0,
+        "camera": null,
+        "watch": null,
+        "explode": null,
+        "water": null,
+        "overlay": null
+      }
+    },
+    {
+      "p": 0.78,
+      "file": "p0780-v005.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 0,
+        "draws": 0,
+        "tris": 0,
+        "camera": null,
+        "watch": null,
+        "explode": null,
+        "water": null,
+        "overlay": null
+      }
+    },
+    {
+      "p": 0.84,
+      "file": "p0840-v005.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 0,
+        "draws": 0,
+        "tris": 0,
+        "camera": null,
+        "watch": null,
+        "explode": null,
+        "water": null,
+        "overlay": null
+      }
+    },
+    {
+      "p": 0.91,
+      "file": "p0910-v005.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 0,
+        "draws": 0,
+        "tris": 0,
+        "camera": null,
+        "watch": null,
+        "explode": null,
+        "water": null,
+        "overlay": null
+      }
+    }
+  ]
+}

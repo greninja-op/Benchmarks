@@ -1,0 +1,2819 @@
+{
+  "tag": "final",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "positions": [
+    0,
+    0.03,
+    0.06,
+    0.1,
+    0.13,
+    0.14,
+    0.16,
+    0.18,
+    0.21,
+    0.23,
+    0.26,
+    0.28,
+    0.3,
+    0.32,
+    0.36,
+    0.39,
+    0.42,
+    0.46,
+    0.49,
+    0.52,
+    0.55,
+    0.58,
+    0.59,
+    0.63,
+    0.67,
+    0.7,
+    0.72,
+    0.75,
+    0.77,
+    0.8,
+    0.82,
+    0.84,
+    0.87,
+    0.9,
+    0.93,
+    0.95,
+    0.97,
+    0.99,
+    1
+  ],
+  "manifest": [
+    {
+      "p": 0,
+      "file": "p0000-final.png",
+      "state": {
+        "p": 0,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 10,
+        "draws": 532,
+        "tris": 421004,
+        "camera": {
+          "pos": [
+            0.002,
+            0.012,
+            0.095
+          ],
+          "fov": 35,
+          "target": [
+            0,
+            -0.002,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0.29155482079491407,
+            0.291554820794914,
+            -0.6442016659953974,
+            0.6442016659953974
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 1,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "01 · Arrival"
+        },
+        "backdrop": {
+          "top": "#eef4f8",
+          "bottom": "#c9dcea",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.22,
+          "exposure": 1
+        }
+      }
+    },
+    {
+      "p": 0.03,
+      "file": "p0030-final.png",
+      "state": {
+        "p": 0.03,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 12,
+        "draws": 532,
+        "tris": 421004,
+        "camera": {
+          "pos": [
+            0.002,
+            0.012,
+            0.095
+          ],
+          "fov": 35,
+          "target": [
+            0,
+            -0.002,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0.29155482079491407,
+            0.291554820794914,
+            -0.6442016659953974,
+            0.6442016659953974
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 1,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "01 · Arrival"
+        },
+        "backdrop": {
+          "top": "#eef4f8",
+          "bottom": "#c9dcea",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.22,
+          "exposure": 1
+        }
+      }
+    },
+    {
+      "p": 0.06,
+      "file": "p0060-final.png",
+      "state": {
+        "p": 0.06,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 13,
+        "draws": 532,
+        "tris": 421004,
+        "camera": {
+          "pos": [
+            0.002,
+            0.012,
+            0.095
+          ],
+          "fov": 35,
+          "target": [
+            0,
+            -0.002,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0.29155482079491407,
+            0.291554820794914,
+            -0.6442016659953974,
+            0.6442016659953974
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 1,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "01 · Arrival"
+        },
+        "backdrop": {
+          "top": "#eef4f8",
+          "bottom": "#c9dcea",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.22,
+          "exposure": 1
+        }
+      }
+    },
+    {
+      "p": 0.1,
+      "file": "p0100-final.png",
+      "state": {
+        "p": 0.1,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 9,
+        "draws": 676,
+        "tris": 507084,
+        "camera": {
+          "pos": [
+            0.01,
+            0.014,
+            0.07
+          ],
+          "fov": 34,
+          "target": [
+            0.002,
+            0.002,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.22020359048706978,
+            -0.21284600371046872,
+            -0.5876991424629069,
+            0.7488769427545825
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 1,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "02 · Date & sapphire"
+        },
+        "backdrop": {
+          "top": "#eef4f8",
+          "bottom": "#c9dcea",
+          "waterActive": 0,
+          "split": -0.033320995878247196,
+          "caustic": 0.22,
+          "exposure": 1
+        }
+      }
+    },
+    {
+      "p": 0.13,
+      "file": "p0130-final.png",
+      "state": {
+        "p": 0.13,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 13,
+        "draws": 573,
+        "tris": 446292,
+        "camera": {
+          "pos": [
+            0.038,
+            0.006,
+            0.048
+          ],
+          "fov": 24,
+          "target": [
+            0.0093,
+            0.0005,
+            0.0028
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.06988690051983523,
+            -0.0027969678961453333,
+            -0.03989140031733958,
+            0.9967530658528422
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0.07407407407407418,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "02 · Date & sapphire"
+        },
+        "backdrop": {
+          "top": "#16355c",
+          "bottom": "#0c2540",
+          "waterActive": 0,
+          "split": -0.027400547994654526,
+          "caustic": 0.28,
+          "exposure": 0.9
+        }
+      }
+    },
+    {
+      "p": 0.14,
+      "file": "p0140-final.png",
+      "state": {
+        "p": 0.14,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 28,
+        "fps": 11,
+        "draws": 571,
+        "tris": 446212,
+        "camera": {
+          "pos": [
+            0.038,
+            0.006,
+            0.048
+          ],
+          "fov": 24,
+          "target": [
+            0.0093,
+            0.0005,
+            0.0028
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.06886016643300988,
+            -0.002506223260632752,
+            -0.03574469178295292,
+            0.9969826043282439
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "02 · Date & sapphire"
+        },
+        "backdrop": {
+          "top": "#16355c",
+          "bottom": "#0c2540",
+          "waterActive": 0,
+          "split": -0.027400547994654526,
+          "caustic": 0.28,
+          "exposure": 0.9
+        }
+      }
+    },
+    {
+      "p": 0.16,
+      "file": "p0160-final.png",
+      "state": {
+        "p": 0.16,
+        "mechanicalState": "DATE_SETTING",
+        "dateDay": 29,
+        "fps": 10,
+        "draws": 569,
+        "tris": 445344,
+        "camera": {
+          "pos": [
+            0.038,
+            0.006,
+            0.048
+          ],
+          "fov": 24,
+          "target": [
+            0.0093,
+            0.0005,
+            0.0028
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.06346935991548519,
+            -0.0009847771254721006,
+            -0.01404525900697906,
+            0.9978844628840348
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "02 · Date & sapphire"
+        },
+        "backdrop": {
+          "top": "#16355c",
+          "bottom": "#0c2540",
+          "waterActive": 0,
+          "split": -0.027400547994654526,
+          "caustic": 0.28,
+          "exposure": 0.9
+        }
+      }
+    },
+    {
+      "p": 0.18,
+      "file": "p0180-final.png",
+      "state": {
+        "p": 0.18,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 30,
+        "fps": 18,
+        "draws": 526,
+        "tris": 431220,
+        "camera": {
+          "pos": [
+            0.036,
+            0.005,
+            0.026
+          ],
+          "fov": 26,
+          "target": [
+            0.016,
+            0.0005,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.059964006479444595,
+            0,
+            0,
+            0.9982005399352042
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "03 · Crown & time"
+        },
+        "backdrop": {
+          "top": "#16355c",
+          "bottom": "#0c2540",
+          "waterActive": 0,
+          "split": -0.026660348374597947,
+          "caustic": 0.28,
+          "exposure": 0.9
+        }
+      }
+    },
+    {
+      "p": 0.21,
+      "file": "p0210-final.png",
+      "state": {
+        "p": 0.21,
+        "mechanicalState": "CROWN_DEMO",
+        "dateDay": 30,
+        "fps": 15,
+        "draws": 574,
+        "tris": 447368,
+        "camera": {
+          "pos": [
+            0.052,
+            0.012,
+            0.03
+          ],
+          "fov": 30,
+          "target": [
+            0.02,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.0745283092009527,
+            -0.0870444218994008,
+            0.007855218522708252,
+            0.9933816463403209
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "03 · Crown & time"
+        },
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      }
+    },
+    {
+      "p": 0.23,
+      "file": "p0230-final.png",
+      "state": {
+        "p": 0.23,
+        "mechanicalState": "CROWN_DEMO",
+        "dateDay": 30,
+        "fps": 16,
+        "draws": 544,
+        "tris": 425860,
+        "camera": {
+          "pos": [
+            0.0513,
+            0.0113,
+            0.02859
+          ],
+          "fov": 30,
+          "target": [
+            0.02018,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.08647642677462834,
+            -0.16067936845583095,
+            0.01450031516976501,
+            0.9831041191170471
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "03 · Crown & time"
+        },
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.03132012518888671,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      }
+    },
+    {
+      "p": 0.26,
+      "file": "p0260-final.png",
+      "state": {
+        "p": 0.26,
+        "mechanicalState": "TIME_SETTING",
+        "dateDay": 30,
+        "fps": 12,
+        "draws": 535,
+        "tris": 421424,
+        "camera": {
+          "pos": [
+            0.05,
+            0.01,
+            0.026
+          ],
+          "fov": 30,
+          "target": [
+            0.0205,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.08480748807531165,
+            -0.16454530410836543,
+            0.014304216538230002,
+            0.9826128038304146
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "03 · Crown & time"
+        },
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.03036103806897298,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      }
+    },
+    {
+      "p": 0.28,
+      "file": "p0280-final.png",
+      "state": {
+        "p": 0.28,
+        "mechanicalState": "CROWN_DEMO",
+        "dateDay": 30,
+        "fps": 13,
+        "draws": 551,
+        "tris": 432264,
+        "camera": {
+          "pos": [
+            0.04,
+            0.011,
+            0.031
+          ],
+          "fov": 28.499999999999996,
+          "target": [
+            0.01525,
+            0.002,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.07791755450899826,
+            -0.1480525259527652,
+            0.011803929876450474,
+            0.9858346572817449
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "03 · Crown & time"
+        },
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.03110107944198155,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      }
+    },
+    {
+      "p": 0.3,
+      "file": "p0300-final.png",
+      "state": {
+        "p": 0.3,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 30,
+        "fps": 11,
+        "draws": 571,
+        "tris": 450020,
+        "camera": {
+          "pos": [
+            0.03,
+            0.012,
+            0.036
+          ],
+          "fov": 27,
+          "target": [
+            0.01,
+            0.004,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.07419659473299983,
+            -0.13915083356778246,
+            0.010455924732219365,
+            0.9874323189390818
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "04 · Bezel"
+        },
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.0318410867398664,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      }
+    },
+    {
+      "p": 0.32,
+      "file": "p0320-final.png",
+      "state": {
+        "p": 0.32,
+        "mechanicalState": "BEZEL_ADJUSTMENT",
+        "dateDay": 30,
+        "fps": 11,
+        "draws": 652,
+        "tris": 498148,
+        "camera": {
+          "pos": [
+            0.02,
+            0.044,
+            0.054
+          ],
+          "fov": 30,
+          "target": [
+            0.001,
+            0.013,
+            0.001
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.035347874048532825,
+            -0.07008844501414471,
+            0.004277292775004408,
+            0.9969051321175275
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "04 · Bezel"
+        },
+        "backdrop": {
+          "top": "#0d2c4d",
+          "bottom": "#081c30",
+          "waterActive": 0,
+          "split": -0.05549850524571683,
+          "caustic": 0.3,
+          "exposure": 0.85
+        }
+      }
+    },
+    {
+      "p": 0.36,
+      "file": "p0360-final.png",
+      "state": {
+        "p": 0.36,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 30,
+        "fps": 15,
+        "draws": 526,
+        "tris": 412828,
+        "camera": {
+          "pos": [
+            0.062,
+            0.02,
+            0.038
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "05 · Anatomy"
+        },
+        "backdrop": {
+          "top": "#d8d9db",
+          "bottom": "#cdd0d3",
+          "waterActive": 0,
+          "split": -0.03775982150050245,
+          "caustic": 0.09492187500000022,
+          "exposure": 0.9935546874999999
+        }
+      }
+    },
+    {
+      "p": 0.39,
+      "file": "p0390-final.png",
+      "state": {
+        "p": 0.39,
+        "mechanicalState": "EXPLODED_INSPECTION",
+        "dateDay": 30,
+        "fps": 14,
+        "draws": 541,
+        "tris": 427612,
+        "camera": {
+          "pos": [
+            0.07044,
+            0.02675,
+            0.04475
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            0.00169,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.002060692986539037,
+            0,
+            0,
+            0.9999978767699538
+          ]
+        },
+        "explode": {
+          "crystal": 0.6064139941690961,
+          "bezel": 0.1982507288629743,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "05 · Anatomy"
+        },
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.04275171282590677,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      }
+    },
+    {
+      "p": 0.42,
+      "file": "p0420-final.png",
+      "state": {
+        "p": 0.42,
+        "mechanicalState": "EXPLODED_INSPECTION",
+        "dateDay": 30,
+        "fps": 11,
+        "draws": 554,
+        "tris": 436948,
+        "camera": {
+          "pos": [
+            0.07278,
+            0.02852,
+            0.04652
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            0.002,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.007144022495907058,
+            0,
+            0,
+            0.999974481145683
+          ]
+        },
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 0.3935860058309024,
+          "dial": 0.3935860058309024,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "05 · Anatomy"
+        },
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.04405925979227802,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      }
+    },
+    {
+      "p": 0.46,
+      "file": "p0460-final.png",
+      "state": {
+        "p": 0.46,
+        "mechanicalState": "EXPLODED_INSPECTION",
+        "dateDay": 30,
+        "fps": 11,
+        "draws": 560,
+        "tris": 441916,
+        "camera": {
+          "pos": [
+            0.075,
+            0.03,
+            0.048
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            0.002,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.015773980515474992,
+            0,
+            0,
+            0.9998755830295574
+          ]
+        },
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 1,
+          "dial": 1,
+          "date": 1,
+          "calendar": 0.925925925925926,
+          "rotor": 0.10400000000000044,
+          "caseback": 0,
+          "crown": 0.976709241172051
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "05 · Anatomy"
+        },
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.04515447125628309,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      }
+    },
+    {
+      "p": 0.49,
+      "file": "p0490-final.png",
+      "state": {
+        "p": 0.49,
+        "mechanicalState": "EXPLODED_INSPECTION",
+        "dateDay": 30,
+        "fps": 16,
+        "draws": 381,
+        "tris": 320332,
+        "camera": {
+          "pos": [
+            0.04,
+            0.01,
+            -0.01
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.021497653644260668,
+            0,
+            0,
+            0.9997688987399995
+          ]
+        },
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 1,
+          "dial": 1,
+          "date": 1,
+          "calendar": 1,
+          "rotor": 1,
+          "caseback": 1,
+          "crown": 1
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "06 · Rear & reassembly"
+        },
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.03036103806897298,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      }
+    },
+    {
+      "p": 0.52,
+      "file": "p0520-final.png",
+      "state": {
+        "p": 0.52,
+        "mechanicalState": "EXPLODED_INSPECTION",
+        "dateDay": 30,
+        "fps": 16,
+        "draws": 425,
+        "tris": 352668,
+        "camera": {
+          "pos": [
+            0.014,
+            0.008,
+            -0.052
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            -0.001,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.024748159757146584,
+            0,
+            0,
+            0.9996937173897986
+          ]
+        },
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 1,
+          "dial": 1,
+          "date": 1,
+          "calendar": 1,
+          "rotor": 1,
+          "caseback": 1,
+          "crown": 1
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "06 · Rear & reassembly"
+        },
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.028880856330944765,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      }
+    },
+    {
+      "p": 0.55,
+      "file": "p0550-final.png",
+      "state": {
+        "p": 0.55,
+        "mechanicalState": "EXPLODED_INSPECTION",
+        "dateDay": 30,
+        "fps": 11,
+        "draws": 423,
+        "tris": 351012,
+        "camera": {
+          "pos": [
+            0.024,
+            0.01,
+            -0.046
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.01851770085798593,
+            0,
+            0,
+            0.9998285326769457
+          ]
+        },
+        "explode": {
+          "crystal": 1,
+          "bezel": 1,
+          "hands": 1,
+          "dial": 1,
+          "date": 1,
+          "calendar": 1,
+          "rotor": 0.9803240740740738,
+          "caseback": 0.8959999999999991,
+          "crown": 0.8787704446453511
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "06 · Rear & reassembly"
+        },
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.03036103806897298,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      }
+    },
+    {
+      "p": 0.58,
+      "file": "p0580-final.png",
+      "state": {
+        "p": 0.58,
+        "mechanicalState": "EXPLODED_INSPECTION",
+        "dateDay": 30,
+        "fps": 13,
+        "draws": 413,
+        "tris": 342796,
+        "camera": {
+          "pos": [
+            0.04594,
+            0.00663,
+            0.008
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.0018516986433318608,
+            0,
+            0,
+            0.9999982856045976
+          ]
+        },
+        "explode": {
+          "crystal": 0.896,
+          "bezel": 0.41700960219478733,
+          "hands": 0.09017934257989191,
+          "dial": 0.09017934257989191,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "06 · Rear & reassembly"
+        },
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.027863157558150706,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      }
+    },
+    {
+      "p": 0.59,
+      "file": "p0590-final.png",
+      "state": {
+        "p": 0.59,
+        "mechanicalState": "EXPLODED_INSPECTION",
+        "dateDay": 30,
+        "fps": 11,
+        "draws": 437,
+        "tris": 359148,
+        "camera": {
+          "pos": [
+            0.05,
+            0.006,
+            0.018
+          ],
+          "fov": 30,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "explode": {
+          "crystal": 0.352,
+          "bezel": 0.01564802113498953,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "07 · Chromalight"
+        },
+        "backdrop": {
+          "top": "#ffffff",
+          "bottom": "#f2f5f8",
+          "waterActive": 0,
+          "split": -0.027400547994654526,
+          "caustic": 0,
+          "exposure": 1.06
+        }
+      }
+    },
+    {
+      "p": 0.63,
+      "file": "p0630-final.png",
+      "state": {
+        "p": 0.63,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 30,
+        "fps": 14,
+        "draws": 520,
+        "tris": 407860,
+        "camera": {
+          "pos": [
+            0.018,
+            0.004,
+            0.062
+          ],
+          "fov": 33,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "07 · Chromalight"
+        },
+        "backdrop": {
+          "top": "#f0f0f0",
+          "bottom": "#e4e7ea",
+          "waterActive": 0,
+          "split": -0.025920119532300962,
+          "caustic": 0,
+          "exposure": 0.9666117969821674
+        }
+      }
+    },
+    {
+      "p": 0.67,
+      "file": "p0670-final.png",
+      "state": {
+        "p": 0.67,
+        "mechanicalState": "LUME_DISPLAY",
+        "dateDay": 30,
+        "fps": 14,
+        "draws": 556,
+        "tris": 437668,
+        "camera": {
+          "pos": [
+            0,
+            0.003,
+            0.075
+          ],
+          "fov": 33,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "07 · Chromalight"
+        },
+        "backdrop": {
+          "top": "#02060a",
+          "bottom": "#02060a",
+          "waterActive": 0,
+          "split": -0.025179862277280304,
+          "caustic": 0,
+          "exposure": 0.32
+        }
+      }
+    },
+    {
+      "p": 0.7,
+      "file": "p0700-final.png",
+      "state": {
+        "p": 0.7,
+        "mechanicalState": "LUME_DISPLAY",
+        "dateDay": 30,
+        "fps": 15,
+        "draws": 556,
+        "tris": 437668,
+        "camera": {
+          "pos": [
+            0,
+            0.003,
+            0.075
+          ],
+          "fov": 33,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "07 · Chromalight"
+        },
+        "backdrop": {
+          "top": "#02060a",
+          "bottom": "#02060a",
+          "waterActive": 0,
+          "split": -0.025179862277280304,
+          "caustic": 0,
+          "exposure": 0.32
+        }
+      }
+    },
+    {
+      "p": 0.72,
+      "file": "p0720-final.png",
+      "state": {
+        "p": 0.72,
+        "mechanicalState": "LUME_DISPLAY",
+        "dateDay": 30,
+        "fps": 12,
+        "draws": 556,
+        "tris": 437668,
+        "camera": {
+          "pos": [
+            0,
+            0.003,
+            0.075
+          ],
+          "fov": 33,
+          "target": [
+            0,
+            0,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "08 · Pre-dive"
+        },
+        "backdrop": {
+          "top": "#02060a",
+          "bottom": "#02060a",
+          "waterActive": 0,
+          "split": -0.025179862277280304,
+          "caustic": 0,
+          "exposure": 0.32
+        }
+      }
+    },
+    {
+      "p": 0.75,
+      "file": "p0750-final.png",
+      "state": {
+        "p": 0.75,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 30,
+        "fps": 12,
+        "draws": 564,
+        "tris": 444292,
+        "camera": {
+          "pos": [
+            0.01688,
+            0.00553,
+            0.11297
+          ],
+          "fov": 38.90625,
+          "target": [
+            0,
+            -0.00337,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.04073848469709288,
+            -0.22969453731143227,
+            0.011494307051593006,
+            0.972341851562132
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "08 · Pre-dive"
+        },
+        "backdrop": {
+          "top": "#e2ecf4",
+          "bottom": "#a4c1d8",
+          "waterActive": 0,
+          "split": -0.02705358311270383,
+          "caustic": 0.23615160349854228,
+          "exposure": 0.9812244897959184
+        }
+      }
+    },
+    {
+      "p": 0.77,
+      "file": "p0770-final.png",
+      "state": {
+        "p": 0.77,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 30,
+        "fps": 10,
+        "draws": 600,
+        "tris": 467008,
+        "camera": {
+          "pos": [
+            0.02094,
+            0.00725,
+            0.12469
+          ],
+          "fov": 40,
+          "target": [
+            0,
+            -0.00244,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0,
+            0
+          ],
+          "quat": [
+            -0.04960304804106219,
+            -0.27118603738441854,
+            0.013995431325396702,
+            0.9611460860112728
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 0,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "08 · Pre-dive"
+        },
+        "backdrop": {
+          "top": "#e8f2fa",
+          "bottom": "#a8c6dd",
+          "waterActive": 0,
+          "split": -0.028325755193012715,
+          "caustic": 0.25,
+          "exposure": 1.02
+        }
+      }
+    },
+    {
+      "p": 0.8,
+      "file": "p0800-final.png",
+      "state": {
+        "p": 0.8,
+        "mechanicalState": "PRE_DIVE",
+        "dateDay": 30,
+        "fps": 12,
+        "draws": 637,
+        "tris": 508156,
+        "camera": {
+          "pos": [
+            0.026,
+            0.014,
+            0.15
+          ],
+          "fov": 40,
+          "target": [
+            0,
+            0.006,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0.04,
+            0
+          ],
+          "quat": [
+            -0.057710870786560405,
+            -0.27105829908734275,
+            0.016283042287109684,
+            0.9606933519197527
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 0,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "09 · Impact"
+        },
+        "backdrop": {
+          "top": "#e8f2fa",
+          "bottom": "#a8c6dd",
+          "waterActive": 1,
+          "split": -0.033320995878247196,
+          "caustic": 0.25,
+          "exposure": 1.02
+        }
+      }
+    },
+    {
+      "p": 0.82,
+      "file": "p0820-final.png",
+      "state": {
+        "p": 0.8,
+        "mechanicalState": "PRE_DIVE",
+        "dateDay": 30,
+        "fps": 15,
+        "draws": 637,
+        "tris": 508156,
+        "camera": {
+          "pos": [
+            0.032,
+            -0.027,
+            0.14
+          ],
+          "fov": 40,
+          "target": [
+            0,
+            -0.006,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            0.02776,
+            0
+          ],
+          "quat": [
+            -0.05593949030510991,
+            -0.26154855523510934,
+            0.015268487496605174,
+            0.9634469367683918
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 0.04859259259259171,
+          "underwaterMix": 0,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "09 · Impact"
+        },
+        "backdrop": {
+          "top": "#d7e4f1",
+          "bottom": "#9cbad3",
+          "waterActive": 1,
+          "split": -0.0029629542922436753,
+          "caustic": 0.33593749999999933,
+          "exposure": 1.0012500000000002
+        }
+      }
+    },
+    {
+      "p": 0.84,
+      "file": "p0840-final.png",
+      "state": {
+        "p": 0.84,
+        "mechanicalState": "NORMAL_TIMEKEEPING",
+        "dateDay": 30,
+        "fps": 9,
+        "draws": 648,
+        "tris": 524404,
+        "camera": {
+          "pos": [
+            0.032,
+            -0.02946,
+            0.13648
+          ],
+          "fov": 39.296,
+          "target": [
+            0,
+            -0.01726,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            -0.026,
+            0
+          ],
+          "quat": [
+            -0.05227473335129694,
+            -0.24188659860798165,
+            0.013174900863622902,
+            0.9688057842798761
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 0.3519999999999988,
+          "underwaterMix": 0.028000000000000004,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "09 · Impact"
+        },
+        "backdrop": {
+          "top": "#abbfdb",
+          "bottom": "#7b9aba",
+          "waterActive": 1,
+          "split": -0.0011377772868125325,
+          "caustic": 0.5249999999999995,
+          "exposure": 0.9600000000000002
+        }
+      }
+    },
+    {
+      "p": 0.87,
+      "file": "p0870-final.png",
+      "state": {
+        "p": 0.87,
+        "mechanicalState": "UNDERWATER",
+        "dateDay": 30,
+        "fps": 11,
+        "draws": 638,
+        "tris": 517116,
+        "camera": {
+          "pos": [
+            0.032,
+            -0.034,
+            0.13
+          ],
+          "fov": 38,
+          "target": [
+            0,
+            -0.038,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            -0.042,
+            0
+          ],
+          "quat": [
+            -0.048719399681258456,
+            -0.2228275372748544,
+            0.011150670638347763,
+            0.9735758682665858
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 0.8959999999999998,
+          "underwaterMix": 0.7839999999999999,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "10 · Depth"
+        },
+        "backdrop": {
+          "top": "#3776b8",
+          "bottom": "#255a8f",
+          "waterActive": 1,
+          "split": 0.0019354850793884308,
+          "caustic": 0.7763671875,
+          "exposure": 0.90515625
+        }
+      }
+    },
+    {
+      "p": 0.9,
+      "file": "p0900-final.png",
+      "state": {
+        "p": 0.9,
+        "mechanicalState": "UNDERWATER",
+        "dateDay": 30,
+        "fps": 21,
+        "draws": 638,
+        "tris": 517116,
+        "camera": {
+          "pos": [
+            0.03,
+            -0.052,
+            0.12
+          ],
+          "fov": 36,
+          "target": [
+            0,
+            -0.058,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            -0.05,
+            0
+          ],
+          "quat": [
+            -0.04416144660636566,
+            -0.1862063012177761,
+            0.008569432596964355,
+            0.9814802824536998
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0.648,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "10 · Depth"
+        },
+        "backdrop": {
+          "top": "#0c5e9e",
+          "bottom": "#064474",
+          "waterActive": 1,
+          "split": 0.013548801618612136,
+          "caustic": 0.7472000000000001,
+          "exposure": 0.83664
+        }
+      }
+    },
+    {
+      "p": 0.93,
+      "file": "p0930-final.png",
+      "state": {
+        "p": 0.93,
+        "mechanicalState": "UNDERWATER",
+        "dateDay": 30,
+        "fps": 25,
+        "draws": 638,
+        "tris": 517116,
+        "camera": {
+          "pos": [
+            0.02611,
+            -0.05459,
+            0.11676
+          ],
+          "fov": 34.70399999999999,
+          "target": [
+            0,
+            -0.0593,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            -0.058,
+            0
+          ],
+          "quat": [
+            -0.03954029706966288,
+            -0.14931859790683769,
+            0.005975931419713265,
+            0.9879801665369835
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 0
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 1,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "10 · Depth"
+        },
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.015221232912068896,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      }
+    },
+    {
+      "p": 0.95,
+      "file": "p0950-final.png",
+      "state": {
+        "p": 0.95,
+        "mechanicalState": "UNDERWATER",
+        "dateDay": 30,
+        "fps": 28,
+        "draws": 638,
+        "tris": 517116,
+        "camera": {
+          "pos": [
+            0.024,
+            -0.056,
+            0.115
+          ],
+          "fov": 34,
+          "target": [
+            0,
+            -0.06,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            -0.058396501457725944,
+            0
+          ],
+          "quat": [
+            -0.024788942852391534,
+            -0.10475760148420497,
+            0.0032914819682348722,
+            0.9941833429453495
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 0.2592592592592576
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 1,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "11 · Signature"
+        },
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.01612973165629139,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      }
+    },
+    {
+      "p": 0.97,
+      "file": "p0970-final.png",
+      "state": {
+        "p": 0.97,
+        "mechanicalState": "FINALE",
+        "dateDay": 30,
+        "fps": 24,
+        "draws": 638,
+        "tris": 517116,
+        "camera": {
+          "pos": [
+            0.01555,
+            -0.05635,
+            0.11958
+          ],
+          "fov": 33.647999999999996,
+          "target": [
+            0,
+            -0.06,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            -0.05921282798833819,
+            0
+          ],
+          "quat": [
+            -0.009981839033427217,
+            -0.05996100830410554,
+            0.000599630070843336,
+            0.9981506303241229
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 0.7407407407407399
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0.15625,
+          "finaleTitle": 0,
+          "finaleSub": 0,
+          "phaseLabel": "11 · Signature"
+        },
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.016356858393399603,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      }
+    },
+    {
+      "p": 0.99,
+      "file": "p0990-final.png",
+      "state": {
+        "p": 0.99,
+        "mechanicalState": "FINALE",
+        "dateDay": 30,
+        "fps": 29,
+        "draws": 637,
+        "tris": 508156,
+        "camera": {
+          "pos": [
+            0.0025,
+            -0.0569,
+            0.12665
+          ],
+          "fov": 33.104,
+          "target": [
+            0,
+            -0.06,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            -0.059889212827988335,
+            0
+          ],
+          "quat": [
+            -0.0025893733653085172,
+            -0.01555439206540535,
+            0.00015554910565880893,
+            0.9998756581883201
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 1
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 0.84375,
+          "finaleSub": 0.25925925925925924,
+          "phaseLabel": "11 · Signature"
+        },
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.016707874105699544,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      }
+    },
+    {
+      "p": 1,
+      "file": "p1000-final.png",
+      "state": {
+        "p": 1,
+        "mechanicalState": "FINALE",
+        "dateDay": 30,
+        "fps": 30,
+        "draws": 637,
+        "tris": 508156,
+        "camera": {
+          "pos": [
+            0,
+            -0.057,
+            0.128
+          ],
+          "fov": 33,
+          "target": [
+            0,
+            -0.06,
+            0
+          ]
+        },
+        "watch": {
+          "pos": [
+            0,
+            -0.06,
+            0
+          ],
+          "quat": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "explode": {
+          "crystal": 0,
+          "bezel": 0,
+          "hands": 0,
+          "dial": 0,
+          "date": 0,
+          "calendar": 0,
+          "rotor": 0,
+          "caseback": 0,
+          "crown": 0
+        },
+        "water": {
+          "hasWater": 1,
+          "waterY": -0.031,
+          "impactQ": 1,
+          "underwaterMix": 1,
+          "calm": 1
+        },
+        "overlay": {
+          "heroTitle": 0,
+          "depthRating": 0,
+          "finaleTitle": 1,
+          "finaleSub": 1,
+          "phaseLabel": "11 · Signature"
+        },
+        "backdrop": {
+          "top": "#0a3a63",
+          "bottom": "#031b2c",
+          "waterActive": 1,
+          "split": 0.016774980283790975,
+          "caustic": 0.65,
+          "exposure": 0.72
+        }
+      }
+    }
+  ]
+}
