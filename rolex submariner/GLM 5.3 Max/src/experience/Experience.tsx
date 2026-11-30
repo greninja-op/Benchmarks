@@ -104,7 +104,21 @@ function EnvRig() {
   )
 }
 
-export function Experience({ maxDpr }: { maxDpr?: number }) {
+/**
+ * Capture mode (?capture=1): renders a few settle frames on demand, then the
+ * loop goes idle so headless captures (software rasterizers) can screenshot a
+ * stable frame instead of competing with a continuous render loop.
+ */
+function CaptureSettle() {
+  const invalidate = useThree((s) => s.invalidate)
+  useEffect(() => {
+    const waves = [0, 1200, 2600, 4200, 6500].map((ms) => setTimeout(() => invalidate(), ms))
+    return () => waves.forEach(clearTimeout)
+  }, [invalidate])
+  return null
+}
+
+export function Experience({ maxDpr, capture }: { maxDpr?: number; capture?: boolean }) {
   const [dpr, setDpr] = useState(maxDpr ?? 1.5)
   const bloomRef = useRef<BloomLike | null>(null)
   const top = maxDpr ?? 2
@@ -116,6 +130,7 @@ export function Experience({ maxDpr }: { maxDpr?: number }) {
       <Canvas
         gl={{ antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' }}
         dpr={dpr}
+        frameloop={capture ? 'demand' : 'always'}
         camera={{ fov: 32, near: 0.01, far: 12, position: [0, 0.012, 0.16] }}
         onCreated={({ gl, scene }) => {
           gl.toneMapping = THREE.ACESFilmicToneMapping
@@ -170,16 +185,19 @@ export function Experience({ maxDpr }: { maxDpr?: number }) {
         <Watch />
         <Water />
         <BackdropTitles />
-        <EffectComposer enableNormalPass={false} frameBufferType={THREE.UnsignedByteType}>
-          <Bloom
-            ref={bloomRef as never}
-            mipmapBlur
-            intensity={0}
-            luminanceThreshold={0.72}
-            luminanceSmoothing={0.18}
-            radius={0.75}
-          />
-        </EffectComposer>
+        {capture && <CaptureSettle />}
+        {!capture && (
+          <EffectComposer enableNormalPass={false} frameBufferType={THREE.UnsignedByteType}>
+            <Bloom
+              ref={bloomRef as never}
+              mipmapBlur
+              intensity={0}
+              luminanceThreshold={0.72}
+              luminanceSmoothing={0.18}
+              radius={0.75}
+            />
+          </EffectComposer>
+        )}
       </Canvas>
     </div>
   )

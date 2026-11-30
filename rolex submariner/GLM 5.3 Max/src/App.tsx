@@ -25,6 +25,7 @@ export function App() {
       p: params.get('p'),
       hide: !!params.get('hide'),
       dpr: params.get('dpr') ? parseFloat(params.get('dpr')!) : undefined,
+      capture: params.get('capture') === '1',
     }
   }, [])
 
@@ -64,7 +65,7 @@ export function App() {
   return (
     <>
       {reduced ? <StaticChapters /> : <div id="scroll-track" aria-hidden="true" />}
-      <Experience maxDpr={urlState.dpr} />
+      <Experience maxDpr={urlState.dpr} capture={urlState.capture} />
       {!reduced && <Overlay />}
       <div id="veil" ref={veilRef}>
         <div className="mark">SUBMARINER</div>

@@ -128,6 +128,39 @@
       "path": "rolex submariner/Muse Spark 1.3 Contributor",
       "key": "rolex-submariner",
       "modelKey": "muse-spark-1-3-contributor"
+    },
+    {
+      "path": "rolex submariner/GLM 5.3 Max",
+      "key": "rolex-submariner",
+      "modelKey": "glm-5-3-max",
+      "runId": "glm53max-submariner-pub",
+      "provider": "manual",
+      "configuredModel": "GLM 5.3 Max",
+      "screenshot": "rolex submariner/GLM 5.3 Max/screenshots/hero.webp",
+      "usage": {
+        "inputTokens": 1134877,
+        "outputTokens": 327013,
+        "cacheReadTokens": 68279040,
+        "cacheWriteTokens": 0,
+        "elapsedMs": 8221193,
+        "toolCalls": 319,
+        "attempts": 1
+      },
+      "resolvedModel": "glm-5.3",
+      "sourceRevision": "4c3f9a5d7fa4b8a912278f612129730ae0d4f526df4e3624191fcd232ab7a376",
+      "evidence": {
+        "hero": {
+          "path": "rolex submariner/GLM 5.3 Max/screenshots/hero.webp",
+          "revision": "4c3f9a5d7fa4b8a912278f612129730ae0d4f526df4e3624191fcd232ab7a376",
+          "width": 1440,
+          "height": 900,
+          "preserved": false
+        },
+        "mobile": {
+          "path": "rolex submariner/GLM 5.3 Max/screenshots/mobile.webp",
+          "revision": "4c3f9a5d7fa4b8a912278f612129730ae0d4f526df4e3624191fcd232ab7a376"
+        }
+      }
     }
   ]
 }
