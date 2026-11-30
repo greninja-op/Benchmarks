@@ -249,50 +249,16 @@ export function createBezelTextures(): BezelTextures {
     bCtx.restore();
   };
 
-  // 12 o'clock inverted triangle recess (pip gold frame sits cleanly centered inside at rMid)
+  // 12 o'clock inverted solid gold-coated triangle (matches PDF p.6 & p.17; pip sits cleanly centered inside)
   drawMark((ctx) => {
     ctx.translate(cx, cy - rMid);
     ctx.beginPath();
-    ctx.moveTo(0, 86);
-    ctx.lineTo(-82, -68);
-    ctx.lineTo(82, -68);
+    ctx.moveTo(0, 82);
+    ctx.lineTo(-78, -68);
+    ctx.lineTo(78, -68);
     ctx.closePath();
     ctx.fill();
   });
-
-  // Restore blue ceramic interior of 12 o'clock triangle leaving crisp bold gold outline centered around pip
-  aCtx.save();
-  aCtx.translate(cx, cy - rMid);
-  aCtx.fillStyle = '#042874';
-  aCtx.beginPath();
-  aCtx.moveTo(0, 58);
-  aCtx.lineTo(-54, -46);
-  aCtx.lineTo(54, -46);
-  aCtx.closePath();
-  aCtx.fill();
-  aCtx.restore();
-
-  mCtx.save();
-  mCtx.translate(cx, cy - rMid);
-  mCtx.fillStyle = '#000000';
-  mCtx.beginPath();
-  mCtx.moveTo(0, 58);
-  mCtx.lineTo(-54, -46);
-  mCtx.lineTo(54, -46);
-  mCtx.closePath();
-  mCtx.fill();
-  mCtx.restore();
-
-  rCtx.save();
-  rCtx.translate(cx, cy - rMid);
-  rCtx.fillStyle = '#0d0d0d';
-  rCtx.beginPath();
-  rCtx.moveTo(0, 58);
-  rCtx.lineTo(-54, -46);
-  rCtx.lineTo(54, -46);
-  rCtx.closePath();
-  rCtx.fill();
-  rCtx.restore();
 
   // Minute hash marks 1..14 (skip 0, 5, 10)
   for (let m = 1; m <= 14; m++) {
@@ -369,8 +335,8 @@ export function createDateDiscTexture(): THREE.CanvasTexture {
   ctx.fillStyle = '#0a0d12';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  // Crisp Rolex-proportioned numeral filling ~74% of 1.82mm aperture height (104px on 2048px disc)
-  ctx.font = '600 104px "Inter", sans-serif';
+  // Crisp Rolex-proportioned numeral filling ~74% of 1.72mm aperture height (106px on 2048px disc)
+  ctx.font = '700 106px "Inter", sans-serif';
 
   for (let day = 1; day <= 31; day++) {
     const offsetSteps = (day - 28 + 31) % 31;

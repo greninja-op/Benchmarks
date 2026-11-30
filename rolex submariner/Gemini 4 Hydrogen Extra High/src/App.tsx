@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { Canvas } from '@react-three/fiber';
 import gsap from 'gsap';
@@ -122,6 +122,39 @@ export function App() {
     };
   }, [reducedMotion]);
 
+  // Restore exact scroll progress immediately on mid-page reload before first paint
+  useLayoutEffect(() => {
+    if (reducedMotion || !scrollContainerRef.current) return;
+    const el = scrollContainerRef.current;
+    const maxScroll = Math.max(1, el.scrollHeight - window.innerHeight);
+    let restored: number | null = null;
+    if (window.scrollY > 0) {
+      restored = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+    } else {
+      try {
+        const navEntry = performance.getEntriesByType?.('navigation')[0] as
+          | PerformanceNavigationTiming
+          | undefined;
+        const saved = sessionStorage.getItem('submariner_scroll_p');
+        if (navEntry?.type === 'reload' && saved !== null) {
+          const parsed = Number(saved);
+          if (Number.isFinite(parsed) && parsed > 0.01) {
+            restored = Math.max(0, Math.min(1, parsed));
+            window.scrollTo(0, Math.round(restored * maxScroll));
+          }
+        }
+      } catch {
+        // Ignore storage access errors in restricted contexts
+      }
+    }
+    if (restored !== null) {
+      controlRef.current.progress = restored;
+      controlRef.current.entranceProgress = 1;
+      const aspect = window.innerWidth / Math.max(1, window.innerHeight);
+      timelineRef.current = evaluateTimeline(restored, 0, 1, aspect);
+    }
+  }, [reducedMotion]);
+
   // GSAP ScrollTrigger master normalized timeline (p = 0..1)
   useEffect(() => {
     if (reducedMotion || !scrollContainerRef.current) return;
@@ -134,6 +167,11 @@ export function App() {
         onUpdate: (self) => {
           if (controlRef.current.deterministicClock === null) {
             controlRef.current.progress = self.progress;
+            try {
+              sessionStorage.setItem('submariner_scroll_p', self.progress.toFixed(5));
+            } catch {
+              // Ignore storage quota errors
+            }
           }
         },
       });

@@ -8,11 +8,11 @@
       "cameraPosition": [
         0,
         0.031,
-        0.072
+        0.074
       ],
       "cameraTarget": [
         0,
-        0.0004,
+        -0.001,
         0.001
       ],
       "cameraFov": 28,
@@ -42,7 +42,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -65,11 +65,11 @@
       "cameraPosition": [
         0,
         0.031,
-        0.072
+        0.074
       ],
       "cameraTarget": [
         0,
-        0.0004,
+        -0.001,
         0.001
       ],
       "cameraFov": 28,
@@ -99,7 +99,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -122,11 +122,11 @@
       "cameraPosition": [
         0,
         0.031,
-        0.072
+        0.074
       ],
       "cameraTarget": [
         0,
-        0.0004,
+        -0.001,
         0.001
       ],
       "cameraFov": 28,
@@ -156,7 +156,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -213,7 +213,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -270,7 +270,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -327,7 +327,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -384,7 +384,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -405,16 +405,16 @@
       "phase": "PHASE_02_DATE_OPTICS",
       "scrollProgress": 0.18,
       "cameraPosition": [
-        0.028,
-        0.0015,
-        0.048
+        0.032,
+        0.001,
+        0.044
       ],
       "cameraTarget": [
-        0.0115,
+        0.0135,
         0,
-        0
+        0.0005
       ],
-      "cameraFov": 28,
+      "cameraFov": 27,
       "watchPosition": [
         0,
         0,
@@ -441,7 +441,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -462,16 +462,16 @@
       "phase": "PHASE_03_CROWN_SETTING",
       "scrollProgress": 0.212,
       "cameraPosition": [
-        0.030004672,
-        -0.0020009344,
+        0.035004672,
+        -0.0012,
         0.041004672
       ],
       "cameraTarget": [
-        0.013502336,
-        0,
-        0.001
+        0.016002336,
+        0.0004,
+        0.0005
       ],
-      "cameraFov": 27,
+      "cameraFov": 26,
       "watchPosition": [
         0,
         0,
@@ -498,7 +498,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -519,16 +519,16 @@
       "phase": "PHASE_03_CROWN_SETTING",
       "scrollProgress": 0.232,
       "cameraPosition": [
-        0.030410432,
-        -0.0020820864,
+        0.035410432,
+        -0.0012,
         0.041410432000000004
       ],
       "cameraTarget": [
-        0.013705216000000001,
-        0,
-        0.001
+        0.016205216,
+        0.0004,
+        0.0005
       ],
-      "cameraFov": 27,
+      "cameraFov": 26,
       "watchPosition": [
         0,
         0,
@@ -555,7 +555,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -576,16 +576,16 @@
       "phase": "PHASE_03_CROWN_SETTING",
       "scrollProgress": 0.26,
       "cameraPosition": [
-        0.031,
-        -0.0022,
+        0.036,
+        -0.0012,
         0.042
       ],
       "cameraTarget": [
-        0.014,
-        0,
-        0.001
+        0.0165,
+        0.0004,
+        0.0005
       ],
-      "cameraFov": 27,
+      "cameraFov": 26,
       "watchPosition": [
         0,
         0,
@@ -612,7 +612,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -633,16 +633,16 @@
       "phase": "PHASE_03_CROWN_SETTING",
       "scrollProgress": 0.285,
       "cameraPosition": [
-        0.028594752186588922,
-        0.001969096209912533,
-        0.0452069970845481
+        0.032793002915451896,
+        0.002327696793002913,
+        0.04360349854227405
       ],
       "cameraTarget": [
-        0.010793002915451898,
-        0.0020043731778425643,
-        0.001
+        0.012491253644314871,
+        0.002083673469387754,
+        0.0009008746355685128
       ],
-      "cameraFov": 27.801749271137027,
+      "cameraFov": 26.801749271137027,
       "watchPosition": [
         0,
         0,
@@ -669,7 +669,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -690,16 +690,16 @@
       "phase": "PHASE_03_CROWN_SETTING",
       "scrollProgress": 0.3,
       "cameraPosition": [
-        0.014,
-        0.01075,
-        0.046
+        0.016,
+        0.01085,
+        0.045
       ],
       "cameraTarget": [
-        0.005,
+        0.00575,
         0.008,
         0.0015
       ],
-      "cameraFov": 29,
+      "cameraFov": 28.5,
       "watchPosition": [
         0,
         0,
@@ -726,7 +726,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -783,7 +783,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -805,8 +805,8 @@
       "scrollProgress": 0.34,
       "cameraPosition": [
         0,
-        0.01599999999999999,
-        0.09281481481481496
+        0.015481481481481468,
+        0.09748148148148164
       ],
       "cameraTarget": [
         0,
@@ -840,7 +840,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -862,8 +862,8 @@
       "scrollProgress": 0.36,
       "cameraPosition": [
         0,
-        0.006,
-        0.21799999999999997
+        0.004,
+        0.236
       ],
       "cameraTarget": [
         0,
@@ -897,7 +897,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -919,8 +919,8 @@
       "scrollProgress": 0.39,
       "cameraPosition": [
         0,
-        0.007000000000000001,
-        0.227
+        0.005000000000000001,
+        0.245
       ],
       "cameraTarget": [
         0,
@@ -954,7 +954,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -976,8 +976,8 @@
       "scrollProgress": 0.42,
       "cameraPosition": [
         0,
-        0.008,
-        0.236
+        0.006,
+        0.254
       ],
       "cameraTarget": [
         0,
@@ -1011,7 +1011,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1033,8 +1033,8 @@
       "scrollProgress": 0.46,
       "cameraPosition": [
         0,
-        0.009931412894375857,
-        0.2456570644718793
+        0.007931412894375857,
+        0.26172565157750344
       ],
       "cameraTarget": [
         0,
@@ -1068,7 +1068,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1089,9 +1089,9 @@
       "phase": "PHASE_05_FRONT_EXPLODED",
       "scrollProgress": 0.49,
       "cameraPosition": [
-        0.004,
-        0.012,
-        0.236
+        0.002,
+        0.006,
+        0.254
       ],
       "cameraTarget": [
         0,
@@ -1105,10 +1105,10 @@
         0
       ],
       "watchQuaternion": [
-        0.03433547663403541,
-        -0.7536752769726865,
-        -0.03949844756666951,
-        0.6551599228923277
+        0,
+        -0.9238795325112867,
+        0,
+        0.38268343236508984
       ],
       "mechanicalState": "EXPLODED_INSPECTION",
       "lightingState": {
@@ -1125,7 +1125,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1147,8 +1147,8 @@
       "scrollProgress": 0.525,
       "cameraPosition": [
         0,
-        0.012,
-        0.228
+        0.006,
+        0.256
       ],
       "cameraTarget": [
         0,
@@ -1157,15 +1157,15 @@
       ],
       "cameraFov": 34,
       "watchPosition": [
-        -0.006,
+        0.004,
         0,
         0
       ],
       "watchQuaternion": [
-        0.034054461718113306,
-        -0.9170020545770403,
-        -0.08022728420547168,
-        0.38924427858041905
+        -0.011362164732916869,
+        -0.9449425912301186,
+        -0.03299812241128177,
+        -0.3253698271340186
       ],
       "mechanicalState": "EXPLODED_INSPECTION",
       "lightingState": {
@@ -1182,7 +1182,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1204,8 +1204,8 @@
       "scrollProgress": 0.555,
       "cameraPosition": [
         0,
-        0.008221574344023324,
-        0.2185539358600583
+        0.004,
+        0.24
       ],
       "cameraTarget": [
         0,
@@ -1214,15 +1214,15 @@
       ],
       "cameraFov": 34,
       "watchPosition": [
-        0.0015568513119533526,
+        0.002,
         0,
         0
       ],
       "watchQuaternion": [
-        0.025308428562182347,
-        -0.7214334244861821,
-        -0.027931002233287597,
-        0.6914572702576042
+        0,
+        0.5877852522924731,
+        0,
+        0.8090169943749475
       ],
       "mechanicalState": "REASSEMBLY",
       "lightingState": {
@@ -1239,7 +1239,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1261,8 +1261,8 @@
       "scrollProgress": 0.585,
       "cameraPosition": [
         0,
-        0.004296296296296298,
-        0.1957777777777778
+        0.0021107871720116625,
+        0.2154402332361516
       ],
       "cameraTarget": [
         0,
@@ -1271,15 +1271,15 @@
       ],
       "cameraFov": 34,
       "watchPosition": [
-        0.003851851851851851,
+        -0.003667638483965013,
         0,
         0
       ],
       "watchQuaternion": [
-        0.001858592087872458,
-        -0.47459034637962844,
-        -0.0018585920878724578,
-        0.8802028711576475
+        0,
+        0.32552004204653295,
+        0,
+        0.9455351406616381
       ],
       "mechanicalState": "REASSEMBLY",
       "lightingState": {
@@ -1296,7 +1296,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1318,8 +1318,8 @@
       "scrollProgress": 0.59,
       "cameraPosition": [
         0,
-        0.004,
-        0.194
+        0.002,
+        0.214
       ],
       "cameraTarget": [
         0,
@@ -1328,15 +1328,15 @@
       ],
       "cameraFov": 34,
       "watchPosition": [
-        0.004,
+        -0.004,
         0,
         0
       ],
       "watchQuaternion": [
         0,
-        -0.45399049973954675,
+        0.3090169943749474,
         0,
-        0.8910065241883679
+        0.9510565162951535
       ],
       "mechanicalState": "LUME_DISPLAY",
       "lightingState": {
@@ -1353,7 +1353,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1376,7 +1376,7 @@
       "cameraPosition": [
         0,
         0,
-        0.128
+        0.132
       ],
       "cameraTarget": [
         0,
@@ -1399,8 +1399,8 @@
       "lightingState": {
         "studioLightIntensity": 1.1118800000000002,
         "rimLightIntensity": 0.4467375,
-        "envIntensity": 1.0726630000000001,
-        "exposure": 1.038985,
+        "envIntensity": 1.072518,
+        "exposure": 1.03884,
         "lumeIntensity": 0
       },
       "environmentState": {
@@ -1410,7 +1410,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1433,7 +1433,7 @@
       "cameraPosition": [
         0,
         0,
-        0.128
+        0.132
       ],
       "cameraTarget": [
         0,
@@ -1456,9 +1456,9 @@
       "lightingState": {
         "studioLightIntensity": 0.4212962962962963,
         "rimLightIntensity": 0.16927083333333331,
-        "envIntensity": 0.4486712962962963,
-        "exposure": 0.9526620370370371,
-        "lumeIntensity": 0.216
+        "envIntensity": 0.43619444444444444,
+        "exposure": 0.9401851851851852,
+        "lumeIntensity": 0.16227618157826298
       },
       "environmentState": {
         "mode": "CHROMALIGHT_DARK",
@@ -1467,7 +1467,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1490,7 +1490,7 @@
       "cameraPosition": [
         0,
         0,
-        0.128
+        0.132
       ],
       "cameraTarget": [
         0,
@@ -1513,8 +1513,8 @@
       "lightingState": {
         "studioLightIntensity": 0,
         "rimLightIntensity": 0,
-        "envIntensity": 0.06800000000000006,
-        "exposure": 0.9,
+        "envIntensity": 0.04800000000000004,
+        "exposure": 0.88,
         "lumeIntensity": 1
       },
       "environmentState": {
@@ -1524,7 +1524,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1547,7 +1547,7 @@
       "cameraPosition": [
         0,
         0,
-        0.128
+        0.132
       ],
       "cameraTarget": [
         0,
@@ -1570,8 +1570,8 @@
       "lightingState": {
         "studioLightIntensity": 0,
         "rimLightIntensity": 0,
-        "envIntensity": 0.06800000000000006,
-        "exposure": 0.9,
+        "envIntensity": 0.04800000000000004,
+        "exposure": 0.88,
         "lumeIntensity": 1
       },
       "environmentState": {
@@ -1581,7 +1581,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1604,7 +1604,7 @@
       "cameraPosition": [
         0,
         -0.016,
-        0.226
+        0.244
       ],
       "cameraTarget": [
         0,
@@ -1614,7 +1614,7 @@
       "cameraFov": 35,
       "watchPosition": [
         0,
-        0.018,
+        0.02,
         0
       ],
       "watchQuaternion": [
@@ -1625,10 +1625,10 @@
       ],
       "mechanicalState": "PRE_DIVE",
       "lightingState": {
-        "studioLightIntensity": 0.9703125,
-        "rimLightIntensity": 0.55,
-        "envIntensity": 1.02,
-        "exposure": 1.03,
+        "studioLightIntensity": 0.84625,
+        "rimLightIntensity": 0.52,
+        "envIntensity": 0.96,
+        "exposure": 1.01,
         "lumeIntensity": 0.03686845698680019
       },
       "environmentState": {
@@ -1638,7 +1638,7 @@
       },
       "waterState": {
         "waterVisible": false,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1661,7 +1661,7 @@
       "cameraPosition": [
         0,
         -0.021,
-        0.234
+        0.252
       ],
       "cameraTarget": [
         0,
@@ -1671,7 +1671,7 @@
       "cameraFov": 35,
       "watchPosition": [
         0,
-        0.022,
+        0.024,
         0
       ],
       "watchQuaternion": [
@@ -1682,10 +1682,10 @@
       ],
       "mechanicalState": "PRE_DIVE",
       "lightingState": {
-        "studioLightIntensity": 1.08,
-        "rimLightIntensity": 0.55,
-        "envIntensity": 1.02,
-        "exposure": 1.03,
+        "studioLightIntensity": 0.88,
+        "rimLightIntensity": 0.52,
+        "envIntensity": 0.96,
+        "exposure": 1.01,
         "lumeIntensity": 0
       },
       "environmentState": {
@@ -1695,7 +1695,7 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1718,7 +1718,7 @@
       "cameraPosition": [
         0,
         -0.02266803840877915,
-        0.23566803840877915
+        0.25366803840877916
       ],
       "cameraTarget": [
         0,
@@ -1728,7 +1728,7 @@
       "cameraFov": 35,
       "watchPosition": [
         0,
-        0.022,
+        0.024,
         0
       ],
       "watchQuaternion": [
@@ -1739,10 +1739,10 @@
       ],
       "mechanicalState": "PRE_DIVE",
       "lightingState": {
-        "studioLightIntensity": 1.08,
-        "rimLightIntensity": 0.55,
-        "envIntensity": 1.02,
-        "exposure": 1.03,
+        "studioLightIntensity": 0.88,
+        "rimLightIntensity": 0.52,
+        "envIntensity": 0.96,
+        "exposure": 1.01,
         "lumeIntensity": 0
       },
       "environmentState": {
@@ -1752,7 +1752,7 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1775,7 +1775,7 @@
       "cameraPosition": [
         0,
         -0.025,
-        0.238
+        0.256
       ],
       "cameraTarget": [
         0,
@@ -1785,7 +1785,7 @@
       "cameraFov": 35,
       "watchPosition": [
         0,
-        0.022,
+        0.024,
         0
       ],
       "watchQuaternion": [
@@ -1796,10 +1796,10 @@
       ],
       "mechanicalState": "WATER_ENTRY",
       "lightingState": {
-        "studioLightIntensity": 1.08,
-        "rimLightIntensity": 0.55,
-        "envIntensity": 1.02,
-        "exposure": 1.03,
+        "studioLightIntensity": 0.88,
+        "rimLightIntensity": 0.52,
+        "envIntensity": 0.96,
+        "exposure": 1.01,
         "lumeIntensity": 0
       },
       "environmentState": {
@@ -1809,7 +1809,7 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1831,8 +1831,8 @@
       "scrollProgress": 0.82,
       "cameraPosition": [
         0,
-        -0.02,
-        0.214
+        -0.022,
+        0.232
       ],
       "cameraTarget": [
         0,
@@ -1842,7 +1842,7 @@
       "cameraFov": 34,
       "watchPosition": [
         0,
-        0.0010000000000000009,
+        0.004,
         0
       ],
       "watchQuaternion": [
@@ -1853,10 +1853,10 @@
       ],
       "mechanicalState": "WATER_ENTRY",
       "lightingState": {
-        "studioLightIntensity": 1.08,
-        "rimLightIntensity": 0.55,
-        "envIntensity": 1.02,
-        "exposure": 1.03,
+        "studioLightIntensity": 0.88,
+        "rimLightIntensity": 0.52,
+        "envIntensity": 0.96,
+        "exposure": 1.01,
         "lumeIntensity": 0
       },
       "environmentState": {
@@ -1866,7 +1866,7 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0.2857142857142846,
         "submersionDepth": 0,
         "bubbleDensity": 0,
@@ -1888,8 +1888,8 @@
       "scrollProgress": 0.84,
       "cameraPosition": [
         0,
-        -0.03,
-        0.208
+        -0.032,
+        0.226
       ],
       "cameraTarget": [
         0,
@@ -1899,7 +1899,7 @@
       "cameraFov": 34,
       "watchPosition": [
         0,
-        -0.035,
+        -0.03599999999999999,
         0
       ],
       "watchQuaternion": [
@@ -1910,10 +1910,10 @@
       ],
       "mechanicalState": "WATER_ENTRY",
       "lightingState": {
-        "studioLightIntensity": 1.0167187500000001,
-        "rimLightIntensity": 0.6354296875000001,
-        "envIntensity": 0.963046875,
-        "exposure": 1.0205078125,
+        "studioLightIntensity": 0.848359375,
+        "rimLightIntensity": 0.602265625,
+        "envIntensity": 0.915703125,
+        "exposure": 1.003671875,
         "lumeIntensity": 0
       },
       "environmentState": {
@@ -1923,9 +1923,9 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 0.5714285714285707,
-        "submersionDepth": 0.03600000000000001,
+        "submersionDepth": 0.03999999999999999,
         "bubbleDensity": 0.7084548104956269,
         "causticIntensity": 0.10022539444027047
       },
@@ -1945,18 +1945,18 @@
       "scrollProgress": 0.87,
       "cameraPosition": [
         0,
-        -0.088,
-        0.202
+        -0.094,
+        0.22
       ],
       "cameraTarget": [
         0,
-        -0.094,
+        -0.1,
         0
       ],
       "cameraFov": 34,
       "watchPosition": [
         0,
-        -0.098,
+        -0.10400000000000001,
         0
       ],
       "watchQuaternion": [
@@ -1967,10 +1967,10 @@
       ],
       "mechanicalState": "UNDERWATER",
       "lightingState": {
-        "studioLightIntensity": 0.88,
-        "rimLightIntensity": 0.82,
-        "envIntensity": 0.8,
-        "exposure": 1,
+        "studioLightIntensity": 0.78,
+        "rimLightIntensity": 0.78,
+        "envIntensity": 0.78,
+        "exposure": 0.99,
         "lumeIntensity": 0
       },
       "environmentState": {
@@ -1980,9 +1980,9 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 1,
-        "submersionDepth": 0.099,
+        "submersionDepth": 0.10800000000000001,
         "bubbleDensity": 1,
         "causticIntensity": 0.940045078888054
       },
@@ -2001,19 +2001,19 @@
       "phase": "PHASE_10_UNDERWATER_DEPTH",
       "scrollProgress": 0.905,
       "cameraPosition": [
-        0.018,
-        -0.126,
-        0.188
+        0.02,
+        -0.136,
+        0.208
       ],
       "cameraTarget": [
-        0.018,
-        -0.132,
+        0.02,
+        -0.14,
         0
       ],
       "cameraFov": 34,
       "watchPosition": [
         0,
-        -0.136,
+        -0.142,
         0
       ],
       "watchQuaternion": [
@@ -2024,10 +2024,10 @@
       ],
       "mechanicalState": "UNDERWATER",
       "lightingState": {
-        "studioLightIntensity": 0.84619,
-        "rimLightIntensity": 0.8650800000000001,
-        "envIntensity": 0.7380149999999999,
-        "exposure": 1,
+        "studioLightIntensity": 0.75746,
+        "rimLightIntensity": 0.8194450000000001,
+        "envIntensity": 0.740555,
+        "exposure": 0.99,
         "lumeIntensity": 0
       },
       "environmentState": {
@@ -2037,9 +2037,9 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 1,
-        "submersionDepth": 0.137,
+        "submersionDepth": 0.146,
         "bubbleDensity": 0.74074074074074,
         "causticIntensity": 1.15
       },
@@ -2058,19 +2058,19 @@
       "phase": "PHASE_10_UNDERWATER_DEPTH",
       "scrollProgress": 0.93,
       "cameraPosition": [
-        0.018,
-        -0.14115775034293557,
-        0.18566803840877913
+        0.02,
+        -0.15115775034293558,
+        0.20566803840877912
       ],
       "cameraTarget": [
-        0.018,
-        -0.14715775034293557,
+        0.02,
+        -0.15515775034293558,
         0
       ],
       "cameraFov": 34,
       "watchPosition": [
         0,
-        -0.15115775034293558,
+        -0.15715775034293558,
         0
       ],
       "watchQuaternion": [
@@ -2081,10 +2081,10 @@
       ],
       "mechanicalState": "UNDERWATER",
       "lightingState": {
-        "studioLightIntensity": 0.8022399999999998,
-        "rimLightIntensity": 0.9236800000000001,
-        "envIntensity": 0.6574399999999998,
-        "exposure": 1,
+        "studioLightIntensity": 0.7281599999999999,
+        "rimLightIntensity": 0.8707200000000002,
+        "envIntensity": 0.6892799999999999,
+        "exposure": 0.99,
         "lumeIntensity": 0.04361516034985435
       },
       "environmentState": {
@@ -2094,9 +2094,9 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 1,
-        "submersionDepth": 0.15215775034293558,
+        "submersionDepth": 0.16115775034293559,
         "bubbleDensity": 0.25925925925925797,
         "causticIntensity": 1.15
       },
@@ -2115,19 +2115,19 @@
       "phase": "PHASE_10_UNDERWATER_DEPTH",
       "scrollProgress": 0.95,
       "cameraPosition": [
-        0.018,
-        -0.152,
-        0.184
+        0.02,
+        -0.162,
+        0.204
       ],
       "cameraTarget": [
-        0.018,
-        -0.158,
+        0.02,
+        -0.166,
         0
       ],
       "cameraFov": 34,
       "watchPosition": [
         0,
-        -0.162,
+        -0.168,
         0
       ],
       "watchQuaternion": [
@@ -2138,10 +2138,10 @@
       ],
       "mechanicalState": "FINALE",
       "lightingState": {
-        "studioLightIntensity": 0.77248,
-        "rimLightIntensity": 0.96336,
-        "envIntensity": 0.6028800000000001,
-        "exposure": 1,
+        "studioLightIntensity": 0.70832,
+        "rimLightIntensity": 0.90544,
+        "envIntensity": 0.65456,
+        "exposure": 0.99,
         "lumeIntensity": 0.13341107871720093
       },
       "environmentState": {
@@ -2151,9 +2151,9 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 1,
-        "submersionDepth": 0.163,
+        "submersionDepth": 0.17200000000000001,
         "bubbleDensity": 0.01274074074074072,
         "causticIntensity": 1.15
       },
@@ -2172,19 +2172,19 @@
       "phase": "PHASE_11_FINAL_SIGNATURE",
       "scrollProgress": 0.97,
       "cameraPosition": [
-        0.018,
-        -0.16063099577197842,
-        0.18184225105700538
+        0.021078874471497304,
+        -0.17170987024347573,
+        0.2029211255285027
       ],
       "cameraTarget": [
-        0.018,
-        -0.1655521213004811,
+        0.021078874471497304,
+        -0.17355212130048112,
         0
       ],
       "cameraFov": 33.46056276425135,
       "watchPosition": [
         0,
-        -0.16847324682898382,
+        -0.17447324682898382,
         0
       ],
       "watchQuaternion": [
@@ -2195,10 +2195,10 @@
       ],
       "mechanicalState": "FINALE",
       "lightingState": {
-        "studioLightIntensity": 0.76,
-        "rimLightIntensity": 0.98,
-        "envIntensity": 0.58,
-        "exposure": 1,
+        "studioLightIntensity": 0.7,
+        "rimLightIntensity": 0.92,
+        "envIntensity": 0.64,
+        "exposure": 0.99,
         "lumeIntensity": 0.20781341107871712
       },
       "environmentState": {
@@ -2208,9 +2208,9 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 1,
-        "submersionDepth": 0.16947324682898382,
+        "submersionDepth": 0.17847324682898383,
         "bubbleDensity": 0,
         "causticIntensity": 0.8164999999999999
       },
@@ -2229,19 +2229,19 @@
       "phase": "PHASE_11_FINAL_SIGNATURE",
       "scrollProgress": 0.99,
       "cameraPosition": [
-        0.018,
-        -0.168,
-        0.18
+        0.022,
+        -0.18,
+        0.202
       ],
       "cameraTarget": [
-        0.018,
-        -0.172,
+        0.022,
+        -0.18,
         0
       ],
       "cameraFov": 33,
       "watchPosition": [
         0,
-        -0.174,
+        -0.18,
         0
       ],
       "watchQuaternion": [
@@ -2252,10 +2252,10 @@
       ],
       "mechanicalState": "FINALE",
       "lightingState": {
-        "studioLightIntensity": 0.76,
-        "rimLightIntensity": 0.98,
-        "envIntensity": 0.58,
-        "exposure": 1,
+        "studioLightIntensity": 0.7,
+        "rimLightIntensity": 0.92,
+        "envIntensity": 0.64,
+        "exposure": 0.99,
         "lumeIntensity": 0.22
       },
       "environmentState": {
@@ -2265,9 +2265,9 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 1,
-        "submersionDepth": 0.175,
+        "submersionDepth": 0.18399999999999997,
         "bubbleDensity": 0,
         "causticIntensity": 0.483
       },
@@ -2286,19 +2286,19 @@
       "phase": "PHASE_11_FINAL_SIGNATURE",
       "scrollProgress": 1,
       "cameraPosition": [
-        0.018,
-        -0.168,
-        0.18
+        0.022,
+        -0.18,
+        0.202
       ],
       "cameraTarget": [
-        0.018,
-        -0.172,
+        0.022,
+        -0.18,
         0
       ],
       "cameraFov": 33,
       "watchPosition": [
         0,
-        -0.174,
+        -0.18,
         0
       ],
       "watchQuaternion": [
@@ -2309,10 +2309,10 @@
       ],
       "mechanicalState": "FINALE",
       "lightingState": {
-        "studioLightIntensity": 0.76,
-        "rimLightIntensity": 0.98,
-        "envIntensity": 0.58,
-        "exposure": 1,
+        "studioLightIntensity": 0.7,
+        "rimLightIntensity": 0.92,
+        "envIntensity": 0.64,
+        "exposure": 0.99,
         "lumeIntensity": 0.22
       },
       "environmentState": {
@@ -2322,9 +2322,9 @@
       },
       "waterState": {
         "waterVisible": true,
-        "waterSurfaceY": -0.038,
+        "waterSurfaceY": -0.04,
         "impactProgress": 1,
-        "submersionDepth": 0.175,
+        "submersionDepth": 0.18399999999999997,
         "bubbleDensity": 0,
         "causticIntensity": 0.483
       },

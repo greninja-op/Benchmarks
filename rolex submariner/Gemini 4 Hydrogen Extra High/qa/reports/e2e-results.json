@@ -1,6 +1,7 @@
 {
   "debugExposedInProduction": false,
   "midPageAnnotationsVisibleAfterScroll": true,
+  "reloadMidPageAnnotationsVisible": true,
   "chapterNavFinaleJumpVisible": true,
   "resizeCanvasResponsive": true,
   "reducedMotionBarVisible": true,

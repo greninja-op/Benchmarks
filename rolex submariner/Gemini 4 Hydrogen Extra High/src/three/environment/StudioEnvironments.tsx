@@ -115,41 +115,45 @@ varying vec3 vLocalDir;
 void main() {
   vec3 d = normalize(vLocalDir);
 
-  // Authentic dark-to-silver luxury horology light-tent:
-  // Preserves deep royal Cerachrom gloss and crisp gunmetal-to-silver steel contrast while keeping crown/plates well-lit.
-  vec3 col = mix(vec3(0.055, 0.072, 0.102), vec3(0.24, 0.28, 0.34), smoothstep(-0.35, 0.85, d.y));
+  // Authentic luxury horology light-tent: rich dark-to-silver studio gradients so Oystersteel bracelet links
+  // show sculpted gunmetal-to-silver brushing (never flat chalk-white) while preserving bright gold & deep Cerachrom.
+  vec3 col = mix(vec3(0.038, 0.052, 0.078), vec3(0.18, 0.23, 0.30), smoothstep(-0.35, 0.85, d.y));
 
-  // Crisp studio horizon black-flag band (carves gleaming silver bevels on lugs, bracelet links & bezel flutes)
-  float horizonDark = exp(-pow((d.y + 0.08) * 5.2, 2.0));
-  col = mix(col, vec3(0.018, 0.024, 0.036), horizonDark * 0.82);
+  // Crisp front-horizon dark gobo band (sculpts vertical brushed steel links & lug chamfers with rich metallic depth)
+  float horizonDark = exp(-pow((d.y - 0.02) * 4.4, 2.0));
+  col = mix(col, vec3(0.015, 0.022, 0.036), horizonDark * 0.84);
+
+  // Front reflection tonal rib (prevents flat +Z-facing bracelet links from saturating into chalk white)
+  float frontGobo = exp(-pow(d.x * 2.4, 2.0)) * exp(-pow((d.y - 0.14) * 3.8, 2.0)) * smoothstep(0.15, 0.85, d.z);
+  col = mix(col, vec3(0.065, 0.088, 0.125), frontGobo * 0.62);
 
   // Side architectural gobos (sharpen lug chamfers & bracelet shoulders)
   float sideFlag = exp(-pow((abs(d.x) - 0.72) * 5.2, 2.0)) * smoothstep(-0.4, 0.60, d.y);
-  col = mix(col, vec3(0.025, 0.032, 0.048), sideFlag * 0.72);
+  col = mix(col, vec3(0.020, 0.028, 0.044), sideFlag * 0.74);
 
   // Overhead primary softbox strip
-  float topArc = pow(max(0.0001, smoothstep(0.45, 0.96, d.y)), 1.6);
-  col += vec3(0.95, 1.02, 1.12) * topArc;
+  float topArc = pow(max(0.0001, smoothstep(0.46, 0.96, d.y)), 1.65);
+  col += vec3(0.88, 0.96, 1.06) * topArc;
 
-  // Focused front-upper studio diffuser (lights Phase 01 crown face cleanly without washing out ceramic/dial)
-  float frontDiff = pow(max(0.0001, dot(d, normalize(vec3(0.14, 0.36, 0.92)))), 7.5);
-  col += vec3(0.88, 0.82, 0.70) * frontDiff * 0.92;
+  // Focused front-upper key diffuser (lights Phase 01 crown face cleanly without washing out steel links)
+  float frontDiff = pow(max(0.0001, dot(d, normalize(vec3(0.18, 0.42, 0.89)))), 9.0);
+  col += vec3(0.86, 0.80, 0.68) * frontDiff * 0.85;
 
   // Focused rear-upper studio bounce (lights Calibre 3235 bridges & rotor bright rhodium in Phase 06)
-  float rearDiff = pow(max(0.0001, dot(d, normalize(vec3(-0.10, 0.28, -0.95)))), 6.0);
-  col += vec3(0.72, 0.78, 0.88) * rearDiff * 0.90;
+  float rearDiff = pow(max(0.0001, dot(d, normalize(vec3(-0.10, 0.30, -0.95)))), 6.0);
+  col += vec3(0.76, 0.82, 0.92) * rearDiff * 0.95;
 
   // Front-left cool silver strip (highlights brushed 904L Oystersteel lugs & outer links)
-  float leftLobe = pow(max(0.0001, dot(d, normalize(vec3(-0.62, 0.50, 0.60)))), 7.5);
-  col += vec3(0.84, 0.95, 1.08) * leftLobe * 0.90;
+  float leftLobe = pow(max(0.0001, dot(d, normalize(vec3(-0.64, 0.50, 0.58)))), 8.0);
+  col += vec3(0.82, 0.93, 1.06) * leftLobe * 0.86;
 
   // Front-right warm champagne diffuser (gives 18ct yellow gold warm luminous Rolex richness)
-  float rightLobe = pow(max(0.0001, dot(d, normalize(vec3(0.60, 0.48, 0.63)))), 7.5);
-  col += vec3(1.18, 0.94, 0.56) * rightLobe * 0.95;
+  float rightLobe = pow(max(0.0001, dot(d, normalize(vec3(0.62, 0.48, 0.62)))), 8.0);
+  col += vec3(1.16, 0.92, 0.54) * rightLobe * 0.94;
 
   // Subtle cool underside studio fill (sculpts 6 o'clock bracelet cleanly without chalkiness)
-  float tableBounce = pow(max(0.0001, dot(d, normalize(vec3(0.0, -0.84, 0.54)))), 4.0);
-  col += vec3(0.16, 0.21, 0.28) * tableBounce * 0.52;
+  float tableBounce = pow(max(0.0001, dot(d, normalize(vec3(0.0, -0.84, 0.54)))), 4.5);
+  col += vec3(0.11, 0.15, 0.22) * tableBounce * 0.42;
 
   gl_FragColor = vec4(col, 1.0);
 }

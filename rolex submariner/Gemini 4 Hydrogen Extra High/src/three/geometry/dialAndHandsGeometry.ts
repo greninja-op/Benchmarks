@@ -83,7 +83,7 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   const dialShape = new THREE.Shape();
   dialShape.absarc(0, 0, dialR, 0, Math.PI * 2, false);
   const dateHole = new THREE.Path();
-  roundedRectPath(dateHole, 0.0102, 0, 0.00325, 0.00182, 0.00018, true);
+  roundedRectPath(dateHole, 0.0102, 0, 0.00295, 0.00168, 0.00018, true);
   dialShape.holes.push(dateHole);
 
   const dialPlate = new THREE.ExtrudeGeometry(dialShape, {
@@ -103,9 +103,9 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
 
   // Recessed beveled inner step around 3 o'clock date aperture (no yellow gold frame on 126613LB dial)
   const dfOuter = new THREE.Shape();
-  roundedRectPath(dfOuter, 0.0102, 0, 0.00342, 0.00198, 0.00020, false);
+  roundedRectPath(dfOuter, 0.0102, 0, 0.00314, 0.00184, 0.00020, false);
   const dfInner = new THREE.Path();
-  roundedRectPath(dfInner, 0.0102, 0, 0.00322, 0.00180, 0.00016, true);
+  roundedRectPath(dfInner, 0.0102, 0, 0.00293, 0.00166, 0.00016, true);
   dfOuter.holes.push(dfInner);
   const dateFrameGold = new THREE.ExtrudeGeometry(dfOuter, {
     depth: 0.00024,

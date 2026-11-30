@@ -100,15 +100,15 @@ const WATER_FRAGMENT_OUT = /* glsl */ `
 if (uWaterActive > 0.5) {
   float surfY = watchWaveHeight(vWatchWorldPos.xz);
   if (vWatchWorldPos.y < surfY) {
-    float subDepth = clamp((surfY - vWatchWorldPos.y) * 5.8, 0.0, 1.0);
+    float subDepth = clamp((surfY - vWatchWorldPos.y) * 7.5, 0.0, 1.0);
     float upFacing = clamp(dot(normalize(vWatchWorldNormal), vec3(0.0, 0.82, 0.56)), 0.0, 1.0);
-    float cVal = causticNetwork(vWatchWorldPos.xz + vWatchWorldPos.y * 0.26, uTime);
-    vec3 absTint = mix(vec3(1.0), vec3(0.50, 0.79, 0.98), subDepth * 0.46 * max(uUnderwaterTint, 0.45));
+    float cVal = causticNetwork(vWatchWorldPos.xz + vWatchWorldPos.y * 0.24, uTime);
+    vec3 absTint = mix(vec3(0.84, 0.94, 1.0), vec3(0.32, 0.68, 0.94), subDepth * 0.62 * max(uUnderwaterTint, 0.55));
     outgoingLight *= absTint;
-    float cRibbon = pow(smoothstep(0.40, 0.96, cVal), 2.15);
-    outgoingLight += vec3(0.28, 0.80, 1.0) * cRibbon * (0.14 + 0.72 * upFacing) * uCausticIntensity * uCausticMaterialGain;
-    float meniscus = exp(-abs(vWatchWorldPos.y - surfY) * 820.0);
-    outgoingLight += vec3(0.72, 0.94, 1.0) * meniscus * 0.34;
+    float cRibbon = pow(smoothstep(0.38, 0.94, cVal), 1.65);
+    outgoingLight += vec3(0.24, 0.74, 0.98) * cRibbon * (0.16 + 0.65 * upFacing) * uCausticIntensity * uCausticMaterialGain;
+    float meniscus = exp(-abs(vWatchWorldPos.y - surfY) * 650.0);
+    outgoingLight += vec3(0.76, 0.95, 1.0) * meniscus * 0.42;
   }
 }
 `;
@@ -190,25 +190,25 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     moveTex.geneveBump,
   ];
 
-  // 1. 904L Oystersteel Brushed (satin directional grain, authentic silver-platinum metallic sheen)
+  // 1. 904L Oystersteel Brushed (authentic satin silver-platinum sheen with symmetric top/bottom studio reflections)
   const oystersteelBrushed = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#c8d0da'),
+    color: new THREE.Color('#bcc6d2'),
     metalness: 1.0,
     roughness: 0.25,
     roughnessMap: brushedTex.roughnessMap,
     bumpMap: brushedTex.bumpMap,
-    bumpScale: 0.000052,
-    anisotropy: 0.80,
-    anisotropyRotation: Math.PI / 2,
-    envMapIntensity: 1.15,
+    bumpScale: 0.000050,
+    anisotropy: 0.16,
+    anisotropyRotation: 0,
+    envMapIntensity: 0.96,
   });
 
   // 2. 904L Oystersteel Mirror Polished (flanks, chamfers, crown guards, bezel retaining lip)
   const oystersteelPolished = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color('#dce2e9'),
+    color: new THREE.Color('#d2dae4'),
     metalness: 1.0,
-    roughness: 0.075,
-    envMapIntensity: 1.16,
+    roughness: 0.070,
+    envMapIntensity: 1.12,
   });
 
   // 3. 18ct Yellow Gold Polished (warm liquid Rolex Rolesor gold)
@@ -309,7 +309,7 @@ export function createWatchMaterials(): WatchMaterialLibrary {
       );
   };
 
-  // 9. Optical Convex Cyclops Lens (IOR 1.76, AR-coated Snell-law plano-convex ray convergence for ~2.1x date magnification)
+  // 9. Optical Convex Cyclops Lens (IOR 1.76, AR-coated Snell-law plano-convex ray convergence for ~2.2x date magnification)
   const sapphireCyclops = new THREE.MeshPhysicalMaterial({
     color: new THREE.Color('#ffffff'),
     metalness: 0.0,
@@ -317,16 +317,16 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     transmission: 0.996,
     ior: 1.76,
     thickness: 0.0028,
-    specularIntensity: 0.22,
-    clearcoat: 0.16,
+    specularIntensity: 0.72,
+    clearcoat: 0.65,
     clearcoatRoughness: 0.015,
     attenuationColor: new THREE.Color('#eef7ff'),
     attenuationDistance: 0.90,
-    envMapIntensity: 0.28,
+    envMapIntensity: 0.88,
     depthWrite: false,
   });
 
-  sapphireCyclops.customProgramCacheKey = () => 'submariner-cyclops-snell-v5';
+  sapphireCyclops.customProgramCacheKey = () => 'submariner-cyclops-snell-v7';
   sapphireCyclops.onBeforeCompile = (shader) => {
     shader.uniforms.uCrystalRimBoost = sharedUniforms.uCrystalRimBoost;
     shader.vertexShader = shader.vertexShader
@@ -341,26 +341,22 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     const patchedTransmissionPars = THREE.ShaderChunk.transmission_pars_fragment.replace(
       'vec3 transmissionRay = getVolumeTransmissionRay( n, v, thickness, ior, modelMatrix );',
       /* glsl */ `
-      // Optical Snell-law ray convergence onto date plane behind Cyclops (~2.1x true optical magnification)
+      // Strictly monotonic spherical-cap Snell refraction (eliminates oblique double-digit ghosting)
       vec3 viewLocal = normalize(vCycCamLocal - vCycLocalPos);
       float radialNorm = length(vec2(vCycLocalPos.x / 0.00265, vCycLocalPos.y / 0.00196));
-      float bevelZone = smoothstep(0.82, 0.99, radialNorm);
-      float frontalWeight = smoothstep(0.30, 0.72, abs(viewLocal.z));
-      // Plano-convex upper optical curvature (effective R_curv ~2.6mm inside lens dome)
-      vec3 domeNorm = normalize(vec3(vCycLocalPos.x * 380.0, vCycLocalPos.y * 380.0, 1.0));
-      vec3 effNorm = normalize(mix(domeNorm, normalize(vCycLocalNormal), bevelZone));
+      float bevelZone = smoothstep(0.76, 0.99, radialNorm);
+      float assembledMask = 1.0 - smoothstep(0.05, 0.35, uCrystalRimBoost);
+      vec3 domeNorm = normalize(vec3(vCycLocalPos.x * 210.0, vCycLocalPos.y * 210.0, 1.0));
+      vec3 effNorm = normalize(mix(domeNorm, normalize(vCycLocalNormal), bevelZone * 0.35));
       vec3 refrLocal = refract(-viewLocal, effNorm, 1.0 / ior);
       if (length(refrLocal) < 0.01) refrLocal = -viewLocal;
-      float distToDatePlane = (-0.00285 - vCycLocalPos.z) / min(-0.38, refrLocal.z);
-      distToDatePlane = clamp(distToDatePlane, 0.0, 0.0046);
+      float distToDatePlane = (-0.00285 - vCycLocalPos.z) / min(-0.48, refrLocal.z);
+      distToDatePlane = clamp(distToDatePlane, 0.0, 0.0044) * assembledMask;
       vec3 localExit = vCycLocalPos + refrLocal * distToDatePlane;
-      // Keep refracted samples inside crisp 3.22x1.80mm date window from frontal views; smoothly transition at steep grazing angles
-      float maxRx = mix(0.00144, 0.00134, bevelZone);
-      float maxRy = mix(0.00080, 0.00072, bevelZone);
-      vec3 clampedExit = vec3(clamp(localExit.x, -maxRx, maxRx), clamp(localExit.y, -maxRy, maxRy), localExit.z);
-      vec3 grazingExit = vCycLocalPos - viewLocal * 0.0014;
-      vec3 finalExit = mix(grazingExit, clampedExit, frontalWeight);
-      vec3 worldExit = (modelMatrix * vec4(finalExit, 1.0)).xyz;
+      // Smooth monotonic optical compression toward center without derivative reversal
+      float centerWeight = pow(clamp(1.0 - radialNorm, 0.0, 1.0), 1.35) * assembledMask;
+      localExit.xy *= (1.0 - 0.36 * centerWeight);
+      vec3 worldExit = (modelMatrix * vec4(localExit, 1.0)).xyz;
       vec3 transmissionRay = worldExit - position;
       `
     );
@@ -374,9 +370,14 @@ export function createWatchMaterials(): WatchMaterialLibrary {
         '#include <opaque_fragment>',
         /* glsl */ `
         float rEdge = length(vec2(vCycLocalPos.x / 0.00265, vCycLocalPos.y / 0.00196));
-        float cycBevel = smoothstep(0.84, 0.99, rEdge);
+        float cycBevel = smoothstep(0.76, 0.98, rEdge);
+        float ndvCyc = clamp(abs(dot(normalize(vCycLocalNormal), normalize(vCycCamLocal - vCycLocalPos))), 0.0, 1.0);
+        float rimGlint = pow(1.0 - ndvCyc, 2.2) * cycBevel;
         if (uCrystalRimBoost > 0.01) {
-          outgoingLight = mix(outgoingLight, vec3(0.42, 0.60, 0.78), cycBevel * 0.65 * uCrystalRimBoost);
+          outgoingLight = mix(outgoingLight, vec3(0.55, 0.72, 0.88), cycBevel * 0.55 * uCrystalRimBoost);
+        } else {
+          // Subtle crisp glass bevel rim glint matching Rolex Cyclops sapphire reflection
+          outgoingLight += vec3(0.45, 0.65, 0.88) * rimGlint * 0.42;
         }
         #include <opaque_fragment>
         `
@@ -456,14 +457,23 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     envMapIntensity: 1.35,
   });
 
-  // Dynamic radial sunray anisotropy + underwater split shader on dial (uDialSheen fades out in Chromalight darkness)
-  attachUnderwaterShader(sunrayDial, sharedUniforms, 0.22, (shader) => {
+  // Dynamic radial sunray anisotropy + underwater split shader on dial (singularity-free local-space view vector)
+  attachUnderwaterShader(sunrayDial, sharedUniforms, 0.14, (shader) => {
     shader.uniforms.uDialSheen = sharedUniforms.uDialSheen;
     shader.vertexShader = shader.vertexShader
-      .replace('#include <common>', `#include <common>\nvarying vec2 vDialLocalXY;`)
-      .replace('#include <begin_vertex>', `#include <begin_vertex>\nvDialLocalXY = position.xy;`);
+      .replace(
+        '#include <common>',
+        `#include <common>\nvarying vec2 vDialLocalXY;\nvarying vec2 vDialCamXY;`
+      )
+      .replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>\nvDialLocalXY = position.xy;\nvec3 camLocalDial = (inverse(modelMatrix) * vec4(cameraPosition, 1.0)).xyz;\nvDialCamXY = camLocalDial.xy;`
+      );
     shader.fragmentShader = shader.fragmentShader
-      .replace('#include <common>', `#include <common>\nuniform float uDialSheen;\nvarying vec2 vDialLocalXY;`)
+      .replace(
+        '#include <common>',
+        `#include <common>\nuniform float uDialSheen;\nvarying vec2 vDialLocalXY;\nvarying vec2 vDialCamXY;`
+      )
       .replace(
         '#include <lights_fragment_end>',
         /* glsl */ `
@@ -473,10 +483,10 @@ export function createWatchMaterials(): WatchMaterialLibrary {
           if (rDial > 0.0005 && uDialSheen > 0.005) {
             vec2 radialDir = normalize(vDialLocalXY);
             vec2 tangentDir = vec2(-radialDir.y, radialDir.x);
-            vec3 viewDirXY = normalize(vec3(vViewPosition.xy, 0.001));
-            float fanA = pow(abs(dot(tangentDir, normalize(vec2(0.55, 0.83)))), 7.0);
-            float fanB = pow(abs(dot(radialDir, normalize(viewDirXY.xy + vec2(0.32, 0.48)))), 5.0);
-            float sunSheen = (fanA * 0.28 + fanB * 0.22) * smoothstep(0.0005, 0.003, rDial) * uDialSheen;
+            vec2 lightAxis = normalize(vDialCamXY * 0.35 + vec2(0.45, 0.72));
+            float fanA = pow(abs(dot(tangentDir, lightAxis)), 6.0);
+            float fanB = pow(abs(dot(radialDir, vec2(-lightAxis.y, lightAxis.x))), 4.0);
+            float sunSheen = (fanA * 0.26 + fanB * 0.16) * smoothstep(0.0005, 0.003, rDial) * uDialSheen;
             reflectedLight.directSpecular += vec3(0.08, 0.34, 0.82) * sunSheen;
           }
         }
@@ -494,7 +504,10 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     chromalight,
     dateWheel,
   ];
-  waterAffected.forEach((m) => attachUnderwaterShader(m, sharedUniforms, 0.78));
+  waterAffected.forEach((m) => {
+    const gain = m === cerachromBlue ? 0.18 : m === dateWheel ? 0.10 : 0.24;
+    attachUnderwaterShader(m, sharedUniforms, gain);
+  });
 
   const allMaterials: THREE.Material[] = [
     oystersteelBrushed,

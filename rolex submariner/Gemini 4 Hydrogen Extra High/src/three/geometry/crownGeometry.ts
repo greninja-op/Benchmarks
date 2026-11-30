@@ -121,8 +121,9 @@ export function createCrownGeometries(): CrownGeometries {
   const crownFaceEmblem = mergeList(emblemParts);
   emblemParts.forEach((g) => g.dispose());
   crownFaceEmblem.rotateY(Math.PI / 2);
-  // Orient coronet upright toward dial (+Z) on Phase 01 hero and cleanly sculpted on Phase 03
-  crownFaceEmblem.translate(0.00184, 0.00018, 0);
+  // Orient coronet upright toward dial (+Z) at rest (Phase 01 hero upright per PDF p.1 & p.3)
+  crownFaceEmblem.rotateX(Math.PI / 2);
+  crownFaceEmblem.translate(0.00184, 0, 0.00018);
 
   // 3. Precision CNC-Threaded Steel Crown Tube (exposed during unscrewing & pull)
   const tubeParts: THREE.BufferGeometry[] = [];

@@ -436,7 +436,10 @@ async function run() {
 
     // Reload mid-page check
     await prodPage.reload({ waitUntil: 'networkidle' });
-    await waitFrames(prodPage, 6);
+    await prodPage.evaluate(() => document.fonts.ready);
+    await waitFrames(prodPage, 8);
+    await new Promise((r) => setTimeout(r, 400));
+    const reloadMidAnnotationsVisible = await prodPage.locator('.annotations-layer').isVisible();
 
     // Keyboard / click chapter rail jump to Finale & back to Reveal
     await prodPage.locator('.chapter-dot-btn').nth(10).click();
@@ -504,6 +507,7 @@ async function run() {
         {
           debugExposedInProduction: hasDebugInProd,
           midPageAnnotationsVisibleAfterScroll: midHeadingVisible,
+          reloadMidPageAnnotationsVisible: reloadMidAnnotationsVisible,
           chapterNavFinaleJumpVisible: finaleVisible,
           resizeCanvasResponsive: resizeCanvasOk,
           reducedMotionBarVisible: hasReducedBar,

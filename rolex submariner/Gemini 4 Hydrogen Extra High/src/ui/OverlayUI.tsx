@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { PHASE_RANGES, PhaseId, TimelineEvaluation } from '../timeline/masterTimeline';
 import { ProjectedAnchor } from '../three/SubmarinerWatch';
 
@@ -93,24 +93,47 @@ function resolveAnnotationCollisions(
   vh: number
 ): PlacedAnnotation[] {
   const isCompact = vw < 1200;
-  const maxCardW = isCompact ? 152 : 210;
-  const baseStem = isCompact ? 50 : 62;
+  const maxCardW = isCompact ? 148 : 210;
+  const baseStem = isCompact ? 56 : 64;
   const placed: PlacedAnnotation[] = [];
 
   const visible = anchors.filter((a) => a.visible);
+  if (visible.length === 0) return placed;
+
+  // Estimate watch/bracelet envelope bounds from projected anchors so labels stay clear of bracelet links & bezel
+  const minY = Math.min(...visible.map((v) => v.y));
+  const maxY = Math.max(...visible.map((v) => v.y));
+  const caseSpanPx = Math.max(80, maxY - minY);
+  const braceletClearTop = minY - caseSpanPx * 0.74;
+  const braceletClearBot = maxY + caseSpanPx * 0.74;
+  const midX = (Math.min(...visible.map((v) => v.x)) + Math.max(...visible.map((v) => v.x))) * 0.5;
+
   // Process left-to-right for deterministic stable layout
   visible.sort((a, b) => a.x - b.x);
 
   for (const a of visible) {
     const estW = Math.min(
       maxCardW,
-      Math.max(126, a.label.length * 7.6 + 24, a.subtitle.length * 5.6 + 22)
+      Math.max(122, a.label.length * 7.5 + 24, a.subtitle.length * 5.5 + 22)
     );
     const estH = a.subtitle ? (isCompact && a.subtitle.length > 22 ? 52 : 44) : 28;
     const isBottom = Boolean(a.alignBottom);
 
     let cx = Math.min(vw - estW / 2 - 14, Math.max(estW / 2 + 14, a.x));
     let cy = isBottom ? a.y + baseStem + estH / 2 : a.y - baseStem - estH / 2;
+
+    // Push cards clear of the tall bracelet / case loop and dial/hands area
+    const inBraceletZone = a.x > midX - caseSpanPx * 0.35;
+    if (!isBottom && inBraceletZone) {
+      cy = Math.min(cy, braceletClearTop - estH / 2 - 10);
+    } else if (isBottom && inBraceletZone && a.id !== 'crown') {
+      cy = Math.max(cy, braceletClearBot + estH / 2 + 10);
+    } else if (a.id === 'secondsHand' || a.id === 'dateDisc') {
+      cy = Math.max(cy, maxY + estH / 2 + 24);
+    } else if (a.id === 'crown') {
+      cx = Math.min(vw - estW / 2 - 14, a.x + (isCompact ? 26 : 64));
+      cy = Math.max(cy, maxY + estH / 2 + 28);
+    }
 
     const overlapsAny = (x: number, y: number) =>
       placed.some((p) => {
@@ -138,8 +161,8 @@ function resolveAnnotationCollisions(
         break;
       }
       const candY2 = isBottom
-        ? Math.min(vh - estH / 2 - 14, a.y + baseStem + stepY + estH / 2)
-        : Math.max(estH / 2 + 14, a.y - baseStem - stepY - estH / 2);
+        ? Math.min(vh - estH / 2 - 14, cy + stepY)
+        : Math.max(estH / 2 + 14, cy - stepY);
       if (!overlapsAny(candX, candY2)) {
         cx = candX;
         cy = candY2;
@@ -191,8 +214,20 @@ export const OverlayUI: React.FC<OverlayUIProps> = ({
   const captionInk = captionOnDark ? 'var(--text-ivory)' : 'var(--text-dark)';
   const navInk = navOnDark ? 'var(--text-ivory)' : 'var(--text-dark)';
 
-  const vw = typeof window !== 'undefined' ? window.innerWidth : 1920;
-  const vh = typeof window !== 'undefined' ? window.innerHeight : 1080;
+  const [viewport, setViewport] = useState<{ vw: number; vh: number }>(() => ({
+    vw: typeof window !== 'undefined' ? window.innerWidth : 1920,
+    vh: typeof window !== 'undefined' ? window.innerHeight : 1080,
+  }));
+
+  useEffect(() => {
+    const onResize = () => {
+      setViewport({ vw: window.innerWidth, vh: window.innerHeight });
+    };
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
+
+  const { vw, vh } = viewport;
 
   const arrangedAnchors = useMemo(
     () =>

@@ -47,7 +47,7 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
     gl.toneMapping = THREE.ACESFilmicToneMapping;
     gl.toneMappingExposure = 1.04;
     // Calibrated transmission resolution keeps Cyclops & dial text sharp while preserving smooth frame pacing
-    (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale = 0.85;
+    (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale = 0.80;
   }, [gl]);
 
   useEffect(() => {
@@ -104,7 +104,7 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
       ctrl.showAnnotations && ev.annotationsOpacity > 0.02
         ? anchorsOutRef.current.map((a) => `${a.id}:${Math.round(a.x)},${Math.round(a.y)}`).join(';')
         : '';
-    const hudSig = `${ev.phase}|${ev.bgTopColor}|${ev.bgBottomColor}|${Math.round(ev.heroTitleOpacity * 50)}|${Math.round(ev.chapterCardOpacity * 50)}|${Math.round(ev.depthRatingOpacity * 50)}|${Math.round(ev.finaleTitleOpacity * 50)}|${Math.round(ev.annotationsOpacity * 50)}|${ctrl.showAnnotations}|${ctrl.hideWatchForPlate}|${anchorSig}`;
+    const hudSig = `${size.width}x${size.height}|${ev.phase}|${ev.bgTopColor}|${ev.bgBottomColor}|${Math.round(ev.heroTitleOpacity * 50)}|${Math.round(ev.chapterCardOpacity * 50)}|${Math.round(ev.depthRatingOpacity * 50)}|${Math.round(ev.finaleTitleOpacity * 50)}|${Math.round(ev.annotationsOpacity * 50)}|${ctrl.showAnnotations}|${ctrl.hideWatchForPlate}|${anchorSig}`;
     if (
       hudSig !== lastHudSigRef.current &&
       (now - lastHudSyncRef.current > 16 || ctrl.deterministicClock !== null)
@@ -137,11 +137,11 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
       />
 
       {/* Persistent MSAA EffectComposer pre-warmed at mount to prevent mid-scroll frame spikes */}
-      <EffectComposer multisampling={4}>
+      <EffectComposer multisampling={2}>
         <Bloom
           ref={bloomRef as never}
-          luminanceThreshold={1.08}
-          luminanceSmoothing={0.28}
+          luminanceThreshold={1.26}
+          luminanceSmoothing={0.22}
           mipmapBlur
           intensity={0}
         />

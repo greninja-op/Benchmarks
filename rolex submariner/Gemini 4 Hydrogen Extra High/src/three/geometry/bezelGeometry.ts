@@ -69,6 +69,21 @@ export function createBezelGeometries(): BezelGeometries {
   carrierKnurledGold.setAttribute('uv', new THREE.Float32BufferAttribute(kUvs, 2));
   carrierKnurledGold.setIndex(kIndices);
   carrierKnurledGold.computeVertexNormals();
+  // Weld periodic theta=0/2pi seam normals on knurled bezel ring
+  {
+    const nAttr = carrierKnurledGold.attributes.normal!;
+    for (let ir = 0; ir < rpLen; ir++) {
+      const i0 = ir;
+      const i1 = segsAng * rpLen + ir;
+      const nx = nAttr.getX(i0) + nAttr.getX(i1);
+      const ny = nAttr.getY(i0) + nAttr.getY(i1);
+      const nz = nAttr.getZ(i0) + nAttr.getZ(i1);
+      const len = Math.hypot(nx, ny, nz) || 1;
+      nAttr.setXYZ(i0, nx / len, ny / len, nz / len);
+      nAttr.setXYZ(i1, nx / len, ny / len, nz / len);
+    }
+    nAttr.needsUpdate = true;
+  }
   carrierKnurledGold.computeBoundingSphere();
 
   // Inner Oystersteel bezel retaining ring
@@ -128,10 +143,25 @@ export function createBezelGeometries(): BezelGeometries {
   cerachromInsert.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
   cerachromInsert.setIndex(indices);
   cerachromInsert.computeVertexNormals();
+  // Weld periodic theta=0/2pi vertex normals at 3 o'clock so no horizontal lighting seam cuts across the 15-min baton!
+  {
+    const nAttr = cerachromInsert.attributes.normal!;
+    for (let p = 0; p < pLen; p++) {
+      const i0 = p;
+      const i1 = segsT * pLen + p;
+      const nx = nAttr.getX(i0) + nAttr.getX(i1);
+      const ny = nAttr.getY(i0) + nAttr.getY(i1);
+      const nz = nAttr.getZ(i0) + nAttr.getZ(i1);
+      const len = Math.hypot(nx, ny, nz) || 1;
+      nAttr.setXYZ(i0, nx / len, ny / len, nz / len);
+      nAttr.setXYZ(i1, nx / len, ny / len, nz / len);
+    }
+    nAttr.needsUpdate = true;
+  }
 
-  // 3. 12 o'clock Gold Pip Collar & Luminous Chromalight Pearl (proportioned to fill triangle neatly per PDF p.6)
-  const pipGoldFrame = new THREE.TorusGeometry(0.00072, 0.00013, 16, 36);
-  const pipLumePearl = new THREE.SphereGeometry(0.00064, 28, 18, 0, Math.PI * 2, 0, Math.PI * 0.58);
+  // 3. 12 o'clock Gold Pip Collar & Luminous Chromalight Pearl centered inside the gold triangle
+  const pipGoldFrame = new THREE.TorusGeometry(0.00066, 0.00012, 16, 36);
+  const pipLumePearl = new THREE.SphereGeometry(0.00057, 28, 18, 0, Math.PI * 2, 0, Math.PI * 0.56);
   pipLumePearl.rotateX(Math.PI / 2);
 
   return {
