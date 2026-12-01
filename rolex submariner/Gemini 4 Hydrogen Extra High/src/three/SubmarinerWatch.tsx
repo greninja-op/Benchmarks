@@ -64,6 +64,10 @@ const _hingeQuat = new THREE.Quaternion();
 const _mat4 = new THREE.Matrix4();
 const _scale = new THREE.Vector3();
 const _axisX = new THREE.Vector3(1, 0, 0);
+const _lumeDayColor = new THREE.Color('#f4f8fc');
+const _lumeGlowColor = new THREE.Color('#1492cc');
+const _dateDayColor = new THREE.Color('#ffffff');
+const _dateDarkColor = new THREE.Color('#222a34');
 
 function applyExplodedPos(
   obj: THREE.Object3D | null,
@@ -149,7 +153,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     const center = centerLinksInstRef.current;
     if (!outer || !center) return;
 
-    const hingeAngleMag = openFactor * 0.22;
+    const hingeAngleMag = openFactor * 0.14;
     braceGeo.linkTransforms.forEach((lt, idx) => {
       const hingeAngle = lt.half * hingeAngleMag;
       const pivotY = lt.half * 0.0222;
@@ -180,7 +184,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     outer.instanceMatrix.needsUpdate = true;
     center.instanceMatrix.needsUpdate = true;
 
-    // Clasp sits on the lower (-1) half and opens subtly without breaking bracelet silhouette
+    // Clasp sits on the lower (-1) half and opens smoothly with articulated Oysterlock deployant blades
     if (claspGroupRef.current) {
       const base = WATCH_NODES_MANIFEST.clasp.assembledPosition;
       const hingeAngle = -hingeAngleMag;
@@ -203,12 +207,54 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       }
     }
 
-    // Keep deployant blade cleanly tucked inside the clasp pocket without protruding V-wedge artifacts
+    // 2-bar folding Oysterlock deployant linkage connecting lower clasp upper edge to 12 o'clock bracelet tip
     const bA = deployantARef.current;
     const bB = deployantBRef.current;
     if (bA && bB) {
-      bA.visible = false;
-      bB.visible = false;
+      if (openFactor <= 0.01) {
+        bA.visible = false;
+        bB.visible = false;
+      } else {
+        // Compute exact top link tip (half = +1, last link index 14) & bottom clasp tip in case-local YZ plane
+        const topLink = braceGeo.linkTransforms[14]!;
+        const topAngle = hingeAngleMag;
+        const topPivotY = 0.0222;
+        const topPivotZ = -0.0024;
+        const dyT = topLink.position[1] - topPivotY;
+        const dzT = topLink.position[2] - topPivotZ;
+        const pBy = topPivotY + dyT * Math.cos(topAngle) - dzT * Math.sin(topAngle);
+        const pBz = topPivotZ + dyT * Math.sin(topAngle) + dzT * Math.cos(topAngle);
+
+        // Clasp upper attachment point (y=+0.0175, z=-0.0472 in assembled frame, rotated with lower half)
+        const botPivotY = -0.0222;
+        const botPivotZ = -0.0024;
+        const dyC = 0.0175 - botPivotY;
+        const dzC = -0.0472 - botPivotZ;
+        const botAngle = -hingeAngleMag;
+        const pAy = botPivotY + dyC * Math.cos(botAngle) - dzC * Math.sin(botAngle);
+        const pAz = botPivotZ + dyC * Math.sin(botAngle) + dzC * Math.cos(botAngle);
+
+        const dY = pBy - pAy;
+        const dZ = pBz - pAz;
+        const dist = Math.hypot(dY, dZ);
+        const bladeLen = 0.0095;
+        const halfD = Math.min(bladeLen * 0.98, dist * 0.5);
+        const h = Math.sqrt(Math.max(0, bladeLen * bladeLen - halfD * halfD));
+        const uY = dY / Math.max(1e-6, dist);
+        const uZ = dZ / Math.max(1e-6, dist);
+        // Fold outward toward -Z so deployant arch never collides with exploded caseback
+        const nY = uZ;
+        const nZ = -uY;
+        const midY = (pAy + pBy) * 0.5 + nY * h;
+        const midZ = (pAz + pBz) * 0.5 + nZ * h;
+
+        bA.visible = true;
+        bB.visible = true;
+        bA.position.set(0, pAy, pAz);
+        bA.rotation.set(Math.atan2(midZ - pAz, midY - pAy), 0, 0);
+        bB.position.set(0, midY, midZ);
+        bB.rotation.set(Math.atan2(pBz - midZ, pBy - midY), 0, 0);
+      }
     }
   };
 
@@ -234,7 +280,11 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     );
     materials.sharedUniforms.uCrystalRimBoost.value = ev.layerFactors.crystal;
 
-    materials.chromalight.emissiveIntensity = ev.lumeIntensity * 3.15;
+    materials.chromalight.emissiveIntensity = ev.lumeIntensity * 1.48;
+    materials.chromalight.color.copy(_lumeDayColor).lerp(_lumeGlowColor, THREE.MathUtils.clamp(ev.lumeIntensity * 1.15, 0, 1));
+    // Prevent ambient/rim fill from turning recessed white date disc into a glowing gray patch during dark Lume display
+    const darkLumeMask = ev.p >= 0.60 && ev.p <= 0.725 ? ev.lumeIntensity : 0;
+    materials.dateWheel.color.copy(_dateDayColor).lerp(_dateDarkColor, darkLumeMask * 0.88);
 
     const root = watchRootRef.current;
     if (!root) return;
@@ -313,7 +363,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       }
       if (rotorRef.current) {
         rotorRef.current.rotation.z =
-          ev.p >= 0.49 && ev.p <= 0.56 ? Math.sin(t * 1.1) * 0.45 - 0.35 : -0.15;
+          ev.p >= 0.49 && ev.p <= 0.56 ? Math.sin(t * 1.1) * 0.35 + 0.15 : -0.15;
       }
     }
 
@@ -451,6 +501,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       <group ref={mainplateRef} name="mainplate" position={WATCH_NODES_MANIFEST.mainplate.assembledPosition}>
         <mesh geometry={moveGeo.mainplate} material={materials.rhodiumPerlage} />
         <mesh geometry={moveGeo.jewels} material={materials.rubyJewel} />
+        <mesh geometry={moveGeo.jewelChatons} material={materials.yellowGoldPolished} />
         <mesh geometry={moveGeo.fasteners} material={materials.steelMovement} />
       </group>
 
@@ -479,6 +530,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       <group ref={bridgesRef} name="bridges" position={WATCH_NODES_MANIFEST.bridges.assembledPosition}>
         <mesh geometry={moveGeo.bridges} material={materials.rhodiumGeneve} />
         <mesh geometry={moveGeo.jewels} material={materials.rubyJewel} />
+        <mesh geometry={moveGeo.jewelChatons} material={materials.yellowGoldPolished} />
         <mesh geometry={moveGeo.fasteners} material={materials.steelMovement} />
       </group>
 
@@ -512,7 +564,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       {/* DIAL & APPLIED MARKERS */}
       <group ref={dialGroupRef} name="dial" position={WATCH_NODES_MANIFEST.dial.assembledPosition}>
         <mesh geometry={dialGeo.dialPlate} material={materials.sunrayDial} receiveShadow />
-        <mesh geometry={dialGeo.dateFrameGold} material={materials.cerachromBlue} />
+        <mesh geometry={dialGeo.dateFrameGold} material={materials.dialApertureBevel} />
         <group name="hourMarkers" position={WATCH_NODES_MANIFEST.hourMarkers.assembledPosition}>
           <mesh geometry={dialGeo.markerGoldSurrounds} material={materials.yellowGoldPolished} />
           <mesh geometry={dialGeo.markerLumeInserts} material={materials.chromalight} />

@@ -103,10 +103,11 @@ function resolveAnnotationCollisions(
   // Estimate watch/bracelet envelope bounds from projected anchors so labels stay clear of bracelet links & bezel
   const minY = Math.min(...visible.map((v) => v.y));
   const maxY = Math.max(...visible.map((v) => v.y));
+  const minX = Math.min(...visible.map((v) => v.x));
+  const maxX = Math.max(...visible.map((v) => v.x));
   const caseSpanPx = Math.max(80, maxY - minY);
-  const braceletClearTop = minY - caseSpanPx * 0.74;
-  const braceletClearBot = maxY + caseSpanPx * 0.74;
-  const midX = (Math.min(...visible.map((v) => v.x)) + Math.max(...visible.map((v) => v.x))) * 0.5;
+  const braceletClearTop = Math.max(24, minY - caseSpanPx * 0.78);
+  const braceletClearBot = Math.min(vh - 24, maxY + caseSpanPx * 0.78);
 
   // Process left-to-right for deterministic stable layout
   visible.sort((a, b) => a.x - b.x);
@@ -122,23 +123,21 @@ function resolveAnnotationCollisions(
     let cx = Math.min(vw - estW / 2 - 14, Math.max(estW / 2 + 14, a.x));
     let cy = isBottom ? a.y + baseStem + estH / 2 : a.y - baseStem - estH / 2;
 
-    // Push cards clear of the tall bracelet / case loop and dial/hands area
-    const inBraceletZone = a.x > midX - caseSpanPx * 0.35;
-    if (!isBottom && inBraceletZone) {
-      cy = Math.min(cy, braceletClearTop - estH / 2 - 10);
-    } else if (isBottom && inBraceletZone && a.id !== 'crown') {
-      cy = Math.max(cy, braceletClearBot + estH / 2 + 10);
-    } else if (a.id === 'secondsHand' || a.id === 'dateDisc') {
-      cy = Math.max(cy, maxY + estH / 2 + 24);
-    } else if (a.id === 'crown') {
-      cx = Math.min(vw - estW / 2 - 14, a.x + (isCompact ? 26 : 64));
-      cy = Math.max(cy, maxY + estH / 2 + 28);
+    // Push cards strictly clear of the full watch + bracelet loop envelope
+    const insideStackX = a.x >= minX - 24 && a.x <= maxX + 24;
+    if (!isBottom && insideStackX) {
+      cy = Math.min(cy, braceletClearTop - estH / 2 - 8);
+    } else if (isBottom && insideStackX) {
+      cy = Math.max(cy, braceletClearBot + estH / 2 + 8);
+    }
+    if (a.id === 'crown' && a.x > (minX + maxX) * 0.5) {
+      cx = Math.min(vw - estW / 2 - 14, a.x + (isCompact ? 28 : 68));
     }
 
     const overlapsAny = (x: number, y: number) =>
       placed.some((p) => {
-        const padX = 14;
-        const padY = 12;
+        const padX = 18;
+        const padY = 14;
         return (
           Math.abs(x - p.cardX) < (estW + p.cardW) / 2 + padX &&
           Math.abs(y - p.cardY) < (estH + p.cardH) / 2 + padY
@@ -243,6 +242,13 @@ export const OverlayUI: React.FC<OverlayUIProps> = ({
     !(ev.p >= 0.39 && ev.p <= 0.57) &&
     !(ev.p >= 0.635 && ev.p <= 0.715);
 
+  const captionPosClass =
+    ev.phase === 'PHASE_02_DATE_OPTICS' || ev.phase === 'PHASE_03_CROWN_SETTING'
+      ? 'caption-top-right'
+      : ev.phase === 'PHASE_04_BEZEL_TRANSITION' && ev.p < 0.34
+        ? 'caption-top-left'
+        : '';
+
   return (
     <div className="overlay-root" style={{ color: inkColor }}>
       {/* Phase 01 Hero Title */}
@@ -321,7 +327,7 @@ export const OverlayUI: React.FC<OverlayUIProps> = ({
       {/* Restrained Editorial Phase Caption */}
       {showEditorialCaption && (
         <aside
-          className={`chapter-caption ${captionOnDark ? 'on-dark' : ''}`}
+          className={`chapter-caption ${captionPosClass} ${captionOnDark ? 'on-dark' : ''}`}
           style={{
             opacity: ev.chapterCardOpacity,
             color: captionInk,

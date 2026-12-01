@@ -16,6 +16,7 @@ export interface MovementGeometries {
   rotorSteel: THREE.BufferGeometry;
   rotorGoldEmblem: THREE.BufferGeometry;
   jewels: THREE.BufferGeometry;
+  jewelChatons: THREE.BufferGeometry;
   fasteners: THREE.BufferGeometry;
   dispose: () => void;
 }
@@ -256,17 +257,17 @@ export function createMovementGeometries(): MovementGeometries {
   p3.dispose();
 
   // 7. Free-sprung Balance Wheel + Blue Parachrom-style Spiral Hairspring
-  const balRim = new THREE.TorusGeometry(0.0039, 0.00036, 14, 48);
-  const balHub = new THREE.CylinderGeometry(0.0007, 0.0007, 0.00095, 18);
+  const balRim = new THREE.TorusGeometry(0.00415, 0.00040, 14, 48);
+  const balHub = new THREE.CylinderGeometry(0.00078, 0.00078, 0.00105, 18);
   balHub.rotateX(Math.PI / 2);
   const balParts: THREE.BufferGeometry[] = [balRim, balHub];
   for (let i = 0; i < 4; i++) {
-    const sp = new THREE.BoxGeometry(0.00034, 0.0076, 0.00026);
+    const sp = new THREE.BoxGeometry(0.00038, 0.0080, 0.00030);
     sp.rotateZ((i / 4) * Math.PI);
     balParts.push(sp);
-    const nut = new THREE.BoxGeometry(0.00052, 0.00052, 0.00048);
+    const nut = new THREE.BoxGeometry(0.00056, 0.00056, 0.00052);
     const a = (i / 4) * Math.PI * 2 + Math.PI / 4;
-    nut.translate(Math.cos(a) * 0.0035, Math.sin(a) * 0.0035, 0);
+    nut.translate(Math.cos(a) * 0.00375, Math.sin(a) * 0.00375, 0);
     balParts.push(nut);
   }
   const balanceWheel = mergeList(balParts);
@@ -278,11 +279,11 @@ export function createMovementGeometries(): MovementGeometries {
   for (let i = 0; i <= spSamples; i++) {
     const t = i / spSamples;
     const ang = t * turns * Math.PI * 2;
-    const rad = THREE.MathUtils.lerp(0.00065, 0.00275, t);
-    spiralPts.push(new THREE.Vector3(Math.cos(ang) * rad, Math.sin(ang) * rad, 0.00024));
+    const rad = THREE.MathUtils.lerp(0.00072, 0.00305, t);
+    spiralPts.push(new THREE.Vector3(Math.cos(ang) * rad, Math.sin(ang) * rad, 0.00028));
   }
   const spiralCurve = new THREE.CatmullRomCurve3(spiralPts);
-  const balanceHairspring = new THREE.TubeGeometry(spiralCurve, 120, 0.00006, 6, false);
+  const balanceHairspring = new THREE.TubeGeometry(spiralCurve, 120, 0.000075, 6, false);
 
   // 8. Escapement (Skeleton Escape Wheel + Pallet Fork)
   const escWheel = buildGearGeometry(0.0020, 0.0014, 15, 0.00026, 3);
@@ -388,19 +389,28 @@ export function createMovementGeometries(): MovementGeometries {
   rotorHub.dispose();
   bearingBalls.forEach((g) => g.dispose());
 
-  // Gold peripheral trim & medallion cleanly offset along -Z to prevent Z-fighting
-  const rimArc = new THREE.TorusGeometry(0.01385, 0.00024, 12, 64, Math.PI * 0.86);
+  // Gold peripheral weight arc, jewel chaton bearing ring & sculpted 3D Coronet inlay on rotor rear face
+  const rimArc = new THREE.TorusGeometry(0.01385, 0.00028, 12, 64, Math.PI * 0.86);
   rimArc.rotateZ(Math.PI * 1.07);
   rimArc.translate(0, 0, 0.00029);
-  const emblemDot = new THREE.CylinderGeometry(0.0012, 0.0012, 0.00018, 28);
-  emblemDot.rotateX(Math.PI / 2);
-  emblemDot.translate(0, -0.0104, -0.00014);
-  const rotorGoldEmblem = mergeList([rimArc, emblemDot]);
-  rimArc.dispose();
-  emblemDot.dispose();
+  const bearingCollar = new THREE.TorusGeometry(0.00235, 0.00018, 10, 32);
+  bearingCollar.translate(0, 0, -0.00018);
 
-  // 11. Synthetic Ruby Jewels & Retaining Screws
-  const jewelCoords: Array<[number, number, number]> = [
+  const rotorCoronetParts: THREE.BufferGeometry[] = [rimArc, bearingCollar];
+  const crownBase = new THREE.TorusGeometry(0.00072, 0.00012, 8, 20);
+  crownBase.scale(1.0, 0.36, 1.0);
+  crownBase.translate(0, -0.0110, -0.00016);
+  rotorCoronetParts.push(crownBase);
+  [-0.44, -0.22, 0, 0.22, 0.44].forEach((ang, idx) => {
+    const len = [0.00125, 0.00148, 0.00162, 0.00148, 0.00125][idx]!;
+    const pr = new THREE.CylinderGeometry(0.00009, 0.00015, len, 8);
+    pr.translate(0, len * 0.5, 0);
+    pr.rotateZ(-ang);
+    pr.translate(Math.sin(ang) * 0.00038, -0.0109, -0.00016);
+    rotorCoronetParts.push(pr);
+  });
+  // Gold chatons surrounding movement ruby bearings
+  const jewelCoordsList: Array<[number, number, number]> = [
     [0, 0, -0.00028],
     [0.0050, -0.0018, -0.00028],
     [0.0022, -0.0056, -0.00028],
@@ -409,6 +419,11 @@ export function createMovementGeometries(): MovementGeometries {
     [0.0065, 0.0048, -0.00028],
     [-0.0074, 0.0038, -0.00028],
   ];
+  const rotorGoldEmblem = mergeList(rotorCoronetParts);
+  rotorCoronetParts.forEach((g) => g.dispose());
+
+  // 11. Synthetic Ruby Jewels & Retaining Screws
+  const jewelCoords = jewelCoordsList;
   const jParts = jewelCoords.map(([x, y, z]) => {
     const j = new THREE.CylinderGeometry(0.0005, 0.0005, 0.00024, 16);
     j.rotateX(Math.PI / 2);
@@ -417,6 +432,14 @@ export function createMovementGeometries(): MovementGeometries {
   });
   const jewels = mergeList(jParts);
   jParts.forEach((g) => g.dispose());
+
+  const jcParts = jewelCoords.map(([x, y, z]) => {
+    const c = new THREE.TorusGeometry(0.00056, 0.00010, 8, 18);
+    c.translate(x, y, z - 0.00004);
+    return c;
+  });
+  const jewelChatons = mergeList(jcParts);
+  jcParts.forEach((g) => g.dispose());
 
   const screwCoords: Array<[number, number, number]> = [
     [0.0112, 0.0045, -0.00032],
@@ -451,6 +474,7 @@ export function createMovementGeometries(): MovementGeometries {
     rotorSteel,
     rotorGoldEmblem,
     jewels,
+    jewelChatons,
     fasteners,
     dispose: () => {
       dateDisc.dispose();
@@ -468,6 +492,7 @@ export function createMovementGeometries(): MovementGeometries {
       rotorSteel.dispose();
       rotorGoldEmblem.dispose();
       jewels.dispose();
+      jewelChatons.dispose();
       fasteners.dispose();
     },
   };

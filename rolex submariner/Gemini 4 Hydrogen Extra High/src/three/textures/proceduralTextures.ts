@@ -67,10 +67,10 @@ export function createDialTextures(): DialTextures {
 
   // Deep royal cobalt sunray base (calibrated so directional lighting & IBL produce rich Submariner blue)
   const radGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, radius);
-  radGrad.addColorStop(0, '#0f56c6');
-  radGrad.addColorStop(0.36, '#053287');
-  radGrad.addColorStop(0.76, '#021b54');
-  radGrad.addColorStop(1, '#010d2d');
+  radGrad.addColorStop(0, '#0942a8');
+  radGrad.addColorStop(0.38, '#04256c');
+  radGrad.addColorStop(0.76, '#011340');
+  radGrad.addColorStop(1, '#00081c');
   ctx.fillStyle = radGrad;
   ctx.fillRect(0, 0, size, size);
 
@@ -83,12 +83,12 @@ export function createDialTextures(): DialTextures {
     const lobe = Math.pow(Math.cos(a * 2 + 0.48), 2);
     const lobe2 = Math.pow(Math.sin(a * 4 - 0.35), 2);
     const micro = ((i * 73) % 13) / 13;
-    const alphaLight = (0.06 + lobe * 0.25 + lobe2 * 0.08 + micro * 0.07).toFixed(3);
-    const alphaDark = (0.26 - lobe * 0.12).toFixed(3);
+    const alphaLight = (0.04 + lobe * 0.22 + lobe2 * 0.07 + micro * 0.06).toFixed(3);
+    const alphaDark = (0.28 - lobe * 0.12).toFixed(3);
     ctx.strokeStyle =
       i % 2 === 0
-        ? `rgba(88, 176, 255, ${alphaLight})`
-        : `rgba(1, 7, 22, ${alphaDark})`;
+        ? `rgba(74, 162, 255, ${alphaLight})`
+        : `rgba(1, 6, 20, ${alphaDark})`;
     ctx.lineWidth = 1.15;
     ctx.beginPath();
     ctx.moveTo(0, 0);
@@ -210,18 +210,18 @@ export function createBezelTextures(): BezelTextures {
 
   // Deep glossy royal cobalt Cerachrom (matches PDF pages 1, 4, 6, 17)
   const bg = aCtx.createRadialGradient(cx, cy, rInner, cx, cy, rOuter);
-  bg.addColorStop(0, '#032066');
-  bg.addColorStop(0.5, '#063896');
-  bg.addColorStop(1, '#02174c');
+  bg.addColorStop(0, '#011342');
+  bg.addColorStop(0.5, '#032776');
+  bg.addColorStop(1, '#010d32');
   aCtx.fillStyle = bg;
   aCtx.fillRect(0, 0, size, size);
 
-  // Dielectric ceramic = zero metalness (#000000), mirror polish (#0a0a0a), proud surface (#ebebeb)
+  // Dielectric ceramic = zero metalness (#000000), mirror polish (#060606), proud surface (#f2f2f2)
   mCtx.fillStyle = '#000000';
   mCtx.fillRect(0, 0, size, size);
-  rCtx.fillStyle = '#0a0a0a';
+  rCtx.fillStyle = '#060606';
   rCtx.fillRect(0, 0, size, size);
-  bCtx.fillStyle = '#ebebeb';
+  bCtx.fillStyle = '#f2f2f2';
   bCtx.fillRect(0, 0, size, size);
 
   const drawMark = (drawFn: (ctx: CanvasRenderingContext2D) => void) => {
@@ -229,14 +229,16 @@ export function createBezelTextures(): BezelTextures {
     mCtx.save();
     rCtx.save();
     bCtx.save();
-    aCtx.fillStyle = '#f2c75e';
-    aCtx.strokeStyle = '#f2c75e';
+    aCtx.fillStyle = '#f3ca66';
+    aCtx.strokeStyle = '#f3ca66';
     mCtx.fillStyle = '#ffffff';
     mCtx.strokeStyle = '#ffffff';
-    rCtx.fillStyle = '#2e2e2e';
-    rCtx.strokeStyle = '#2e2e2e';
-    bCtx.fillStyle = '#323232';
-    bCtx.strokeStyle = '#323232';
+    rCtx.fillStyle = '#262626';
+    rCtx.strokeStyle = '#262626';
+    bCtx.fillStyle = '#262626';
+    bCtx.strokeStyle = '#262626';
+    bCtx.shadowColor = '#262626';
+    bCtx.shadowBlur = 3.5;
 
     drawFn(aCtx);
     drawFn(mCtx);
@@ -311,7 +313,7 @@ export function createBezelTextures(): BezelTextures {
 }
 
 export function createDateDiscTexture(): THREE.CanvasTexture {
-  const size = 2048;
+  const size = 4096;
   const [canvas, ctx] = createCanvas(size);
   const cx = size / 2;
   const cy = size / 2;
@@ -332,11 +334,11 @@ export function createDateDiscTexture(): THREE.CanvasTexture {
 
   // Exact 10.2 mm radius matching date window center (0.0102 / 0.0135 * 0.485 = 0.3664)
   const rText = size * 0.3664;
-  ctx.fillStyle = '#0a0d12';
+  ctx.fillStyle = '#090c10';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  // Crisp Rolex-proportioned numeral filling ~74% of 1.72mm aperture height (106px on 2048px disc)
-  ctx.font = '700 106px "Inter", sans-serif';
+  // Crisp Rolex-proportioned numeral filling ~74% of 1.72mm aperture height (212px on 4096px disc)
+  ctx.font = '700 212px "Inter", sans-serif';
 
   for (let day = 1; day <= 31; day++) {
     const offsetSteps = (day - 28 + 31) % 31;
@@ -347,7 +349,7 @@ export function createDateDiscTexture(): THREE.CanvasTexture {
     ctx.save();
     ctx.translate(px, py);
     ctx.rotate(-threeTheta);
-    ctx.fillText(String(day), 0, 1);
+    ctx.fillText(String(day), 0, 2);
     ctx.restore();
   }
 
@@ -366,21 +368,21 @@ export function createRehautTexture(): THREE.CanvasTexture {
   canvas.height = h;
   const ctx = canvas.getContext('2d')!;
 
-  ctx.fillStyle = '#cfd7e0';
+  ctx.fillStyle = '#e0e7f0';
   ctx.fillRect(0, 0, w, h);
 
   // Subtle vertical brushed sheen
   for (let x = 0; x < w; x += 2) {
-    ctx.fillStyle = x % 4 === 0 ? 'rgba(255,255,255,0.10)' : 'rgba(25,38,54,0.06)';
+    ctx.fillStyle = x % 4 === 0 ? 'rgba(255,255,255,0.14)' : 'rgba(20,34,50,0.08)';
     ctx.fillRect(x, 0, 1, h);
   }
 
-  // Fine laser-engraved repeating R O L E X around mirror steel rehaut wall
-  ctx.fillStyle = 'rgba(42, 56, 72, 0.36)';
-  ctx.font = '500 22px "Inter", sans-serif';
+  // Crisp laser-engraved repeating R O L E X around mirror steel rehaut wall
+  ctx.fillStyle = 'rgba(22, 36, 52, 0.56)';
+  ctx.font = '600 26px "Inter", sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  const repeats = 12;
+  const repeats = 10;
   for (let i = 0; i < repeats; i++) {
     const x = ((i + 0.5) / repeats) * w;
     ctx.fillText('R O L E X', x, h * 0.52);

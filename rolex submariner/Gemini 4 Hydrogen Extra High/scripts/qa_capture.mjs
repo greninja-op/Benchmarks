@@ -187,7 +187,11 @@ async function run() {
         { p: cp.p, entrance: cp.entrance }
       );
       await waitFrames(page, 6);
-      const state = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState());
+      const { state, cameraQuaternion, componentTransforms } = await page.evaluate(() => ({
+        state: window.__SUBMARINER_DEBUG__.getState(),
+        cameraQuaternion: window.__SUBMARINER_DEBUG__.getCameraQuaternion(),
+        componentTransforms: window.__SUBMARINER_DEBUG__.getComponentTransforms(),
+      }));
       const outPath = path.join(ROOT, 'qa/screenshots/desktop', cp.file);
       await page.screenshot({ path: outPath, animations: 'disabled' });
 
@@ -197,11 +201,13 @@ async function run() {
         phase: state.phase,
         scrollProgress: state.p,
         cameraPosition: state.cameraPosition,
+        cameraQuaternion,
         cameraTarget: state.cameraTarget,
         cameraFov: state.cameraFov,
         watchPosition: state.watchPosition,
         watchQuaternion: state.watchQuaternion,
         mechanicalState: state.mechanicalState,
+        componentTransforms,
         lightingState: {
           studioLightIntensity: state.studioLightIntensity,
           rimLightIntensity: state.rimLightIntensity,
@@ -245,9 +251,10 @@ async function run() {
     }
     await page.evaluate(() => window.__SUBMARINER_DEBUG__.setCleanPlate(false));
 
-    // 3. INTERMEDIATE FRAMES (every 5% and 10% across full 0..1 timeline)
+    // 3. INTERMEDIATE FRAMES (every 5% and 10% interval across full 0..1 timeline)
     const interSamples = [
-      0.05, 0.15, 0.2, 0.25, 0.35, 0.4, 0.45, 0.5, 0.55, 0.65, 0.7, 0.75, 0.85, 0.9, 0.95,
+      0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8,
+      0.85, 0.9, 0.95, 1.0,
     ];
     for (const p of interSamples) {
       await page.evaluate((pv) => window.__SUBMARINER_DEBUG__.seekTo(pv, 1.0), p);

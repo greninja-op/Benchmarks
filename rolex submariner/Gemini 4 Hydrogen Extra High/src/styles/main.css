@@ -185,6 +185,47 @@ body {
   );
 }
 
+@media (min-width: 1121px) {
+  .chapter-caption.caption-top-right {
+    left: auto;
+    bottom: auto;
+    top: clamp(1.8rem, 4.5vh, 3.2rem);
+    right: clamp(4.8rem, 7.6vw, 7.4rem);
+    max-width: min(256px, 56vw);
+    text-align: right;
+  }
+
+  .chapter-caption.caption-top-right.on-dark::before {
+    left: auto;
+    bottom: auto;
+    right: 0;
+    top: 0;
+    background: radial-gradient(
+      ellipse 92% 92% at 100% 0%,
+      rgba(3, 14, 28, 0.68) 0%,
+      rgba(3, 14, 28, 0.28) 52%,
+      rgba(3, 14, 28, 0) 94%
+    );
+  }
+
+  .chapter-caption.caption-top-left {
+    bottom: auto;
+    top: clamp(2rem, 5vh, 3.6rem);
+    left: clamp(1.5rem, 4.2vw, 4rem);
+  }
+
+  .chapter-caption.caption-top-left.on-dark::before {
+    bottom: auto;
+    top: 0;
+    background: radial-gradient(
+      ellipse 92% 92% at 0% 0%,
+      rgba(3, 14, 28, 0.68) 0%,
+      rgba(3, 14, 28, 0.28) 52%,
+      rgba(3, 14, 28, 0) 94%
+    );
+  }
+}
+
 .chapter-index {
   font-size: 0.68rem;
   font-weight: 500;
@@ -260,7 +301,7 @@ body {
 /* Phase 10 Depth Rating (300 m / 1,000 ft) */
 .depth-rating-layer {
   position: absolute;
-  right: clamp(1.5rem, 6vw, 6.5rem);
+  right: clamp(5.2rem, 9.5vw, 10.5rem);
   top: 50%;
   transform: translateY(-50%);
   color: var(--text-ivory);
@@ -335,7 +376,7 @@ body {
 /* Phase 11 Final Signature */
 .finale-layer {
   position: absolute;
-  right: clamp(1.5rem, 6vw, 6.5rem);
+  right: clamp(5.2rem, 9.5vw, 10.5rem);
   top: 50%;
   transform: translateY(-50%);
   color: var(--text-ivory);

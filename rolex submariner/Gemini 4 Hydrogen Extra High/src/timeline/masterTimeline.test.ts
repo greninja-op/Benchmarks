@@ -186,5 +186,10 @@ describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () 
 
     const p87 = evaluateTimeline(0.87, 0, 1);
     expect(p87.chapterCardOpacity).toBe(0);
+
+    // Crown pushed & screwed down by p=0.285 and annotations retract across rear orbit p=0.49
+    expect(evaluateTimeline(0.285, 0, 1).crownSealed).toBe(true);
+    expect(evaluateTimeline(0.49, 0, 1).annotationsOpacity).toBe(0);
+    expect(evaluateTimeline(0.525, 0, 1).annotationsOpacity).toBeGreaterThan(0.95);
   });
 });

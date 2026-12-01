@@ -44,11 +44,11 @@ function roundedLinkBlock(w: number, h: number, d: number, camber = 0.00036): TH
   const geo = new THREE.ExtrudeGeometry(shape, {
     depth: w,
     bevelEnabled: true,
-    bevelSegments: 5,
+    bevelSegments: 3,
     steps: 1,
     bevelSize: 0.00022,
     bevelThickness: 0.00020,
-    curveSegments: 12,
+    curveSegments: 8,
   });
   geo.rotateY(-Math.PI / 2);
   geo.translate(w / 2, 0, 0);
@@ -90,52 +90,51 @@ function mergeList(geos: THREE.BufferGeometry[]): THREE.BufferGeometry {
 }
 
 export function createBraceletGeometries(): BraceletGeometries {
-  // 1. Flush Curved Solid End Links (SEL) contoured to seat seamlessly against the circular Oyster mid-case & 21mm lug pocket
+  // 1. Flush Curved Solid End Links (SEL) tucked seamlessly inside the 21mm lug pocket (zero protruding square tabs)
   const endSteelParts: THREE.BufferGeometry[] = [];
   const endGoldParts: THREE.BufferGeometry[] = [];
 
   for (const sy of [1, -1] as const) {
-    // Inner crescent saddle bridging the circular case wall (r=16.5..20.1mm) out to y=21.2mm with zero void
-    const saddleSteelShape = new THREE.Shape();
-    const yInner = 0.0156;
-    const yOuter = 0.0218;
     for (const sx of [-1, 1] as const) {
-      const wing = roundedLinkBlock(0.00615, 0.0062, 0.0038, 0.00032);
+      const wing = roundedLinkBlock(0.00585, 0.0048, 0.0031, 0.00024);
       wing.translate(sx * 0.00742, 0, 0);
-      wing.rotateX(sy * -0.24);
-      wing.translate(0, sy * 0.0192, -0.0022);
+      wing.rotateX(sy * -0.28);
+      wing.translate(0, sy * 0.0206, -0.0018);
       endSteelParts.push(wing);
 
-      // Flush inner shoulder filler closing the triangular lug-to-case corner cleanly
-      const xIn = sx === -1 ? -0.0105 : 0.00445;
-      const xOut = sx === -1 ? -0.00445 : 0.0105;
+      // Curved inner pocket filler tucked cleanly below bezel & inside lug walls
+      const xIn = sx === -1 ? -0.01038 : 0.00450;
+      const xOut = sx === -1 ? -0.00450 : 0.01038;
+      const xMid = (xIn + xOut) * 0.5;
+      const yArcIn = Math.sqrt(Math.max(0.0001, 0.0182 * 0.0182 - xIn * xIn));
+      const yArcMid = Math.sqrt(Math.max(0.0001, 0.0182 * 0.0182 - xMid * xMid));
+      const yArcOut = Math.sqrt(Math.max(0.0001, 0.0182 * 0.0182 - xOut * xOut));
+      const yOuter = 0.0200;
       const fill = new THREE.Shape();
-      fill.moveTo(xIn, yInner * sy);
-      fill.lineTo(xOut, yInner * sy);
+      fill.moveTo(xIn, yArcIn * sy);
+      fill.quadraticCurveTo(xMid, yArcMid * sy, xOut, yArcOut * sy);
       fill.lineTo(xOut, yOuter * sy);
       fill.lineTo(xIn, yOuter * sy);
       fill.closePath();
       const fillExtr = new THREE.ExtrudeGeometry(fill, {
-        depth: 0.0038,
+        depth: 0.0026,
         bevelEnabled: true,
-        bevelSize: 0.00018,
-        bevelThickness: 0.00018,
+        bevelSize: 0.00010,
+        bevelThickness: 0.00010,
         bevelSegments: 2,
       });
-      fillExtr.translate(0, 0, -0.0041);
+      fillExtr.translate(0, 0, -0.0037);
       endSteelParts.push(fillExtr);
     }
-    void saddleSteelShape;
 
-    const center = roundedLinkBlock(0.0090, 0.0064, 0.0040, 0.00036);
-    center.rotateX(sy * -0.24);
-    center.translate(0, sy * 0.0192, -0.0020);
+    const center = roundedLinkBlock(0.0088, 0.0050, 0.0033, 0.00028);
+    center.rotateX(sy * -0.28);
+    center.translate(0, sy * 0.0205, -0.0017);
     endGoldParts.push(center);
 
-    // Inner gold saddle filler matching SEL profile right up to bezel edge
-    const cFill = roundedLinkBlock(0.0090, 0.0052, 0.0036, 0.00024);
-    cFill.rotateX(sy * -0.10);
-    cFill.translate(0, sy * 0.0172, -0.0021);
+    const cFill = roundedLinkBlock(0.0088, 0.0038, 0.0028, 0.00018);
+    cFill.rotateX(sy * -0.14);
+    cFill.translate(0, sy * 0.0182, -0.0021);
     endGoldParts.push(cFill);
   }
   const endLinksSteel = mergeList(endSteelParts);
@@ -148,16 +147,16 @@ export function createBraceletGeometries(): BraceletGeometries {
   leftOuter.translate(-0.00745, 0, 0);
   const rightOuter = roundedLinkBlock(0.00585, 0.00445, 0.00295, 0.00038);
   rightOuter.translate(0.00745, 0, 0);
-  const pinL = new THREE.CylinderGeometry(0.00028, 0.00028, 0.00018, 12);
+  const pinL = new THREE.CylinderGeometry(0.00026, 0.00026, 0.00016, 12);
   pinL.rotateZ(Math.PI / 2);
   pinL.translate(-0.01028, 0, 0);
-  const pinR = new THREE.CylinderGeometry(0.00028, 0.00028, 0.00018, 12);
+  const pinR = new THREE.CylinderGeometry(0.00026, 0.00026, 0.00016, 12);
   pinR.rotateZ(Math.PI / 2);
   pinR.translate(0.01028, 0, 0);
-  // Recessed inner joint barrel blocks light leaks while creating a realistic dark shadow seam between links
-  const jointPin = new THREE.CylinderGeometry(0.00086, 0.00086, 0.0188, 12);
+  // Subtle slim inner joint barrel prevents light leaks without poking past curved link shoulders
+  const jointPin = new THREE.CylinderGeometry(0.00056, 0.00056, 0.0184, 12);
   jointPin.rotateZ(Math.PI / 2);
-  jointPin.translate(0, 0.0026, 0);
+  jointPin.translate(0, 0.0022, 0);
 
   const outerSteelLinksUnit = mergeList([leftOuter, rightOuter, pinL, pinR, jointPin]);
   leftOuter.dispose();
@@ -166,36 +165,38 @@ export function createBraceletGeometries(): BraceletGeometries {
   pinR.dispose();
   jointPin.dispose();
 
-  const centerGoldLinkUnit = roundedLinkBlock(0.0090, 0.00455, 0.00322, 0.00040);
+  const centerGoldLinkUnit = roundedLinkBlock(0.0089, 0.00455, 0.00320, 0.00040);
 
-  // 3. Natural Contoured Wrist Loop Curve (88mm height, 48mm depth -> smooth 5-6 link vertical taper for Phase 11)
+  // 3. Smooth Ergonomic Elliptical Wrist Loop Curve (88.4mm height, 49mm depth -> graceful continuous taper, zero boxy corners)
   const loopCurve = new THREE.CatmullRomCurve3(
     [
-      new THREE.Vector3(0, 0.0222, -0.0032),
-      new THREE.Vector3(0, 0.0342, -0.0080),
-      new THREE.Vector3(0, 0.0434, -0.0196),
-      new THREE.Vector3(0, 0.0384, -0.0362),
-      new THREE.Vector3(0, 0.0202, -0.0474),
-      new THREE.Vector3(0, -0.0202, -0.0474),
-      new THREE.Vector3(0, -0.0384, -0.0362),
-      new THREE.Vector3(0, -0.0434, -0.0196),
-      new THREE.Vector3(0, -0.0342, -0.0080),
-      new THREE.Vector3(0, -0.0222, -0.0032),
+      new THREE.Vector3(0, 0.0230, -0.0024),
+      new THREE.Vector3(0, 0.0365, -0.0076),
+      new THREE.Vector3(0, 0.0442, -0.0188),
+      new THREE.Vector3(0, 0.0382, -0.0358),
+      new THREE.Vector3(0, 0.0215, -0.0472),
+      new THREE.Vector3(0, 0.0, -0.0496),
+      new THREE.Vector3(0, -0.0215, -0.0472),
+      new THREE.Vector3(0, -0.0382, -0.0358),
+      new THREE.Vector3(0, -0.0442, -0.0188),
+      new THREE.Vector3(0, -0.0365, -0.0076),
+      new THREE.Vector3(0, -0.0230, -0.0024),
     ],
     false,
     'catmullrom',
-    0.55
+    0.5
   );
 
   const linkTransforms: LinkTransform[] = [];
   const perSide = 15;
   for (let i = 0; i < perSide; i++) {
-    const t = THREE.MathUtils.lerp(0.012, 0.392, i / (perSide - 1));
+    const t = THREE.MathUtils.lerp(0.014, 0.392, i / (perSide - 1));
     const pt = loopCurve.getPointAt(t);
     const tan = loopCurve.getTangentAt(t);
     const rotX = Math.atan2(tan.z, tan.y);
-    const distFromEnds = Math.pow(1 - Math.abs(t - 0.5) * 2, 0.85);
-    const widthScale = THREE.MathUtils.lerp(1.0, 0.78, distFromEnds);
+    // Noticeable Rolex Oyster taper across the visible top/bottom 6 links down to 15.6mm (0.745x) at clasp
+    const taper = Math.pow(THREE.MathUtils.clamp(t / 0.38, 0, 1), 0.74);
+    const widthScale = THREE.MathUtils.lerp(0.99, 0.745, taper);
     linkTransforms.push({
       position: [pt.x, pt.y, pt.z],
       rotationX: rotX,
@@ -204,12 +205,12 @@ export function createBraceletGeometries(): BraceletGeometries {
     });
   }
   for (let i = 0; i < perSide; i++) {
-    const t = THREE.MathUtils.lerp(0.608, 0.988, i / (perSide - 1));
+    const t = THREE.MathUtils.lerp(0.608, 0.986, i / (perSide - 1));
     const pt = loopCurve.getPointAt(t);
     const tan = loopCurve.getTangentAt(t);
     const rotX = Math.atan2(tan.z, tan.y);
-    const distFromEnds = Math.pow(1 - Math.abs(t - 0.5) * 2, 0.85);
-    const widthScale = THREE.MathUtils.lerp(1.0, 0.78, distFromEnds);
+    const taper = Math.pow(THREE.MathUtils.clamp((1 - t) / 0.38, 0, 1), 0.74);
+    const widthScale = THREE.MathUtils.lerp(0.99, 0.745, taper);
     linkTransforms.push({
       position: [pt.x, pt.y, pt.z],
       rotationX: rotX,
@@ -272,28 +273,32 @@ export function createBraceletGeometries(): BraceletGeometries {
     return geo;
   };
 
-  const claspBody = buildCurvedClaspPlate(0.0156, 0.0030, 0.372, 0.628, 0.0);
-  const safetyCatch = buildCurvedClaspPlate(0.0152, 0.0022, 0.376, 0.440, -0.0011);
-  const glidelockRail = buildCurvedClaspPlate(0.0124, 0.0012, 0.405, 0.595, 0.0015);
+  const claspBody = buildCurvedClaspPlate(0.0156, 0.0026, 0.382, 0.618, 0.0);
+  const safetyCatch = buildCurvedClaspPlate(0.0152, 0.0018, 0.386, 0.442, -0.0010);
+  const glidelockRail = buildCurvedClaspPlate(0.0122, 0.0010, 0.415, 0.585, 0.0013);
   const claspSteel = mergeList([claspBody, safetyCatch, glidelockRail]);
   claspBody.dispose();
   safetyCatch.dispose();
   glidelockRail.dispose();
 
-  const claspGoldStrip = buildCurvedClaspPlate(0.0068, 0.0032, 0.370, 0.630, 0.0);
-  const claspCrest = buildCurvedClaspPlate(0.0024, 0.0008, 0.398, 0.418, -0.0020);
+  const claspGoldStrip = buildCurvedClaspPlate(0.0066, 0.0028, 0.380, 0.620, 0.0);
+  const claspCrest = buildCurvedClaspPlate(0.0022, 0.0007, 0.402, 0.422, -0.0018);
   const claspGold = mergeList([claspGoldStrip, claspCrest]);
   claspGoldStrip.dispose();
   claspCrest.dispose();
 
-  // 5. Folding Oysterlock Deployant Blade (tucked cleanly inside clasp curve)
-  const bladeBody = roundedLinkBlock(0.0124, 0.020, 0.0010, 0.00008);
-  bladeBody.translate(0, 0.010, 0);
-  const hingePin = new THREE.CylinderGeometry(0.00055, 0.00055, 0.0140, 14);
-  hingePin.rotateZ(Math.PI / 2);
-  const deployantBladeUnit = mergeList([bladeBody, hingePin]);
+  // 5. Folding Oysterlock Deployant Blade (0.0095 m exact hinge-to-hinge span bridging opened clasp seamlessly)
+  const bladeBody = roundedLinkBlock(0.0118, 0.0095, 0.0011, 0.00006);
+  bladeBody.translate(0, 0.00475, 0);
+  const hingePinA = new THREE.CylinderGeometry(0.00058, 0.00058, 0.0136, 12);
+  hingePinA.rotateZ(Math.PI / 2);
+  const hingePinB = new THREE.CylinderGeometry(0.00058, 0.00058, 0.0136, 12);
+  hingePinB.rotateZ(Math.PI / 2);
+  hingePinB.translate(0, 0.0095, 0);
+  const deployantBladeUnit = mergeList([bladeBody, hingePinA, hingePinB]);
   bladeBody.dispose();
-  hingePin.dispose();
+  hingePinA.dispose();
+  hingePinB.dispose();
 
   return {
     endLinksSteel,

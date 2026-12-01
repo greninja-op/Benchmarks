@@ -39,70 +39,94 @@ function mergeList(geos: THREE.BufferGeometry[]): THREE.BufferGeometry {
  * Triplock Crown oriented along local +X axis (outer face at +X, stem toward -X).
  */
 export function createCrownGeometries(): CrownGeometries {
-  // 1. 24-flute smooth scalloped gold crown body + beveled inner collar & domed outer plateau
-  const fluteShape = new THREE.Shape();
-  const teeth = 24;
-  const steps = 8;
-  const rOut = 0.00388;
-  const rIn = 0.00346;
-  for (let i = 0; i < teeth * steps; i++) {
-    const frac = (i % steps) / steps;
-    const a = (i / (teeth * steps)) * Math.PI * 2;
-    const cosWave = 0.5 + 0.65 * Math.cos(frac * Math.PI * 2);
-    const p = THREE.MathUtils.clamp(cosWave, 0, 1);
-    const smoothCrest = p * p * (3 - 2 * p);
-    const r = THREE.MathUtils.lerp(rIn, rOut, smoothCrest);
-    if (i === 0) fluteShape.moveTo(Math.cos(a) * r, Math.sin(a) * r);
-    else fluteShape.lineTo(Math.cos(a) * r, Math.sin(a) * r);
-  }
-  fluteShape.closePath();
-
-  const knurl = new THREE.ExtrudeGeometry(fluteShape, {
-    depth: 0.00195,
-    bevelEnabled: true,
-    bevelSegments: 4,
-    steps: 1,
-    bevelSize: 0.00018,
-    bevelThickness: 0.00028,
-  });
-  knurl.rotateY(Math.PI / 2);
-  knurl.translate(-0.0008, 0, 0);
-
-  // Inner tapered collar & cleanly chamfered outer face plateau
-  const capPts: THREE.Vector2[] = [
-    new THREE.Vector2(0.0018, -0.0017),
-    new THREE.Vector2(0.0028, -0.0015),
-    new THREE.Vector2(0.00338, -0.0009),
-    new THREE.Vector2(0.00346, 0.00125),
-    new THREE.Vector2(0.00315, 0.00166),
-    new THREE.Vector2(0.00265, 0.00178),
-    new THREE.Vector2(0.0, 0.00182),
+  // 1. 24-flute smooth lofted gold crown body with chamfered shoulders & welded seam normals
+  const fluteCount = 24;
+  const stepsPerFlute = 6;
+  const segsAng = fluteCount * stepsPerFlute;
+  // Cross-section [x, radiusBase, fluteDepthFactor]
+  const crownProfile: Array<[number, number, number]> = [
+    [-0.00170, 0.00180, 0.0],
+    [-0.00145, 0.00282, 0.0],
+    [-0.00095, 0.00338, 0.25],
+    [-0.00072, 0.00382, 0.90],
+    [-0.00025, 0.00388, 1.0],
+    [0.00085, 0.00388, 1.0],
+    [0.00118, 0.00380, 0.85],
+    [0.00142, 0.00348, 0.25],
+    [0.00168, 0.00314, 0.0],
+    [0.00180, 0.00255, 0.0],
+    [0.00183, 0.00001, 0.0],
   ];
-  const capDome = new THREE.LatheGeometry(capPts, 64);
-  capDome.rotateZ(-Math.PI / 2);
+  const cpLen = crownProfile.length;
+  const kPos: number[] = [];
+  const kUv: number[] = [];
+  const kIdx: number[] = [];
 
-  const crownKnurledBody = mergeList([knurl, capDome]);
-  knurl.dispose();
-  capDome.dispose();
+  for (let ia = 0; ia <= segsAng; ia++) {
+    const theta = (ia / segsAng) * Math.PI * 2;
+    const cos = Math.cos(theta);
+    const sin = Math.sin(theta);
+    const frac = (ia % stepsPerFlute) / stepsPerFlute;
+    // Rounded Rolex-style fluted grip (wide smooth crest, clean curved valley)
+    const valley = 0.5 - 0.5 * Math.cos(frac * Math.PI * 2);
+    const notch = Math.pow(valley, 1.35) * 0.00042;
+    for (let ip = 0; ip < cpLen; ip++) {
+      const [x, rBase, fac] = crownProfile[ip]!;
+      const r = Math.max(0.00001, rBase - notch * fac);
+      const y = cos * r;
+      const z = sin * r;
+      kPos.push(x, y, z);
+      kUv.push(0.5 + x * 120, 0.5 + theta / (Math.PI * 2));
+    }
+  }
+  for (let ia = 0; ia < segsAng; ia++) {
+    for (let ip = 0; ip < cpLen - 1; ip++) {
+      const a = ia * cpLen + ip;
+      const b = (ia + 1) * cpLen + ip;
+      const c = (ia + 1) * cpLen + (ip + 1);
+      const d = ia * cpLen + (ip + 1);
+      kIdx.push(a, b, c, a, c, d);
+    }
+  }
+  const crownKnurledBody = new THREE.BufferGeometry();
+  crownKnurledBody.setAttribute('position', new THREE.Float32BufferAttribute(kPos, 3));
+  crownKnurledBody.setAttribute('uv', new THREE.Float32BufferAttribute(kUv, 2));
+  crownKnurledBody.setIndex(kIdx);
+  crownKnurledBody.computeVertexNormals();
+  {
+    const nAttr = crownKnurledBody.attributes.normal!;
+    for (let ip = 0; ip < cpLen; ip++) {
+      const i0 = ip;
+      const i1 = segsAng * cpLen + ip;
+      const nx = nAttr.getX(i0) + nAttr.getX(i1);
+      const ny = nAttr.getY(i0) + nAttr.getY(i1);
+      const nz = nAttr.getZ(i0) + nAttr.getZ(i1);
+      const len = Math.hypot(nx, ny, nz) || 1;
+      nAttr.setXYZ(i0, nx / len, ny / len, nz / len);
+      nAttr.setXYZ(i1, nx / len, ny / len, nz / len);
+    }
+    nAttr.needsUpdate = true;
+  }
+  crownKnurledBody.computeBoundingSphere();
 
   // 2. Sculpted 3D Raised Coronet + 3 Triplock Dots on Crown Outer Face (+X)
   const emblemParts: THREE.BufferGeometry[] = [];
-  const ring = new THREE.TorusGeometry(0.00084, 0.00015, 14, 32);
-  ring.scale(1.0, 0.34, 1.0);
+  const ring = new THREE.TorusGeometry(0.00086, 0.00017, 14, 32);
+  ring.scale(1.0, 0.36, 1.0);
   ring.translate(0, -0.00062, 0);
   emblemParts.push(ring);
 
   const angles = [-0.46, -0.23, 0, 0.23, 0.46];
-  const lengths = [0.00168, 0.00202, 0.00222, 0.00202, 0.00168];
+  const lengths = [0.00172, 0.00208, 0.00228, 0.00208, 0.00172];
   angles.forEach((ang, idx) => {
     const len = lengths[idx]!;
-    const pGeo = new THREE.CylinderGeometry(0.000105, 0.000175, len, 12);
+    const pGeo = new THREE.CylinderGeometry(0.00013, 0.00021, len, 12);
     pGeo.translate(0, len * 0.5, 0);
     pGeo.rotateZ(-ang);
     pGeo.translate(Math.sin(ang) * 0.00046, -0.00052, 0);
     emblemParts.push(pGeo);
 
-    const tip = new THREE.SphereGeometry(0.00019, 16, 12);
+    const tip = new THREE.SphereGeometry(0.00021, 14, 10);
     tip.translate(
       Math.sin(ang) * (0.00046 + len),
       -0.00052 + Math.cos(ang) * len,
@@ -112,8 +136,8 @@ export function createCrownGeometries(): CrownGeometries {
   });
 
   // 3 Triplock dots below coronet (equal sized for 18 ct yellow gold Triplock crown)
-  [-0.00082, 0, 0.00082].forEach((dx) => {
-    const dot = new THREE.SphereGeometry(0.00018, 16, 12);
+  [-0.00084, 0, 0.00084].forEach((dx) => {
+    const dot = new THREE.SphereGeometry(0.000195, 14, 10);
     dot.translate(dx, -0.00152, 0);
     emblemParts.push(dot);
   });
@@ -125,21 +149,30 @@ export function createCrownGeometries(): CrownGeometries {
   crownFaceEmblem.rotateX(Math.PI / 2);
   crownFaceEmblem.translate(0.00184, 0, 0.00018);
 
-  // 3. Precision CNC-Threaded Steel Crown Tube (exposed during unscrewing & pull)
+  // 3. Precision CNC Helical-Threaded Steel Crown Tube (exposed during unscrewing & pull)
   const tubeParts: THREE.BufferGeometry[] = [];
   const tubeCore = new THREE.CylinderGeometry(0.00168, 0.00168, 0.0046, 40);
   tubeCore.rotateZ(-Math.PI / 2);
   tubeParts.push(tubeCore);
-  const collar = new THREE.CylinderGeometry(0.00192, 0.00202, 0.00075, 40);
+  const collar = new THREE.CylinderGeometry(0.00195, 0.00208, 0.00078, 40);
   collar.rotateZ(-Math.PI / 2);
-  collar.translate(-0.0017, 0, 0);
+  collar.translate(-0.00172, 0, 0);
   tubeParts.push(collar);
-  for (let i = 0; i < 14; i++) {
-    const rib = new THREE.TorusGeometry(0.00176, 0.000052, 10, 40);
-    rib.rotateY(Math.PI / 2);
-    rib.translate(-0.00115 + i * 0.00021, 0, 0);
-    tubeParts.push(rib);
+
+  const helixPts: THREE.Vector3[] = [];
+  const helixTurns = 6.5;
+  const helixSteps = 160;
+  for (let i = 0; i <= helixSteps; i++) {
+    const f = i / helixSteps;
+    const x = THREE.MathUtils.lerp(-0.00118, 0.00145, f);
+    const ang = f * helixTurns * Math.PI * 2;
+    const r = 0.00171;
+    helixPts.push(new THREE.Vector3(x, Math.cos(ang) * r, Math.sin(ang) * r));
   }
+  const helixCurve = new THREE.CatmullRomCurve3(helixPts);
+  const helixThread = new THREE.TubeGeometry(helixCurve, 150, 0.000058, 8, false);
+  tubeParts.push(helixThread);
+
   const tubeThreaded = mergeList(tubeParts);
   tubeParts.forEach((g) => g.dispose());
 

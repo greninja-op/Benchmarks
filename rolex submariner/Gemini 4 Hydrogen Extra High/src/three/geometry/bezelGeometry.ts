@@ -13,7 +13,7 @@ export function createBezelGeometries(): BezelGeometries {
   // 1. 120-Tooth Authentic Tapered & Scalloped 18ct Yellow Gold Submariner Bezel Ring
   // Smooth rounded coin-edge finger-grip scallops matching Submariner 126613LB reference.
   const fluteCount = 120;
-  const stepsPerFlute = 8;
+  const stepsPerFlute = 5;
   const segsAng = fluteCount * stepsPerFlute;
 
   // Cross-section rings: [radiusBase, z, scallopDepthFactor]
@@ -160,8 +160,8 @@ export function createBezelGeometries(): BezelGeometries {
   }
 
   // 3. 12 o'clock Gold Pip Collar & Luminous Chromalight Pearl centered inside the gold triangle
-  const pipGoldFrame = new THREE.TorusGeometry(0.00066, 0.00012, 16, 36);
-  const pipLumePearl = new THREE.SphereGeometry(0.00057, 28, 18, 0, Math.PI * 2, 0, Math.PI * 0.56);
+  const pipGoldFrame = new THREE.TorusGeometry(0.00072, 0.00014, 16, 36);
+  const pipLumePearl = new THREE.SphereGeometry(0.00063, 28, 18, 0, Math.PI * 2, 0, Math.PI * 0.58);
   pipLumePearl.rotateX(Math.PI / 2);
 
   return {

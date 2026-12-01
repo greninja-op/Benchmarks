@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { Canvas } from '@react-three/fiber';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { WATCH_NODES_MANIFEST } from './config/watchSpec';
 import {
   evaluateTimeline,
   PHASE_RANGES,
@@ -28,6 +29,11 @@ declare global {
       setQaFrozen: (frozen: boolean) => void;
       getState: () => TimelineEvaluation;
       getAnchors: () => ProjectedAnchor[];
+      getCameraQuaternion: () => [number, number, number, number];
+      getComponentTransforms: () => Record<
+        string,
+        { position: [number, number, number]; quaternion: [number, number, number, number] }
+      >;
       getStats: () => {
         dpr: number;
         width: number;
@@ -55,6 +61,8 @@ export function App() {
   const [contextLost, setContextLost] = useState<boolean>(false);
   const [qaFrozen, setQaFrozen] = useState<boolean>(false);
   const invalidateRef = useRef<(() => void) | null>(null);
+  const sceneRef = useRef<THREE.Scene | null>(null);
+  const cameraRef = useRef<THREE.Camera | null>(null);
   const [reducedMotion, setReducedMotion] = useState<boolean>(() =>
     typeof window !== 'undefined' &&
     window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
@@ -227,14 +235,14 @@ export function App() {
       seekTo: (p: number, entrance = 1) => {
         controlRef.current.progress = p;
         controlRef.current.entranceProgress = entrance;
-        if (controlRef.current.deterministicClock === null) {
+        if (controlRef.current.deterministicClock !== null) {
           const el = scrollContainerRef.current;
           if (el) {
             const maxScroll = Math.max(1, el.scrollHeight - window.innerHeight);
             window.scrollTo(0, p * maxScroll);
           }
+          syncImmediate();
         }
-        syncImmediate();
       },
       setEntrance: (e: number) => {
         controlRef.current.entranceProgress = e;
@@ -268,6 +276,37 @@ export function App() {
       },
       getState: () => timelineRef.current,
       getAnchors: () => anchorsRef.current,
+      getCameraQuaternion: () => {
+        const q = cameraRef.current?.quaternion;
+        return q ? [q.x, q.y, q.z, q.w] : [0, 0, 0, 1];
+      },
+      getComponentTransforms: () => {
+        const out: Record<
+          string,
+          { position: [number, number, number]; quaternion: [number, number, number, number] }
+        > = {};
+        const sc = sceneRef.current;
+        if (!sc) return out;
+        for (const id of Object.keys(WATCH_NODES_MANIFEST)) {
+          const obj = sc.getObjectByName(id);
+          if (obj) {
+            out[id] = {
+              position: [
+                Number(obj.position.x.toFixed(6)),
+                Number(obj.position.y.toFixed(6)),
+                Number(obj.position.z.toFixed(6)),
+              ],
+              quaternion: [
+                Number(obj.quaternion.x.toFixed(6)),
+                Number(obj.quaternion.y.toFixed(6)),
+                Number(obj.quaternion.z.toFixed(6)),
+                Number(obj.quaternion.w.toFixed(6)),
+              ],
+            };
+          }
+        }
+        return out;
+      },
       getStats: () => ({
         dpr: Math.min(window.devicePixelRatio || 1, 2),
         width: window.innerWidth,
@@ -314,28 +353,15 @@ export function App() {
     );
   }
 
-  return (
-    <div
-      ref={scrollContainerRef}
-      className={`experience-container ${reducedMotion ? 'reduced-motion' : ''}`}
-    >
-      {/* Semantic accessible chapter landmarks */}
-      <div className="sr-only-chapters" aria-hidden="false">
-        {PHASE_RANGES.map((ph) => (
-          <section key={ph.id} className="sr-only" aria-label={ph.label}>
-            <h2>{ph.label}</h2>
-          </section>
-        ))}
-      </div>
-
-      {/* Persistent WebGL2 Canvas */}
+  const canvasStage = useMemo(
+    () => (
       <div className="canvas-stage">
         <Canvas
           shadows={{ type: THREE.PCFShadowMap }}
           frameloop={qaFrozen ? 'demand' : 'always'}
           dpr={dprRange}
           gl={{
-            antialias: true,
+            antialias: false,
             powerPreference: 'high-performance',
             alpha: false,
             stencil: false,
@@ -360,10 +386,32 @@ export function App() {
             timelineOutRef={timelineRef}
             anchorsOutRef={anchorsRef}
             invalidateRef={invalidateRef}
+            sceneOutRef={sceneRef}
+            cameraOutRef={cameraRef}
             onHudTick={handleHudTick}
           />
         </Canvas>
       </div>
+    ),
+    [dprRange, handleHudTick, qaFrozen]
+  );
+
+  return (
+    <div
+      ref={scrollContainerRef}
+      className={`experience-container ${reducedMotion ? 'reduced-motion' : ''}`}
+    >
+      {/* Semantic accessible chapter landmarks */}
+      <div className="sr-only-chapters" aria-hidden="false">
+        {PHASE_RANGES.map((ph) => (
+          <section key={ph.id} className="sr-only" aria-label={ph.label}>
+            <h2>{ph.label}</h2>
+          </section>
+        ))}
+      </div>
+
+      {/* Persistent WebGL2 Canvas */}
+      {canvasStage}
 
       {/* Live Accessible HTML Overlay */}
       <OverlayUI

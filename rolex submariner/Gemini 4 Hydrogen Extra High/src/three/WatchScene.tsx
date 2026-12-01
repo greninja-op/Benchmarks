@@ -24,6 +24,8 @@ interface WatchSceneProps {
   timelineOutRef: React.MutableRefObject<TimelineEvaluation>;
   anchorsOutRef: React.MutableRefObject<ProjectedAnchor[]>;
   invalidateRef: React.MutableRefObject<(() => void) | null>;
+  sceneOutRef?: React.MutableRefObject<THREE.Scene | null>;
+  cameraOutRef?: React.MutableRefObject<THREE.Camera | null>;
   onHudTick: (ev: TimelineEvaluation, anchors: ProjectedAnchor[]) => void;
 }
 
@@ -32,9 +34,11 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
   timelineOutRef,
   anchorsOutRef,
   invalidateRef,
+  sceneOutRef,
+  cameraOutRef,
   onHudTick,
 }) => {
-  const { camera, size, gl, invalidate } = useThree();
+  const { camera, scene, size, gl, invalidate } = useThree();
   const elapsedClockRef = useRef<number>(0);
   const waterClockRef = useRef<number>(0);
   const hideParticlesRef = useRef<boolean>(false);
@@ -46,16 +50,20 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
   useEffect(() => {
     gl.toneMapping = THREE.ACESFilmicToneMapping;
     gl.toneMappingExposure = 1.04;
-    // Calibrated transmission resolution keeps Cyclops & dial text sharp while preserving smooth frame pacing
-    (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale = 0.80;
+    // Full native transmission resolution preserves razor-sharp dial text & Cyclops numerals through sapphire IOR 1.76
+    (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale = 1.0;
   }, [gl]);
 
   useEffect(() => {
     invalidateRef.current = invalidate;
+    if (sceneOutRef) sceneOutRef.current = scene;
+    if (cameraOutRef) cameraOutRef.current = camera;
     return () => {
       invalidateRef.current = null;
+      if (sceneOutRef) sceneOutRef.current = null;
+      if (cameraOutRef) cameraOutRef.current = null;
     };
-  }, [invalidate, invalidateRef]);
+  }, [invalidate, invalidateRef, scene, camera, sceneOutRef, cameraOutRef]);
 
   useFrame((_, delta) => {
     const ctrl = controlRef.current;
@@ -140,8 +148,8 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
       <EffectComposer multisampling={2}>
         <Bloom
           ref={bloomRef as never}
-          luminanceThreshold={1.26}
-          luminanceSmoothing={0.22}
+          luminanceThreshold={0.58}
+          luminanceSmoothing={0.26}
           mipmapBlur
           intensity={0}
         />

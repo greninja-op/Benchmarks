@@ -87,7 +87,7 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   dialShape.holes.push(dateHole);
 
   const dialPlate = new THREE.ExtrudeGeometry(dialShape, {
-    depth: 0.0004,
+    depth: 0.00050,
     bevelEnabled: false,
     curveSegments: 72,
   });
@@ -101,17 +101,34 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   }
   dUv.needsUpdate = true;
 
-  // Recessed beveled inner step around 3 o'clock date aperture (no yellow gold frame on 126613LB dial)
+  // Recessed stepped beveled inner aperture around 3 o'clock date window (authentic dark royal chamfered well)
   const dfOuter = new THREE.Shape();
-  roundedRectPath(dfOuter, 0.0102, 0, 0.00314, 0.00184, 0.00020, false);
+  roundedRectPath(dfOuter, 0.0102, 0, 0.00334, 0.00202, 0.00024, false);
   const dfInner = new THREE.Path();
-  roundedRectPath(dfInner, 0.0102, 0, 0.00293, 0.00166, 0.00016, true);
+  roundedRectPath(dfInner, 0.0102, 0, 0.00288, 0.00160, 0.00015, true);
   dfOuter.holes.push(dfInner);
-  const dateFrameGold = new THREE.ExtrudeGeometry(dfOuter, {
-    depth: 0.00024,
+  const dateFrameOuter = new THREE.ExtrudeGeometry(dfOuter, {
+    depth: 0.00058,
+    bevelEnabled: true,
+    bevelSize: 0.000055,
+    bevelThickness: 0.000055,
+    bevelSegments: 2,
+  });
+  dateFrameOuter.translate(0, 0, -0.00004);
+  // Inner stepped shadow bezel frame just above date disc
+  const dfStepOut = new THREE.Shape();
+  roundedRectPath(dfStepOut, 0.0102, 0, 0.00296, 0.00168, 0.00016, false);
+  const dfStepIn = new THREE.Path();
+  roundedRectPath(dfStepIn, 0.0102, 0, 0.00264, 0.00142, 0.00012, true);
+  dfStepOut.holes.push(dfStepIn);
+  const dateFrameStep = new THREE.ExtrudeGeometry(dfStepOut, {
+    depth: 0.00026,
     bevelEnabled: false,
   });
-  dateFrameGold.translate(0, 0, 0.00012);
+  dateFrameStep.translate(0, 0, -0.00008);
+  const dateFrameGold = mergeList([dateFrameOuter, dateFrameStep]);
+  dateFrameOuter.dispose();
+  dateFrameStep.dispose();
 
   // 2. Applied 18ct Gold Hour Markers & Chromalight Lume Inserts
   const goldSurrounds: THREE.BufferGeometry[] = [];
@@ -138,13 +155,13 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
       triG.holes.push(triHole);
 
       const gMesh = new THREE.ExtrudeGeometry(triG, {
-        depth: 0.00032,
+        depth: 0.00034,
         bevelEnabled: true,
-        bevelSize: 0.00007,
-        bevelThickness: 0.00007,
-        bevelSegments: 2,
+        bevelSize: 0.000085,
+        bevelThickness: 0.000085,
+        bevelSegments: 3,
       });
-      gMesh.translate(0, 0.0114, 0.0002);
+      gMesh.translate(0, 0.0114, 0.00026);
       goldSurrounds.push(gMesh);
 
       const triL = new THREE.Shape();
@@ -152,8 +169,8 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
       triL.lineTo(-0.00104, 0.00112);
       triL.lineTo(0.00104, 0.00112);
       triL.closePath();
-      const lMesh = new THREE.ExtrudeGeometry(triL, { depth: 0.00029, bevelEnabled: false });
-      lMesh.translate(0, 0.0114, 0.00022);
+      const lMesh = new THREE.ExtrudeGeometry(triL, { depth: 0.00032, bevelEnabled: false });
+      lMesh.translate(0, 0.0114, 0.00028);
       lumeInserts.push(lMesh);
     } else if (h === 6 || h === 9) {
       const w = h === 6 ? 0.00115 : 0.0029;
@@ -165,19 +182,19 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
       bOuter.holes.push(bInner);
 
       const gMesh = new THREE.ExtrudeGeometry(bOuter, {
-        depth: 0.00032,
+        depth: 0.00034,
         bevelEnabled: true,
-        bevelSize: 0.00007,
-        bevelThickness: 0.00007,
-        bevelSegments: 2,
+        bevelSize: 0.000085,
+        bevelThickness: 0.000085,
+        bevelSegments: 3,
       });
-      gMesh.translate(cx * 0.96, cy * 0.96, 0.0002);
+      gMesh.translate(cx * 0.96, cy * 0.96, 0.00026);
       goldSurrounds.push(gMesh);
 
       const lShape = new THREE.Shape();
       roundedRectPath(lShape, 0, 0, w - 0.00036, ht - 0.00036, 0.0001, false);
-      const lMesh = new THREE.ExtrudeGeometry(lShape, { depth: 0.00029, bevelEnabled: false });
-      lMesh.translate(cx * 0.96, cy * 0.96, 0.00022);
+      const lMesh = new THREE.ExtrudeGeometry(lShape, { depth: 0.00032, bevelEnabled: false });
+      lMesh.translate(cx * 0.96, cy * 0.96, 0.00028);
       lumeInserts.push(lMesh);
     } else {
       const rOut = 0.00118;
@@ -189,24 +206,24 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
       cOuter.holes.push(cHole);
 
       const gMesh = new THREE.ExtrudeGeometry(cOuter, {
-        depth: 0.00032,
+        depth: 0.00034,
         bevelEnabled: true,
-        bevelSize: 0.00007,
-        bevelThickness: 0.00007,
-        bevelSegments: 2,
+        bevelSize: 0.000085,
+        bevelThickness: 0.000085,
+        bevelSegments: 3,
         curveSegments: 28,
       });
-      gMesh.translate(cx, cy, 0.0002);
+      gMesh.translate(cx, cy, 0.00026);
       goldSurrounds.push(gMesh);
 
       const lShape = new THREE.Shape();
       lShape.absarc(0, 0, rIn + 0.00002, 0, Math.PI * 2, false);
       const lMesh = new THREE.ExtrudeGeometry(lShape, {
-        depth: 0.00029,
+        depth: 0.00032,
         bevelEnabled: false,
         curveSegments: 24,
       });
-      lMesh.translate(cx, cy, 0.00022);
+      lMesh.translate(cx, cy, 0.00028);
       lumeInserts.push(lMesh);
     }
   }
@@ -285,15 +302,25 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   const hhTipExtr = new THREE.ExtrudeGeometry(hhTip, {
     depth: 0.00017,
     bevelEnabled: true,
-    bevelSize: 0.000035,
-    bevelThickness: 0.000035,
+    bevelSize: 0.00005,
+    bevelThickness: 0.00005,
+    bevelSegments: 2,
   });
 
-  const hourHandGold = mergeList([hhShaftExtr, hhArmExtr, mercRingExtr, hhTipExtr, ...spokeGeos]);
+  // Faceted dihedral center ridge along hour hand tip & collar for crisp left/right gold catchlights
+  const hhRidge = new THREE.CylinderGeometry(0.00004, 0.00009, 0.0020, 4);
+  hhRidge.scale(1.6, 1.0, 0.65);
+  hhRidge.translate(0, 0.0091, 0.00021);
+  const hhCollet = new THREE.TorusGeometry(0.00105, 0.00012, 10, 24);
+  hhCollet.translate(0, 0, 0.00022);
+
+  const hourHandGold = mergeList([hhShaftExtr, hhArmExtr, mercRingExtr, hhTipExtr, hhRidge, hhCollet, ...spokeGeos]);
   hhShaftExtr.dispose();
   hhArmExtr.dispose();
   mercRingExtr.dispose();
   hhTipExtr.dispose();
+  hhRidge.dispose();
+  hhCollet.dispose();
   spokeGeos.forEach((g) => g.dispose());
 
   const hhLume1 = new THREE.CylinderGeometry(0.00136, 0.00136, 0.00015, 28);
@@ -343,12 +370,21 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   const mhBodyExtr = new THREE.ExtrudeGeometry(mhBody, {
     depth: 0.00016,
     bevelEnabled: true,
-    bevelSize: 0.000035,
-    bevelThickness: 0.000035,
+    bevelSize: 0.000055,
+    bevelThickness: 0.000055,
+    bevelSegments: 2,
   });
-  const minuteHandGold = mergeList([mhHub, mhBodyExtr]);
+  // Sculpted dihedral center gable & pinion collet along the sword minute hand
+  const mhCollet = new THREE.TorusGeometry(0.00076, 0.00011, 10, 24);
+  mhCollet.translate(0, 0, 0.00022);
+  const mhTipRidge = new THREE.CylinderGeometry(0.00002, 0.00014, 0.0022, 4);
+  mhTipRidge.scale(1.8, 1.0, 0.7);
+  mhTipRidge.translate(0, 0.0128, 0.00019);
+  const minuteHandGold = mergeList([mhHub, mhBodyExtr, mhCollet, mhTipRidge]);
   mhHub.dispose();
   mhBodyExtr.dispose();
+  mhCollet.dispose();
+  mhTipRidge.dispose();
 
   const mhLumeShape = new THREE.Shape();
   mhLumeShape.moveTo(-0.00034, 0.0023);
@@ -405,26 +441,26 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   secondsHandLume.rotateX(Math.PI / 2);
   secondsHandLume.translate(0, 0.0098, 0.00008);
 
-  // 4. Flat Beveled Sapphire Crystal (authentic 0.96mm optical profile rising slightly above bezel with crisp chamfer)
+  // 4. Flat Beveled Sapphire Crystal (authentic low optical profile rising crisply above bezel with chamfer)
   const crysPts: THREE.Vector2[] = [
-    new THREE.Vector2(0.0, -0.00046),
-    new THREE.Vector2(0.01540, -0.00046),
-    new THREE.Vector2(0.01556, -0.00012),
-    new THREE.Vector2(0.01556, 0.00024),
-    new THREE.Vector2(0.01530, 0.00042),
-    new THREE.Vector2(0.01500, 0.00050),
-    new THREE.Vector2(0.0, 0.00050),
+    new THREE.Vector2(0.0, -0.00038),
+    new THREE.Vector2(0.01540, -0.00038),
+    new THREE.Vector2(0.01556, -0.00008),
+    new THREE.Vector2(0.01556, 0.00022),
+    new THREE.Vector2(0.01530, 0.00038),
+    new THREE.Vector2(0.01500, 0.00046),
+    new THREE.Vector2(0.0, 0.00046),
   ];
-  const crystal = new THREE.LatheGeometry(crysPts, 128);
+  const crystal = new THREE.LatheGeometry(crysPts, 96);
   crystal.rotateX(Math.PI / 2);
 
-  // 5. Optical Convex Cyclops Lens (5.3mm x 3.9mm parametric polar-ring spherical cap)
-  const cycRx = 0.00265;
-  const cycRy = 0.00196;
+  // 5. Optical Convex Cyclops Lens (5.75mm x 4.25mm parametric polar-ring spherical cap)
+  const cycRx = 0.002875;
+  const cycRy = 0.002125;
   const cycRMax = Math.hypot(cycRx, cycRy);
-  const cycSphereR = 0.0046;
+  const cycSphereR = 0.0048;
   const cycRimZ = 0.00012;
-  const cycPeakH = 0.00062;
+  const cycPeakH = 0.00066;
 
   const angSegs = 72;
   const radSegs = 22;

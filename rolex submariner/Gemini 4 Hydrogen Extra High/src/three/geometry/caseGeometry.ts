@@ -149,20 +149,29 @@ function buildSingleLugGeometry(
     const y = sideY * yAbs;
 
     // Smooth tapered Oyster lug arch matching Submariner 41mm silhouette
-    const zTop = THREE.MathUtils.lerp(0.00232, -0.00105, Math.pow(t, 1.28));
-    const zBot = THREE.MathUtils.lerp(-0.00440, -0.00495, Math.pow(t, 1.12));
+    const zTop = THREE.MathUtils.lerp(0.00222, -0.00092, Math.pow(t, 1.18));
+    const zBot = THREE.MathUtils.lerp(-0.00440, -0.00488, Math.pow(t, 1.12));
 
-    // Smooth tangent transition from circular 20.45mm case wall down to classic 41mm lug tips
-    const caseTangentX = Math.sqrt(Math.max(0, 0.02045 * 0.02045 - yAbs * yAbs));
-    const tipRound = t > 0.88 ? Math.pow((t - 0.88) / 0.12, 2) * 0.00032 : 0;
-    const rawOuterMid = THREE.MathUtils.lerp(caseTangentX, 0.01275, Math.pow(t, 0.82)) - tipRound;
-    const xOuterMid = sideX * Math.max(0.0122, rawOuterMid);
-    const xOuterTop = sideX * (Math.abs(xOuterMid) - 0.00046);
+    // Monotonic smooth tangent sweep from 41mm middle case (y=10.6mm, x=17.48mm) to sleek Submariner lug tip (y=24.2mm, x=12.75mm)
+    // Eliminates circular chord clamping kinks and square end-link shoulder steps
+    const omt = 1 - t;
+    const p0x = 0.01748;
+    const p1x = 0.01465;
+    const p2x = 0.01322;
+    const p3x = 0.01278;
+    const bezierX =
+      omt * omt * omt * p0x +
+      3 * omt * omt * t * p1x +
+      3 * omt * t * t * p2x +
+      t * t * t * p3x;
+    const tipRound = t > 0.88 ? Math.pow((t - 0.88) / 0.12, 2) * 0.00042 : 0;
+    const xOuterMid = sideX * Math.max(0.01225, bezierX - tipRound);
+    const xOuterTop = sideX * (Math.abs(xOuterMid) - 0.00052);
 
-    // Flush 21.0mm strap pocket inner wall overlapping curved Solid End Links with zero dark air gap
-    const wallR = Math.sqrt(Math.max(0, 0.0168 * 0.0168 - yAbs * yAbs));
-    const innerBlend = 0.5 * (wallR + 0.01042 + Math.sqrt((wallR - 0.01042) ** 2 + 0.00045 ** 2));
-    const xInner = sideX * Math.min(Math.abs(xOuterTop) - 0.0005, innerBlend);
+    // Flush 21.0mm strap pocket inner wall overlapping curved Solid End Links seamlessly
+    const wallR = Math.sqrt(Math.max(0, 0.0172 * 0.0172 - yAbs * yAbs));
+    const innerBlend = 0.5 * (wallR + 0.01048 + Math.sqrt((wallR - 0.01048) ** 2 + 0.00048 ** 2));
+    const xInner = sideX * Math.min(Math.abs(xOuterTop) - 0.00045, innerBlend);
 
     const chX = sideX * 0.00038;
     const chZ = 0.00046;
@@ -231,21 +240,22 @@ function buildCrownGuardsGeometry(): THREE.BufferGeometry {
 
     for (let iu = 0; iu <= uSegs; iu++) {
       const u = iu / uSegs; // 0 = tucked cleanly inside case shoulder, 1 = sleek rounded crown guard tip
-      // Taper Y smoothly from 10.6mm (blended flush in middleCase wall) to 4.38mm (hugging 3.88mm crown)
-      const yAbs = THREE.MathUtils.lerp(0.0106, 0.00438, Math.pow(u, 0.92));
+      // Taper Y smoothly from 10.6mm (blended flush in middleCase wall) to 4.35mm (hugging 3.88mm crown)
+      const yAbs = THREE.MathUtils.lerp(0.0108, 0.00435, Math.pow(u, 0.88));
       const y = side * yAbs;
 
       // Case wall radius at this y
       const caseWallX = Math.sqrt(Math.max(0, 0.0201 * 0.0201 - yAbs * yAbs));
-      // Sleek streamlined Submariner shoulder (no bulbous puffy ear overhang)
-      const shoulderArc = Math.sin(u * Math.PI * 0.82);
-      const tipTuck = u > 0.85 ? Math.pow((u - 0.85) / 0.15, 2) * 0.00105 : 0;
-      const xOuter = Math.max(caseWallX, 0.0178 + shoulderArc * 0.0043 - tipTuck);
-      const xInner = Math.max(0.0172, caseWallX - 0.0007);
+      // Sleek streamlined Submariner shoulder seamlessly rounding into crown guard tip
+      const shoulderArc = Math.sin(u * Math.PI * 0.80);
+      const tipTuck = u > 0.78 ? Math.pow((u - 0.78) / 0.22, 1.8) * 0.00145 : 0;
+      const xOuter = Math.max(caseWallX, 0.0176 + shoulderArc * 0.0044 - tipTuck);
+      const xInner = Math.max(0.0172, caseWallX - 0.0008);
 
-      // Sloped Oyster crown-guard Z profile (matches case flank at base, tapers neatly at crown tip)
-      const zCenter = THREE.MathUtils.lerp(-0.0008, -0.00095, u);
-      const halfThick = THREE.MathUtils.lerp(0.00205, 0.00138, Math.pow(u, 0.95)) * (u > 0.92 ? 0.84 : 1.0);
+      // Sloped Oyster crown-guard Z profile (matches case flank at base, rounds gently at tip)
+      const zCenter = THREE.MathUtils.lerp(-0.0008, -0.00090, u);
+      const tipCollapse = u > 0.88 ? Math.sqrt(Math.max(0.06, 1 - Math.pow((u - 0.88) / 0.12, 2))) : 1.0;
+      const halfThick = THREE.MathUtils.lerp(0.00205, 0.00136, Math.pow(u, 0.92)) * tipCollapse;
 
       for (let iv = 0; iv <= vSegs; iv++) {
         const theta = (iv / vSegs) * Math.PI * 2;
@@ -287,7 +297,7 @@ function buildCrownGuardsGeometry(): THREE.BufferGeometry {
       ty += positions[(tipStart + iv) * 3 + 1]!;
       tz += positions[(tipStart + iv) * 3 + 2]!;
     }
-    positions.push(tx / vSegs, ty / vSegs + side * -0.00018, tz / vSegs);
+    positions.push(tx / vSegs, ty / vSegs + side * -0.00008, tz / vSegs);
     uvs.push((tx / vSegs) * 80, (ty / vSegs) * 80);
     for (let iv = 0; iv < vSegs; iv++) {
       const a = tipStart + iv;
@@ -300,8 +310,9 @@ function buildCrownGuardsGeometry(): THREE.BufferGeometry {
     geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
     geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
     geo.setIndex(indices);
-    geo.computeVertexNormals();
-    guards.push(geo);
+    const smoothed = smoothCornerNormals(geo, 0.45);
+    geo.dispose();
+    guards.push(smoothed);
   }
 
   const merged = mergeGeometries(guards);
@@ -325,7 +336,7 @@ export function createCaseGeometries(): CaseGeometries {
     new THREE.Vector2(0.0146, -0.0025),
     new THREE.Vector2(0.0149, -0.0050),
   ];
-  const middleCase = new THREE.LatheGeometry(casePts, 224);
+  const middleCase = new THREE.LatheGeometry(casePts, 96);
   middleCase.rotateX(Math.PI / 2);
   {
     const p = middleCase.attributes.position!;
@@ -343,7 +354,7 @@ export function createCaseGeometries(): CaseGeometries {
     new THREE.Vector2(0.0205, -0.0021),
     new THREE.Vector2(0.0198, -0.0033),
   ];
-  const caseInteriorLip = new THREE.LatheGeometry(lipPts, 224);
+  const caseInteriorLip = new THREE.LatheGeometry(lipPts, 96);
   caseInteriorLip.rotateX(Math.PI / 2);
 
   // 2. Four Curved Lugs (watertight non-overlapping brushed & polished shells)
@@ -363,8 +374,8 @@ export function createCaseGeometries(): CaseGeometries {
   // 3. Sculpted Crown Guards
   const crownGuards = buildCrownGuardsGeometry();
 
-  // 4. Inner Engraved Rehaut Ring
-  const rehaut = new THREE.CylinderGeometry(0.0153, 0.01548, 0.00148, 96, 1, true);
+  // 4. Inner Engraved Rehaut Ring (aligned crisply inside bezel/crystal opening)
+  const rehaut = new THREE.CylinderGeometry(0.01532, 0.01548, 0.00142, 96, 1, true);
   rehaut.rotateX(Math.PI / 2);
   const rehautIdx = rehaut.index!;
   for (let i = 0; i < rehautIdx.count; i += 3) {
@@ -377,7 +388,7 @@ export function createCaseGeometries(): CaseGeometries {
     rehautUv.setX(i, 1 - rehautUv.getX(i));
   }
   rehaut.computeVertexNormals();
-  rehaut.translate(0, 0, 0.00222);
+  rehaut.translate(0, 0, 0.00216);
 
   // 5. Screw-Down Caseback — crisp split crease at r=0.0132 eliminates conical pole pie-wedge shading!
   const cbFlatDisc = new THREE.CircleGeometry(0.0132, 96);
