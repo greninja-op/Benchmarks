@@ -486,15 +486,19 @@ body {
   z-index: 30;
   pointer-events: auto;
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 0.24rem;
   padding: 0.30rem 0.48rem;
-  background: rgba(16, 24, 32, 0.88);
+  background: rgba(16, 24, 32, 0.90);
   color: var(--text-ivory);
   border-radius: 6px;
-  max-width: 96vw;
-  overflow-x: auto;
+  max-width: calc(100vw - 1rem);
+  width: max-content;
+}
+
+.experience-container.reduced-motion .chapter-caption:not(.caption-top-right):not(.caption-top-left) {
+  bottom: clamp(4.2rem, 8vh, 5.6rem);
 }
 
 .reduced-motion-btn {
@@ -559,9 +563,36 @@ body {
   }
 
   .chapter-caption {
-    left: 1.5rem;
-    bottom: 2rem;
-    max-width: calc(100vw - 3rem);
+    left: 1.25rem;
+    bottom: 1.5rem;
+    max-width: min(320px, calc(100vw - 2.5rem));
+  }
+
+  .experience-container.reduced-motion .chapter-caption,
+  .experience-container.reduced-motion .depth-rating-layer,
+  .experience-container.reduced-motion .finale-layer {
+    bottom: 5.8rem;
+  }
+}
+
+@media (max-height: 460px) and (orientation: landscape) {
+  .hero-title-layer {
+    top: 0.9rem;
+  }
+  .hero-wordmark {
+    font-size: clamp(1.4rem, 4vw, 2.4rem);
+  }
+  .chapter-caption {
+    bottom: 0.9rem;
+    max-width: 240px;
+  }
+  .depth-rating-layer,
+  .finale-layer {
+    right: 3.6rem;
+    max-width: 44vw;
+  }
+  .depth-specs-list {
+    display: none;
   }
 }
 

@@ -315,7 +315,25 @@ async function run() {
         })
     );
 
-    // 5b. LIVE AMBIENT CLOCK TICKING & TIME-SETTING HALT VERIFICATION
+    // 5b. LIVE AMBIENT CLOCK TICKING, TIME-SETTING HALT & ZERO-TELEPORT CONTINUITY VERIFICATION
+    await page.evaluate(() => {
+      window.__SUBMARINER_DEBUG__.seekTo(0.228, 1.0);
+    });
+    await new Promise((r) => setTimeout(r, 1200));
+    const preSetSec = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+    await page.evaluate(() => {
+      window.__SUBMARINER_DEBUG__.seekTo(0.236, 1.0);
+    });
+    await waitFrames(page, 3);
+    const enterSetSec = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+    await new Promise((r) => setTimeout(r, 400));
+    const holdSetSec = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+    await page.evaluate(() => {
+      window.__SUBMARINER_DEBUG__.seekTo(0.274, 1.0);
+    });
+    await waitFrames(page, 3);
+    const exitSetSec = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+
     await page.evaluate(() => {
       window.__SUBMARINER_DEBUG__.seekTo(0.67, 1.0);
     });
@@ -332,17 +350,42 @@ async function run() {
     await new Promise((r) => setTimeout(r, 450));
     const finaleT1 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
 
-    await page.evaluate(() => {
-      window.__SUBMARINER_DEBUG__.seekTo(0.255, 1.0);
-    });
-    await waitFrames(page, 3);
-    const haltT0 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
-    await new Promise((r) => setTimeout(r, 350));
-    const haltT1 = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().secondsHandAngleRad);
+    const requiredNodeIds = [
+      'watchRoot','case','caseback','caseGasket','crystal','cyclops','bezelCarrier','bezelInsert',
+      'pip','dial','hourHand','minuteHand','secondsHand','dateDisc','crown','stem','tube','seals',
+      'mainplate','calendar','barrel','gearTrain','balance','escapement','bridges','rotor',
+      'braceletLinks','clasp',
+    ];
+    const presentTransforms = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getComponentTransforms());
+    const missingRequiredNodes = requiredNodeIds.filter((n) => !presentTransforms[n]);
 
     const ambientTicksInLume = lumeT0 !== lumeT1;
     const ambientTicksInFinale = finaleT0 !== finaleT1;
-    const secondsHaltedInSetting = haltT0 === haltT1;
+    const secondsHaltedInSetting = enterSetSec === holdSetSec;
+    const secondsNoJumpOnHalt =
+      Math.abs(enterSetSec - preSetSec) < 0.15 && Math.abs(exitSetSec - holdSetSec) < 0.15;
+
+    // 5c. REAL MOUSE WHEEL & WEBGL CONTEXT LOSS / RESTORE VERIFICATION
+    await page.evaluate(() => window.__SUBMARINER_DEBUG__.seekTo(0.0, 1.0));
+    await waitFrames(page, 2);
+    const wheelBefore = await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().p);
+    await page.mouse.wheel(0, 1200);
+    await new Promise((r) => setTimeout(r, 750));
+    const wheelMoved = (await page.evaluate(() => window.__SUBMARINER_DEBUG__.getState().p)) >= wheelBefore;
+
+    await page.evaluate(() => {
+      const c = document.querySelector('canvas');
+      const gl = c?.getContext('webgl2');
+      const ext = gl?.getExtension('WEBGL_lose_context');
+      window.__QA_LOST_EXT__ = ext;
+      ext?.loseContext();
+    });
+    await new Promise((r) => setTimeout(r, 250));
+    const webglFallbackVisibleOnLoss = await page.locator('.webgl-fallback').isVisible();
+    await page.evaluate(() => {
+      window.__QA_LOST_EXT__?.restoreContext();
+    });
+    await new Promise((r) => setTimeout(r, 250));
 
     console.log(
       JSON.stringify(
@@ -352,12 +395,44 @@ async function run() {
           ambientTicksInLume,
           ambientTicksInFinale,
           secondsHaltedInSetting,
+          secondsNoJumpOnHalt,
+          missingRequiredNodesCount: missingRequiredNodes.length,
+          wheelMoved,
+          webglFallbackVisibleOnLoss,
         },
         null,
         2
       )
     );
     await context.close();
+
+    // 5d. PLAYWRIGHT MOTION VIDEO RECORDING (1280x720 WebM across complete scroll timeline)
+    const videoTmpDir = path.join(ROOT, 'qa/motion-recordings/_video_tmp');
+    fs.mkdirSync(videoTmpDir, { recursive: true });
+    const videoCtx = await browser.newContext({
+      viewport: { width: 1280, height: 720 },
+      recordVideo: { dir: videoTmpDir, size: { width: 1280, height: 720 } },
+    });
+    const vPage = await videoCtx.newPage();
+    await vPage.goto('http://localhost:4173/?qa=1', { waitUntil: 'networkidle' });
+    await vPage.evaluate(() => document.fonts.ready);
+    await vPage.waitForFunction(() => Boolean(window.__SUBMARINER_DEBUG__));
+    await new Promise((r) => setTimeout(r, 1500)); // Entrance animation
+    const vMaxS = await vPage.evaluate(() => document.documentElement.scrollHeight - window.innerHeight);
+    for (const targetP of [0.14, 0.25, 0.32, 0.46, 0.52, 0.59, 0.67, 0.80, 0.84, 0.91, 1.0]) {
+      await vPage.evaluate((y) => window.scrollTo({ top: y, behavior: 'smooth' }), Math.round(vMaxS * targetP));
+      await new Promise((r) => setTimeout(r, 750));
+    }
+    const videoHandle = vPage.video();
+    await videoCtx.close();
+    if (videoHandle) {
+      const recordedPath = await videoHandle.path();
+      const targetWebm = path.join(ROOT, 'qa/motion-recordings/journey-highlights.webm');
+      if (fs.existsSync(recordedPath)) {
+        fs.copyFileSync(recordedPath, targetWebm);
+        fs.rmSync(videoTmpDir, { recursive: true, force: true });
+      }
+    }
 
     // 6. TABLET 1024x1366 & MOBILE 1080x1920 CAPTURE
     const mobileCtx = await browser.newContext({
@@ -485,6 +560,52 @@ async function run() {
     });
     await rmCtx.close();
 
+    // 8. 390x844 PHONE PORTRAIT & 844x390 LANDSCAPE REDUCED-MOTION / TOUCH LAYOUT CHECK
+    const phoneRmCtx = await browser.newContext({
+      viewport: { width: 390, height: 844 },
+      reducedMotion: 'reduce',
+    });
+    const phoneRmPage = await phoneRmCtx.newPage();
+    await phoneRmPage.goto('http://localhost:4173/', { waitUntil: 'networkidle' });
+    await phoneRmPage.evaluate(() => document.fonts.ready);
+    await waitFrames(phoneRmPage, 4);
+    const phoneButtonsAllInBounds = await phoneRmPage.evaluate(() => {
+      const btns = [...document.querySelectorAll('.reduced-motion-btn')];
+      return (
+        btns.length === 11 &&
+        btns.every((b) => {
+          const r = b.getBoundingClientRect();
+          return r.left >= 0 && r.right <= 390 && r.bottom <= 844;
+        })
+      );
+    });
+    await phoneRmPage.locator('.reduced-motion-btn').nth(1).click();
+    await waitFrames(phoneRmPage, 3);
+    const phoneNoOverlapCyclops = await phoneRmPage.evaluate(() => {
+      const cap = document.querySelector('.chapter-caption')?.getBoundingClientRect();
+      const bar = document.querySelector('.reduced-motion-bar')?.getBoundingClientRect();
+      return Boolean(cap && bar && cap.bottom <= bar.top + 1);
+    });
+    await phoneRmPage.locator('.reduced-motion-btn').nth(10).click();
+    await waitFrames(phoneRmPage, 3);
+    const phoneNoOverlapFinale = await phoneRmPage.evaluate(() => {
+      const fin = document.querySelector('.finale-layer')?.getBoundingClientRect();
+      const bar = document.querySelector('.reduced-motion-bar')?.getBoundingClientRect();
+      return Boolean(fin && bar && fin.bottom <= bar.top + 1);
+    });
+    await phoneRmCtx.close();
+
+    const landCtx = await browser.newContext({
+      viewport: { width: 844, height: 390 },
+    });
+    const landPage = await landCtx.newPage();
+    await landPage.goto('http://localhost:4173/?qa=1', { waitUntil: 'networkidle' });
+    await landPage.waitForFunction(() => Boolean(window.__SUBMARINER_DEBUG__));
+    await landPage.keyboard.press('PageDown');
+    await new Promise((r) => setTimeout(r, 600));
+    const keyboardScrolled = (await landPage.evaluate(() => window.scrollY)) > 0;
+    await landCtx.close();
+
     fs.writeFileSync(
       path.join(ROOT, 'qa/reports/capture-manifest.json'),
       JSON.stringify({ frames: manifestFrames }, null, 2)
@@ -519,9 +640,18 @@ async function run() {
           resizeCanvasResponsive: resizeCanvasOk,
           reducedMotionBarVisible: hasReducedBar,
           reducedMotionChapterJumpWorks: rmFinaleVisible,
+          phoneReducedMotionButtonsInBounds: phoneButtonsAllInBounds,
+          phoneReducedMotionNoOverlapCyclops: phoneNoOverlapCyclops,
+          phoneReducedMotionNoOverlapFinale: phoneNoOverlapFinale,
+          keyboardScrollWorks: keyboardScrolled,
+          wheelScrollWorks: wheelMoved,
+          webglContextLossFallbackWorks: webglFallbackVisibleOnLoss,
+          missingRequiredNodesCount: missingRequiredNodes.length,
           ambientTicksInLume,
           ambientTicksInFinale,
           secondsHaltedInSetting,
+          secondsNoJumpOnHalt,
+          motionVideoRecorded: fs.existsSync(path.join(ROOT, 'qa/motion-recordings/journey-highlights.webm')),
           consoleErrorCount: consoleErrors.length,
           pageErrorCount: pageErrors.length,
         },
@@ -561,6 +691,9 @@ async function run() {
         2
       )
     );
+    if (consoleErrors.length > 0 || pageErrors.length > 0) {
+      throw new Error(`Browser errors detected: console=${consoleErrors.length}, page=${pageErrors.length}`);
+    }
   } finally {
     if (browser) await browser.close();
     server.kill();

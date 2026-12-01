@@ -34,13 +34,13 @@ const FRONT_ANNOTATED_NODES: ReadonlyArray<{
 }> = [
   { id: 'crystal', localOffset: [0, 0.0155, 0] },
   { id: 'bezelInsert', localOffset: [0, 0.0190, 0] },
-  { id: 'secondsHand', localOffset: [0, -0.0115, 0.019], alignBottom: true },
+  { id: 'secondsHand', localOffset: [-0.0045, -0.0045, 0.019], alignBottom: true },
   { id: 'dial', localOffset: [0, 0.0150, 0] },
   { id: 'dateDisc', localOffset: [0, -0.0135, 0], alignBottom: true },
   { id: 'mainplate', localOffset: [0, 0.0142, 0] },
   { id: 'case', localOffset: [0, 0.0215, -0.001] },
   { id: 'crown', localOffset: [0.0038, -0.001, 0], alignBottom: true },
-  { id: 'caseback', localOffset: [0, -0.0175, 0], alignBottom: true },
+  { id: 'caseback', localOffset: [0, -0.0112, -0.001], alignBottom: true },
 ];
 
 const REAR_ANNOTATED_NODES: ReadonlyArray<{
@@ -153,7 +153,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     const center = centerLinksInstRef.current;
     if (!outer || !center) return;
 
-    const hingeAngleMag = openFactor * 0.14;
+    const hingeAngleMag = openFactor * 0.092;
     braceGeo.linkTransforms.forEach((lt, idx) => {
       const hingeAngle = lt.half * hingeAngleMag;
       const pivotY = lt.half * 0.0222;
@@ -237,7 +237,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
         const dY = pBy - pAy;
         const dZ = pBz - pAz;
         const dist = Math.hypot(dY, dZ);
-        const bladeLen = 0.0095;
+        const bladeLen = 0.0074;
         const halfD = Math.min(bladeLen * 0.98, dist * 0.5);
         const h = Math.sqrt(Math.max(0, bladeLen * bladeLen - halfD * halfD));
         const uY = dY / Math.max(1e-6, dist);
@@ -549,7 +549,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
         ref={dateDiscRef}
         name="dateDisc"
         geometry={moveGeo.dateDisc}
-        material={materials.dateWheel}
+        material={[materials.dateWheel, materials.steelMovement]}
         position={WATCH_NODES_MANIFEST.dateDisc.assembledPosition}
       />
 
@@ -563,7 +563,11 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
 
       {/* DIAL & APPLIED MARKERS */}
       <group ref={dialGroupRef} name="dial" position={WATCH_NODES_MANIFEST.dial.assembledPosition}>
-        <mesh geometry={dialGeo.dialPlate} material={materials.sunrayDial} receiveShadow />
+        <mesh
+          geometry={dialGeo.dialPlate}
+          material={[materials.sunrayDial, materials.steelMovement]}
+          receiveShadow
+        />
         <mesh geometry={dialGeo.dateFrameGold} material={materials.dialApertureBevel} />
         <group name="hourMarkers" position={WATCH_NODES_MANIFEST.hourMarkers.assembledPosition}>
           <mesh geometry={dialGeo.markerGoldSurrounds} material={materials.yellowGoldPolished} />

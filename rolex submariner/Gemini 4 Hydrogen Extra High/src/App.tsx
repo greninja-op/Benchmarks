@@ -242,6 +242,8 @@ export function App() {
             window.scrollTo(0, p * maxScroll);
           }
           syncImmediate();
+        } else {
+          invalidateRef.current?.();
         }
       },
       setEntrance: (e: number) => {
@@ -334,25 +336,6 @@ export function App() {
     return window.innerWidth < 768 ? [1, 1.5] : [1, 2];
   }, []);
 
-  if (!webglAvailable || contextLost) {
-    return (
-      <main className="webgl-fallback">
-        <div className="webgl-fallback-card">
-          <p className="hero-eyebrow">Oyster Perpetual · Ref. 126613LB</p>
-          <h1>SUBMARINER</h1>
-          <p>
-            Interactive 3D rendering requires WebGL2 hardware acceleration. Your browser
-            reported WebGL2 unavailable or interrupted.
-          </p>
-          <p>
-            41 mm Oystersteel &amp; 18 ct Yellow Gold · Blue Cerachrom Bezel · Calibre 3235
-            (70 h reserve) · Waterproof to 300 m / 1,000 ft.
-          </p>
-        </div>
-      </main>
-    );
-  }
-
   const canvasStage = useMemo(
     () => (
       <div className="canvas-stage">
@@ -395,6 +378,25 @@ export function App() {
     ),
     [dprRange, handleHudTick, qaFrozen]
   );
+
+  if (!webglAvailable || contextLost) {
+    return (
+      <main className="webgl-fallback">
+        <div className="webgl-fallback-card">
+          <p className="hero-eyebrow">Oyster Perpetual · Ref. 126613LB</p>
+          <h1>SUBMARINER</h1>
+          <p>
+            Interactive 3D rendering requires WebGL2 hardware acceleration. Your browser
+            reported WebGL2 unavailable or interrupted.
+          </p>
+          <p>
+            41 mm Oystersteel &amp; 18 ct Yellow Gold · Blue Cerachrom Bezel · Calibre 3235
+            (70 h reserve) · Waterproof to 300 m / 1,000 ft.
+          </p>
+        </div>
+      </main>
+    );
+  }
 
   return (
     <div

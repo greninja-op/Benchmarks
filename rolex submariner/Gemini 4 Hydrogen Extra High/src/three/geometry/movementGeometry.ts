@@ -111,18 +111,51 @@ export function createMovementGeometries(): MovementGeometries {
   const ddHole = new THREE.Path();
   ddHole.absarc(0, 0, 0.0080, 0, Math.PI * 2, true);
   ddShape.holes.push(ddHole);
-  const dateDisc = new THREE.ExtrudeGeometry(ddShape, {
+  const ddRaw = new THREE.ExtrudeGeometry(ddShape, {
     depth: 0.00024,
     bevelEnabled: false,
     curveSegments: 72,
   });
-  const dPos = dateDisc.attributes.position!;
-  const dUv = dateDisc.attributes.uv!;
+  const dPosRaw = ddRaw.attributes.position!;
+  const dUvRaw = ddRaw.attributes.uv!;
   const uvScale = 0.485 / 0.0135;
-  for (let i = 0; i < dPos.count; i++) {
-    dUv.setXY(i, 0.5 + dPos.getX(i) * uvScale, 0.5 + dPos.getY(i) * uvScale);
+  for (let i = 0; i < dPosRaw.count; i++) {
+    dUvRaw.setXY(i, 0.5 + dPosRaw.getX(i) * uvScale, 0.5 + dPosRaw.getY(i) * uvScale);
   }
-  dUv.needsUpdate = true;
+  dUvRaw.needsUpdate = true;
+
+  // Separate front printed calendar face (group 0) from brushed metal rear face/edge (group 1)
+  const ddNonIdx = ddRaw.index ? ddRaw.toNonIndexed() : ddRaw;
+  ddNonIdx.computeVertexNormals();
+  const ddp = ddNonIdx.attributes.position!;
+  const ddn = ddNonIdx.attributes.normal!;
+  const ddu = ddNonIdx.attributes.uv!;
+  const dfP: number[] = [];
+  const dfN: number[] = [];
+  const dfU: number[] = [];
+  const dbP: number[] = [];
+  const dbN: number[] = [];
+  const dbU: number[] = [];
+  for (let i = 0; i < ddp.count; i += 3) {
+    const nz = (ddn.getZ(i) + ddn.getZ(i + 1) + ddn.getZ(i + 2)) / 3;
+    const dstP = nz > 0.5 ? dfP : dbP;
+    const dstN = nz > 0.5 ? dfN : dbN;
+    const dstU = nz > 0.5 ? dfU : dbU;
+    for (let k = 0; k < 3; k++) {
+      dstP.push(ddp.getX(i + k), ddp.getY(i + k), ddp.getZ(i + k));
+      dstN.push(ddn.getX(i + k), ddn.getY(i + k), ddn.getZ(i + k));
+      dstU.push(ddu.getX(i + k), ddu.getY(i + k));
+    }
+  }
+  const dateDisc = new THREE.BufferGeometry();
+  dateDisc.setAttribute('position', new THREE.Float32BufferAttribute([...dfP, ...dbP], 3));
+  dateDisc.setAttribute('normal', new THREE.Float32BufferAttribute([...dfN, ...dbN], 3));
+  dateDisc.setAttribute('uv', new THREE.Float32BufferAttribute([...dfU, ...dbU], 2));
+  dateDisc.addGroup(0, dfP.length / 3, 0);
+  dateDisc.addGroup(dfP.length / 3, dbP.length / 3, 1);
+  dateDisc.computeBoundingSphere();
+  ddRaw.dispose();
+  if (ddNonIdx !== ddRaw) ddNonIdx.dispose();
 
   // 2. Dial Retaining Ring
   const retShape = new THREE.Shape();

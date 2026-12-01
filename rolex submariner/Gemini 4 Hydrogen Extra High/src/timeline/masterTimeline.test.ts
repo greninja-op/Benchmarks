@@ -192,4 +192,38 @@ describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () 
     expect(evaluateTimeline(0.49, 0, 1).annotationsOpacity).toBe(0);
     expect(evaluateTimeline(0.525, 0, 1).annotationsOpacity).toBeGreaterThan(0.95);
   });
+
+  it('Halts seconds smoothly at the active clock reading without teleporting backward/forward', () => {
+    const tBefore = 15.375;
+    const pre = evaluateTimeline(0.231, tBefore, 1, 16 / 9, tBefore);
+    const entered = evaluateTimeline(0.232, tBefore, 1, 16 / 9, tBefore);
+    const held = evaluateTimeline(0.255, tBefore + 8.0, 1, 16 / 9, tBefore);
+    const exited = evaluateTimeline(0.269, tBefore, 1, 16 / 9, tBefore);
+
+    expect(pre.secondsHalted).toBe(false);
+    expect(entered.secondsHalted).toBe(true);
+    expect(entered.secondsHandAngleRad).toBeCloseTo(pre.secondsHandAngleRad, 10);
+    expect(held.secondsHandAngleRad).toBeCloseTo(pre.secondsHandAngleRad, 10);
+    expect(exited.secondsHalted).toBe(false);
+    expect(exited.secondsHandAngleRad).toBeCloseTo(pre.secondsHandAngleRad, 10);
+  });
+
+  it('Contains all 28 required PDF page 16 model nodes and normalized quaternions across 0..1', () => {
+    const required = [
+      'watchRoot','case','caseback','caseGasket','crystal','cyclops','bezelCarrier','bezelInsert',
+      'pip','dial','hourHand','minuteHand','secondsHand','dateDisc','crown','stem','tube','seals',
+      'mainplate','calendar','barrel','gearTrain','balance','escapement','bridges','rotor',
+      'braceletLinks','clasp',
+    ] as const;
+    for (const id of required) {
+      expect(WATCH_NODES_MANIFEST[id]).toBeDefined();
+    }
+    for (let i = 0; i <= 100; i++) {
+      const ev = evaluateTimeline(i / 100, 1.25, 1, 16 / 9);
+      const qNorm = Math.hypot(...ev.watchQuaternion);
+      expect(qNorm).toBeCloseTo(1, 5);
+      expect(Number.isFinite(ev.cameraFov)).toBe(true);
+      expect(Number.isFinite(ev.exposure)).toBe(true);
+    }
+  });
 });

@@ -86,20 +86,60 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   roundedRectPath(dateHole, 0.0102, 0, 0.00295, 0.00168, 0.00018, true);
   dialShape.holes.push(dateHole);
 
-  const dialPlate = new THREE.ExtrudeGeometry(dialShape, {
+  const dialPlateRaw = new THREE.ExtrudeGeometry(dialShape, {
     depth: 0.00050,
     bevelEnabled: false,
     curveSegments: 72,
   });
-  const dPos = dialPlate.attributes.position!;
-  const dUv = dialPlate.attributes.uv!;
+  const dPosRaw = dialPlateRaw.attributes.position!;
+  const dUvRaw = dialPlateRaw.attributes.uv!;
   const uvScale = 0.48 / dialR;
-  for (let i = 0; i < dPos.count; i++) {
-    const x = dPos.getX(i);
-    const y = dPos.getY(i);
-    dUv.setXY(i, 0.5 + x * uvScale, 0.5 + y * uvScale);
+  for (let i = 0; i < dPosRaw.count; i++) {
+    const x = dPosRaw.getX(i);
+    const y = dPosRaw.getY(i);
+    dUvRaw.setXY(i, 0.5 + x * uvScale, 0.5 + y * uvScale);
   }
-  dUv.needsUpdate = true;
+  dUvRaw.needsUpdate = true;
+
+  // Separate front face (group 0: sunray dial) from side/rear metal backing (group 1: brushed rhodium/steel)
+  const dialNonIdx = dialPlateRaw.index ? dialPlateRaw.toNonIndexed() : dialPlateRaw;
+  dialNonIdx.computeVertexNormals();
+  const dpAttr = dialNonIdx.attributes.position!;
+  const dnAttr = dialNonIdx.attributes.normal!;
+  const duAttr = dialNonIdx.attributes.uv!;
+  const frontIndices: number[] = [];
+  const backIndices: number[] = [];
+  const vCount = dpAttr.count;
+  const fPos: number[] = [];
+  const fNorm: number[] = [];
+  const fUv: number[] = [];
+  const bPos: number[] = [];
+  const bNorm: number[] = [];
+  const bUv: number[] = [];
+  for (let i = 0; i < vCount; i += 3) {
+    const nz = (dnAttr.getZ(i) + dnAttr.getZ(i + 1) + dnAttr.getZ(i + 2)) / 3;
+    const dstP = nz > 0.5 ? fPos : bPos;
+    const dstN = nz > 0.5 ? fNorm : bNorm;
+    const dstU = nz > 0.5 ? fUv : bUv;
+    for (let k = 0; k < 3; k++) {
+      dstP.push(dpAttr.getX(i + k), dpAttr.getY(i + k), dpAttr.getZ(i + k));
+      dstN.push(dnAttr.getX(i + k), dnAttr.getY(i + k), dnAttr.getZ(i + k));
+      dstU.push(duAttr.getX(i + k), duAttr.getY(i + k));
+    }
+  }
+  void frontIndices;
+  void backIndices;
+  const frontCount = fPos.length / 3;
+  const backCount = bPos.length / 3;
+  const dialPlate = new THREE.BufferGeometry();
+  dialPlate.setAttribute('position', new THREE.Float32BufferAttribute([...fPos, ...bPos], 3));
+  dialPlate.setAttribute('normal', new THREE.Float32BufferAttribute([...fNorm, ...bNorm], 3));
+  dialPlate.setAttribute('uv', new THREE.Float32BufferAttribute([...fUv, ...bUv], 2));
+  dialPlate.addGroup(0, frontCount, 0);
+  dialPlate.addGroup(frontCount, backCount, 1);
+  dialPlate.computeBoundingSphere();
+  dialPlateRaw.dispose();
+  if (dialNonIdx !== dialPlateRaw) dialNonIdx.dispose();
 
   // Recessed stepped beveled inner aperture around 3 o'clock date window (authentic dark royal chamfered well)
   const dfOuter = new THREE.Shape();

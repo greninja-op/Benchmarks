@@ -102,12 +102,13 @@ if (uWaterActive > 0.5) {
   float surfY = watchWaveHeight(vWatchWorldPos.xz);
   if (vWatchWorldPos.y < surfY) {
     float subDepth = clamp((surfY - vWatchWorldPos.y) * 7.5, 0.0, 1.0);
-    float upFacing = clamp(dot(normalize(vWatchWorldNormal), vec3(0.0, 0.82, 0.56)), 0.0, 1.0);
-    float cVal = causticNetwork(vWatchWorldPos.xz + vWatchWorldPos.y * 0.24, uTime);
-    vec3 absTint = mix(vec3(0.84, 0.94, 1.0), vec3(0.32, 0.68, 0.94), subDepth * 0.62 * max(uUnderwaterTint, 0.55));
+    float upFacing = clamp(dot(normalize(vWatchWorldNormal), vec3(0.0, 0.72, 0.69)), 0.0, 1.0);
+    vec2 cProj = vWatchWorldPos.xz * 0.75 + vec2(vWatchWorldPos.x * 0.34, vWatchWorldPos.y * 0.22);
+    float cVal = causticNetwork(cProj, uTime);
+    vec3 absTint = mix(vec3(0.84, 0.94, 1.0), vec3(0.34, 0.70, 0.95), subDepth * 0.56 * max(uUnderwaterTint, 0.55));
     outgoingLight *= absTint;
-    float cRibbon = pow(smoothstep(0.38, 0.94, cVal), 1.65);
-    outgoingLight += vec3(0.24, 0.74, 0.98) * cRibbon * (0.16 + 0.65 * upFacing) * uCausticIntensity * uCausticMaterialGain;
+    float cRibbon = pow(smoothstep(0.42, 0.95, cVal), 1.8);
+    outgoingLight += vec3(0.24, 0.74, 0.98) * cRibbon * (0.12 + 0.58 * upFacing) * uCausticIntensity * uCausticMaterialGain;
     float meniscus = exp(-abs(vWatchWorldPos.y - surfY) * 650.0);
     outgoingLight += vec3(0.76, 0.95, 1.0) * meniscus * 0.42;
   }
@@ -237,10 +238,10 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     bumpScale: 0.00024,
     metalness: 1.0, // modulated by metalnessMap (0.0 ceramic, 1.0 gold marks)
     roughness: 1.0, // modulated by roughnessMap (~0.025 ceramic, ~0.16 gold)
-    clearcoat: 1.0,
-    clearcoatRoughness: 0.012,
-    reflectivity: 0.96,
-    envMapIntensity: 1.08,
+    clearcoat: 0.50,
+    clearcoatRoughness: 0.022,
+    reflectivity: 0.65,
+    envMapIntensity: 0.88,
   });
 
   // 6. Royal Blue Sunray Dial (analytical radial micro-grain + anisotropic butterfly sheen)
@@ -249,11 +250,11 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     roughnessMap: dialTex.roughnessMap,
     bumpMap: dialTex.bumpMap,
     bumpScale: 0.000046,
-    metalness: 0.52,
-    roughness: 0.26,
-    clearcoat: 0.08,
+    metalness: 0.54,
+    roughness: 0.25,
+    clearcoat: 0.06,
     clearcoatRoughness: 0.04,
-    envMapIntensity: 0.54,
+    envMapIntensity: 0.52,
   });
 
   // 6b. Dedicated Stepped Date Aperture Well (clean deep glossy royal cobalt — never samples bezel texture!)
@@ -282,19 +283,20 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     transmission: 0.996,
     ior: 1.76,
     thickness: 0.0008,
-    reflectivity: 0.92,
-    specularIntensity: 0.26,
-    clearcoat: 0.35,
-    clearcoatRoughness: 0.01,
+    reflectivity: 0.26,
+    specularIntensity: 0.09,
+    clearcoat: 0.06,
+    clearcoatRoughness: 0.015,
     attenuationColor: new THREE.Color('#f4f9ff'),
     attenuationDistance: 1.5,
-    envMapIntensity: 0.85,
+    envMapIntensity: 0.42,
     depthWrite: false,
   });
 
-  sapphire.customProgramCacheKey = () => 'submariner-sapphire-snell-v6';
+  sapphire.customProgramCacheKey = () => 'submariner-sapphire-snell-v7';
   sapphire.onBeforeCompile = (shader) => {
     shader.uniforms.uCrystalRimBoost = sharedUniforms.uCrystalRimBoost;
+    shader.uniforms.uDialSheen = sharedUniforms.uDialSheen;
     shader.vertexShader = shader.vertexShader
       .replace(
         '#include <common>',
@@ -321,14 +323,14 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     shader.fragmentShader = shader.fragmentShader
       .replace(
         '#include <common>',
-        `#include <common>\nuniform float uCrystalRimBoost;\nvarying vec3 vSapphireLocalPos;\nvarying vec3 vSapphireCamLocal;`
+        `#include <common>\nuniform float uCrystalRimBoost;\nuniform float uDialSheen;\nvarying vec3 vSapphireLocalPos;\nvarying vec3 vSapphireCamLocal;`
       )
       .replace('#include <transmission_pars_fragment>', patchedCrystalPars)
       .replace(
         '#include <opaque_fragment>',
         /* glsl */ `
         float rNorm = clamp(length(vSapphireLocalPos.xy) / 0.01556, 0.0, 1.0);
-        float bevelBand = smoothstep(0.88, 0.995, rNorm);
+        float bevelBand = smoothstep(0.90, 0.995, rNorm);
         float innerRim = smoothstep(0.945, 0.992, rNorm);
         float ndv = clamp(abs(dot(normal, normalize(vViewPosition))), 0.0, 1.0);
         float fresRim = pow(1.0 - ndv, 2.2);
@@ -340,8 +342,9 @@ export function createWatchMaterials(): WatchMaterialLibrary {
           float rimAlpha = clamp((bevelBand * 0.88 + fresRim * 0.38 + 0.12) * uCrystalRimBoost, 0.0, 0.94);
           outgoingLight = mix(outgoingLight, glassCol, rimAlpha);
         } else {
-          // Subtle crisp AR-coated sapphire edge bevel reflection when assembled
-          outgoingLight += vec3(0.76, 0.90, 1.0) * bevelBand * (0.22 + fresRim * 0.34);
+          // Studio-modulated AR sapphire edge bevel glint (drops cleanly to 0 in Chromalight darkness!)
+          float litMask = smoothstep(0.04, 0.35, uDialSheen);
+          outgoingLight += vec3(0.72, 0.88, 1.0) * bevelBand * (0.16 + fresRim * 0.28) * litMask;
         }
         #include <opaque_fragment>
         `
@@ -356,18 +359,19 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     transmission: 0.996,
     ior: 1.76,
     thickness: 0.0010,
-    specularIntensity: 0.78,
-    clearcoat: 0.75,
-    clearcoatRoughness: 0.010,
+    specularIntensity: 0.42,
+    clearcoat: 0.36,
+    clearcoatRoughness: 0.012,
     attenuationColor: new THREE.Color('#eef7ff'),
     attenuationDistance: 0.90,
-    envMapIntensity: 0.92,
+    envMapIntensity: 0.58,
     depthWrite: false,
   });
 
-  sapphireCyclops.customProgramCacheKey = () => 'submariner-cyclops-snell-v12';
+  sapphireCyclops.customProgramCacheKey = () => 'submariner-cyclops-snell-v13';
   sapphireCyclops.onBeforeCompile = (shader) => {
     shader.uniforms.uCrystalRimBoost = sharedUniforms.uCrystalRimBoost;
+    shader.uniforms.uDialSheen = sharedUniforms.uDialSheen;
     shader.vertexShader = shader.vertexShader
       .replace(
         '#include <common>',
@@ -383,17 +387,17 @@ export function createWatchMaterials(): WatchMaterialLibrary {
       // Continuous Snell-law refraction aligned seamlessly with the underlying sapphire crystal (IOR 1.76).
       vec3 viewLocal = normalize(vCycCamLocal - vCycLocalPos);
       float radialNorm = length(vec2(vCycLocalPos.x / 0.002875, vCycLocalPos.y / 0.002125));
-      float bevelZone = smoothstep(0.78, 0.99, radialNorm);
+      float bevelZone = smoothstep(0.84, 0.99, radialNorm);
       float assembledMask = 1.0 - smoothstep(0.05, 0.35, uCrystalRimBoost);
       vec3 domeNorm = normalize(vec3(vCycLocalPos.x * 162.0, vCycLocalPos.y * 162.0, 1.0));
-      vec3 effNorm = normalize(mix(domeNorm, normalize(vCycLocalNormal), bevelZone * 0.38));
+      vec3 effNorm = normalize(mix(domeNorm, normalize(vCycLocalNormal), bevelZone * 0.25));
       vec3 refrLocal = refract(-viewLocal, effNorm, 1.0 / ior);
       if (length(refrLocal) < 0.01) refrLocal = -viewLocal;
       float viewAlignment = clamp(abs(viewLocal.z), 0.0, 1.0);
       float dzPath = 0.00210 * assembledMask;
-      vec2 snellShift = (refrLocal.xy / max(0.34, abs(refrLocal.z))) * dzPath;
-      float centerWeight = pow(clamp(1.0 - radialNorm, 0.0, 1.0), 0.88) * assembledMask;
-      float magFactor = mix(1.0, 0.43, centerWeight * smoothstep(0.32, 0.86, viewAlignment));
+      vec2 snellShift = (refrLocal.xy / max(0.38, abs(refrLocal.z))) * dzPath;
+      float centerWeight = pow(clamp(1.0 - radialNorm * 0.94, 0.0, 1.0), 0.72) * assembledMask;
+      float magFactor = mix(1.0, 0.43, centerWeight * smoothstep(0.34, 0.86, viewAlignment));
       vec3 localExit = vec3(
         vCycLocalPos.x * magFactor + snellShift.x,
         vCycLocalPos.y * magFactor + snellShift.y,
@@ -406,21 +410,21 @@ export function createWatchMaterials(): WatchMaterialLibrary {
     shader.fragmentShader = shader.fragmentShader
       .replace(
         '#include <common>',
-        `#include <common>\nuniform float uCrystalRimBoost;\nvarying vec3 vCycLocalPos;\nvarying vec3 vCycLocalNormal;\nvarying vec3 vCycCamLocal;`
+        `#include <common>\nuniform float uCrystalRimBoost;\nuniform float uDialSheen;\nvarying vec3 vCycLocalPos;\nvarying vec3 vCycLocalNormal;\nvarying vec3 vCycCamLocal;`
       )
       .replace('#include <transmission_pars_fragment>', patchedTransmissionPars)
       .replace(
         '#include <opaque_fragment>',
         /* glsl */ `
         float rEdge = length(vec2(vCycLocalPos.x / 0.002875, vCycLocalPos.y / 0.002125));
-        float cycBevel = smoothstep(0.76, 0.98, rEdge);
+        float cycBevel = smoothstep(0.82, 0.98, rEdge);
         float ndvCyc = clamp(abs(dot(normalize(vCycLocalNormal), normalize(vCycCamLocal - vCycLocalPos))), 0.0, 1.0);
-        float rimGlint = pow(1.0 - ndvCyc, 1.8) * cycBevel;
+        float rimGlint = pow(1.0 - ndvCyc, 2.0) * cycBevel;
         if (uCrystalRimBoost > 0.01) {
           outgoingLight = mix(outgoingLight, vec3(0.22, 0.36, 0.52), cycBevel * 0.72 * uCrystalRimBoost);
         } else {
-          // Crisp jewel-cut sapphire Cyclops bevel specular highlight
-          outgoingLight += vec3(0.64, 0.84, 1.0) * (rimGlint * 0.72 + cycBevel * 0.16);
+          float litMaskCyc = smoothstep(0.04, 0.35, uDialSheen);
+          outgoingLight += vec3(0.64, 0.84, 1.0) * (rimGlint * 0.55 + cycBevel * 0.08) * litMaskCyc;
         }
         #include <opaque_fragment>
         `

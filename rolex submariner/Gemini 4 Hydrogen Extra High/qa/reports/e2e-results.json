@@ -6,9 +6,18 @@
   "resizeCanvasResponsive": true,
   "reducedMotionBarVisible": true,
   "reducedMotionChapterJumpWorks": true,
+  "phoneReducedMotionButtonsInBounds": true,
+  "phoneReducedMotionNoOverlapCyclops": true,
+  "phoneReducedMotionNoOverlapFinale": true,
+  "keyboardScrollWorks": true,
+  "wheelScrollWorks": true,
+  "webglContextLossFallbackWorks": true,
+  "missingRequiredNodesCount": 0,
   "ambientTicksInLume": true,
   "ambientTicksInFinale": true,
   "secondsHaltedInSetting": true,
+  "secondsNoJumpOnHalt": true,
+  "motionVideoRecorded": true,
   "consoleErrorCount": 0,
   "pageErrorCount": 0
 }

@@ -287,14 +287,14 @@ export function createBraceletGeometries(): BraceletGeometries {
   claspGoldStrip.dispose();
   claspCrest.dispose();
 
-  // 5. Folding Oysterlock Deployant Blade (0.0095 m exact hinge-to-hinge span bridging opened clasp seamlessly)
-  const bladeBody = roundedLinkBlock(0.0118, 0.0095, 0.0011, 0.00006);
-  bladeBody.translate(0, 0.00475, 0);
-  const hingePinA = new THREE.CylinderGeometry(0.00058, 0.00058, 0.0136, 12);
+  // 5. Folding Oysterlock Deployant Blade (0.0074 m exact hinge-to-hinge span bridging opened clasp seamlessly)
+  const bladeBody = roundedLinkBlock(0.0114, 0.0074, 0.0010, 0.00005);
+  bladeBody.translate(0, 0.0037, 0);
+  const hingePinA = new THREE.CylinderGeometry(0.00052, 0.00052, 0.0130, 12);
   hingePinA.rotateZ(Math.PI / 2);
-  const hingePinB = new THREE.CylinderGeometry(0.00058, 0.00058, 0.0136, 12);
+  const hingePinB = new THREE.CylinderGeometry(0.00052, 0.00052, 0.0130, 12);
   hingePinB.rotateZ(Math.PI / 2);
-  hingePinB.translate(0, 0.0095, 0);
+  hingePinB.translate(0, 0.0074, 0);
   const deployantBladeUnit = mergeList([bladeBody, hingePinA, hingePinB]);
   bladeBody.dispose();
   hingePinA.dispose();

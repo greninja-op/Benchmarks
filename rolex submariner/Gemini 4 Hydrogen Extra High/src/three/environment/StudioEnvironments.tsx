@@ -116,24 +116,28 @@ varying vec3 vLocalDir;
 void main() {
   vec3 d = normalize(vLocalDir);
 
-  // Deep studio negative-fill gradient (rich dark obsidian-navy base prevents pastel/milky washout on blue dial & ceramic)
-  vec3 col = mix(vec3(0.022, 0.032, 0.052), vec3(0.085, 0.115, 0.165), smoothstep(-0.35, 0.85, d.y));
+  // Deep studio negative-fill gradient (sculpts contrast without turning silver rhodium & steel into dark charcoal)
+  vec3 col = mix(vec3(0.055, 0.075, 0.110), vec3(0.165, 0.205, 0.265), smoothstep(-0.40, 0.85, d.y));
 
   // Crisp horizon dark flag band (sculpts vertical brushed steel lugs & bracelet links with dark silver contrast)
-  float horizonDark = exp(-pow((d.y + 0.03) * 5.4, 2.0));
-  col = mix(col, vec3(0.010, 0.016, 0.028), horizonDark * 0.78);
+  float horizonDark = exp(-pow((d.y + 0.03) * 5.8, 2.0));
+  col = mix(col, vec3(0.018, 0.026, 0.042), horizonDark * 0.68);
 
   // Side architectural gobos (sharpen lug chamfers & bracelet shoulders)
   float sideFlag = exp(-pow((abs(d.x) - 0.72) * 6.0, 2.0)) * smoothstep(-0.4, 0.65, d.y);
-  col = mix(col, vec3(0.014, 0.022, 0.036), sideFlag * 0.72);
+  col = mix(col, vec3(0.022, 0.032, 0.050), sideFlag * 0.64);
+
+  // Broad soft studio front bounce (keeps rear Côtes de Genève rotor, bridges & caseback crisp bright rhodium silver)
+  float frontBounce = pow(max(0.0001, dot(d, normalize(vec3(0.0, 0.24, 0.97)))), 2.2);
+  col += vec3(0.24, 0.28, 0.34) * frontBounce;
 
   // Sharp narrow overhead softbox strip (clean crisp specular ribbon across curved bezel & crystal edge, NOT full-sky haze)
   float topRibbon = exp(-pow(d.z * 3.8, 2.0)) * smoothstep(0.62, 0.95, d.y);
-  col += vec3(1.18, 1.24, 1.32) * topRibbon * 0.92;
+  col += vec3(1.12, 1.18, 1.26) * topRibbon * 0.88;
 
   // Focused front-upper key diffuser (lights crown face warm 18ct gold & crisp front bevels without washing dial blue)
   float frontDiff = pow(max(0.0001, dot(d, normalize(vec3(0.14, 0.34, 0.93)))), 11.0);
-  col += vec3(1.15, 1.02, 0.80) * frontDiff * 1.10;
+  col += vec3(1.10, 0.98, 0.76) * frontDiff * 1.04;
 
   // Bright rear-centered studio fill (lights Calibre 3235 rhodium bridges & rotor crisp silver in Phase 05-06)
   float rearDiff = pow(max(0.0001, dot(d, normalize(vec3(-0.08, 0.22, -0.97)))), 4.2);
@@ -174,7 +178,9 @@ varying vec2 vUv;
 void main() {
   if (uOpacity <= 0.005) discard;
   vec2 p = (vUv - 0.5) * 4.2;
-  float radial = 1.0 - smoothstep(0.38, 0.96, length(p));
+  float rDist = length(p);
+  float causticFade = 1.0 - smoothstep(0.24, 0.72, rDist);
+  float edgeFade = 1.0 - smoothstep(0.56, 1.05, rDist);
   vec2 cUv1 = p * 3.4 + vec2(uTime * 0.015, -uTime * 0.010);
   vec2 cUv2 = p * 5.2 - vec2(uTime * 0.012, uTime * 0.014);
   float cA = texture2D(uCausticMap, cUv1).r;
@@ -182,9 +188,11 @@ void main() {
   float pat = pow(clamp(cA * 0.62 + cB * 0.48, 0.0, 1.0), 1.45);
   // Subtle contact shadow directly beneath horizontal watch case & bracelet
   float contactShadow = 1.0 - smoothstep(0.02, 0.16, length(p * vec2(0.85, 2.1)));
-  vec3 studioFloor = mix(vec3(0.84, 0.90, 0.96), vec3(1.06, 1.08, 1.10), pat);
+  vec3 studioFloor = mix(vec3(0.84, 0.90, 0.96), vec3(1.04, 1.06, 1.08), pat * causticFade);
   studioFloor = mix(studioFloor, vec3(0.46, 0.54, 0.64), contactShadow * 0.52);
-  gl_FragColor = vec4(studioFloor, radial * uOpacity);
+  // Full 1.0 opacity over inner watch footprint prevents submerged bracelet HDR highlights bleeding through on 9:16 portrait
+  float floorAlpha = edgeFade * smoothstep(0.01, 0.12, uOpacity);
+  gl_FragColor = vec4(studioFloor, floorAlpha);
   #include <colorspace_fragment>
 }
 `;

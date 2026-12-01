@@ -1,9 +1,9 @@
 {
   "desktopSweep": {
     "samples": 59,
-    "avgFrameMs": 69.21,
-    "maxFrameMs": 1456,
-    "estimatedFps": 14.4,
+    "avgFrameMs": 61.49,
+    "maxFrameMs": 1224.2,
+    "estimatedFps": 16.3,
     "reverseConsistencyCheck": true
   },
   "reducedMotionBarVisible": true,

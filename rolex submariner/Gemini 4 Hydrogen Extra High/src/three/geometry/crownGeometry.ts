@@ -151,8 +151,9 @@ export function createCrownGeometries(): CrownGeometries {
 
   // 3. Precision CNC Helical-Threaded Steel Crown Tube (exposed during unscrewing & pull)
   const tubeParts: THREE.BufferGeometry[] = [];
-  const tubeCore = new THREE.CylinderGeometry(0.00168, 0.00168, 0.0046, 40);
+  const tubeCore = new THREE.CylinderGeometry(0.00168, 0.00168, 0.0052, 40);
   tubeCore.rotateZ(-Math.PI / 2);
+  tubeCore.translate(0.0003, 0, 0);
   tubeParts.push(tubeCore);
   const collar = new THREE.CylinderGeometry(0.00195, 0.00208, 0.00078, 40);
   collar.rotateZ(-Math.PI / 2);
@@ -160,38 +161,39 @@ export function createCrownGeometries(): CrownGeometries {
   tubeParts.push(collar);
 
   const helixPts: THREE.Vector3[] = [];
-  const helixTurns = 6.5;
-  const helixSteps = 160;
+  const helixTurns = 8.5;
+  const helixSteps = 210;
   for (let i = 0; i <= helixSteps; i++) {
     const f = i / helixSteps;
-    const x = THREE.MathUtils.lerp(-0.00118, 0.00145, f);
+    const x = THREE.MathUtils.lerp(-0.00110, 0.00265, f);
     const ang = f * helixTurns * Math.PI * 2;
-    const r = 0.00171;
+    const r = 0.00173;
     helixPts.push(new THREE.Vector3(x, Math.cos(ang) * r, Math.sin(ang) * r));
   }
   const helixCurve = new THREE.CatmullRomCurve3(helixPts);
-  const helixThread = new THREE.TubeGeometry(helixCurve, 150, 0.000058, 8, false);
+  const helixThread = new THREE.TubeGeometry(helixCurve, 190, 0.000072, 8, false);
   tubeParts.push(helixThread);
 
   const tubeThreaded = mergeList(tubeParts);
   tubeParts.forEach((g) => g.dispose());
 
-  // 4. Winding Stem (machined stepped steel arbor extending into movement)
+  // 4. Winding Stem (machined stepped steel arbor extending into movement & pulled crown)
   const stemPts: THREE.Vector2[] = [
     new THREE.Vector2(0.00042, -0.0075),
     new THREE.Vector2(0.00042, -0.0025),
     new THREE.Vector2(0.00065, -0.0023),
-    new THREE.Vector2(0.00065, 0.0020),
-    new THREE.Vector2(0.00052, 0.0022),
-    new THREE.Vector2(0.00052, 0.0078),
+    new THREE.Vector2(0.00065, 0.0032),
+    new THREE.Vector2(0.00052, 0.0034),
+    new THREE.Vector2(0.00052, 0.0094),
   ];
   const stem = new THREE.LatheGeometry(stemPts, 24);
   stem.rotateZ(-Math.PI / 2);
 
-  // 5. Three Seated Triplock Viton O-Ring Seals along tube/stem
+  // 5. Three Slim Triplock Viton O-Ring Seals recessed cleanly along tube/stem (never burying helical threads)
   const sealParts: THREE.BufferGeometry[] = [];
-  [-0.0008, 0.0003, 0.0013].forEach((sx) => {
-    const oRing = new THREE.TorusGeometry(0.00178, 0.00011, 14, 36);
+  [-0.0014, 0.0002, 0.0020].forEach((sx, idx) => {
+    const rad = idx === 2 ? 0.00158 : 0.00172;
+    const oRing = new THREE.TorusGeometry(rad, 0.000068, 12, 36);
     oRing.rotateY(Math.PI / 2);
     oRing.translate(sx, 0, 0);
     sealParts.push(oRing);

@@ -39,18 +39,19 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
   onHudTick,
 }) => {
   const { camera, scene, size, gl, invalidate } = useThree();
-  const elapsedClockRef = useRef<number>(0);
+  const timekeepingClockRef = useRef<number>(0);
   const waterClockRef = useRef<number>(0);
   const hideParticlesRef = useRef<boolean>(false);
   const watchHolderRef = useRef<THREE.Group>(null);
   const bloomRef = useRef<{ intensity: number } | null>(null);
   const lastHudSigRef = useRef<string>('');
   const lastHudSyncRef = useRef<number>(0);
+  const lastTransScaleRef = useRef<number>(1.0);
+  const framePerfRef = useRef<{ accumMs: number; count: number }>({ accumMs: 0, count: 0 });
 
   useEffect(() => {
     gl.toneMapping = THREE.ACESFilmicToneMapping;
     gl.toneMappingExposure = 1.04;
-    // Full native transmission resolution preserves razor-sharp dial text & Cyclops numerals through sapphire IOR 1.76
     (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale = 1.0;
   }, [gl]);
 
@@ -68,27 +69,57 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
   useFrame((_, delta) => {
     const ctrl = controlRef.current;
     const clampedDelta = Math.min(delta, 0.05);
+    const isTimeSetting = ctrl.progress >= 0.232 && ctrl.progress <= 0.268;
 
     if (ctrl.deterministicClock !== null) {
-      elapsedClockRef.current = ctrl.deterministicClock;
+      timekeepingClockRef.current = ctrl.deterministicClock;
       waterClockRef.current = ctrl.freezeWater ? 0 : ctrl.deterministicClock;
     } else {
-      if (!ctrl.ambientPaused) {
-        elapsedClockRef.current += clampedDelta;
+      if (!ctrl.ambientPaused && !isTimeSetting) {
+        timekeepingClockRef.current += clampedDelta;
       }
       if (!ctrl.freezeWater && !ctrl.ambientPaused) {
         waterClockRef.current += clampedDelta;
+      }
+      // Adaptive quality watchdog on sustained slow hardware (> 52ms/frame average over 36 frames)
+      if (ctrl.qualityTier === 'high' && delta > 0 && delta < 0.25) {
+        framePerfRef.current.accumMs += delta * 1000;
+        framePerfRef.current.count += 1;
+        if (framePerfRef.current.count >= 36) {
+          const avg = framePerfRef.current.accumMs / framePerfRef.current.count;
+          framePerfRef.current.accumMs = 0;
+          framePerfRef.current.count = 0;
+          if (avg > 52) {
+            ctrl.qualityTier = 'medium';
+          }
+        }
       }
     }
 
     const aspect = size.width / Math.max(1, size.height);
     const ev = evaluateTimeline(
       ctrl.progress,
-      elapsedClockRef.current,
+      timekeepingClockRef.current,
       ctrl.entranceProgress,
-      aspect
+      aspect,
+      timekeepingClockRef.current
     );
     timelineOutRef.current = ev;
+
+    // Keep native 1.0 transmission resolution during Cyclops/Crown macro (p=0.08..0.31), scale down in wide views for high FPS
+    const targetTransScale =
+      ctrl.qualityTier === 'medium'
+        ? 0.5
+        : ev.p >= 0.08 && ev.p <= 0.31
+          ? 1.0
+          : ev.p < 0.08
+            ? 0.75
+            : 0.55;
+    if (Math.abs(targetTransScale - lastTransScaleRef.current) > 0.02) {
+      (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale =
+        targetTransScale;
+      lastTransScaleRef.current = targetTransScale;
+    }
 
     if (watchHolderRef.current) {
       watchHolderRef.current.visible = !ctrl.hideWatchForPlate;
@@ -133,7 +164,7 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
       <group ref={watchHolderRef}>
         <SubmarinerWatch
           timelineRef={timelineOutRef}
-          elapsedClockRef={elapsedClockRef}
+          elapsedClockRef={waterClockRef}
           anchorsOutRef={anchorsOutRef}
         />
       </group>

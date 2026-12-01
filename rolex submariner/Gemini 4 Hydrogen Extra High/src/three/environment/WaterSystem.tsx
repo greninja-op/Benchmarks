@@ -63,6 +63,9 @@ uniform float uImpactProgress;
 uniform float uSubmergedView;
 uniform float uWaterFade;
 uniform float uWaterSurfaceY;
+uniform float uHasRefract;
+uniform vec2 uResolution;
+uniform sampler2D uRefractMap;
 varying vec3 vWorldPos;
 varying vec3 vNormalW;
 varying float vSplashHeight;
@@ -94,8 +97,8 @@ void main() {
   vec3 skyReflect = mix(vec3(0.02, 0.14, 0.30), vec3(0.66, 0.86, 0.96), skyGrad);
   float spec = pow(clamp(dot(R, normalize(vec3(0.28, 0.88, 0.42))), 0.0, 1.0), 150.0);
 
-  vec3 deepWater = vec3(0.002, 0.038, 0.105);
-  vec3 shallowWater = vec3(0.014, 0.18, 0.36);
+  vec3 deepWater = vec3(0.004, 0.052, 0.125);
+  vec3 shallowWater = vec3(0.018, 0.19, 0.38);
   vec3 bodyCol = mix(deepWater, shallowWater, 1.0 - fresnel);
 
   float viewDist = length(cameraPosition - vWorldPos);
@@ -106,7 +109,23 @@ void main() {
     skyReflect = mix(skyReflect, mix(vec3(0.02, 0.18, 0.36), vec3(0.24, 0.62, 0.84), skyGrad), uSubmergedView);
   }
 
-  vec3 col = mix(bodyCol, skyReflect, fresnel * 0.74) + vec3(0.90, 0.98, 1.0) * spec * 2.25;
+  vec3 col;
+  float edgeFade = 1.0 - smoothstep(2.4, 5.8, length(vWorldPos.xz));
+  float baseAlpha;
+  if (uHasRefract > 0.5 && uSubmergedView < 0.85) {
+    // True Snell-law planar refraction (IOR 1.333) of geometry strictly beneath the water surface
+    vec2 screenUv = gl_FragCoord.xy / max(vec2(1.0), uResolution);
+    vec2 refractDir = Nf.xz * (1.0 - 1.0 / 1.333) * 0.12 + vec2(mh0 - mhx, mh0 - mhz) * 1.4;
+    vec2 refrUv = clamp(screenUv + refractDir, vec2(0.002), vec2(0.998));
+    vec3 refractedScene = texture2D(uRefractMap, refrUv).rgb;
+    vec3 refrTinted = mix(refractedScene * vec3(0.68, 0.88, 1.0), bodyCol, 0.28 + fresnel * 0.24);
+    col = mix(refrTinted, skyReflect, fresnel * 0.58) + vec3(0.90, 0.98, 1.0) * spec * 2.1;
+    baseAlpha = mix(0.98, 0.42, uSubmergedView);
+  } else {
+    col = mix(bodyCol, skyReflect, fresnel * 0.74) + vec3(0.90, 0.98, 1.0) * spec * 2.25;
+    baseAlpha = uSubmergedView > 0.5 ? mix(0.28, 0.78, fresnel) : mix(0.42, 0.86, fresnel);
+  }
+
   if (uSubmergedView > 0.01) {
     // Exponential deep ocean fog smoothly merges far water surface ceiling into underwater backdrop (zero hard seam)
     float uwFog = 1.0 - exp(-viewDist * 0.95);
@@ -118,14 +137,12 @@ void main() {
   col += vec3(0.04, 0.34, 0.56) * smoothstep(0.0006, 0.0030, vSplashHeight) * step(0.285, uImpactProgress) * 0.55;
   col = mix(col, vec3(0.96, 0.99, 1.0), clamp(crestFoam * 0.86, 0.0, 0.86));
 
-  float edgeFade = 1.0 - smoothstep(2.4, 5.8, length(vWorldPos.xz));
-  float baseAlpha = uSubmergedView > 0.5 ? mix(0.28, 0.78, fresnel) : mix(0.42, 0.86, fresnel);
   float camSub = max(uSubmergedView, smoothstep(-0.004, -0.022, cameraPosition.y - uWaterSurfaceY));
   if (camSub > 0.01) {
     // Smoothly dissolve far underwater surface ceiling into deep ocean backdrop only once camera is actually submerged
     baseAlpha *= 1.0 - smoothstep(0.32, 1.25, viewDist) * 0.96 * camSub;
   }
-  float alpha = clamp(baseAlpha + crestFoam * 0.45, 0.0, 0.96) * edgeFade * uWaterFade;
+  float alpha = clamp(baseAlpha + crestFoam * 0.45, 0.0, 0.98) * edgeFade * uWaterFade;
   gl_FragColor = vec4(col, alpha);
   #include <colorspace_fragment>
 }
@@ -193,14 +210,14 @@ varying vec3 vWp;
 void main() {
   if (uIntensity <= 0.01) discard;
   float d = length(vWp.xz);
-  float radial = exp(-d * d * 1.5);
-  vec2 uv1 = vWp.xz * 2.1 + vec2(uTime * 0.028, -uTime * 0.020);
-  vec2 uv2 = vWp.xz * 3.2 - vec2(uTime * 0.022, uTime * 0.026);
+  float radial = exp(-d * d * 0.85);
+  vec2 uv1 = vWp.xz * 1.9 + vec2(uTime * 0.028, -uTime * 0.020);
+  vec2 uv2 = vWp.xz * 2.8 - vec2(uTime * 0.022, uTime * 0.026);
   float cA = texture2D(uCausticMap, uv1).r;
   float cB = texture2D(uCausticMap, uv2).r;
   float c = clamp(cA * 0.62 + cB * 0.46, 0.0, 1.0);
-  vec3 col = mix(vec3(0.008, 0.055, 0.115), vec3(0.24, 0.72, 0.98), c);
-  gl_FragColor = vec4(col, radial * (0.04 + c * 0.42) * uIntensity);
+  vec3 col = mix(vec3(0.008, 0.055, 0.115), vec3(0.22, 0.68, 0.96), c);
+  gl_FragColor = vec4(col, radial * (0.02 + c * 0.24) * uIntensity);
   #include <colorspace_fragment>
 }
 `;
@@ -286,6 +303,8 @@ function createPolarWaterGeometry(): THREE.BufferGeometry {
   return geo;
 }
 
+const _drawBuf = new THREE.Vector2();
+
 export const WaterSystem: React.FC<WaterSystemProps> = ({
   timelineRef,
   elapsedClockRef,
@@ -299,6 +318,18 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
   const bubblesRef = useRef<THREE.InstancedMesh>(null);
   const dropletsRef = useRef<THREE.InstancedMesh>(null);
 
+  const refractRT = useMemo(
+    () =>
+      new THREE.WebGLRenderTarget(640, 360, {
+        minFilter: THREE.LinearFilter,
+        magFilter: THREE.LinearFilter,
+        format: THREE.RGBAFormat,
+        type: THREE.HalfFloatType,
+        colorSpace: THREE.LinearSRGBColorSpace,
+      }),
+    []
+  );
+
   const waterUniforms = useMemo(
     () => ({
       uTime: { value: 0 },
@@ -306,8 +337,11 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
       uSubmergedView: { value: 0 },
       uWaterFade: { value: 0 },
       uWaterSurfaceY: { value: -0.040 },
+      uHasRefract: { value: 0 },
+      uResolution: { value: new THREE.Vector2(1920, 1080) },
+      uRefractMap: { value: refractRT.texture },
     }),
-    []
+    [refractRT]
   );
 
   const causticTex = useMemo(() => createCausticTexture(), []);
@@ -371,9 +405,9 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     () =>
       new THREE.ShaderMaterial({
         uniforms: {
-          uCoreColor: { value: new THREE.Color('#08426e') },
+          uCoreColor: { value: new THREE.Color('#c2e6fb') },
           uRimColor: { value: new THREE.Color('#ffffff') },
-          uBaseAlpha: { value: 0.34 },
+          uBaseAlpha: { value: 0.36 },
           uTopFade: { value: 0 },
         },
         vertexShader: BUBBLE_VERT,
@@ -474,6 +508,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
       });
     }
     return () => {
+      refractRT.dispose();
       causticTex.dispose();
       waterGeo.dispose();
       waterMat.dispose();
@@ -484,7 +519,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
       splashCrownGeo.dispose();
       splashCrownMat.dispose();
     };
-  }, [gl, scene, camera, causticTex, waterGeo, waterMat, causticFloorMat, particleGeo, bubbleMat, dropletMat, splashCrownGeo, splashCrownMat]);
+  }, [gl, scene, camera, refractRT, causticTex, waterGeo, waterMat, causticFloorMat, particleGeo, bubbleMat, dropletMat, splashCrownGeo, splashCrownMat]);
 
   useFrame(() => {
     const ev = timelineRef.current;
@@ -492,13 +527,19 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
 
     if (!waterGroupRef.current) return;
     waterGroupRef.current.visible = ev.waterVisible;
-    if (!ev.waterVisible) return;
+    if (!ev.waterVisible) {
+      waterUniforms.uHasRefract.value = 0;
+      return;
+    }
 
     waterUniforms.uTime.value = t;
     waterUniforms.uImpactProgress.value = ev.impactProgress;
     waterUniforms.uSubmergedView.value = THREE.MathUtils.clamp((ev.p - 0.85) / 0.025, 0, 1);
     waterUniforms.uWaterFade.value = THREE.MathUtils.clamp((ev.p - 0.755) / 0.022, 0, 1);
     waterUniforms.uWaterSurfaceY.value = ev.waterSurfaceY;
+
+    gl.getDrawingBufferSize(_drawBuf);
+    waterUniforms.uResolution.value.copy(_drawBuf);
 
     if (waterPlaneRef.current) {
       waterPlaneRef.current.position.y = ev.waterSurfaceY;
@@ -520,7 +561,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     if (causticFloorRef.current) {
       causticFloorRef.current.visible = ev.causticIntensity > 0.01;
       causticUniforms.uTime.value = t;
-      causticUniforms.uIntensity.value = ev.causticIntensity * 0.92;
+      causticUniforms.uIntensity.value = ev.causticIntensity * 0.55;
     }
 
     const bMesh = bubblesRef.current;
@@ -579,6 +620,45 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
         dMesh.instanceMatrix.needsUpdate = true;
       }
     }
+
+    // Capture live half-res planar refraction target during surface-crossing Phase 08-09 (IOR 1.333)
+    const needRefract =
+      ev.p >= 0.775 &&
+      ev.p < 0.870 &&
+      camera.position.y > ev.waterSurfaceY - 0.006 &&
+      waterPlaneRef.current !== null;
+    if (needRefract && waterPlaneRef.current) {
+      const rw = Math.max(256, Math.round(_drawBuf.x * 0.5));
+      const rh = Math.max(256, Math.round(_drawBuf.y * 0.5));
+      if (refractRT.width !== rw || refractRT.height !== rh) {
+        refractRT.setSize(rw, rh);
+      }
+      const prevPlaneVis = waterPlaneRef.current.visible;
+      const prevCrownVis = splashCrownRef.current?.visible ?? false;
+      const prevDropVis = dropletsRef.current?.visible ?? false;
+      waterPlaneRef.current.visible = false;
+      if (splashCrownRef.current) splashCrownRef.current.visible = false;
+      if (dropletsRef.current) dropletsRef.current.visible = false;
+
+      const prevRT = gl.getRenderTarget();
+      const prevTone = gl.toneMapping;
+      const prevAutoClear = gl.autoClear;
+      gl.setRenderTarget(refractRT);
+      gl.toneMapping = THREE.NoToneMapping;
+      gl.autoClear = true;
+      gl.clear();
+      gl.render(scene, camera);
+      gl.toneMapping = prevTone;
+      gl.setRenderTarget(prevRT);
+      gl.autoClear = prevAutoClear;
+
+      waterPlaneRef.current.visible = prevPlaneVis;
+      if (splashCrownRef.current) splashCrownRef.current.visible = prevCrownVis;
+      if (dropletsRef.current) dropletsRef.current.visible = prevDropVis;
+      waterUniforms.uHasRefract.value = 1;
+    } else {
+      waterUniforms.uHasRefract.value = 0;
+    }
   });
 
   return (
@@ -605,7 +685,7 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
       {/* Deep Abyssal Ocean Caustic Projection */}
       <mesh
         ref={causticFloorRef}
-        position={[0, -0.34, -0.02]}
+        position={[0, -0.52, -0.02]}
         rotation={[-Math.PI / 2, 0, 0]}
         material={causticFloorMat}
         visible={false}

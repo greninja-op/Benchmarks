@@ -206,12 +206,11 @@ const DESKTOP_KEY_POSES: KeyPose[] = [
   // Phase 02: Date & Sapphire Optics macro (Cyclops focal center framed cleanly with clear top-right studio margin)
   { p: 0.125, camPos: [0.0126, 0.0002, 0.041], camTarget: [0.0124, -0.0002, 0.0016], fov: 27, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
   { p: 0.165, camPos: [0.0128, 0.0000, 0.039], camTarget: [0.0126, -0.0002, 0.0016], fov: 27, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
-  // Orbit cleanly to 3 o'clock crown side (~47 deg off front-on) hiding rear bracelet behind case while showing Coronet, helical threads & hands
-  { p: 0.18, camPos: [0.036, 0.0006, 0.037], camTarget: [0.0160, 0, 0.0002], fov: 25.5, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
-  // Phase 03: Crown & time setting macro (47 deg side-3/4 view: rear bracelet hidden cleanly behind case, helical steel threads + sculpted crown + dial hands clear)
-  { p: 0.21, camPos: [0.038, -0.0004, 0.035], camTarget: [0.0178, 0.0003, -0.0004], fov: 22.8, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
-  { p: 0.26, camPos: [0.038, -0.0004, 0.036], camTarget: [0.0180, 0.0003, -0.0004], fov: 22.8, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
-  { p: 0.295, camPos: [0.036, 0.0028, 0.039], camTarget: [0.0125, 0.0022, 0.0008], fov: 27, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
+  // Phase 03: Crown & time setting macro (14.5 deg side-3/4 azimuth keeps rear bracelet 100% hidden behind case while showing helical threads, seals, Coronet & dial hands)
+  { p: 0.18, camPos: [0.025, 0.0005, 0.056], camTarget: [0.0152, 0.0002, 0.0002], fov: 23.0, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
+  { p: 0.21, camPos: [0.028, 0.0003, 0.054], camTarget: [0.0156, 0.0002, 0.0002], fov: 22.0, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
+  { p: 0.26, camPos: [0.028, 0.0003, 0.055], camTarget: [0.0158, 0.0002, 0.0002], fov: 22.0, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
+  { p: 0.295, camPos: [0.024, 0.0028, 0.052], camTarget: [0.0120, 0.0022, 0.0006], fov: 25.0, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
   // Phase 04: Bezel close-up at 12 o'clock -> widen to vertical side-rest slightly right of center
   { p: 0.305, camPos: [0.0, 0.0185, 0.046], camTarget: [0.0, 0.0135, 0.002], fov: 30, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
   { p: 0.33, camPos: [0.0, 0.0195, 0.049], camTarget: [0.0, 0.0125, 0.002], fov: 30, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
@@ -238,9 +237,9 @@ const DESKTOP_KEY_POSES: KeyPose[] = [
   // Phase 10: Underwater Depth & Performance (deep below surface -0.040, commanding left framing, full bracelet uncropped)
   { p: 0.905, camPos: [0.016, -0.136, 0.178], camTarget: [0.016, -0.140, 0.0], fov: 33, watchPos: [0, -0.142, 0], watchQuat: Q_DEPTH_3Q },
   { p: 0.95, camPos: [0.016, -0.162, 0.175], camTarget: [0.016, -0.166, 0.0], fov: 33, watchPos: [0, -0.168, 0], watchQuat: Q_DEPTH_3Q },
-  // Phase 11: Final Signature (deep ocean, perfectly upright front-on, level eye-line with complete visible bracelet)
-  { p: 0.988, camPos: [0.016, -0.180, 0.174], camTarget: [0.016, -0.180, 0.0], fov: 32, watchPos: [0, -0.180, 0], watchQuat: Q_UPRIGHT },
-  { p: 1.00, camPos: [0.016, -0.180, 0.174], camTarget: [0.016, -0.180, 0.0], fov: 32, watchPos: [0, -0.180, 0], watchQuat: Q_UPRIGHT },
+  // Phase 11: Final Signature (deep ocean, perfectly upright front-on, generous margin above & below complete bracelet)
+  { p: 0.988, camPos: [0.016, -0.180, 0.194], camTarget: [0.016, -0.180, 0.0], fov: 32, watchPos: [0, -0.180, 0], watchQuat: Q_UPRIGHT },
+  { p: 1.00, camPos: [0.016, -0.180, 0.194], camTarget: [0.016, -0.180, 0.0], fov: 32, watchPos: [0, -0.180, 0], watchQuat: Q_UPRIGHT },
 ];
 
 const _qA = new THREE.Quaternion();
@@ -315,7 +314,8 @@ export function evaluateTimeline(
   rawP: number,
   elapsedSeconds: number,
   entranceProgress: number = 1,
-  aspect: number = 16 / 9
+  aspect: number = 16 / 9,
+  haltedClockSeconds?: number
 ): TimelineEvaluation {
   const p = clamp01(rawP);
   const phaseInfo = getPhaseForProgress(p);
@@ -342,7 +342,7 @@ export function evaluateTimeline(
       p >= 0.35 && p <= 0.60
         ? 1.98
         : p >= 0.87
-          ? 1.88
+          ? 1.68
           : p >= 0.72
             ? 1.66
             : p >= 0.10 && p <= 0.295
@@ -387,7 +387,7 @@ export function evaluateTimeline(
 
   const threadTravel = clamp01(unscrewIn - screwBack);
   const pullTravel = clamp01(pullIn - pushIn);
-  const crownOutOffset = threadTravel * 0.0017 + pullTravel * 0.0016;
+  const crownOutOffset = threadTravel * 0.0022 + pullTravel * 0.0020;
   const crownSealed = crownOutOffset < 1e-5;
 
   // -4.5 PI (-2.25 turns) rotates Coronet upright (+Y) in Phase 03 from its upright (+Z) Phase 01 rest pose, then returns to 0
@@ -403,7 +403,7 @@ export function evaluateTimeline(
   const baseMinutes = 10 * 60 + 10;
   const demoMinuteDelta = settingFrac * 12;
 
-  const ambientSeconds = secondsHalted ? 0 : elapsedSeconds;
+  const ambientSeconds = secondsHalted ? (haltedClockSeconds ?? 0) : elapsedSeconds;
   const tickedSeconds = Math.floor(ambientSeconds * 8) / 8;
   const baseSeconds = 37 + tickedSeconds;
   const secondsHandAngleRad = -(baseSeconds / 60) * Math.PI * 2;

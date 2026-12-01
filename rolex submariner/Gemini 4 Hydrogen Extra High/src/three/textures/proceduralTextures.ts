@@ -210,9 +210,9 @@ export function createBezelTextures(): BezelTextures {
 
   // Deep glossy royal cobalt Cerachrom (matches PDF pages 1, 4, 6, 17)
   const bg = aCtx.createRadialGradient(cx, cy, rInner, cx, cy, rOuter);
-  bg.addColorStop(0, '#011342');
-  bg.addColorStop(0.5, '#032776');
-  bg.addColorStop(1, '#010d32');
+  bg.addColorStop(0, '#011856');
+  bg.addColorStop(0.5, '#05359a');
+  bg.addColorStop(1, '#011446');
   aCtx.fillStyle = bg;
   aCtx.fillRect(0, 0, size, size);
 
@@ -251,15 +251,17 @@ export function createBezelTextures(): BezelTextures {
     bCtx.restore();
   };
 
-  // 12 o'clock inverted solid gold-coated triangle (matches PDF p.6 & p.17; pip sits cleanly centered inside)
+  // 12 o'clock inverted gold-outlined triangle with deep ceramic interior surrounding the 3D luminous pip
   drawMark((ctx) => {
     ctx.translate(cx, cy - rMid);
     ctx.beginPath();
-    ctx.moveTo(0, 82);
-    ctx.lineTo(-78, -68);
-    ctx.lineTo(78, -68);
+    ctx.moveTo(0, 74);
+    ctx.lineTo(-74, -56);
+    ctx.lineTo(74, -56);
     ctx.closePath();
-    ctx.fill();
+    ctx.lineWidth = 14;
+    ctx.lineJoin = 'round';
+    ctx.stroke();
   });
 
   // Minute hash marks 1..14 (skip 0, 5, 10)
@@ -378,7 +380,7 @@ export function createRehautTexture(): THREE.CanvasTexture {
   }
 
   // Crisp laser-engraved repeating R O L E X around mirror steel rehaut wall
-  ctx.fillStyle = 'rgba(22, 36, 52, 0.56)';
+  ctx.fillStyle = 'rgba(14, 24, 38, 0.72)';
   ctx.font = '600 26px "Inter", sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
@@ -465,10 +467,10 @@ export function createMovementMaps(): {
   const sw = gSize / stripeCount;
   for (let i = 0; i < stripeCount; i++) {
     const grad = gCtx.createLinearGradient(i * sw, 0, (i + 1) * sw, 0);
-    grad.addColorStop(0, '#6c7684');
-    grad.addColorStop(0.32, '#e4eaf2');
-    grad.addColorStop(0.74, '#aab5c4');
-    grad.addColorStop(1, '#606a78');
+    grad.addColorStop(0, '#8a95a4');
+    grad.addColorStop(0.32, '#f2f6fc');
+    grad.addColorStop(0.74, '#bcc6d4');
+    grad.addColorStop(1, '#7e8998');
     gCtx.fillStyle = grad;
     gCtx.fillRect(i * sw, 0, sw, gSize);
   }

@@ -262,7 +262,7 @@ export const WATCH_NODES_MANIFEST: Record<WatchNodeId, WatchNodeTransformSpec> =
     id: 'pip',
     parent: 'bezelInsert',
     label: 'Chromalight Pip',
-    assembledPosition: [0, 0.01756, 0.00066],
+    assembledPosition: [0, 0.01740, 0.00068],
     assembledRotation: [0.06, 0, 0],
     scale: [1, 1, 1],
     localAxis: [0, 0, 1],
