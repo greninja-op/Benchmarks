@@ -1,0 +1,7 @@
+{
+  "benchmark": "rolex-submariner",
+  "model": "Terra 6.1",
+  "effort": "high",
+  "status": "incomplete",
+  "notes": "Visual browser QA and performance measurements unavailable in the execution environment."
+}
