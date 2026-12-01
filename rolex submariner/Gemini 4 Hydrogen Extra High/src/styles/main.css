@@ -179,10 +179,15 @@ body {
   pointer-events: none;
   background: radial-gradient(
     ellipse 92% 92% at 0% 100%,
-    rgba(3, 14, 28, 0.56) 0%,
-    rgba(3, 14, 28, 0.24) 48%,
+    rgba(3, 14, 28, 0.72) 0%,
+    rgba(3, 14, 28, 0.34) 50%,
     rgba(3, 14, 28, 0) 94%
   );
+}
+
+.chapter-caption.on-dark .chapter-index {
+  color: #f0d192;
+  text-shadow: 0 1px 10px rgba(2, 10, 20, 0.85);
 }
 
 @media (min-width: 1121px) {
@@ -301,7 +306,7 @@ body {
 /* Phase 10 Depth Rating (300 m / 1,000 ft) */
 .depth-rating-layer {
   position: absolute;
-  right: clamp(5.2rem, 9.5vw, 10.5rem);
+  right: clamp(6.2rem, 10.2vw, 11.4rem);
   top: 50%;
   transform: translateY(-50%);
   color: var(--text-ivory);
@@ -558,6 +563,12 @@ body {
     display: none;
   }
 
+  .depth-kicker {
+    border-bottom: 0;
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+
   .chapter-nav {
     display: none;
   }
@@ -593,6 +604,12 @@ body {
   }
   .depth-specs-list {
     display: none;
+  }
+
+  .depth-kicker {
+    border-bottom: 0;
+    padding-bottom: 0;
+    margin-bottom: 0;
   }
 }
 

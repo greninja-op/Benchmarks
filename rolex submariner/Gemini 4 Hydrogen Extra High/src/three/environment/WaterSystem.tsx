@@ -405,9 +405,9 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
     () =>
       new THREE.ShaderMaterial({
         uniforms: {
-          uCoreColor: { value: new THREE.Color('#c2e6fb') },
+          uCoreColor: { value: new THREE.Color('#0c3b5e') },
           uRimColor: { value: new THREE.Color('#ffffff') },
-          uBaseAlpha: { value: 0.36 },
+          uBaseAlpha: { value: 0.08 },
           uTopFade: { value: 0 },
         },
         vertexShader: BUBBLE_VERT,
@@ -419,22 +419,23 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
   );
 
   const splashCrownGeo = useMemo(() => {
-    const segsR = 144;
-    const segsH = 18;
-    // Organic flared liquid splash crown hugging watch entry perimeter with undulating wave rim
-    const geo = new THREE.CylinderGeometry(0.025, 0.0145, 0.0084, segsR, segsH, true);
-    geo.translate(0, 0.0042, 0);
+    const segsR = 160;
+    const segsH = 20;
+    // Cupped liquid meniscus splash collar hugging entry perimeter without hard flat diagonal spikes
+    const geo = new THREE.CylinderGeometry(0.022, 0.0155, 0.0056, segsR, segsH, true);
+    geo.translate(0, 0.0028, 0);
     const pos = geo.attributes.position!;
     for (let i = 0; i < pos.count; i++) {
       const x = pos.getX(i);
       const y = pos.getY(i);
       const z = pos.getZ(i);
       const ang = Math.atan2(z, x);
-      const tH = Math.max(0, Math.min(1, y / 0.0084));
-      const waveA = 0.5 + 0.5 * Math.sin(ang * 11.0 + 0.4);
-      const waveB = 0.5 + 0.5 * Math.cos(ang * 7.0 - 1.3);
-      const wave = 0.40 + 0.44 * waveA + 0.26 * waveB;
-      const flare = 1.0 + Math.pow(tH, 1.45) * 0.62 + Math.sin(ang * 8.0) * 0.055 * tH;
+      const tH = Math.max(0, Math.min(1, y / 0.0056));
+      const waveA = 0.5 + 0.5 * Math.sin(ang * 13.0 + 0.4);
+      const waveB = 0.5 + 0.5 * Math.cos(ang * 9.0 - 1.3);
+      const waveC = 0.5 + 0.5 * Math.sin(ang * 21.0 + 2.1);
+      const wave = 0.36 + 0.34 * waveA + 0.22 * waveB + 0.14 * waveC;
+      const flare = 1.0 + Math.pow(tH, 1.3) * 0.34 + Math.sin(ang * 8.0) * 0.04 * tH;
       pos.setXYZ(i, x * flare, Math.max(0, y) * wave, z * flare);
     }
     geo.computeVertexNormals();
@@ -447,8 +448,8 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
       new THREE.ShaderMaterial({
         uniforms: {
           uCoreColor: { value: new THREE.Color('#0b4d7c') },
-          uRimColor: { value: new THREE.Color('#f4fbff') },
-          uBaseAlpha: { value: 0.14 },
+          uRimColor: { value: new THREE.Color('#e8f7ff') },
+          uBaseAlpha: { value: 0.09 },
           uTopFade: { value: 1 },
         },
         vertexShader: BUBBLE_VERT,
@@ -490,7 +491,13 @@ export const WaterSystem: React.FC<WaterSystemProps> = ({
   }, []);
 
   useEffect(() => {
-    // Pre-compile water, bubble, droplet, splash, and caustic shaders on mount to eliminate mid-scroll frame hitches
+    // Pre-size refraction RT & pre-compile water shaders on mount to eliminate mid-scroll frame hitches
+    gl.getDrawingBufferSize(_drawBuf);
+    const rw = Math.max(256, Math.round(_drawBuf.x * 0.5));
+    const rh = Math.max(256, Math.round(_drawBuf.y * 0.5));
+    if (refractRT.width !== rw || refractRT.height !== rh) {
+      refractRT.setSize(rw, rh);
+    }
     const grp = waterGroupRef.current;
     if (grp) {
       const prevVisMap = new Map<THREE.Object3D, boolean>();

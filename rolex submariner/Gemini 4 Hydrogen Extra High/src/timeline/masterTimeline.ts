@@ -216,11 +216,11 @@ const DESKTOP_KEY_POSES: KeyPose[] = [
   { p: 0.33, camPos: [0.0, 0.0195, 0.049], camTarget: [0.0, 0.0125, 0.002], fov: 30, watchPos: [0, 0, 0], watchQuat: Q_UPRIGHT },
   { p: 0.36, camPos: [0.0, 0.004, 0.236], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.008, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
   // Phase 05: Front Exploded View (full axial stack + crown + complete 88mm bracelet cleanly framed)
-  { p: 0.42, camPos: [0.0, 0.006, 0.254], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.006, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
-  { p: 0.465, camPos: [0.0, 0.008, 0.262], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.008, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
+  { p: 0.42, camPos: [0.0, 0.006, 0.254], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.002, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
+  { p: 0.465, camPos: [0.0, 0.008, 0.262], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.002, 0, 0], watchQuat: Q_SIDE_3Q_EXPLODE },
   // Phase 06: Rear Architecture & Reassembly (continuous orbit -54 -> -135 -> +142 -> +72 -> +36 -> 0 deg so crown sits cleanly outside left of case & rear rotor/bridges shine unobstructed)
-  { p: 0.49, camPos: [0.002, 0.006, 0.254], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.002, 0, 0], watchQuat: Q_REAR_APPROACH },
-  { p: 0.525, camPos: [0.0, 0.006, 0.256], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.004, 0, 0], watchQuat: Q_REAR_3Q },
+  { p: 0.49, camPos: [0.002, 0.006, 0.254], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.001, 0, 0], watchQuat: Q_REAR_APPROACH },
+  { p: 0.525, camPos: [0.0, 0.006, 0.258], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.001, 0, 0], watchQuat: Q_REAR_3Q },
   { p: 0.555, camPos: [0.0, 0.004, 0.240], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [0.002, 0, 0], watchQuat: Q_REAR_EXIT },
   { p: 0.59, camPos: [0.0, 0.002, 0.214], camTarget: [0.0, 0.0, 0.0], fov: 34, watchPos: [-0.004, 0, 0], watchQuat: Q_REAR_REST },
   // Phase 07: Chromalight (59.5%: face-on bright straight-on medium framing, steady hold)
@@ -340,7 +340,7 @@ export function evaluateTimeline(
     const distBoost = lerp(
       1.0,
       p >= 0.35 && p <= 0.60
-        ? 1.98
+        ? 2.26
         : p >= 0.87
           ? 1.68
           : p >= 0.72

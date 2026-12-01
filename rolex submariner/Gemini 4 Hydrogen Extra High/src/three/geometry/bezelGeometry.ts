@@ -11,20 +11,20 @@ export interface BezelGeometries {
 
 export function createBezelGeometries(): BezelGeometries {
   // 1. 120-Tooth Authentic Tapered & Scalloped 18ct Yellow Gold Submariner Bezel Ring
-  // Smooth rounded coin-edge finger-grip scallops matching Submariner 126613LB reference.
+  // Broad polished outer lands alternating with smooth concave U-shaped finger-grip scallops.
   const fluteCount = 120;
-  const stepsPerFlute = 5;
+  const stepsPerFlute = 10;
   const segsAng = fluteCount * stepsPerFlute;
 
   // Cross-section rings: [radiusBase, z, scallopDepthFactor]
   // Inner bore wall -> bottom chamfer -> rounded scalloped outer grip -> top bezel shoulder -> inner seat
   const ringProfile: Array<[number, number, number]> = [
     [0.01820, -0.00022, 0.0],
-    [0.01980, -0.00022, 0.12],
-    [0.02038, -0.00002, 0.65],
-    [0.02052,  0.00028, 1.00],
-    [0.02034,  0.00062, 0.90],
-    [0.01986,  0.00084, 0.35],
+    [0.01980, -0.00022, 0.10],
+    [0.02038, -0.00002, 0.68],
+    [0.02054,  0.00028, 1.00],
+    [0.02036,  0.00062, 0.90],
+    [0.01988,  0.00084, 0.32],
     [0.01928,  0.00088, 0.0],
     [0.01820,  0.00084, 0.0],
   ];
@@ -39,9 +39,12 @@ export function createBezelGeometries(): BezelGeometries {
     const cos = Math.cos(theta);
     const sin = Math.sin(theta);
     const frac = (ia % stepsPerFlute) / stepsPerFlute;
-    // Smooth sinusoidal concave finger scallop with rounded polished crests (never sharp sawteeth)
-    const groove = 0.5 - 0.5 * Math.cos(frac * Math.PI * 2);
-    const notch = Math.pow(groove, 1.05) * 0.00038;
+    // Broad flat-crowned lands near frac=0/1 and smooth rounded U-scallop in [0.18..0.82]
+    const distFromCenter = Math.abs(frac - 0.5) / 0.34;
+    const uClamped = Math.min(1.0, distFromCenter);
+    const uSmooth = uClamped * uClamped * (3.0 - 2.0 * uClamped);
+    const groove = 0.5 * (1.0 + Math.cos(uSmooth * Math.PI));
+    const notch = groove * 0.00036;
 
     for (let ir = 0; ir < rpLen; ir++) {
       const [baseR, z, depthFac] = ringProfile[ir]!;

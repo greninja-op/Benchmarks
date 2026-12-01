@@ -34,13 +34,13 @@ const FRONT_ANNOTATED_NODES: ReadonlyArray<{
 }> = [
   { id: 'crystal', localOffset: [0, 0.0155, 0] },
   { id: 'bezelInsert', localOffset: [0, 0.0190, 0] },
-  { id: 'secondsHand', localOffset: [-0.0045, -0.0045, 0.019], alignBottom: true },
+  { id: 'secondsHand', localOffset: [-0.0045, -0.0055, 0.019], alignBottom: true },
   { id: 'dial', localOffset: [0, 0.0150, 0] },
   { id: 'dateDisc', localOffset: [0, -0.0135, 0], alignBottom: true },
   { id: 'mainplate', localOffset: [0, 0.0142, 0] },
   { id: 'case', localOffset: [0, 0.0215, -0.001] },
-  { id: 'crown', localOffset: [0.0038, -0.001, 0], alignBottom: true },
-  { id: 'caseback', localOffset: [0, -0.0112, -0.001], alignBottom: true },
+  { id: 'crown', localOffset: [0.0022, -0.0038, 0], alignBottom: true },
+  { id: 'caseback', localOffset: [0, -0.0165, -0.0008], alignBottom: true },
 ];
 
 const REAR_ANNOTATED_NODES: ReadonlyArray<{
@@ -48,13 +48,13 @@ const REAR_ANNOTATED_NODES: ReadonlyArray<{
   localOffset: [number, number, number];
   alignBottom?: boolean;
 }> = [
-  { id: 'caseback', localOffset: [0, 0.0175, 0] },
+  { id: 'caseback', localOffset: [0, 0.0165, 0] },
   { id: 'caseGasket', localOffset: [0, -0.0162, 0], alignBottom: true },
   { id: 'case', localOffset: [0, 0.0215, -0.001] },
-  { id: 'rotor', localOffset: [0.0015, -0.0092, -0.0002], alignBottom: true },
-  { id: 'bridges', localOffset: [0, 0.0125, 0] },
-  { id: 'balance', localOffset: [0, 0, 0], alignBottom: true },
-  { id: 'gearTrain', localOffset: [0.0048, -0.0016, 0] },
+  { id: 'rotor', localOffset: [-0.0085, -0.0088, -0.0002], alignBottom: true },
+  { id: 'bridges', localOffset: [0.002, 0.0132, 0] },
+  { id: 'balance', localOffset: [0, -0.0038, 0], alignBottom: true },
+  { id: 'gearTrain', localOffset: [-0.0048, 0.0038, 0] },
   { id: 'mainplate', localOffset: [0, 0.0140, 0] },
 ];
 
@@ -153,7 +153,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
     const center = centerLinksInstRef.current;
     if (!outer || !center) return;
 
-    const hingeAngleMag = openFactor * 0.092;
+    const hingeAngleMag = openFactor * 0.145;
     braceGeo.linkTransforms.forEach((lt, idx) => {
       const hingeAngle = lt.half * hingeAngleMag;
       const pivotY = lt.half * 0.0222;
@@ -237,7 +237,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
         const dY = pBy - pAy;
         const dZ = pBz - pAz;
         const dist = Math.hypot(dY, dZ);
-        const bladeLen = 0.0074;
+        const bladeLen = 0.0096;
         const halfD = Math.min(bladeLen * 0.98, dist * 0.5);
         const h = Math.sqrt(Math.max(0, bladeLen * bladeLen - halfD * halfD));
         const uY = dY / Math.max(1e-6, dist);
@@ -363,7 +363,7 @@ export const SubmarinerWatch: React.FC<SubmarinerWatchProps> = ({
       }
       if (rotorRef.current) {
         rotorRef.current.rotation.z =
-          ev.p >= 0.49 && ev.p <= 0.56 ? Math.sin(t * 1.1) * 0.35 + 0.15 : -0.15;
+          ev.p >= 0.49 && ev.p <= 0.56 ? -0.18 + Math.sin(t * 0.85) * 0.22 : -0.15;
       }
     }
 

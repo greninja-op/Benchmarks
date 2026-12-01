@@ -81,15 +81,15 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
       if (!ctrl.freezeWater && !ctrl.ambientPaused) {
         waterClockRef.current += clampedDelta;
       }
-      // Adaptive quality watchdog on sustained slow hardware (> 52ms/frame average over 36 frames)
+      // Adaptive quality watchdog on sustained ultra-slow hardware (> 75ms/frame average over 45 frames)
       if (ctrl.qualityTier === 'high' && delta > 0 && delta < 0.25) {
         framePerfRef.current.accumMs += delta * 1000;
         framePerfRef.current.count += 1;
-        if (framePerfRef.current.count >= 36) {
+        if (framePerfRef.current.count >= 45) {
           const avg = framePerfRef.current.accumMs / framePerfRef.current.count;
           framePerfRef.current.accumMs = 0;
           framePerfRef.current.count = 0;
-          if (avg > 52) {
+          if (avg > 75) {
             ctrl.qualityTier = 'medium';
           }
         }
@@ -106,15 +106,14 @@ export const WatchScene: React.FC<WatchSceneProps> = ({
     );
     timelineOutRef.current = ev;
 
-    // Keep native 1.0 transmission resolution during Cyclops/Crown macro (p=0.08..0.31), scale down in wide views for high FPS
+    // Keep native 1.0 transmission resolution across all assembled phases so dial, hands & date stay razor sharp
+    // and avoid mid-scroll transmission target reallocations.
     const targetTransScale =
       ctrl.qualityTier === 'medium'
-        ? 0.5
-        : ev.p >= 0.08 && ev.p <= 0.31
-          ? 1.0
-          : ev.p < 0.08
-            ? 0.75
-            : 0.55;
+        ? 0.75
+        : ev.explosionFactor > 0.25
+          ? 0.75
+          : 1.0;
     if (Math.abs(targetTransScale - lastTransScaleRef.current) > 0.02) {
       (gl as THREE.WebGLRenderer & { transmissionResolutionScale?: number }).transmissionResolutionScale =
         targetTransScale;

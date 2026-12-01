@@ -93,8 +93,8 @@ function resolveAnnotationCollisions(
   vh: number
 ): PlacedAnnotation[] {
   const isCompact = vw < 1200;
-  const maxCardW = isCompact ? 148 : 210;
-  const baseStem = isCompact ? 56 : 64;
+  const maxCardW = vw < 700 ? 128 : isCompact ? 152 : 210;
+  const baseStem = isCompact ? 54 : 64;
   const placed: PlacedAnnotation[] = [];
 
   const visible = anchors.filter((a) => a.visible);
@@ -106,8 +106,8 @@ function resolveAnnotationCollisions(
   const minX = Math.min(...visible.map((v) => v.x));
   const maxX = Math.max(...visible.map((v) => v.x));
   const caseSpanPx = Math.max(80, maxY - minY);
-  const braceletClearTop = Math.max(24, minY - caseSpanPx * 0.78);
-  const braceletClearBot = Math.min(vh - 24, maxY + caseSpanPx * 0.78);
+  const braceletClearTop = Math.max(24, minY - caseSpanPx * 0.72);
+  const braceletClearBot = Math.min(vh - 24, maxY + caseSpanPx * 0.72);
 
   // Process left-to-right for deterministic stable layout
   visible.sort((a, b) => a.x - b.x);
@@ -115,7 +115,7 @@ function resolveAnnotationCollisions(
   for (const a of visible) {
     const estW = Math.min(
       maxCardW,
-      Math.max(122, a.label.length * 7.5 + 24, a.subtitle.length * 5.5 + 22)
+      Math.max(114, a.label.length * 7.2 + 22, a.subtitle.length * 5.2 + 20)
     );
     const estH = a.subtitle ? (isCompact && a.subtitle.length > 22 ? 52 : 44) : 28;
     const isBottom = Boolean(a.alignBottom);
@@ -131,7 +131,7 @@ function resolveAnnotationCollisions(
       cy = Math.max(cy, braceletClearBot + estH / 2 + 8);
     }
     if (a.id === 'crown' && a.x > (minX + maxX) * 0.5) {
-      cx = Math.min(vw - estW / 2 - 14, a.x + (isCompact ? 28 : 68));
+      cx = Math.min(vw - estW / 2 - 14, a.x + (isCompact ? 18 : 64));
     }
 
     const overlapsAny = (x: number, y: number) =>
@@ -144,30 +144,38 @@ function resolveAnnotationCollisions(
         );
       });
 
-    // Resolve any collision cleanly: try vertical outward steps first, then alternate horizontal + vertical slots
-    for (let iter = 0; iter < 18 && overlapsAny(cx, cy); iter++) {
-      const stepY = (iter % 3 + 1) * (estH + 16);
-      const candY = isBottom ? cy + (estH + 16) : cy - (estH + 16);
-      if (candY - estH / 2 >= 18 && candY + estH / 2 <= vh - 18 && !overlapsAny(cx, candY)) {
+    // Resolve any collision cleanly: exhaust horizontal side-by-side slots first so leader lines never cross stacked cards
+    let resolved = false;
+    for (let stepIdx = 1; stepIdx <= 5 && overlapsAny(cx, cy); stepIdx++) {
+      const shiftMag = stepIdx * (estW * 0.56 + 18);
+      const firstDir = cx > vw * 0.5 ? -1 : 1;
+      for (const dirX of [firstDir, -firstDir]) {
+        const candX = Math.min(vw - estW / 2 - 14, Math.max(estW / 2 + 14, a.x + dirX * shiftMag));
+        if (!overlapsAny(candX, cy)) {
+          cx = candX;
+          resolved = true;
+          break;
+        }
+      }
+      if (resolved) break;
+    }
+    for (let iter = 0; iter < 12 && overlapsAny(cx, cy); iter++) {
+      const stepY = (Math.floor(iter / 2) + 1) * (estH + 16);
+      const candY = isBottom
+        ? Math.min(vh - estH / 2 - 14, cy + stepY)
+        : Math.max(estH / 2 + 14, cy - stepY);
+      if (!overlapsAny(cx, candY)) {
         cy = candY;
         break;
       }
-      const dirX = cx > vw * 0.55 ? -1 : 1;
-      const shiftX = dirX * ((Math.floor(iter / 2) + 1) * (estW * 0.58));
-      const candX = Math.min(vw - estW / 2 - 14, Math.max(estW / 2 + 14, a.x + shiftX));
-      if (!overlapsAny(candX, cy)) {
+      const dirX = iter % 2 === 0 ? 1 : -1;
+      const candX = Math.min(vw - estW / 2 - 14, Math.max(estW / 2 + 14, a.x + dirX * (estW * 0.65)));
+      if (!overlapsAny(candX, candY)) {
         cx = candX;
+        cy = candY;
         break;
       }
-      const candY2 = isBottom
-        ? Math.min(vh - estH / 2 - 14, cy + stepY)
-        : Math.max(estH / 2 + 14, cy - stepY);
-      if (!overlapsAny(candX, candY2)) {
-        cx = candX;
-        cy = candY2;
-        break;
-      }
-      cy = candY2;
+      cy = candY;
     }
 
     cy = Math.min(vh - estH / 2 - 14, Math.max(estH / 2 + 14, cy));

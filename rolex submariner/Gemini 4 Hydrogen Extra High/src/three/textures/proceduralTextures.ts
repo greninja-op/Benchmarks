@@ -67,10 +67,10 @@ export function createDialTextures(): DialTextures {
 
   // Deep royal cobalt sunray base (calibrated so directional lighting & IBL produce rich Submariner blue)
   const radGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, radius);
-  radGrad.addColorStop(0, '#0942a8');
-  radGrad.addColorStop(0.38, '#04256c');
-  radGrad.addColorStop(0.76, '#011340');
-  radGrad.addColorStop(1, '#00081c');
+  radGrad.addColorStop(0, '#073998');
+  radGrad.addColorStop(0.38, '#031e5c');
+  radGrad.addColorStop(0.76, '#010f36');
+  radGrad.addColorStop(1, '#000616');
   ctx.fillStyle = radGrad;
   ctx.fillRect(0, 0, size, size);
 
@@ -83,12 +83,12 @@ export function createDialTextures(): DialTextures {
     const lobe = Math.pow(Math.cos(a * 2 + 0.48), 2);
     const lobe2 = Math.pow(Math.sin(a * 4 - 0.35), 2);
     const micro = ((i * 73) % 13) / 13;
-    const alphaLight = (0.04 + lobe * 0.22 + lobe2 * 0.07 + micro * 0.06).toFixed(3);
-    const alphaDark = (0.28 - lobe * 0.12).toFixed(3);
+    const alphaLight = (0.03 + lobe * 0.20 + lobe2 * 0.06 + micro * 0.05).toFixed(3);
+    const alphaDark = (0.32 - lobe * 0.14).toFixed(3);
     ctx.strokeStyle =
       i % 2 === 0
-        ? `rgba(74, 162, 255, ${alphaLight})`
-        : `rgba(1, 6, 20, ${alphaDark})`;
+        ? `rgba(64, 152, 255, ${alphaLight})`
+        : `rgba(1, 5, 18, ${alphaDark})`;
     ctx.lineWidth = 1.15;
     ctx.beginPath();
     ctx.moveTo(0, 0);
@@ -210,9 +210,9 @@ export function createBezelTextures(): BezelTextures {
 
   // Deep glossy royal cobalt Cerachrom (matches PDF pages 1, 4, 6, 17)
   const bg = aCtx.createRadialGradient(cx, cy, rInner, cx, cy, rOuter);
-  bg.addColorStop(0, '#011856');
-  bg.addColorStop(0.5, '#05359a');
-  bg.addColorStop(1, '#011446');
+  bg.addColorStop(0, '#011654');
+  bg.addColorStop(0.5, '#043294');
+  bg.addColorStop(1, '#011240');
   aCtx.fillStyle = bg;
   aCtx.fillRect(0, 0, size, size);
 
@@ -229,16 +229,16 @@ export function createBezelTextures(): BezelTextures {
     mCtx.save();
     rCtx.save();
     bCtx.save();
-    aCtx.fillStyle = '#f3ca66';
-    aCtx.strokeStyle = '#f3ca66';
+    aCtx.fillStyle = '#f5ce6b';
+    aCtx.strokeStyle = '#f5ce6b';
     mCtx.fillStyle = '#ffffff';
     mCtx.strokeStyle = '#ffffff';
-    rCtx.fillStyle = '#262626';
-    rCtx.strokeStyle = '#262626';
-    bCtx.fillStyle = '#262626';
-    bCtx.strokeStyle = '#262626';
-    bCtx.shadowColor = '#262626';
-    bCtx.shadowBlur = 3.5;
+    rCtx.fillStyle = '#242424';
+    rCtx.strokeStyle = '#242424';
+    bCtx.fillStyle = '#242424';
+    bCtx.strokeStyle = '#242424';
+    bCtx.shadowColor = '#242424';
+    bCtx.shadowBlur = 4.0;
 
     drawFn(aCtx);
     drawFn(mCtx);
@@ -271,7 +271,7 @@ export function createBezelTextures(): BezelTextures {
     drawMark((ctx) => {
       ctx.translate(cx, cy);
       ctx.rotate(ang + Math.PI / 2);
-      ctx.fillRect(-5, -rMid - 28, 10, 56);
+      ctx.fillRect(-5.5, -rMid - 28, 11, 56);
     });
   }
 
@@ -281,7 +281,7 @@ export function createBezelTextures(): BezelTextures {
     drawMark((ctx) => {
       ctx.translate(cx, cy);
       ctx.rotate(ang + Math.PI / 2);
-      ctx.fillRect(-13, -rMid - 34, 26, 68);
+      ctx.fillRect(-14, -rMid - 34, 28, 68);
     });
   });
 
@@ -291,7 +291,7 @@ export function createBezelTextures(): BezelTextures {
     drawMark((ctx) => {
       ctx.translate(cx, cy);
       ctx.rotate(ang);
-      ctx.font = '700 88px "Inter", sans-serif';
+      ctx.font = '700 94px "Inter", sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillText(String(m), 0, -rMid);

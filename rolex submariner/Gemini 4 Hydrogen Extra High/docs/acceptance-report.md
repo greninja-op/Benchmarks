@@ -31,12 +31,30 @@
 | Strict Typecheck & Bundle | `npm run build` (`tsc --noEmit && vite build`) | Exited `0` (`593` modules transformed) | Latest build run |
 | Automated Browser E2E & Video | `npm run qa:capture` (Chromium Playwright WebGL2) | `consoleErrorCount: 0`, `pageErrorCount: 0`, `debugExposedInProduction: false`, `wheelScrollWorks: true`, `keyboardScrollWorks: true`, `webglContextLossFallbackWorks: true`, `missingRequiredNodesCount: 0`, `phoneReducedMotionButtonsInBounds: true`, `phoneReducedMotionNoOverlapCyclops: true`, `phoneReducedMotionNoOverlapFinale: true`, `secondsHaltedInSetting: true`, `secondsNoJumpOnHalt: true`, `motionVideoRecorded: true` (`qa/motion-recordings/journey-highlights.webm`) | `qa/reports/e2e-results.json` |
 | Capture & Comparison Plates | `npm run qa:capture` & `npm run qa:compare` | `41` desktop (`1920×1080`), `7` clean environment plates, `21` intermediate frames (`0%..100%`), `12` dive frames + `dive-contact-sheet.png`, `journey-highlights.webm`, `8` mobile (`1080×1920`), `3` tablet (`1024×1366`), `reduced-motion-mode.png`, `11` PDF-to-render comparison boards | `qa/` directories |
-| Reverse-Scroll Sweep (Headless ANGLE) | `desktopSweep` in `qa:capture` | `samples: 59`, `reverseConsistencyCheck: true`, `avgFrameMs: 61.49`, `maxFrameMs: 1224.2`, `estimatedFps: 16.3` | `qa/performance/perf-metrics.json` |
+| Reverse-Scroll Sweep (Headless ANGLE) | `desktopSweep` in `qa:capture` | `samples: 59`, `reverseConsistencyCheck: true`, `avgFrameMs: 74.58`, `maxFrameMs: 1344.2`, `estimatedFps: 13.4` | `qa/performance/perf-metrics.json` |
+| Hero & Mobile WebP Evidence | Playwright D3D11 + `sharp` (`verifyImage`) | `screenshots/hero.webp` (`1440×900`, `p=0.06`, `entrance=1`) and `screenshots/mobile.webp` (`390×844`, `p=0.06`, `entrance=1`) verified decodable & non-blank (`consoleErrorCount: 0`, `pageErrorCount: 0`) | `screenshots/` |
+| Isolated Clean-Room Build | `npm ci --no-audit --no-fund && npm run build` | Verified `243` eligible submission files build cleanly in a disposable sanitized environment (`dist/index.html` emitted, `593` modules transformed) | Isolated staging check |
 
 ---
 
 ## 4. Known Limitations & Honest Assessment
 
-- **Headless ANGLE Frame Rate vs. Native GPU**: Under Playwright headless Chromium on ANGLE D3D11 (`EffectComposer multisampling={2}` + `PCFShadowMap` + `refractRT` during `p ∈ [0.775, 0.87]`), the programmatic `0 -> 1 -> 0` sweep averages `61.49 ms/frame` (`~16.3 fps`) with a `1224.2 ms` `maxFrameMs` initial transition spike; native physical desktop 60 Hz and mobile 30 FPS hardware frame pacing remain unverified on physical GPUs.
+- **Headless ANGLE Frame Rate vs. Native GPU**: Under Playwright headless Chromium on ANGLE D3D11 (`EffectComposer multisampling={2}` + `PCFShadowMap` + `refractRT` during `p ∈ [0.775, 0.87]`), the programmatic `0 -> 1 -> 0` sweep averages `74.58 ms/frame` (`~13.4 fps`) with a `1344.2 ms` `maxFrameMs` initial transition spike; native physical desktop 60 Hz and mobile 30 FPS hardware frame pacing remain unverified on physical GPUs.
 - **Photorealistic Reference Gap**: AI-generated PDF target illustrations (ray-traced studio specular wraps, organic liquid splash ribbons, and individual droplet refraction on Pages 11 & 13) still exceed what self-contained real-time procedural WebGL2 geometry + shader textures achieve in-browser.
 - **Unverified Environments**: Real macOS/iOS Safari WebGL2, Firefox WebGL2, physical touch-momentum scrolling on handheld hardware, and slow-network font/asset failure simulation were not tested in this workspace.
+
+---
+
+## 5. Benchmark Run Telemetry & Execution Summary
+
+- **Configured / Resolved Model**: `Gemini 4 Hydrogen Extra High` (`resolvedModel`: `gemini-4-hydrogen-xhigh`, `provider`: `gemini`, `effort`: `xhigh`)
+- **Active Execution Time vs. Raw Wall-Clock Span** *(measured up to final packaging/push preparation at `2026-12-01T16:39:15Z`; exact live final totals are committed in root `benchmark.json`)*:
+  - **Active Execution (`elapsedMs`)**: `42,740,000 ms` (~11h 52m 20s), computed by merging all event and tool-execution intervals across all participating agent conversations and excluding idle/overnight/quota-reset/restart gaps `> 5 min` (`8` active execution segments).
+  - **Raw Wall-Clock Span**: `167,019,000 ms` (~46h 23m 39s), from session start (`2026-11-29T18:15:36Z`) to `2026-12-01T16:39:15Z`, including multi-hour quota-reset (`429 RESOURCE_EXHAUSTED`), server-restart, and overnight/offline idle periods.
+- **Aggregate Usage Accounting** *(across the recursive session graph: 1 root orchestrator + 1 coordinator + 14 worker invocations [13 executed, 1 aborted at launch with 0 tokens], including both `PLANNER_RESPONSE` and 3 context-compression `CHECKPOINT` calls; `cacheWriteTokens: 0` as provider telemetry omits separate cache-write counters)*:
+  - **Input Tokens**: `14,298,093` (`14,277,831` planner + `20,262` checkpoint)
+  - **Output Tokens**: `2,300,987` (`2,277,885` planner + `23,102` checkpoint)
+  - **Cache Read Tokens**: `262,186,379` (`260,658,682` planner + `1,527,697` checkpoint)
+  - **Cache Write Tokens**: `0`
+  - **Observed Tool Calls**: `2,713`
+  - **Observed Worker Invocations (`attempts`)**: `14` (`13` active worker runs across engineering, visual QA, and packaging + `1` launch-truncated spawn; `1` early worker run stopped on `429` quota exhaustion and was resumed in subsequent rounds).

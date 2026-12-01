@@ -232,8 +232,8 @@ function buildCrownGuardsGeometry(): THREE.BufferGeometry {
   const guards: THREE.BufferGeometry[] = [];
 
   for (const side of [1, -1] as const) {
-    const uSegs = 22; // sweep along Y / case arc toward crown
-    const vSegs = 16; // loop around Z cross-section
+    const uSegs = 26; // sweep along Y / case arc toward crown
+    const vSegs = 22; // loop around Z cross-section
     const positions: number[] = [];
     const uvs: number[] = [];
     const indices: number[] = [];
@@ -310,7 +310,7 @@ function buildCrownGuardsGeometry(): THREE.BufferGeometry {
     geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
     geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
     geo.setIndex(indices);
-    const smoothed = smoothCornerNormals(geo, 0.45);
+    const smoothed = smoothCornerNormals(geo, 0.16);
     geo.dispose();
     guards.push(smoothed);
   }

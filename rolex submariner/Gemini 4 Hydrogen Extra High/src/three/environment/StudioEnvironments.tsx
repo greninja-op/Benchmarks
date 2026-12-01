@@ -120,16 +120,16 @@ void main() {
   vec3 col = mix(vec3(0.055, 0.075, 0.110), vec3(0.165, 0.205, 0.265), smoothstep(-0.40, 0.85, d.y));
 
   // Crisp horizon dark flag band (sculpts vertical brushed steel lugs & bracelet links with dark silver contrast)
-  float horizonDark = exp(-pow((d.y + 0.03) * 5.8, 2.0));
-  col = mix(col, vec3(0.018, 0.026, 0.042), horizonDark * 0.68);
+  float horizonDark = exp(-pow((d.y + 0.03) * 5.8, 2.0)) * smoothstep(-0.2, 0.4, -d.z + 0.5);
+  col = mix(col, vec3(0.024, 0.032, 0.048), horizonDark * 0.56);
 
   // Side architectural gobos (sharpen lug chamfers & bracelet shoulders)
   float sideFlag = exp(-pow((abs(d.x) - 0.72) * 6.0, 2.0)) * smoothstep(-0.4, 0.65, d.y);
   col = mix(col, vec3(0.022, 0.032, 0.050), sideFlag * 0.64);
 
-  // Broad soft studio front bounce (keeps rear Côtes de Genève rotor, bridges & caseback crisp bright rhodium silver)
-  float frontBounce = pow(max(0.0001, dot(d, normalize(vec3(0.0, 0.24, 0.97)))), 2.2);
-  col += vec3(0.24, 0.28, 0.34) * frontBounce;
+  // Broad warm-neutral front bounce (gives front-facing 18ct gold crown luminous warmth & keeps rhodium bright)
+  float frontBounce = pow(max(0.0001, dot(d, normalize(vec3(0.0, 0.20, 0.98)))), 2.2);
+  col += vec3(0.32, 0.31, 0.28) * frontBounce;
 
   // Sharp narrow overhead softbox strip (clean crisp specular ribbon across curved bezel & crystal edge, NOT full-sky haze)
   float topRibbon = exp(-pow(d.z * 3.8, 2.0)) * smoothstep(0.62, 0.95, d.y);

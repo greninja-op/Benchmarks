@@ -111,34 +111,34 @@ export function createCrownGeometries(): CrownGeometries {
 
   // 2. Sculpted 3D Raised Coronet + 3 Triplock Dots on Crown Outer Face (+X)
   const emblemParts: THREE.BufferGeometry[] = [];
-  const ring = new THREE.TorusGeometry(0.00086, 0.00017, 14, 32);
-  ring.scale(1.0, 0.36, 1.0);
-  ring.translate(0, -0.00062, 0);
+  const ring = new THREE.TorusGeometry(0.00082, 0.000135, 14, 32);
+  ring.scale(1.0, 0.33, 1.0);
+  ring.translate(0, -0.00064, 0);
   emblemParts.push(ring);
 
-  const angles = [-0.46, -0.23, 0, 0.23, 0.46];
-  const lengths = [0.00172, 0.00208, 0.00228, 0.00208, 0.00172];
+  const angles = [-0.44, -0.22, 0, 0.22, 0.44];
+  const lengths = [0.00162, 0.00196, 0.00214, 0.00196, 0.00162];
   angles.forEach((ang, idx) => {
     const len = lengths[idx]!;
-    const pGeo = new THREE.CylinderGeometry(0.00013, 0.00021, len, 12);
+    const pGeo = new THREE.CylinderGeometry(0.000095, 0.000165, len, 12);
     pGeo.translate(0, len * 0.5, 0);
     pGeo.rotateZ(-ang);
-    pGeo.translate(Math.sin(ang) * 0.00046, -0.00052, 0);
+    pGeo.translate(Math.sin(ang) * 0.00044, -0.00054, 0);
     emblemParts.push(pGeo);
 
-    const tip = new THREE.SphereGeometry(0.00021, 14, 10);
+    const tip = new THREE.SphereGeometry(0.000155, 14, 10);
     tip.translate(
-      Math.sin(ang) * (0.00046 + len),
-      -0.00052 + Math.cos(ang) * len,
+      Math.sin(ang) * (0.00044 + len),
+      -0.00054 + Math.cos(ang) * len,
       0
     );
     emblemParts.push(tip);
   });
 
   // 3 Triplock dots below coronet (equal sized for 18 ct yellow gold Triplock crown)
-  [-0.00084, 0, 0.00084].forEach((dx) => {
-    const dot = new THREE.SphereGeometry(0.000195, 14, 10);
-    dot.translate(dx, -0.00152, 0);
+  [-0.00078, 0, 0.00078].forEach((dx) => {
+    const dot = new THREE.SphereGeometry(0.000165, 14, 10);
+    dot.translate(dx, -0.00148, 0);
     emblemParts.push(dot);
   });
 
@@ -147,7 +147,7 @@ export function createCrownGeometries(): CrownGeometries {
   crownFaceEmblem.rotateY(Math.PI / 2);
   // Orient coronet upright toward dial (+Z) at rest (Phase 01 hero upright per PDF p.1 & p.3)
   crownFaceEmblem.rotateX(Math.PI / 2);
-  crownFaceEmblem.translate(0.00184, 0, 0.00018);
+  crownFaceEmblem.translate(0.00180, 0, 0.00018);
 
   // 3. Precision CNC Helical-Threaded Steel Crown Tube (exposed during unscrewing & pull)
   const tubeParts: THREE.BufferGeometry[] = [];

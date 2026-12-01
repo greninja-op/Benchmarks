@@ -156,6 +156,8 @@ describe('Master Timeline Deterministic Mechanical & Continuity Invariants', () 
       WATCH_NODES_MANIFEST.case.explodedOffset[2],
       WATCH_NODES_MANIFEST.rotor.explodedOffset[2],
       WATCH_NODES_MANIFEST.bridges.explodedOffset[2],
+      WATCH_NODES_MANIFEST.balance.explodedOffset[2],
+      WATCH_NODES_MANIFEST.gearTrain.explodedOffset[2],
       WATCH_NODES_MANIFEST.mainplate.explodedOffset[2],
       WATCH_NODES_MANIFEST.calendar.explodedOffset[2],
       WATCH_NODES_MANIFEST.dateDisc.explodedOffset[2],

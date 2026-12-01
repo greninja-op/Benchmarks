@@ -494,16 +494,16 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
   const crystal = new THREE.LatheGeometry(crysPts, 96);
   crystal.rotateX(Math.PI / 2);
 
-  // 5. Optical Convex Cyclops Lens (5.75mm x 4.25mm parametric polar-ring spherical cap)
+  // 5. Optical Convex Cyclops Lens (5.75mm x 4.25mm parametric polar-ring spherical cap seated flush on crystal top)
   const cycRx = 0.002875;
   const cycRy = 0.002125;
   const cycRMax = Math.hypot(cycRx, cycRy);
   const cycSphereR = 0.0048;
-  const cycRimZ = 0.00012;
+  const cycRimZ = 0.00008;
   const cycPeakH = 0.00066;
 
   const angSegs = 72;
-  const radSegs = 22;
+  const radSegs = 24;
   const cPositions: number[] = [];
   const cNormals: number[] = [];
   const cUvs: number[] = [];
@@ -518,39 +518,39 @@ export function createDialAndHandsGeometries(): DialAndHandsGeometries {
     return [(c / denom) * cycRx, (s / denom) * cycRy];
   };
 
-  // Top optical dome + smooth perimeter bevel
+  // Top optical dome + smooth perimeter bevel (all vertices >= 0.0 so outer skirt never sinks below crystal top)
   cPositions.push(0, 0, cycRimZ + cycPeakH);
   cNormals.push(0, 0, 1);
   cUvs.push(0.5, 0.5);
 
   for (let ir = 1; ir <= radSegs; ir++) {
     const t = ir / radSegs; // 0..1
-    const isBevel = t > 0.90;
-    const domeT = isBevel ? 0.90 : t;
-    const bevelT = isBevel ? (t - 0.90) / 0.10 : 0;
+    const isBevel = t > 0.91;
+    const domeT = isBevel ? 0.91 : t;
+    const bevelT = isBevel ? (t - 0.91) / 0.09 : 0;
 
     for (let ia = 0; ia <= angSegs; ia++) {
       const theta = (ia / angSegs) * Math.PI * 2;
       const [bx, by] = evalRoundedRectBoundary(theta);
-      const scaleR = isBevel ? THREE.MathUtils.lerp(0.90, 1.0, bevelT) : domeT;
+      const scaleR = isBevel ? THREE.MathUtils.lerp(0.91, 1.0, bevelT) : domeT;
       const px = bx * scaleR;
       const py = by * scaleR;
       const r2 = (px * px + py * py) / (cycRMax * cycRMax);
-      const domeZ = cycRimZ + cycPeakH * Math.max(0, 1.0 - r2 * 0.92);
+      const domeZ = cycRimZ + cycPeakH * Math.max(0, 1.0 - r2 * 0.90);
 
       let pz = domeZ;
-      let nx = (2 * cycPeakH * 0.92 * px) / (cycRMax * cycRMax);
-      let ny = (2 * cycPeakH * 0.92 * py) / (cycRMax * cycRMax);
+      let nx = (2 * cycPeakH * 0.90 * px) / (cycRMax * cycRMax);
+      let ny = (2 * cycPeakH * 0.90 * py) / (cycRMax * cycRMax);
       let nz = 1.0;
 
       if (isBevel) {
-        // Gentle rounded edge bevel down to sapphire crystal face without sharp rim aliasing
-        const drop = Math.pow(bevelT, 1.45);
-        pz = THREE.MathUtils.lerp(domeZ, 0.0, drop);
+        // Crisp rounded chamfer dropping flush to sapphire crystal surface (pz >= 0.00001)
+        const drop = Math.pow(bevelT, 1.35);
+        pz = THREE.MathUtils.lerp(domeZ, 0.00001, drop);
         const edgeDir = Math.hypot(bx, by) || 1;
-        nx = THREE.MathUtils.lerp(nx, (bx / edgeDir) * 0.36, bevelT);
-        ny = THREE.MathUtils.lerp(ny, (by / edgeDir) * 0.36, bevelT);
-        nz = THREE.MathUtils.lerp(1.0, 0.93, bevelT);
+        nx = THREE.MathUtils.lerp(nx, (bx / edgeDir) * 0.52, bevelT);
+        ny = THREE.MathUtils.lerp(ny, (by / edgeDir) * 0.52, bevelT);
+        nz = THREE.MathUtils.lerp(1.0, 0.85, bevelT);
       }
 
       const nLen = Math.hypot(nx, ny, nz) || 1;
