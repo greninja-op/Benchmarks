@@ -172,26 +172,26 @@
       "effort": "xhigh",
       "screenshot": "rolex submariner/Gemini 4 Hydrogen Extra High/screenshots/hero.webp",
       "usage": {
-        "inputTokens": 14317657,
-        "outputTokens": 2310577,
-        "cacheReadTokens": 263882286,
+        "inputTokens": 14942300,
+        "outputTokens": 2399337,
+        "cacheReadTokens": 277609587,
         "cacheWriteTokens": 0,
-        "elapsedMs": 42857000,
-        "attempts": 14,
-        "toolCalls": 2720
+        "elapsedMs": 44082000,
+        "attempts": 15,
+        "toolCalls": 2857
       },
-      "sourceRevision": "176d413beca30a92306fe5aba29ae924304a5a10bff9aaa4f73aab1836e10ef8",
+      "sourceRevision": "12953c1440dd95e75a0147ebd0e16375d7b98ef484cb9dce7092aeb6821ca2da",
       "evidence": {
         "hero": {
           "path": "rolex submariner/Gemini 4 Hydrogen Extra High/screenshots/hero.webp",
-          "revision": "176d413beca30a92306fe5aba29ae924304a5a10bff9aaa4f73aab1836e10ef8",
+          "revision": "12953c1440dd95e75a0147ebd0e16375d7b98ef484cb9dce7092aeb6821ca2da",
           "width": 1440,
           "height": 900,
           "preserved": false
         },
         "mobile": {
           "path": "rolex submariner/Gemini 4 Hydrogen Extra High/screenshots/mobile.webp",
-          "revision": "176d413beca30a92306fe5aba29ae924304a5a10bff9aaa4f73aab1836e10ef8"
+          "revision": "12953c1440dd95e75a0147ebd0e16375d7b98ef484cb9dce7092aeb6821ca2da"
         }
       }
     }
