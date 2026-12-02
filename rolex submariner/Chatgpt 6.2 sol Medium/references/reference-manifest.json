@@ -1,0 +1,1488 @@
+{
+  "source": "Submariner_Animation_Production_Brief.pdf",
+  "sha256": "5922c8b74e2176489d31c11d27a2dbcf147fc35edd04d9815696b4393cadaa49",
+  "sourceGuidance": "Concept reference only. Official Rolex public product specifications govern external identity; represented internal geometry is an approximation.",
+  "pagesVerified": 18,
+  "render": {
+    "width": 2105,
+    "height": 1488,
+    "dpiEquivalent": 180
+  },
+  "extraction": {
+    "nativeImagePlacements": 29,
+    "uniqueImageObjects": 25,
+    "extractedStoryboardPanels": 27
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "pdf/page-01.txt",
+      "render": "rendered-pages/page-01.png",
+      "images": [
+        {
+          "id": "p01-img01",
+          "file": "extracted-images/p01-img01.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            42.0,
+            104.0,
+            502.0,
+            334.0
+          ],
+          "xref": 4,
+          "role": "opening hero composition",
+          "appliesTo": [
+            "arrival"
+          ],
+          "organizedFile": "keyframes/p01-img01.png"
+        }
+      ],
+      "phase": "mandate",
+      "requirements": "Single persistent Rolex Submariner Date 126613LB campaign. Opening target is horizontal crown-side composition; all embedded images are references only."
+    },
+    {
+      "page": 2,
+      "text": "pdf/page-02.txt",
+      "render": "rendered-pages/page-02.png",
+      "images": [
+        {
+          "id": "p02-img01",
+          "file": "extracted-images/p02-img01.png",
+          "width": 1672,
+          "height": 941,
+          "bbox": [
+            42.0,
+            104.0,
+            424.0,
+            318.98919677734375
+          ],
+          "xref": 7,
+          "role": "12-panel early storyboard composite",
+          "appliesTo": [
+            "arrival",
+            "date",
+            "crown",
+            "bezel",
+            "front-explosion",
+            "rear-explosion",
+            "chromalight",
+            "impact",
+            "depth",
+            "finale"
+          ],
+          "organizedFile": "storyboard/p02-img01.png"
+        },
+        {
+          "id": "p02-img02",
+          "file": "extracted-images/p02-img02.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            427.0,
+            103.99996948242188,
+            809.0,
+            294.9999694824219
+          ],
+          "xref": 8,
+          "role": "6-panel revised closing storyboard composite",
+          "appliesTo": [
+            "front-explosion",
+            "rear-explosion",
+            "chromalight",
+            "impact",
+            "depth",
+            "finale"
+          ],
+          "organizedFile": "storyboard/p02-img02.png"
+        }
+      ],
+      "phase": "storyboard",
+      "requirements": "Earlier 12-panel sequence and revised 6-panel closing sequence. Written sequence overrides illustrated order and styling; do not introduce water early or use the dark engineering plate."
+    },
+    {
+      "page": 3,
+      "text": "pdf/page-03.txt",
+      "render": "rendered-pages/page-03.png",
+      "images": [
+        {
+          "id": "p03-img01",
+          "file": "extracted-images/p03-img01.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            42.0,
+            104.0,
+            512.0,
+            339.0
+          ],
+          "xref": 11,
+          "role": "canonical dry arrival",
+          "appliesTo": [
+            "arrival"
+          ],
+          "organizedFile": "keyframes/p03-img01.png"
+        }
+      ],
+      "phase": "arrival",
+      "scrollRange": [
+        0.0,
+        0.1
+      ],
+      "checkpoints": [
+        0.0,
+        0.03,
+        0.06,
+        0.1
+      ],
+      "camera": {
+        "description": "Low crown-side angle, approximately 60–70° off the dial normal; orbit begins toward the face by 10%."
+      },
+      "watch": {
+        "description": "Horizontal; starts low, rises in 1.2–1.6 seconds, crown prominent at center; hero may crop bracelet ends."
+      },
+      "geometry": "Aperture, Cyclops, polished crown, bezel teeth, curved lugs and broad bracelet run.",
+      "materials": "Alternating brushed/bright steel, warm gold, dark-blue dial and glossy ceramic.",
+      "background": "Dry studio white #F7F8FA (p3 also lists #F5F7FA) toward ice #C4DCEB; no actual liquid.",
+      "lighting": "Large white reflections and a restrained simulated caustic trace.",
+      "mechanicalState": "Normal timekeeping",
+      "typography": "Widely tracked SUBMARINER behind watch.",
+      "referenceConflicts": "Waterlike tabletop highlights are art direction only; opening and physical motion are absent from the image.",
+      "missingFrames": [
+        "Below-frame start",
+        "Halfway rise",
+        "Dialward departure"
+      ],
+      "acceptanceCriteria": [
+        "Entrance runs once",
+        "Crown near center",
+        "No liquid",
+        "Ambient seconds continue"
+      ],
+      "intermediateCheckpoints": [
+        0.015,
+        0.045,
+        0.08
+      ]
+    },
+    {
+      "page": 4,
+      "text": "pdf/page-04.txt",
+      "render": "rendered-pages/page-04.png",
+      "images": [
+        {
+          "id": "p04-img01",
+          "file": "extracted-images/p04-img01.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            42.0,
+            104.0,
+            512.0,
+            339.0
+          ],
+          "xref": 13,
+          "role": "canonical date-lens macro",
+          "appliesTo": [
+            "date"
+          ],
+          "organizedFile": "keyframes/p04-img01.png"
+        }
+      ],
+      "phase": "date",
+      "scrollRange": [
+        0.1,
+        0.18
+      ],
+      "checkpoints": [
+        0.1,
+        0.12,
+        0.14,
+        0.16,
+        0.18
+      ],
+      "camera": {
+        "description": "Continuously reach full dial at 10%; dolly toward local 3 o'clock and center the date at 12%."
+      },
+      "watch": {
+        "description": "Face-on at first, steady while date moves; slight approach to crown at exit."
+      },
+      "geometry": "Date disc behind aperture, curved Cyclops above crystal, stable hour markers and hand pivots.",
+      "materials": "Radial dial brushing, local bright sapphire edges, gold hands/markers.",
+      "background": "Dry blue #102B46.",
+      "lighting": "Local softbox glints without underwater rays.",
+      "mechanicalState": "Physical quick-set indexing at 28→29→30.",
+      "typography": "Retain legibility of the date and dial; no need to recreate every reference label as overlay.",
+      "referenceConflicts": "Reference shows one date and exaggerated optical artifacts; lettering is illustrative.",
+      "missingFrames": [
+        "28→29 index",
+        "29→30 index",
+        "Angle leaving the aperture"
+      ],
+      "acceptanceCriteria": [
+        "Magnification from lens",
+        "No date morph",
+        "Fixed dial",
+        "Dry scene"
+      ],
+      "intermediateCheckpoints": [
+        0.11,
+        0.13,
+        0.15,
+        0.17
+      ]
+    },
+    {
+      "page": 5,
+      "text": "pdf/page-05.txt",
+      "render": "rendered-pages/page-05.png",
+      "images": [
+        {
+          "id": "p05-img01",
+          "file": "extracted-images/p05-img01.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            42.0,
+            104.0,
+            512.0,
+            339.0
+          ],
+          "xref": 15,
+          "role": "canonical crown macro",
+          "appliesTo": [
+            "crown"
+          ],
+          "organizedFile": "keyframes/p05-img01.png"
+        }
+      ],
+      "phase": "crown",
+      "scrollRange": [
+        0.18,
+        0.3
+      ],
+      "checkpoints": [
+        0.18,
+        0.21,
+        0.23,
+        0.26,
+        0.28,
+        0.3
+      ],
+      "camera": {
+        "description": "Crown-side macro keeping some dial and hands in frame; move toward bezel at exit."
+      },
+      "watch": {
+        "description": "Steady case; crown translates and rotates on its own local stem axis."
+      },
+      "geometry": "Guards, gold knurls and crown emblem, case tube, visible threaded/stem section and seals.",
+      "materials": "Machine-finished steel and fine warm gold rims; black seals.",
+      "background": "Dry navy #081C30.",
+      "lighting": "Crisp narrow gold rim and soft steel cards.",
+      "mechanicalState": "Sealed → release → pull and hack seconds → linked hand setting → reseal → normal.",
+      "typography": "Use concise live HTML if needed; the reference arrow is excluded.",
+      "referenceConflicts": "Generated arrow and thread travel are illustrative.",
+      "missingFrames": [
+        "Fully sealed",
+        "Thread unscrew",
+        "Setting, then axial re-entry",
+        "Hands resuming"
+      ],
+      "acceptanceCriteria": [
+        "Crown and stem axis align",
+        "Hours move 1/12 of minutes",
+        "Seconds hack only while set",
+        "No glowing arrow"
+      ],
+      "intermediateCheckpoints": [
+        0.195,
+        0.22,
+        0.245,
+        0.27,
+        0.29
+      ]
+    },
+    {
+      "page": 6,
+      "text": "pdf/page-06.txt",
+      "render": "rendered-pages/page-06.png",
+      "images": [
+        {
+          "id": "p06-img01",
+          "file": "extracted-images/p06-img01.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            42.0,
+            104.0,
+            512.0,
+            339.0
+          ],
+          "xref": 17,
+          "role": "canonical bezel macro",
+          "appliesTo": [
+            "bezel"
+          ],
+          "organizedFile": "keyframes/p06-img01.png"
+        }
+      ],
+      "phase": "bezel",
+      "scrollRange": [
+        0.3,
+        0.36
+      ],
+      "checkpoints": [
+        0.3,
+        0.32,
+        0.34,
+        0.36
+      ],
+      "camera": {
+        "description": "Top-bezel macro, then rise/orbit and widen to vertical side-rest with the full bracelet."
+      },
+      "watch": {
+        "description": "Watch transitions to vertical; bezel turns counterclockwise in discrete increments."
+      },
+      "geometry": "Gold knurls, ceramic ring and graduations, pip assembly.",
+      "materials": "Glossy deep blue ceramic with gold-filled graduations and distinct bright-metal edge.",
+      "background": "Continuous dry navy to neutral studio #F7F8FA.",
+      "lighting": "Moving softbox and rim highlights.",
+      "mechanicalState": "Independent unidirectional bezel movement; fixed dial.",
+      "typography": "Product note may occupy unused crop margin.",
+      "referenceConflicts": "Reference only shows the macro. Exact bezel placement and movement come from product verification.",
+      "missingFrames": [
+        "Between ratchet clicks",
+        "Full side-rest and bracelet framing"
+      ],
+      "acceptanceCriteria": [
+        "Bezel carrier/insert rotate as assembly",
+        "No jump in light or camera",
+        "Full bracelet at 36%"
+      ],
+      "intermediateCheckpoints": [
+        0.31,
+        0.33,
+        0.35
+      ]
+    },
+    {
+      "page": 7,
+      "text": "pdf/page-07.txt",
+      "render": "rendered-pages/page-07.png",
+      "images": [
+        {
+          "id": "p07-img01",
+          "file": "extracted-images/p07-img01.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            42.0,
+            104.0,
+            512.0,
+            339.0
+          ],
+          "xref": 19,
+          "role": "canonical white front explosion",
+          "appliesTo": [
+            "front-explosion"
+          ],
+          "organizedFile": "keyframes/p07-img01.png"
+        }
+      ],
+      "phase": "front-explosion",
+      "scrollRange": [
+        0.36,
+        0.49
+      ],
+      "checkpoints": [
+        0.36,
+        0.39,
+        0.42,
+        0.46,
+        0.49
+      ],
+      "camera": {
+        "description": "Upright three-quarter side, predominantly horizontal spread read in the screen; start orbit rearward at 49%."
+      },
+      "watch": {
+        "description": "Case/bracelet anchored together; component groups travel in local axial layers."
+      },
+      "geometry": "Crystal, carrier/insert, hands, dial, date disc, calendar, movement and relevant seals/retainers.",
+      "materials": "Neutral light separates clear crystal, white-metal levels, blue dial and gold edges.",
+      "background": "Pure white #FFFFFF without liquid or caustics.",
+      "lighting": "Directional and neutral diffuse light; soft contact cues.",
+      "mechanicalState": "Phased front disassembly using one persistent assembly.",
+      "typography": "Stagger projected navy HTML labels with fine leaders and collision avoidance.",
+      "referenceConflicts": "Archive dark exploded plate is superseded; generated model topology is approximate and crops in p7.",
+      "missingFrames": [
+        "Initial crystal and bezel separation",
+        "With hands/date/calendar spread",
+        "Bridge into rear orbit"
+      ],
+      "acceptanceCriteria": [
+        "Whole bracelet visible",
+        "No random scatter",
+        "No annotations hiding key features",
+        "Stable physical axis"
+      ],
+      "intermediateCheckpoints": [
+        0.375,
+        0.405,
+        0.44,
+        0.475
+      ]
+    },
+    {
+      "page": 8,
+      "text": "pdf/page-08.txt",
+      "render": "rendered-pages/page-08.png",
+      "images": [
+        {
+          "id": "p08-img01",
+          "file": "extracted-images/p08-img01.png",
+          "width": 1199,
+          "height": 1312,
+          "bbox": [
+            42.0,
+            104.0,
+            288.74542236328125,
+            374.0
+          ],
+          "xref": 21,
+          "role": "rear assembly schematic",
+          "appliesTo": [
+            "rear-explosion"
+          ],
+          "organizedFile": "mechanical-details/p08-img01.png"
+        }
+      ],
+      "phase": "rear-explosion",
+      "scrollRange": [
+        0.49,
+        0.59
+      ],
+      "checkpoints": [
+        0.49,
+        0.52,
+        0.55,
+        0.58,
+        0.59
+      ],
+      "camera": {
+        "description": "Continue orbit from p7 through the backside; return toward vertical rest."
+      },
+      "watch": {
+        "description": "Maintain coherent spread then retrace original paths exactly."
+      },
+      "geometry": "Caseback, gasket, rotor, bridges, barrel, gear train, balance and escapement.",
+      "materials": "Machined steel plates, brass accents, jewels and representative internals.",
+      "background": "White technical studio.",
+      "lighting": "Neutral reflections and fine gray annotation leaders.",
+      "mechanicalState": "Rear inspection and reverse-order seated reassembly. Motion only for parts that read as engaged.",
+      "typography": "Projected HTML part names where useful.",
+      "referenceConflicts": "Only schematic poster supplied. Internal drawing and labels are illustrative.",
+      "missingFrames": [
+        "Standalone rear exploded shot",
+        "Rear partly reassembled",
+        "Caseback and seals seated"
+      ],
+      "acceptanceCriteria": [
+        "No unsupported moving wheels",
+        "No floating screws",
+        "No residual offsets, seal or caseback gaps"
+      ],
+      "intermediateCheckpoints": [
+        0.505,
+        0.535,
+        0.565,
+        0.585
+      ]
+    },
+    {
+      "page": 9,
+      "text": "pdf/page-09.txt",
+      "render": "rendered-pages/page-09.png",
+      "images": [
+        {
+          "id": "p09-img01",
+          "file": "extracted-images/p09-img01.jpeg",
+          "width": 592,
+          "height": 443,
+          "bbox": [
+            42.0,
+            104.0,
+            402.8125915527344,
+            374.0
+          ],
+          "xref": 23,
+          "role": "revised storyboard lume panel",
+          "appliesTo": [
+            "chromalight"
+          ],
+          "organizedFile": "keyframes/p09-img01.jpeg"
+        }
+      ],
+      "phase": "chromalight",
+      "scrollRange": [
+        0.59,
+        0.72
+      ],
+      "checkpoints": [
+        0.59,
+        0.63,
+        0.67,
+        0.7,
+        0.72
+      ],
+      "camera": {
+        "description": "Transition to medium frontal pose, then hold camera and framing during lighting change."
+      },
+      "watch": {
+        "description": "Face upright, case and bracelet still; normal ticking continues."
+      },
+      "geometry": "Hour-marker inserts, selected hand lume, seconds pip and bezel pip.",
+      "materials": "Ice-blue #56CFFF on intended inserts only. Dim gold and steel highlights.",
+      "background": "#F7F8FA → #101820 → #02060A, then returns toward pre-dive air.",
+      "lighting": "Dim environment reflections with restrained blue emissive exposure.",
+      "mechanicalState": "Lume display and normal timekeeping.",
+      "typography": "Keep labels and date nonemissive; discreet campaign text if used.",
+      "referenceConflicts": "Reference is cropped from revised storyboard with title burned in; extra marker at 3 is illustrative.",
+      "missingFrames": [
+        "Standalone bright frame",
+        "Half-dim frame",
+        "Dark hold",
+        "Restoring light"
+      ],
+      "acceptanceCriteria": [
+        "Only intended inserts glow",
+        "Chromalight readable and restrained",
+        "No actual water",
+        "Seconds continue"
+      ],
+      "intermediateCheckpoints": [
+        0.61,
+        0.65,
+        0.685,
+        0.71
+      ]
+    },
+    {
+      "page": 10,
+      "text": "pdf/page-10.txt",
+      "render": "rendered-pages/page-10.png",
+      "images": [
+        {
+          "id": "p10-img01",
+          "file": "extracted-images/p10-img01.png",
+          "width": 1199,
+          "height": 1312,
+          "bbox": [
+            42.0,
+            104.0,
+            288.74542236328125,
+            374.0
+          ],
+          "xref": 25,
+          "role": "pose-only pre-dive macro",
+          "appliesTo": [
+            "dry-pre-dive"
+          ],
+          "organizedFile": "keyframes/p10-img01.png"
+        }
+      ],
+      "phase": "dry-pre-dive",
+      "scrollRange": [
+        0.72,
+        0.8
+      ],
+      "checkpoints": [
+        0.72,
+        0.75,
+        0.77,
+        0.8
+      ],
+      "camera": {
+        "description": "Pull out to wide side three-quarter. Compose waterline around 55–65% frame height if bracelet allows."
+      },
+      "watch": {
+        "description": "Wrist loop wholly visible and fully in air with a clear gap; crown sealed."
+      },
+      "geometry": "Closed bracelet, caseback and setting mechanism seated, level water plane below.",
+      "materials": "Wet optical effects apply only to the water plane, leaving metal watch surfaces dry.",
+      "background": "Air #DAE8F2, lower water #0B4770, after lume recovers.",
+      "lighting": "Diffuse soft sky cards and calm water surface.",
+      "mechanicalState": "Dry pre-dive, normal seconds.",
+      "typography": "Keep typography off the physical gap.",
+      "referenceConflicts": "Page image is pose-only, with cropped bracelet and caustic-like styling. Earlier wet imagery is superseded.",
+      "missingFrames": [
+        "Standalone whole bracelet and visible air gap",
+        "Water plane entering shot"
+      ],
+      "acceptanceCriteria": [
+        "No contact, drops, bubbles or splash before impact",
+        "Whole bracelet visible",
+        "Sealed crown"
+      ],
+      "intermediateCheckpoints": [
+        0.735,
+        0.76,
+        0.785
+      ]
+    },
+    {
+      "page": 11,
+      "text": "pdf/page-11.txt",
+      "render": "rendered-pages/page-11.png",
+      "images": [
+        {
+          "id": "p11-img01",
+          "file": "extracted-images/p11-img01.png",
+          "width": 1672,
+          "height": 941,
+          "bbox": [
+            42.0,
+            104.0,
+            512.0,
+            368.5155944824219
+          ],
+          "xref": 27,
+          "role": "canonical surface impact study",
+          "appliesTo": [
+            "impact"
+          ],
+          "organizedFile": "keyframes/p11-img01.png"
+        }
+      ],
+      "phase": "impact",
+      "scrollRange": [
+        0.8,
+        0.87
+      ],
+      "checkpoints": [
+        0.8,
+        0.82,
+        0.84,
+        0.87
+      ],
+      "camera": {
+        "description": "Side-on tank-like composition without tank edges; follow down enough to retain complete bracelet."
+      },
+      "watch": {
+        "description": "Descends through one horizontal world-space plane; first contact then partial and full immersion."
+      },
+      "geometry": "Articulated watch unchanged; simulated displaced water, splash, droplets, surface ripples and short bubble trail.",
+      "materials": "Blend air and water optics at the shared waterline; IOR around 1.333.",
+      "background": "Air above and ocean body below.",
+      "lighting": "Highlights and attenuation change according to water contact.",
+      "mechanicalState": "Sealed crown, normal ticking; deterministic water-entry stages.",
+      "typography": "Keep the crossing legible and free of dominant typography.",
+      "referenceConflicts": "Existing illustration crops the upper and lower bracelet; use wider shot.",
+      "missingFrames": [
+        "First contact",
+        "Standalone partial immersion",
+        "Full immersion with transient turbulence"
+      ],
+      "acceptanceCriteria": [
+        "Actual plane crossing",
+        "Correct region tint/distortion",
+        "Full bracelet",
+        "Reverse-safe effects"
+      ],
+      "intermediateCheckpoints": [
+        0.81,
+        0.83,
+        0.855
+      ]
+    },
+    {
+      "page": 12,
+      "text": "pdf/page-12.txt",
+      "render": "rendered-pages/page-12.png",
+      "images": [
+        {
+          "id": "p12-img01",
+          "file": "extracted-images/p12-img01.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            42.0,
+            104.0,
+            512.0,
+            339.0
+          ],
+          "xref": 29,
+          "role": "canonical depth perspective",
+          "appliesTo": [
+            "depth"
+          ],
+          "organizedFile": "keyframes/p12-img01.png"
+        }
+      ],
+      "phase": "depth",
+      "scrollRange": [
+        0.87,
+        0.95
+      ],
+      "checkpoints": [
+        0.87,
+        0.9,
+        0.93,
+        0.95
+      ],
+      "camera": {
+        "description": "Follow at three-quarter angle; retain product legibility, gently begin frontal orbit near 95%."
+      },
+      "watch": {
+        "description": "Continues descend/orbit underwater with bracelet whole."
+      },
+      "geometry": "Same watch; spatial bubbles taper, patterned light crosses connected materials.",
+      "materials": "Underwater color attenuation and soft caustic highlights on steel, gold and sapphire.",
+      "background": "#07518A → #031B2C with distance haze.",
+      "lighting": "Directional shafts and calmer caustics over time.",
+      "mechanicalState": "Underwater, normal seconds.",
+      "typography": "Live HTML 300 m / 1,000 ft and Water resistance.",
+      "referenceConflicts": "Avoid dense bubbles, bracelet clipping and any implication of an actual pressure test.",
+      "missingFrames": [
+        "Spec type fade",
+        "Transition to clear, calmer water"
+      ],
+      "acceptanceCriteria": [
+        "Legible live numeric spec",
+        "Calmer particle count",
+        "Stable camera",
+        "Water rating presented as specification"
+      ],
+      "intermediateCheckpoints": [
+        0.885,
+        0.915,
+        0.94
+      ]
+    },
+    {
+      "page": 13,
+      "text": "pdf/page-13.txt",
+      "render": "rendered-pages/page-13.png",
+      "images": [
+        {
+          "id": "p13-img01",
+          "file": "extracted-images/p13-img01.png",
+          "width": 1086,
+          "height": 1448,
+          "bbox": [
+            42.0,
+            104.0,
+            244.5,
+            374.0
+          ],
+          "xref": 31,
+          "role": "finale and type composition",
+          "appliesTo": [
+            "finale"
+          ],
+          "organizedFile": "keyframes/p13-img01.png"
+        }
+      ],
+      "phase": "finale",
+      "scrollRange": [
+        0.95,
+        1.0
+      ],
+      "checkpoints": [
+        0.95,
+        0.97,
+        0.99,
+        1.0
+      ],
+      "camera": {
+        "description": "Rotate gradually to a centered upright front view with the complete bracelet."
+      },
+      "watch": {
+        "description": "Upright and whole; normal hand motion continues once scrolling stops."
+      },
+      "geometry": "Full integrated assembly against serene depth.",
+      "materials": "Ivory and neutral highlights over blue/gold hardware; residual softly moving caustics.",
+      "background": "Deep blue #031B2C.",
+      "lighting": "Soft underwater shafts and unobtrusive reflections.",
+      "mechanicalState": "Finale with ongoing ambient timekeeping.",
+      "typography": "Widely tracked SUBMARINER behind or beside watch plus model identification and depth rating.",
+      "referenceConflicts": "Bubbles in reference are illustrative; established final frame clears them. Image uses baked lettering, site uses HTML.",
+      "missingFrames": [
+        "Midpoint of final rotation",
+        "Title reveal",
+        "Final hold with ambient motion"
+      ],
+      "acceptanceCriteria": [
+        "Full upright watch and bracelet",
+        "No lingering bubbles",
+        "Seconds and caustics remain live",
+        "Title does not obscure hardware"
+      ],
+      "intermediateCheckpoints": [
+        0.96,
+        0.98,
+        0.995
+      ]
+    },
+    {
+      "page": 14,
+      "text": "pdf/page-14.txt",
+      "render": "rendered-pages/page-14.png",
+      "images": [
+        {
+          "id": "p14-img01",
+          "file": "extracted-images/p14-img01.png",
+          "width": 941,
+          "height": 1672,
+          "bbox": [
+            42.0,
+            104.0,
+            154.55979919433594,
+            304.0
+          ],
+          "xref": 33,
+          "role": "ocean caustics plate",
+          "appliesTo": [
+            "impact",
+            "depth",
+            "finale"
+          ],
+          "organizedFile": "environments/p14-img01.png"
+        },
+        {
+          "id": "p14-img02",
+          "file": "extracted-images/p14-img02.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            292.0,
+            104.0,
+            542.0,
+            229.0
+          ],
+          "xref": 4,
+          "role": "white studio light study",
+          "appliesTo": [
+            "arrival",
+            "front-explosion"
+          ],
+          "organizedFile": "environments/p14-img02.png"
+        },
+        {
+          "id": "p14-img03",
+          "file": "extracted-images/p14-img03.jpeg",
+          "width": 592,
+          "height": 443,
+          "bbox": [
+            552.0,
+            104.0,
+            802.0,
+            291.07769775390625
+          ],
+          "xref": 23,
+          "role": "black and lume study",
+          "appliesTo": [
+            "chromalight"
+          ],
+          "organizedFile": "environments/p14-img03.jpeg"
+        }
+      ],
+      "phase": "environment-and-type",
+      "requirements": "Render clean white studio, dry navy, engineering white, Chromalight darkness, split air/water and underwater plates. Use a licensed high-contrast serif and restrained sans, ivory/dark adaptable type and gold accents."
+    },
+    {
+      "page": 15,
+      "text": "pdf/page-15.txt",
+      "render": "rendered-pages/page-15.png",
+      "images": [],
+      "phase": "rendering-architecture",
+      "requirements": "WebGL 2, one Three.js scene and one scroll master; use stable transforms and quaternion interpolation. Preserve independent ambient clock, deterministic water and responsive, reduced-motion chapter navigation."
+    },
+    {
+      "page": 16,
+      "text": "pdf/page-16.txt",
+      "render": "rendered-pages/page-16.png",
+      "images": [],
+      "phase": "implementation-and-acceptance",
+      "requirements": "Verify real rendered frames at all checkpoints and intermediate transitions, forward/reverse seeks, exact assembly restoration, environment gates, whole-bracelet framing and metadata. Document approximate mechanics and all unverified claims."
+    },
+    {
+      "page": 17,
+      "text": "pdf/page-17.txt",
+      "render": "rendered-pages/page-17.png",
+      "images": [
+        {
+          "id": "p17-img01",
+          "file": "extracted-images/p17-img01.png",
+          "width": 946,
+          "height": 1536,
+          "bbox": [
+            42.0,
+            104.0,
+            146.70050048828125,
+            274.0
+          ],
+          "xref": 41,
+          "role": "upright watch identity",
+          "appliesTo": [
+            "arrival",
+            "date",
+            "chromalight",
+            "finale"
+          ],
+          "organizedFile": "mechanical-details/p17-img01.png"
+        },
+        {
+          "id": "p17-img02",
+          "file": "extracted-images/p17-img02.png",
+          "width": 2172,
+          "height": 724,
+          "bbox": [
+            292.0,
+            104.0,
+            562.0,
+            194.0
+          ],
+          "xref": 42,
+          "role": "white mechanical layout",
+          "appliesTo": [
+            "front-explosion",
+            "rear-explosion"
+          ],
+          "organizedFile": "mechanical-details/p17-img02.png"
+        },
+        {
+          "id": "p17-img03",
+          "file": "extracted-images/p17-img03.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            552.0,
+            104.0,
+            822.0,
+            239.0
+          ],
+          "xref": 43,
+          "role": "superseded dark explosion",
+          "appliesTo": [
+            "front-explosion",
+            "rear-explosion"
+          ],
+          "organizedFile": "mechanical-details/p17-img03.png"
+        },
+        {
+          "id": "p17-img04",
+          "file": "extracted-images/p17-img04.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            42.0,
+            285.0,
+            282.0,
+            405.0
+          ],
+          "xref": 44,
+          "role": "dial face identification",
+          "appliesTo": [
+            "date",
+            "bezel"
+          ],
+          "organizedFile": "mechanical-details/p17-img04.png"
+        },
+        {
+          "id": "p17-img05",
+          "file": "extracted-images/p17-img05.png",
+          "width": 1672,
+          "height": 941,
+          "bbox": [
+            292.0,
+            285.0,
+            522.98828125,
+            415.0
+          ],
+          "xref": 45,
+          "role": "Cyclops detail",
+          "appliesTo": [
+            "date",
+            "crown"
+          ],
+          "organizedFile": "mechanical-details/p17-img05.png"
+        },
+        {
+          "id": "p17-img06",
+          "file": "extracted-images/p17-img06.png",
+          "width": 1086,
+          "height": 1448,
+          "bbox": [
+            552.0,
+            285.0,
+            649.5,
+            415.0
+          ],
+          "xref": 46,
+          "role": "post-impact underwater angle",
+          "appliesTo": [
+            "impact",
+            "depth"
+          ],
+          "organizedFile": "keyframes/p17-img06.png"
+        }
+      ],
+      "phase": "product-and-engineering-archive",
+      "requirements": "Front-facing product identity, alternate white/dark explosions, dial/date macros and submerged side reference. Dark explosion is superseded."
+    },
+    {
+      "page": 18,
+      "text": "pdf/page-18.txt",
+      "render": "rendered-pages/page-18.png",
+      "images": [
+        {
+          "id": "p18-img01",
+          "file": "extracted-images/p18-img01.png",
+          "width": 1086,
+          "height": 1448,
+          "bbox": [
+            42.0,
+            104.0,
+            177.0,
+            284.0
+          ],
+          "xref": 48,
+          "role": "caustics frontal study",
+          "appliesTo": [
+            "depth",
+            "finale"
+          ],
+          "organizedFile": "keyframes/p18-img01.png"
+        },
+        {
+          "id": "p18-img02",
+          "file": "extracted-images/p18-img02.png",
+          "width": 1086,
+          "height": 1448,
+          "bbox": [
+            292.0,
+            104.0,
+            427.0,
+            284.0
+          ],
+          "xref": 49,
+          "role": "caustics frontal variant",
+          "appliesTo": [
+            "depth",
+            "finale"
+          ],
+          "organizedFile": "keyframes/p18-img02.png"
+        },
+        {
+          "id": "p18-img03",
+          "file": "extracted-images/p18-img03.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            552.0,
+            104.0,
+            802.0,
+            229.0
+          ],
+          "xref": 50,
+          "role": "post-contact waterline study",
+          "appliesTo": [
+            "impact"
+          ],
+          "organizedFile": "keyframes/p18-img03.png"
+        },
+        {
+          "id": "p18-img04",
+          "file": "extracted-images/p18-img04.png",
+          "width": 1672,
+          "height": 941,
+          "bbox": [
+            42.0,
+            295.0,
+            292.0,
+            435.6997985839844
+          ],
+          "xref": 51,
+          "role": "9-panel early storyboard composite",
+          "appliesTo": [
+            "arrival",
+            "date",
+            "crown",
+            "bezel",
+            "front-explosion",
+            "rear-explosion",
+            "impact",
+            "depth",
+            "finale"
+          ],
+          "organizedFile": "storyboard/p18-img04.png"
+        },
+        {
+          "id": "p18-img05",
+          "file": "extracted-images/p18-img05.png",
+          "width": 1774,
+          "height": 887,
+          "bbox": [
+            292.0,
+            295.0000305175781,
+            542.0,
+            420.0000305175781
+          ],
+          "xref": 11,
+          "role": "dry opening repeated",
+          "appliesTo": [
+            "arrival"
+          ],
+          "organizedFile": "keyframes/p18-img05.png"
+        },
+        {
+          "id": "p18-img06",
+          "file": "extracted-images/p18-img06.png",
+          "width": 1672,
+          "height": 941,
+          "bbox": [
+            552.0,
+            295.0,
+            802.0,
+            435.6997985839844
+          ],
+          "xref": 27,
+          "role": "post-contact impact repeated",
+          "appliesTo": [
+            "impact"
+          ],
+          "organizedFile": "keyframes/p18-img06.png"
+        }
+      ],
+      "phase": "ocean-archive",
+      "requirements": "Caustics, post-contact surface interaction and an earlier storyboard. Ocean studies apply only after contact; use the repeated opening image only for dry optical cues."
+    }
+  ],
+  "isolatedStoryboardPanels": [
+    {
+      "id": "p02-img01-panel-01",
+      "parent": "p02-img01",
+      "phase": "arrival",
+      "pixelCrop": [
+        22,
+        147,
+        433,
+        313
+      ],
+      "file": "storyboard/p02-img01-panel-01-arrival.png"
+    },
+    {
+      "id": "p02-img01-panel-02",
+      "parent": "p02-img01",
+      "phase": "dial",
+      "pixelCrop": [
+        441,
+        147,
+        834,
+        313
+      ],
+      "file": "storyboard/p02-img01-panel-02-dial.png"
+    },
+    {
+      "id": "p02-img01-panel-03",
+      "parent": "p02-img01",
+      "phase": "date",
+      "pixelCrop": [
+        846,
+        147,
+        1231,
+        313
+      ],
+      "file": "storyboard/p02-img01-panel-03-date.png"
+    },
+    {
+      "id": "p02-img01-panel-04",
+      "parent": "p02-img01",
+      "phase": "bezel",
+      "pixelCrop": [
+        1239,
+        147,
+        1654,
+        313
+      ],
+      "file": "storyboard/p02-img01-panel-04-bezel.png"
+    },
+    {
+      "id": "p02-img01-panel-05",
+      "parent": "p02-img01",
+      "phase": "crown",
+      "pixelCrop": [
+        22,
+        389,
+        431,
+        533
+      ],
+      "file": "storyboard/p02-img01-panel-05-crown.png"
+    },
+    {
+      "id": "p02-img01-panel-06",
+      "parent": "p02-img01",
+      "phase": "chromalight",
+      "pixelCrop": [
+        440,
+        389,
+        826,
+        533
+      ],
+      "file": "storyboard/p02-img01-panel-06-chromalight.png"
+    },
+    {
+      "id": "p02-img01-panel-07",
+      "parent": "p02-img01",
+      "phase": "movement",
+      "pixelCrop": [
+        838,
+        389,
+        1169,
+        533
+      ],
+      "file": "storyboard/p02-img01-panel-07-movement.png"
+    },
+    {
+      "id": "p02-img01-panel-08",
+      "parent": "p02-img01",
+      "phase": "front-explosion",
+      "pixelCrop": [
+        1180,
+        389,
+        1654,
+        533
+      ],
+      "file": "storyboard/p02-img01-panel-08-front-explosion.png"
+    },
+    {
+      "id": "p02-img01-panel-09",
+      "parent": "p02-img01",
+      "phase": "rear-explosion",
+      "pixelCrop": [
+        22,
+        614,
+        423,
+        759
+      ],
+      "file": "storyboard/p02-img01-panel-09-rear-explosion.png"
+    },
+    {
+      "id": "p02-img01-panel-10",
+      "parent": "p02-img01",
+      "phase": "impact",
+      "pixelCrop": [
+        438,
+        614,
+        824,
+        759
+      ],
+      "file": "storyboard/p02-img01-panel-10-impact.png"
+    },
+    {
+      "id": "p02-img01-panel-11",
+      "parent": "p02-img01",
+      "phase": "depth",
+      "pixelCrop": [
+        838,
+        614,
+        1221,
+        759
+      ],
+      "file": "storyboard/p02-img01-panel-11-depth.png"
+    },
+    {
+      "id": "p02-img01-panel-12",
+      "parent": "p02-img01",
+      "phase": "finale",
+      "pixelCrop": [
+        1234,
+        614,
+        1654,
+        759
+      ],
+      "file": "storyboard/p02-img01-panel-12-finale.png"
+    },
+    {
+      "id": "p02-img02-panel-01",
+      "parent": "p02-img02",
+      "phase": "front-explosion",
+      "pixelCrop": [
+        2,
+        1,
+        580,
+        439
+      ],
+      "file": "storyboard/p02-img02-panel-01-front-explosion.png"
+    },
+    {
+      "id": "p02-img02-panel-02",
+      "parent": "p02-img02",
+      "phase": "rear-explosion",
+      "pixelCrop": [
+        593,
+        1,
+        1169,
+        439
+      ],
+      "file": "storyboard/p02-img02-panel-02-rear-explosion.png"
+    },
+    {
+      "id": "p02-img02-panel-03",
+      "parent": "p02-img02",
+      "phase": "chromalight",
+      "pixelCrop": [
+        1187,
+        1,
+        1772,
+        439
+      ],
+      "file": "storyboard/p02-img02-panel-03-chromalight.png"
+    },
+    {
+      "id": "p02-img02-panel-04",
+      "parent": "p02-img02",
+      "phase": "impact",
+      "pixelCrop": [
+        2,
+        452,
+        580,
+        886
+      ],
+      "file": "storyboard/p02-img02-panel-04-impact.png"
+    },
+    {
+      "id": "p02-img02-panel-05",
+      "parent": "p02-img02",
+      "phase": "depth",
+      "pixelCrop": [
+        593,
+        452,
+        1169,
+        886
+      ],
+      "file": "storyboard/p02-img02-panel-05-depth.png"
+    },
+    {
+      "id": "p02-img02-panel-06",
+      "parent": "p02-img02",
+      "phase": "finale",
+      "pixelCrop": [
+        1187,
+        452,
+        1772,
+        886
+      ],
+      "file": "storyboard/p02-img02-panel-06-finale.png"
+    },
+    {
+      "id": "p18-img04-panel-01",
+      "parent": "p18-img04",
+      "phase": "arrival",
+      "pixelCrop": [
+        13,
+        114,
+        435,
+        363
+      ],
+      "file": "storyboard/p18-img04-panel-01-arrival.png"
+    },
+    {
+      "id": "p18-img04-panel-02",
+      "parent": "p18-img04",
+      "phase": "dial",
+      "pixelCrop": [
+        455,
+        114,
+        724,
+        363
+      ],
+      "file": "storyboard/p18-img04-panel-02-dial.png"
+    },
+    {
+      "id": "p18-img04-panel-03",
+      "parent": "p18-img04",
+      "phase": "date",
+      "pixelCrop": [
+        744,
+        114,
+        1042,
+        363
+      ],
+      "file": "storyboard/p18-img04-panel-03-date.png"
+    },
+    {
+      "id": "p18-img04-panel-04",
+      "parent": "p18-img04",
+      "phase": "crown",
+      "pixelCrop": [
+        1052,
+        114,
+        1319,
+        363
+      ],
+      "file": "storyboard/p18-img04-panel-04-crown.png"
+    },
+    {
+      "id": "p18-img04-panel-05",
+      "parent": "p18-img04",
+      "phase": "dial-macro",
+      "pixelCrop": [
+        1339,
+        114,
+        1660,
+        363
+      ],
+      "file": "storyboard/p18-img04-panel-05-dial-macro.png"
+    },
+    {
+      "id": "p18-img04-panel-06",
+      "parent": "p18-img04",
+      "phase": "front-explosion",
+      "pixelCrop": [
+        13,
+        461,
+        497,
+        696
+      ],
+      "file": "storyboard/p18-img04-panel-06-front-explosion.png"
+    },
+    {
+      "id": "p18-img04-panel-07",
+      "parent": "p18-img04",
+      "phase": "rear-explosion",
+      "pixelCrop": [
+        518,
+        461,
+        781,
+        696
+      ],
+      "file": "storyboard/p18-img04-panel-07-rear-explosion.png"
+    },
+    {
+      "id": "p18-img04-panel-08",
+      "parent": "p18-img04",
+      "phase": "impact",
+      "pixelCrop": [
+        799,
+        461,
+        1088,
+        696
+      ],
+      "file": "storyboard/p18-img04-panel-08-impact.png"
+    },
+    {
+      "id": "p18-img04-panel-09",
+      "parent": "p18-img04",
+      "phase": "finale",
+      "pixelCrop": [
+        1109,
+        461,
+        1660,
+        696
+      ],
+      "file": "storyboard/p18-img04-panel-09-finale.png"
+    }
+  ],
+  "assetsUsage": "Attachment, extracted artwork, PDF page renders and isolated panels remain local reference assets. Production renders must use the scene."
+}

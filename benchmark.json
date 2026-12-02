@@ -194,6 +194,38 @@
           "revision": "12953c1440dd95e75a0147ebd0e16375d7b98ef484cb9dce7092aeb6821ca2da"
         }
       }
+    },
+    {
+      "path": "rolex submariner/Chatgpt 6.2 sol Medium",
+      "key": "rolex-submariner",
+      "modelKey": "chatgpt-6-2-sol",
+      "runId": "96ab6976-5360-5986-a5b9-b806f44c784f",
+      "provider": "codex",
+      "configuredModel": "GPT-6.2 Sol",
+      "effort": "medium",
+      "screenshot": "rolex submariner/Chatgpt 6.2 sol Medium/screenshots/hero.webp",
+      "sourceRevision": "f6f822073ccb07522d5df2c3cbc90428dbd77f670135a98283aa224ff2ef788b",
+      "evidence": {
+        "hero": {
+          "path": "rolex submariner/Chatgpt 6.2 sol Medium/screenshots/hero.webp",
+          "revision": "f6f822073ccb07522d5df2c3cbc90428dbd77f670135a98283aa224ff2ef788b",
+          "width": 1440,
+          "height": 900,
+          "preserved": false
+        },
+        "mobile": {
+          "path": "rolex submariner/Chatgpt 6.2 sol Medium/screenshots/mobile.webp",
+          "revision": "f6f822073ccb07522d5df2c3cbc90428dbd77f670135a98283aa224ff2ef788b",
+          "width": 540,
+          "height": 960
+        },
+        "report": "rolex submariner/Chatgpt 6.2 sol Medium/qa/reports/acceptance.md",
+        "runtime": {
+          "workspaceElapsedMs": 1583421,
+          "browserQaElapsedMs": 370587,
+          "usageSource": "Provider telemetry was not exposed for the ChatGPT Work session."
+        }
+      }
     }
   ]
 }

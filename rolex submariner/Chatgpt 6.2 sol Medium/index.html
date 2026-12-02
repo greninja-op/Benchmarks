@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eff4f6">
+<meta name="description" content="A scroll-driven engineering and visual study of the Submariner Date 126613LB.">
+<title>Submariner — A study in depth</title>
+</head>
+<body>
+<header class="masthead">
+  <a href="#arrival" class="brand">Submariner <span>126613LB</span></a>
+  <div class="header-right"><button id="chapters-toggle" aria-expanded="false" aria-controls="chapter-menu">Chapters <span aria-hidden="true">+</span></button><a href="https://www.rolex.com/en-us/watches/submariner/m126613lb-0002" target="_blank" rel="noopener">Specifications</a></div>
+  <nav id="chapter-menu" aria-label="Film chapters" hidden></nav>
+</header>
+<main id="film">
+  <section class="stage" aria-label="Interactive watch film">
+    <div id="viewport" aria-hidden="true"></div>
+    <div id="fallback" hidden></div>
+    <p class="loading" aria-live="polite">Preparing the watch</p>
+    <div class="editorial">
+      <p class="eyebrow" id="eyebrow">SUBMARINER DATE · 126613LB</p>
+      <h1 id="title">Submariner</h1>
+      <p class="description" id="description">Oystersteel, 18 ct yellow gold, and a dial that changes with the light.</p>
+    </div>
+    <svg id="engineering-lines" aria-hidden="true"></svg>
+    <div id="engineering-labels"></div>
+    <div class="rail">
+      <div class="progress" role="progressbar" aria-label="Film progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+      <div class="rail-content">
+        <div class="rail-index"><b id="current">01</b><span></span>11</div>
+        <span id="current-label">Arrival</span>
+        <button id="advance">Scroll to explore <span aria-hidden="true">↓</span></button>
+      </div>
+    </div>
+  </section>
+  <div id="scroll-space" aria-hidden="true"></div>
+</main>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

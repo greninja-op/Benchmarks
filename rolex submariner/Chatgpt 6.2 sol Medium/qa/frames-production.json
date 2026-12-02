@@ -1,0 +1,44 @@
+{
+  "frames": [
+    {
+      "frameId": "benchmark-hero",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0,
+      "captureResolution": [
+        1440,
+        900
+      ],
+      "kind": "benchmark",
+      "colorDeviation": 57.89,
+      "file": "benchmark-hero.webp",
+      "overlay": {
+        "heading": "Submariner",
+        "visibleAnnotations": [],
+        "labelsOverlapping": [],
+        "ready": true
+      }
+    }
+  ],
+  "assertions": {
+    "production": {
+      "contentVisible": true,
+      "heading": "Submariner",
+      "hasDevInterface": false,
+      "canvasCount": 1,
+      "scrollHeight": 2269,
+      "viewportHeight": 800
+    }
+  },
+  "measurements": {},
+  "browser": {
+    "version": "158.0.8127.0",
+    "platform": "linux",
+    "emulatedDevices": true,
+    "renderDprOverride": 0.7
+  },
+  "clock": 9.25,
+  "runnerElapsedMs": 26642,
+  "diagnostics": [],
+  "failures": []
+}

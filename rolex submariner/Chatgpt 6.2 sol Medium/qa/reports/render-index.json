@@ -1,0 +1,1462 @@
+{
+  "desktopCaptures": [
+    {
+      "frameId": "phase-01-arrival-p00000",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-01-arrival-p00000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 56.82
+    },
+    {
+      "frameId": "phase-01-arrival-p00300",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0.03,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-01-arrival-p00300-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 56.36
+    },
+    {
+      "frameId": "phase-01-arrival-p00600",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0.06,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-01-arrival-p00600-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 56.16
+    },
+    {
+      "frameId": "phase-01-arrival-p01000",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0.1,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-01-arrival-p01000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 49.87
+    },
+    {
+      "frameId": "phase-01-arrival-p00150",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0.015,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-01-arrival-p00150.webp",
+      "kind": "intermediate",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 56.51
+    },
+    {
+      "frameId": "phase-01-arrival-p00450",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0.045,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-01-arrival-p00450.webp",
+      "kind": "intermediate",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 56.3
+    },
+    {
+      "frameId": "phase-01-arrival-p00800",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0.08,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-01-arrival-p00800.webp",
+      "kind": "intermediate",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 53.37
+    },
+    {
+      "frameId": "phase-02-date-p01000",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.1,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-02-date-p01000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 49.87
+    },
+    {
+      "frameId": "phase-02-date-p01200",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.12,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-02-date-p01200-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 51.12
+    },
+    {
+      "frameId": "phase-02-date-p01400",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.14,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-02-date-p01400-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 55.15
+    },
+    {
+      "frameId": "phase-02-date-p01600",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.16,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-02-date-p01600-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 55.29
+    },
+    {
+      "frameId": "phase-02-date-p01800",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.18,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-02-date-p01800-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 53.27
+    },
+    {
+      "frameId": "phase-02-date-p01100",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.11,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-02-date-p01100.webp",
+      "kind": "intermediate",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 46.67
+    },
+    {
+      "frameId": "phase-02-date-p01300",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.13,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-02-date-p01300.webp",
+      "kind": "intermediate",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 51.69
+    },
+    {
+      "frameId": "phase-02-date-p01500",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.15,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-02-date-p01500.webp",
+      "kind": "intermediate",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 55.09
+    },
+    {
+      "frameId": "phase-02-date-p01700",
+      "phase": "date",
+      "pdfPage": 4,
+      "scrollProgress": 0.17,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-02-date-p01700.webp",
+      "kind": "intermediate",
+      "mechanicalState": "DATE_SETTING",
+      "colorDeviation": 55.33
+    },
+    {
+      "frameId": "phase-03-crown-p01800",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.18,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-03-crown-p01800-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 53.27
+    },
+    {
+      "frameId": "phase-03-crown-p02100",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.21,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-03-crown-p02100-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "CROWN_UNSCREWING",
+      "colorDeviation": 55.65
+    },
+    {
+      "frameId": "phase-03-crown-p02300",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.23,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-03-crown-p02300-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "TIME_SETTING",
+      "colorDeviation": 60.95
+    },
+    {
+      "frameId": "phase-03-crown-p02600",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.26,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-03-crown-p02600-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "TIME_SETTING",
+      "colorDeviation": 58.78
+    },
+    {
+      "frameId": "phase-03-crown-p02800",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.28,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-03-crown-p02800-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "CROWN_RESEALING",
+      "colorDeviation": 57.64
+    },
+    {
+      "frameId": "phase-03-crown-p03000",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.3,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-03-crown-p03000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "colorDeviation": 47.66
+    },
+    {
+      "frameId": "phase-03-crown-p01950",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.195,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-03-crown-p01950.webp",
+      "kind": "intermediate",
+      "mechanicalState": "CROWN_UNSCREWING",
+      "colorDeviation": 54.27
+    },
+    {
+      "frameId": "phase-03-crown-p02200",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.22,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-03-crown-p02200.webp",
+      "kind": "intermediate",
+      "mechanicalState": "CROWN_UNSCREWING",
+      "colorDeviation": 58.22
+    },
+    {
+      "frameId": "phase-03-crown-p02450",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.245,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-03-crown-p02450.webp",
+      "kind": "intermediate",
+      "mechanicalState": "TIME_SETTING",
+      "colorDeviation": 60.74
+    },
+    {
+      "frameId": "phase-03-crown-p02700",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.27,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-03-crown-p02700.webp",
+      "kind": "intermediate",
+      "mechanicalState": "CROWN_RESEALING",
+      "colorDeviation": 58.25
+    },
+    {
+      "frameId": "phase-03-crown-p02900",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.29,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-03-crown-p02900.webp",
+      "kind": "intermediate",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 52.31
+    },
+    {
+      "frameId": "phase-04-bezel-p03000",
+      "phase": "bezel",
+      "pdfPage": 6,
+      "scrollProgress": 0.3,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-04-bezel-p03000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "colorDeviation": 47.66
+    },
+    {
+      "frameId": "phase-04-bezel-p03200",
+      "phase": "bezel",
+      "pdfPage": 6,
+      "scrollProgress": 0.32,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-04-bezel-p03200-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "colorDeviation": 47.99
+    },
+    {
+      "frameId": "phase-04-bezel-p03400",
+      "phase": "bezel",
+      "pdfPage": 6,
+      "scrollProgress": 0.34,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-04-bezel-p03400-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "colorDeviation": 57.83
+    },
+    {
+      "frameId": "phase-04-bezel-p03600",
+      "phase": "bezel",
+      "pdfPage": 6,
+      "scrollProgress": 0.36,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-04-bezel-p03600-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 51.14
+    },
+    {
+      "frameId": "phase-04-bezel-p03100",
+      "phase": "bezel",
+      "pdfPage": 6,
+      "scrollProgress": 0.31,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-04-bezel-p03100.webp",
+      "kind": "intermediate",
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "colorDeviation": 47.8
+    },
+    {
+      "frameId": "phase-04-bezel-p03300",
+      "phase": "bezel",
+      "pdfPage": 6,
+      "scrollProgress": 0.33,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-04-bezel-p03300.webp",
+      "kind": "intermediate",
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "colorDeviation": 43.02
+    },
+    {
+      "frameId": "phase-04-bezel-p03500",
+      "phase": "bezel",
+      "pdfPage": 6,
+      "scrollProgress": 0.35,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-04-bezel-p03500.webp",
+      "kind": "intermediate",
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "colorDeviation": 58.99
+    },
+    {
+      "frameId": "phase-05-front-explosion-p03600",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.36,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-05-front-explosion-p03600-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 51.14
+    },
+    {
+      "frameId": "phase-05-front-explosion-p03900",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.39,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-05-front-explosion-p03900-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 46.32
+    },
+    {
+      "frameId": "phase-05-front-explosion-p04200",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.42,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-05-front-explosion-p04200-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 39.68
+    },
+    {
+      "frameId": "phase-05-front-explosion-p04600",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.46,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-05-front-explosion-p04600-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 39.21
+    },
+    {
+      "frameId": "phase-05-front-explosion-p04900",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.49,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-05-front-explosion-p04900-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 33.36
+    },
+    {
+      "frameId": "phase-05-front-explosion-p03750",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.375,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-05-front-explosion-p03750.webp",
+      "kind": "intermediate",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 50.16
+    },
+    {
+      "frameId": "phase-05-front-explosion-p04050",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.405,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-05-front-explosion-p04050.webp",
+      "kind": "intermediate",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 42.1
+    },
+    {
+      "frameId": "phase-05-front-explosion-p04400",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.44,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-05-front-explosion-p04400.webp",
+      "kind": "intermediate",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 39.31
+    },
+    {
+      "frameId": "phase-05-front-explosion-p04750",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.475,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-05-front-explosion-p04750.webp",
+      "kind": "intermediate",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 35.12
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p04900",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.49,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-06-rear-explosion-p04900-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 33.36
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p05200",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.52,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-06-rear-explosion-p05200-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 55.13
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p05500",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.55,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-06-rear-explosion-p05500-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "REASSEMBLY",
+      "colorDeviation": 55.38
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p05800",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.58,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-06-rear-explosion-p05800-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "REASSEMBLY",
+      "colorDeviation": 51.65
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p05900",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.59,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-06-rear-explosion-p05900-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 57.91
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p05050",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.505,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-06-rear-explosion-p05050.webp",
+      "kind": "intermediate",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 44.11
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p05350",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.535,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-06-rear-explosion-p05350.webp",
+      "kind": "intermediate",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 54.86
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p05650",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.565,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-06-rear-explosion-p05650.webp",
+      "kind": "intermediate",
+      "mechanicalState": "REASSEMBLY",
+      "colorDeviation": 39.97
+    },
+    {
+      "frameId": "phase-06-rear-explosion-p05850",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.585,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-06-rear-explosion-p05850.webp",
+      "kind": "intermediate",
+      "mechanicalState": "REASSEMBLY",
+      "colorDeviation": 54.57
+    },
+    {
+      "frameId": "phase-07-chromalight-p05900",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.59,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-07-chromalight-p05900-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 57.91
+    },
+    {
+      "frameId": "phase-07-chromalight-p06300",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.63,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-07-chromalight-p06300-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 45.99
+    },
+    {
+      "frameId": "phase-07-chromalight-p06700",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.67,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-07-chromalight-p06700-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 26.02
+    },
+    {
+      "frameId": "phase-07-chromalight-p07000",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.7,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-07-chromalight-p07000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 29.39
+    },
+    {
+      "frameId": "phase-07-chromalight-p07200",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.72,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-07-chromalight-p07200-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 24.01
+    },
+    {
+      "frameId": "phase-07-chromalight-p06100",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.61,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-07-chromalight-p06100.webp",
+      "kind": "intermediate",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 53.75
+    },
+    {
+      "frameId": "phase-07-chromalight-p06500",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.65,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-07-chromalight-p06500.webp",
+      "kind": "intermediate",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 32.99
+    },
+    {
+      "frameId": "phase-07-chromalight-p06850",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.685,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-07-chromalight-p06850.webp",
+      "kind": "intermediate",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 28.59
+    },
+    {
+      "frameId": "phase-07-chromalight-p07100",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.71,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-07-chromalight-p07100.webp",
+      "kind": "intermediate",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 31.13
+    },
+    {
+      "frameId": "phase-08-pre-dive-p07200",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.72,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-08-pre-dive-p07200-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 24.01
+    },
+    {
+      "frameId": "phase-08-pre-dive-p07500",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.75,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-08-pre-dive-p07500-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 40.91
+    },
+    {
+      "frameId": "phase-08-pre-dive-p07700",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.77,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-08-pre-dive-p07700-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 42.73
+    },
+    {
+      "frameId": "phase-08-pre-dive-p07980",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.7979999999999999,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-08-pre-dive-p07980-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 42.33
+    },
+    {
+      "frameId": "phase-08-pre-dive-p08000",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.8,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-08-pre-dive-p08000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "WATER_ENTRY",
+      "colorDeviation": 43.72
+    },
+    {
+      "frameId": "phase-08-pre-dive-p07350",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.735,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-08-pre-dive-p07350.webp",
+      "kind": "intermediate",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 32.63
+    },
+    {
+      "frameId": "phase-08-pre-dive-p07600",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.76,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-08-pre-dive-p07600.webp",
+      "kind": "intermediate",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 42.21
+    },
+    {
+      "frameId": "phase-08-pre-dive-p07840",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.784,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-08-pre-dive-p07840.webp",
+      "kind": "intermediate",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 43.32
+    },
+    {
+      "frameId": "phase-08-pre-dive-p07990",
+      "phase": "pre-dive",
+      "pdfPage": 10,
+      "scrollProgress": 0.799,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-08-pre-dive-p07990.webp",
+      "kind": "intermediate",
+      "mechanicalState": "PRE_DIVE",
+      "colorDeviation": 42.38
+    },
+    {
+      "frameId": "phase-09-water-impact-p08000",
+      "phase": "water-impact",
+      "pdfPage": 11,
+      "scrollProgress": 0.8,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-09-water-impact-p08000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "WATER_ENTRY",
+      "colorDeviation": 43.72
+    },
+    {
+      "frameId": "phase-09-water-impact-p08200",
+      "phase": "water-impact",
+      "pdfPage": 11,
+      "scrollProgress": 0.82,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-09-water-impact-p08200-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "WATER_ENTRY",
+      "colorDeviation": 46.82
+    },
+    {
+      "frameId": "phase-09-water-impact-p08400",
+      "phase": "water-impact",
+      "pdfPage": 11,
+      "scrollProgress": 0.84,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-09-water-impact-p08400-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "WATER_ENTRY",
+      "colorDeviation": 42.24
+    },
+    {
+      "frameId": "phase-09-water-impact-p08700",
+      "phase": "water-impact",
+      "pdfPage": 11,
+      "scrollProgress": 0.87,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-09-water-impact-p08700-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "UNDERWATER",
+      "colorDeviation": 24.1
+    },
+    {
+      "frameId": "phase-09-water-impact-p08100",
+      "phase": "water-impact",
+      "pdfPage": 11,
+      "scrollProgress": 0.81,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-09-water-impact-p08100.webp",
+      "kind": "intermediate",
+      "mechanicalState": "WATER_ENTRY",
+      "colorDeviation": 46.42
+    },
+    {
+      "frameId": "phase-09-water-impact-p08300",
+      "phase": "water-impact",
+      "pdfPage": 11,
+      "scrollProgress": 0.83,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-09-water-impact-p08300.webp",
+      "kind": "intermediate",
+      "mechanicalState": "WATER_ENTRY",
+      "colorDeviation": 45.85
+    },
+    {
+      "frameId": "phase-09-water-impact-p08550",
+      "phase": "water-impact",
+      "pdfPage": 11,
+      "scrollProgress": 0.855,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-09-water-impact-p08550.webp",
+      "kind": "intermediate",
+      "mechanicalState": "WATER_ENTRY",
+      "colorDeviation": 28.01
+    },
+    {
+      "frameId": "phase-10-depth-p08700",
+      "phase": "depth",
+      "pdfPage": 12,
+      "scrollProgress": 0.87,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-10-depth-p08700-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "UNDERWATER",
+      "colorDeviation": 24.1
+    },
+    {
+      "frameId": "phase-10-depth-p09000",
+      "phase": "depth",
+      "pdfPage": 12,
+      "scrollProgress": 0.9,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-10-depth-p09000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "UNDERWATER",
+      "colorDeviation": 30.36
+    },
+    {
+      "frameId": "phase-10-depth-p09300",
+      "phase": "depth",
+      "pdfPage": 12,
+      "scrollProgress": 0.93,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-10-depth-p09300-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "UNDERWATER",
+      "colorDeviation": 30.02
+    },
+    {
+      "frameId": "phase-10-depth-p09500",
+      "phase": "depth",
+      "pdfPage": 12,
+      "scrollProgress": 0.95,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-10-depth-p09500-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "FINALE",
+      "colorDeviation": 30.51
+    },
+    {
+      "frameId": "phase-10-depth-p08850",
+      "phase": "depth",
+      "pdfPage": 12,
+      "scrollProgress": 0.885,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-10-depth-p08850.webp",
+      "kind": "intermediate",
+      "mechanicalState": "UNDERWATER",
+      "colorDeviation": 25.69
+    },
+    {
+      "frameId": "phase-10-depth-p09150",
+      "phase": "depth",
+      "pdfPage": 12,
+      "scrollProgress": 0.915,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-10-depth-p09150.webp",
+      "kind": "intermediate",
+      "mechanicalState": "UNDERWATER",
+      "colorDeviation": 30.25
+    },
+    {
+      "frameId": "phase-10-depth-p09400",
+      "phase": "depth",
+      "pdfPage": 12,
+      "scrollProgress": 0.94,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-10-depth-p09400.webp",
+      "kind": "intermediate",
+      "mechanicalState": "UNDERWATER",
+      "colorDeviation": 29.83
+    },
+    {
+      "frameId": "phase-11-finale-p09500",
+      "phase": "finale",
+      "pdfPage": 13,
+      "scrollProgress": 0.95,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-11-finale-p09500-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "FINALE",
+      "colorDeviation": 30.51
+    },
+    {
+      "frameId": "phase-11-finale-p09700",
+      "phase": "finale",
+      "pdfPage": 13,
+      "scrollProgress": 0.97,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-11-finale-p09700-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "FINALE",
+      "colorDeviation": 30.08
+    },
+    {
+      "frameId": "phase-11-finale-p09900",
+      "phase": "finale",
+      "pdfPage": 13,
+      "scrollProgress": 0.99,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-11-finale-p09900-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "FINALE",
+      "colorDeviation": 30.05
+    },
+    {
+      "frameId": "phase-11-finale-p10000",
+      "phase": "finale",
+      "pdfPage": 13,
+      "scrollProgress": 1,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/phase-11-finale-p10000-final.webp",
+      "kind": "checkpoint",
+      "mechanicalState": "FINALE",
+      "colorDeviation": 30.08
+    },
+    {
+      "frameId": "phase-11-finale-p09600",
+      "phase": "finale",
+      "pdfPage": 13,
+      "scrollProgress": 0.96,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-11-finale-p09600.webp",
+      "kind": "intermediate",
+      "mechanicalState": "FINALE",
+      "colorDeviation": 30.46
+    },
+    {
+      "frameId": "phase-11-finale-p09800",
+      "phase": "finale",
+      "pdfPage": 13,
+      "scrollProgress": 0.98,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-11-finale-p09800.webp",
+      "kind": "intermediate",
+      "mechanicalState": "FINALE",
+      "colorDeviation": 29.78
+    },
+    {
+      "frameId": "phase-11-finale-p09950",
+      "phase": "finale",
+      "pdfPage": 13,
+      "scrollProgress": 0.995,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "intermediate-frames/phase-11-finale-p09950.webp",
+      "kind": "intermediate",
+      "mechanicalState": "FINALE",
+      "colorDeviation": 30.17
+    },
+    {
+      "frameId": "decile-p02000",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.2,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/decile-p02000.webp",
+      "kind": "decile",
+      "mechanicalState": "CROWN_UNSCREWING",
+      "colorDeviation": 54.92
+    },
+    {
+      "frameId": "decile-p04000",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.4,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/decile-p04000.webp",
+      "kind": "decile",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 43.41
+    },
+    {
+      "frameId": "decile-p05000",
+      "phase": "rear-explosion",
+      "pdfPage": 8,
+      "scrollProgress": 0.5,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/decile-p05000.webp",
+      "kind": "decile",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 40.05
+    },
+    {
+      "frameId": "decile-p06000",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.6,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "screenshots/desktop/decile-p06000.webp",
+      "kind": "decile",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 56.21
+    },
+    {
+      "frameId": "white-studio",
+      "phase": "arrival",
+      "pdfPage": 3,
+      "scrollProgress": 0.06,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "environment-plates/white-studio.webp",
+      "kind": "environment",
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "colorDeviation": 7.09
+    },
+    {
+      "frameId": "dry-navy",
+      "phase": "crown",
+      "pdfPage": 5,
+      "scrollProgress": 0.26,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "environment-plates/dry-navy.webp",
+      "kind": "environment",
+      "mechanicalState": "TIME_SETTING",
+      "colorDeviation": 4.35
+    },
+    {
+      "frameId": "white-engineering",
+      "phase": "front-explosion",
+      "pdfPage": 7,
+      "scrollProgress": 0.46,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "environment-plates/white-engineering.webp",
+      "kind": "environment",
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "colorDeviation": 0
+    },
+    {
+      "frameId": "chromalight-dark",
+      "phase": "chromalight",
+      "pdfPage": 9,
+      "scrollProgress": 0.67,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "environment-plates/chromalight-dark.webp",
+      "kind": "environment",
+      "mechanicalState": "LUME_DISPLAY",
+      "colorDeviation": 2.58
+    },
+    {
+      "frameId": "air-water-split",
+      "phase": "water-impact",
+      "pdfPage": 11,
+      "scrollProgress": 0.8,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "environment-plates/air-water-split.webp",
+      "kind": "environment",
+      "mechanicalState": "WATER_ENTRY",
+      "colorDeviation": 22.72
+    },
+    {
+      "frameId": "underwater-depth",
+      "phase": "depth",
+      "pdfPage": 12,
+      "scrollProgress": 0.93,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "file": "environment-plates/underwater-depth.webp",
+      "kind": "environment",
+      "mechanicalState": "UNDERWATER",
+      "colorDeviation": 20.25
+    }
+  ],
+  "measurements": {
+    "desktopSoftwareRendering": {
+      "source": "headless Chromium with SwiftShader, test viewport only",
+      "sampleCount": 16,
+      "averageFps": 4.5499786719749755,
+      "p95FrameMs": 1866.5,
+      "timeOrigin": 1796116574484.9
+    },
+    "sceneStatistics": {
+      "calls": 218,
+      "triangles": 282396,
+      "frameMs": 27.95038228173709,
+      "dpr": 0.7,
+      "renderedFrame": 26
+    }
+  },
+  "assertions": {
+    "deterministicSeek": {
+      "checkpoint": 46,
+      "meanRgbaChannelError": 0,
+      "passed": true
+    },
+    "keyboard": {
+      "moved": true,
+      "scrollY": 99
+    },
+    "reloadMidPage": {
+      "beforeReload": 8467,
+      "afterReload": 9098,
+      "retained": false
+    },
+    "viewport": {
+      "width": 1920,
+      "height": 1080,
+      "noHorizontalOverflow": true
+    }
+  },
+  "failures": [
+    "Browser compositor capture timed out.",
+    "desktop-cover-produced",
+    "reduced-motion-page-retains-content",
+    "webgl-unavailable-page-retains-content"
+  ],
+  "runnerElapsedMs": 370587
+}
