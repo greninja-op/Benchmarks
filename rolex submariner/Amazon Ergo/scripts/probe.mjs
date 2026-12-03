@@ -1,0 +1,13 @@
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+const browser = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-webgl'] });
+const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+await page.goto('http://localhost:5188', { waitUntil: 'networkidle' });
+await page.waitForFunction(() => window.__SUBMARINER__);
+await page.evaluate(() => { window.__SUBMARINER__.pause(); window.__SUBMARINER__.setTime(42); window.__SUBMARINER__.skipEntrance(); });
+await page.waitForTimeout(1000);
+const url = await page.evaluate(() => window.__SUBMARINER__.capture());
+fs.writeFileSync('qa/screenshots/desktop/probe.png', Buffer.from(url.split(',')[1], 'base64'));
+await page.screenshot({ path: 'qa/screenshots/desktop/probe-page.png' });
+console.log(await page.evaluate(() => window.__SUBMARINER__.inspect()));
+await browser.close();

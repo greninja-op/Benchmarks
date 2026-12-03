@@ -1,0 +1,12 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-webgl'] });
+const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+await page.goto('http://localhost:5188', { waitUntil: 'networkidle' });
+await page.waitForFunction(() => window.__SUBMARINER__);
+await page.evaluate(() => { window.__SUBMARINER__.pause(); window.__SUBMARINER__.setTime(42); window.__SUBMARINER__.seek(0.46); window.__SUBMARINER__.skipEntrance(); });
+await page.waitForTimeout(2000);
+console.log(await page.evaluate(() => [...document.querySelectorAll('.annotation')].map((el) => ({ text: el.textContent, rect: el.getBoundingClientRect().toJSON(), parentRect: el.parentElement?.getBoundingClientRect().toJSON(), transform: el.parentElement?.style.transform, opacity: getComputedStyle(el).opacity, parent: getComputedStyle(el.parentElement).opacity }))));
+console.log('overflow', await page.evaluate(() => document.documentElement.scrollWidth > innerWidth));
+console.log('state', await page.evaluate(() => ({ inspect: window.__SUBMARINER__.inspect(), crystal: window.__SUBMARINER__.components().crystal, dial: window.__SUBMARINER__.components().dial })));
+await page.screenshot({ path: 'qa/screenshots/desktop/phase-p046-v003.png' });
+await browser.close();
