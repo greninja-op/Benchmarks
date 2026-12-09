@@ -226,6 +226,17 @@
           "usageSource": "Provider telemetry was not exposed for the ChatGPT Work session."
         }
       }
+    },
+    {
+      "path": "rolex submariner/Muse Ember 1.1",
+      "key": "rolex-submariner",
+      "modelKey": "muse-ember-1-1",
+      "runId": "muse-ember-1-1-rolex-submariner",
+      "provider": "manual",
+      "configuredModel": "Muse Ember 1.1",
+      "effort": "high",
+      "screenshot": "rolex submariner/Muse Ember 1.1/screenshots/hero.webp",
+      "sourceRevision": "163401bef40b026680a201360faf847e2e369848"
     }
   ]
 }
