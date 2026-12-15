@@ -1,0 +1,12531 @@
+[
+  {
+    "name": "WatchRoot",
+    "parent": "",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "CaseAssembly",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Case and integrated lugs",
+    "parent": "CaseAssembly",
+    "position": [
+      0,
+      0,
+      -0.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -0.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Crown guard -1",
+    "parent": "CaseAssembly",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      1,
+      0,
+      0,
+      6.123233995736766e-17
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Crown guard 1",
+    "parent": "CaseAssembly",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "BraceletAssembly",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Outer link 0 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -22.14124745617386,
+      -4.43392614001143
+    ],
+    "quaternion": [
+      0.20503066095616926,
+      0,
+      0,
+      0.9787555507213619
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -22.14124745617386,
+      -4.43392614001143
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 0 -1",
+    "position": [
+      -7.3125,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.765625,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.3125,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 0 -1",
+    "position": [
+      -10.406,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -10.406,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 0 -1",
+    "position": [
+      7.3125,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.765625,
+      1,
+      1
+    ],
+    "pivot": [
+      7.3125,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 0 -1",
+    "position": [
+      10.406,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      10.406,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 0 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      20.8,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 0 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -24.78725625155574,
+      -5.69648457701452
+    ],
+    "quaternion": [
+      0.23682888750186337,
+      0,
+      0,
+      0.9715513769454653
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -24.78725625155574,
+      -5.69648457701452
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 0 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 1 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -27.894964890201933,
+      -7.4795438450183305
+    ],
+    "quaternion": [
+      0.2787780093659864,
+      0,
+      0,
+      0.9603555703456601
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -27.894964890201933,
+      -7.4795438450183305
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 1 -1",
+    "position": [
+      -7.1375,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.721875,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.1375,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 1 -1",
+    "position": [
+      -10.056000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.7833269096274834,
+      0,
+      0,
+      0.6216099682706644
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -10.056000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 1 -1",
+    "position": [
+      7.1375,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.721875,
+      1,
+      1
+    ],
+    "pivot": [
+      7.1375,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 1 -1",
+    "position": [
+      10.056000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.7833269096274834,
+      0,
+      0,
+      0.6216099682706644
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      10.056000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 1 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      20.1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 1 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -30.308722883905425,
+      -9.143534228446015
+    ],
+    "quaternion": [
+      0.3161199963591023,
+      0,
+      0,
+      0.948719214468602
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -30.308722883905425,
+      -9.143534228446015
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 1 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 2 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -33.05913657158539,
+      -11.438588038961786
+    ],
+    "quaternion": [
+      0.36612007337278013,
+      0,
+      0,
+      0.930567618109243
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -33.05913657158539,
+      -11.438588038961786
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 2 -1",
+    "position": [
+      -6.9625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.6781250000000001,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.9625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 2 -1",
+    "position": [
+      -9.706000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.9738476308781951,
+      0,
+      0,
+      -0.2272020946930871
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -9.706000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 2 -1",
+    "position": [
+      6.9625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.6781250000000001,
+      1,
+      1
+    ],
+    "pivot": [
+      6.9625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 2 -1",
+    "position": [
+      9.706000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.9738476308781951,
+      0,
+      0,
+      -0.2272020946930871
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      9.706000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 2 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      19.400000000000002,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 2 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -35.10642422505236,
+      -13.536471047742634
+    ],
+    "quaternion": [
+      0.41106735389958887,
+      0,
+      0,
+      0.91160497506211
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -35.10642422505236,
+      -13.536471047742634
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 2 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 3 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -37.29622264978036,
+      -16.370340067634704
+    ],
+    "quaternion": [
+      0.471274193123758,
+      0,
+      0,
+      0.8819867543764763
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -37.29622264978036,
+      -16.370340067634704
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 3 -1",
+    "position": [
+      -6.7875,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.6343749999999999,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.7875,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 3 -1",
+    "position": [
+      -9.356,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.4273798802338298,
+      0,
+      0,
+      -0.9040721420170612
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -9.356,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 3 -1",
+    "position": [
+      6.7875,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.6343749999999999,
+      1,
+      1
+    ],
+    "pivot": [
+      6.7875,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 3 -1",
+    "position": [
+      9.356,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.4273798802338298,
+      0,
+      0,
+      -0.9040721420170612
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      9.356,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 3 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      18.7,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 3 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -38.77458939973814,
+      -18.90062549837629
+    ],
+    "quaternion": [
+      0.5246529446995758,
+      0,
+      0,
+      0.8513162089482755
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -38.77458939973814,
+      -18.90062549837629
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 3 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 4 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -40.116725462167715,
+      -22.219342539107842
+    ],
+    "quaternion": [
+      0.5936359085156381,
+      0,
+      0,
+      0.8047337498333302
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -40.116725462167715,
+      -22.219342539107842
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 4 -1",
+    "position": [
+      -6.6125,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.590625,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.6125,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 4 -1",
+    "position": [
+      -9.006,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      -0.44252044329485246,
+      0,
+      0,
+      -0.896758416334147
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -9.006,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 4 -1",
+    "position": [
+      6.6125,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.590625,
+      1,
+      1
+    ],
+    "pivot": [
+      6.6125,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 4 -1",
+    "position": [
+      9.006,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      -0.44252044329485246,
+      0,
+      0,
+      -0.896758416334147
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      9.006,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 4 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      18,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 4 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -40.77551567865862,
+      -25.073969644265915
+    ],
+    "quaternion": [
+      0.6511250411044293,
+      0,
+      0,
+      0.7589704742918234
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -40.77551567865862,
+      -25.073969644265915
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 4 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 5 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -40.9890726452023,
+      -28.64641240755677
+    ],
+    "quaternion": [
+      0.7189556413055666,
+      0,
+      0,
+      0.6950559587795082
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -40.9890726452023,
+      -28.64641240755677
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 5 -1",
+    "position": [
+      -6.4375,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.546875,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.4375,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 5 -1",
+    "position": [
+      -8.656,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      -0.977530117665097,
+      0,
+      0,
+      -0.2107957994307797
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.656,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 5 -1",
+    "position": [
+      6.4375,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.546875,
+      1,
+      1
+    ],
+    "pivot": [
+      6.4375,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 5 -1",
+    "position": [
+      8.656,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      -0.977530117665097,
+      0,
+      0,
+      -0.2107957994307797
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.656,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 5 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      17.3,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 5 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -40.6675806425369,
+      -31.558296819960734
+    ],
+    "quaternion": [
+      0.7695416398340329,
+      0,
+      0,
+      0.6385966368229226
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -40.6675806425369,
+      -31.558296819960734
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 5 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 6 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -39.69678610136484,
+      -35.003419569547475
+    ],
+    "quaternion": [
+      0.8227413521569973,
+      0,
+      0,
+      0.5684159282170723
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -39.69678610136484,
+      -35.003419569547475
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 6 -1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 6 -1",
+    "position": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      -0.7727644875559871,
+      0,
+      0,
+      0.6346928759426347
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 6 -1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 6 -1",
+    "position": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      -0.7727644875559871,
+      0,
+      0,
+      0.6346928759426347
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 6 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 6 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -38.47826948779093,
+      -37.668246454085505
+    ],
+    "quaternion": [
+      0.8585725828557904,
+      0,
+      0,
+      0.512692032284818
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -38.47826948779093,
+      -37.668246454085505
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 6 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 7 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -36.550472808098235,
+      -40.68595983911202
+    ],
+    "quaternion": [
+      0.893591399107472,
+      0,
+      0,
+      0.44888128880713074
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -36.550472808098235,
+      -40.68595983911202
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 7 -1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 7 -1",
+    "position": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.016813900484349713,
+      0,
+      0,
+      0.9998586363834151
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 7 -1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 7 -1",
+    "position": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.016813900484349713,
+      0,
+      0,
+      0.9998586363834151
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 7 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 7 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -34.676459434278655,
+      -42.939454215909436
+    ],
+    "quaternion": [
+      0.916118069480867,
+      0,
+      0,
+      0.4009085715854043
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -34.676459434278655,
+      -42.939454215909436
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 7 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 8 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -32.095357860940936,
+      -45.42317538307933
+    ],
+    "quaternion": [
+      0.9376854719204685,
+      0,
+      0,
+      0.3474851878127876
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -32.095357860940936,
+      -45.42317538307933
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 8 -1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 8 -1",
+    "position": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.7936678638491531,
+      0,
+      0,
+      0.6083513145322546
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 8 -1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 8 -1",
+    "position": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.7936678638491531,
+      0,
+      0,
+      0.6083513145322546
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 8 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 8 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -29.79201789170851,
+      -47.236676210299464
+    ],
+    "quaternion": [
+      0.9514853925076209,
+      0,
+      0,
+      0.30769391908943966
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -29.79201789170851,
+      -47.236676210299464
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 8 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 9 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -26.791875556035606,
+      -49.194900176853196
+    ],
+    "quaternion": [
+      0.9647380855438333,
+      0,
+      0,
+      0.2632117518296234
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -26.791875556035606,
+      -49.194900176853196
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 9 -1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 9 -1",
+    "position": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.9698898108450863,
+      0,
+      0,
+      -0.2435441537357911
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 9 -1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 9 -1",
+    "position": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.9698898108450863,
+      0,
+      0,
+      -0.2435441537357911
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 9 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 9 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -24.21569783211472,
+      -50.594456148133546
+    ],
+    "quaternion": [
+      0.9732623771908493,
+      0,
+      0,
+      0.22969620185109052
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -24.21569783211472,
+      -50.594456148133546
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 9 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 10 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -20.949908925338402,
+      -52.06870287152442
+    ],
+    "quaternion": [
+      0.9814687686118485,
+      0,
+      0,
+      0.19162217053238334
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -20.949908925338402,
+      -52.06870287152442
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 10 -1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 10 -1",
+    "position": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.4121184852417566,
+      0,
+      0,
+      -0.9111302618846769
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 10 -1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 10 -1",
+    "position": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0.4121184852417566,
+      0,
+      0,
+      -0.9111302618846769
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 10 -1",
+    "position": [
+      0,
+      -1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 10 -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -18.201421945198224,
+      -53.089622337239234
+    ],
+    "quaternion": [
+      0.9867242615318007,
+      0,
+      0,
+      0.16240453104677396
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -18.201421945198224,
+      -53.089622337239234
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 10 -1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "End link -1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      -19.11454273739558,
+      -3.2291014249612076
+    ],
+    "quaternion": [
+      0.17191368748319777,
+      0,
+      0,
+      0.9851120159940845
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -19.11454273739558,
+      -3.2291014249612076
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Fitted shoulder",
+    "parent": "End link -1",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Gold inlay",
+    "parent": "End link -1",
+    "position": [
+      0,
+      0,
+      0.59
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.59
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 0 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      22.14124745617386,
+      -4.43392614001143
+    ],
+    "quaternion": [
+      -0.20503066095616926,
+      0,
+      0,
+      0.9787555507213619
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      22.14124745617386,
+      -4.43392614001143
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 0 1",
+    "position": [
+      -7.3125,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.765625,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.3125,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 0 1",
+    "position": [
+      -10.406,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -10.406,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 0 1",
+    "position": [
+      7.3125,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.765625,
+      1,
+      1
+    ],
+    "pivot": [
+      7.3125,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 0 1",
+    "position": [
+      10.406,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      10.406,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 0 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      20.8,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 0 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      24.78725625155574,
+      -5.69648457701452
+    ],
+    "quaternion": [
+      -0.23682888750186337,
+      0,
+      0,
+      0.9715513769454653
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      24.78725625155574,
+      -5.69648457701452
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 0 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 1 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      27.894964890201933,
+      -7.4795438450183305
+    ],
+    "quaternion": [
+      -0.2787780093659864,
+      0,
+      0,
+      0.9603555703456601
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      27.894964890201933,
+      -7.4795438450183305
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 1 1",
+    "position": [
+      -7.1375,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.721875,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.1375,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 1 1",
+    "position": [
+      -10.056000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.7833269096274834,
+      0,
+      0,
+      0.6216099682706644
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -10.056000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 1 1",
+    "position": [
+      7.1375,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.721875,
+      1,
+      1
+    ],
+    "pivot": [
+      7.1375,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 1 1",
+    "position": [
+      10.056000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.7833269096274834,
+      0,
+      0,
+      0.6216099682706644
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      10.056000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 1 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      20.1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 1 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      30.308722883905425,
+      -9.143534228446015
+    ],
+    "quaternion": [
+      -0.3161199963591023,
+      0,
+      0,
+      0.948719214468602
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      30.308722883905425,
+      -9.143534228446015
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 1 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 2 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      33.05913657158539,
+      -11.438588038961786
+    ],
+    "quaternion": [
+      -0.36612007337278013,
+      0,
+      0,
+      0.930567618109243
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      33.05913657158539,
+      -11.438588038961786
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 2 1",
+    "position": [
+      -6.9625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.6781250000000001,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.9625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 2 1",
+    "position": [
+      -9.706000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.9738476308781951,
+      0,
+      0,
+      -0.2272020946930871
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -9.706000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 2 1",
+    "position": [
+      6.9625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.6781250000000001,
+      1,
+      1
+    ],
+    "pivot": [
+      6.9625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 2 1",
+    "position": [
+      9.706000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.9738476308781951,
+      0,
+      0,
+      -0.2272020946930871
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      9.706000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 2 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      19.400000000000002,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 2 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      35.10642422505236,
+      -13.536471047742634
+    ],
+    "quaternion": [
+      -0.41106735389958887,
+      0,
+      0,
+      0.91160497506211
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      35.10642422505236,
+      -13.536471047742634
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 2 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 3 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      37.29622264978036,
+      -16.370340067634704
+    ],
+    "quaternion": [
+      -0.471274193123758,
+      0,
+      0,
+      0.8819867543764763
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      37.29622264978036,
+      -16.370340067634704
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 3 1",
+    "position": [
+      -6.7875,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.6343749999999999,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.7875,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 3 1",
+    "position": [
+      -9.356,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.4273798802338298,
+      0,
+      0,
+      -0.9040721420170612
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -9.356,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 3 1",
+    "position": [
+      6.7875,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.6343749999999999,
+      1,
+      1
+    ],
+    "pivot": [
+      6.7875,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 3 1",
+    "position": [
+      9.356,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.4273798802338298,
+      0,
+      0,
+      -0.9040721420170612
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      9.356,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 3 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      18.7,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 3 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      38.77458939973814,
+      -18.90062549837629
+    ],
+    "quaternion": [
+      -0.5246529446995758,
+      0,
+      0,
+      0.8513162089482755
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      38.77458939973814,
+      -18.90062549837629
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 3 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 4 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      40.116725462167715,
+      -22.219342539107842
+    ],
+    "quaternion": [
+      -0.5936359085156381,
+      0,
+      0,
+      0.8047337498333302
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      40.116725462167715,
+      -22.219342539107842
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 4 1",
+    "position": [
+      -6.6125,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.590625,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.6125,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 4 1",
+    "position": [
+      -9.006,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      -0.44252044329485246,
+      0,
+      0,
+      -0.896758416334147
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -9.006,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 4 1",
+    "position": [
+      6.6125,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.590625,
+      1,
+      1
+    ],
+    "pivot": [
+      6.6125,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 4 1",
+    "position": [
+      9.006,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      -0.44252044329485246,
+      0,
+      0,
+      -0.896758416334147
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      9.006,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 4 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      18,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 4 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      40.77551567865862,
+      -25.073969644265915
+    ],
+    "quaternion": [
+      -0.6511250411044293,
+      0,
+      0,
+      0.7589704742918234
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      40.77551567865862,
+      -25.073969644265915
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 4 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 5 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      40.9890726452023,
+      -28.64641240755677
+    ],
+    "quaternion": [
+      -0.7189556413055666,
+      0,
+      0,
+      0.6950559587795082
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      40.9890726452023,
+      -28.64641240755677
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 5 1",
+    "position": [
+      -6.4375,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.546875,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.4375,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 5 1",
+    "position": [
+      -8.656,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      -0.977530117665097,
+      0,
+      0,
+      -0.2107957994307797
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.656,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 5 1",
+    "position": [
+      6.4375,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.546875,
+      1,
+      1
+    ],
+    "pivot": [
+      6.4375,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 5 1",
+    "position": [
+      8.656,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      -0.977530117665097,
+      0,
+      0,
+      -0.2107957994307797
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.656,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 5 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      17.3,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 5 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      40.6675806425369,
+      -31.558296819960734
+    ],
+    "quaternion": [
+      -0.7695416398340329,
+      0,
+      0,
+      0.6385966368229226
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      40.6675806425369,
+      -31.558296819960734
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 5 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 6 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      39.69678610136484,
+      -35.003419569547475
+    ],
+    "quaternion": [
+      -0.8227413521569973,
+      0,
+      0,
+      0.5684159282170723
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      39.69678610136484,
+      -35.003419569547475
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 6 1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 6 1",
+    "position": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      -0.7727644875559871,
+      0,
+      0,
+      0.6346928759426347
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 6 1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 6 1",
+    "position": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      -0.7727644875559871,
+      0,
+      0,
+      0.6346928759426347
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 6 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 6 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      38.47826948779093,
+      -37.668246454085505
+    ],
+    "quaternion": [
+      -0.8585725828557904,
+      0,
+      0,
+      0.512692032284818
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      38.47826948779093,
+      -37.668246454085505
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 6 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 7 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      36.550472808098235,
+      -40.68595983911202
+    ],
+    "quaternion": [
+      -0.893591399107472,
+      0,
+      0,
+      0.44888128880713074
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      36.550472808098235,
+      -40.68595983911202
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 7 1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 7 1",
+    "position": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.016813900484349713,
+      0,
+      0,
+      0.9998586363834151
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 7 1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 7 1",
+    "position": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.016813900484349713,
+      0,
+      0,
+      0.9998586363834151
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 7 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 7 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      34.676459434278655,
+      -42.939454215909436
+    ],
+    "quaternion": [
+      -0.916118069480867,
+      0,
+      0,
+      0.4009085715854043
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      34.676459434278655,
+      -42.939454215909436
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 7 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 8 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      32.095357860940936,
+      -45.42317538307933
+    ],
+    "quaternion": [
+      -0.9376854719204685,
+      0,
+      0,
+      0.3474851878127876
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      32.095357860940936,
+      -45.42317538307933
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 8 1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 8 1",
+    "position": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.7936678638491531,
+      0,
+      0,
+      0.6083513145322546
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 8 1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 8 1",
+    "position": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.7936678638491531,
+      0,
+      0,
+      0.6083513145322546
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 8 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 8 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      29.79201789170851,
+      -47.236676210299464
+    ],
+    "quaternion": [
+      -0.9514853925076209,
+      0,
+      0,
+      0.30769391908943966
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      29.79201789170851,
+      -47.236676210299464
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 8 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 9 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      26.791875556035606,
+      -49.194900176853196
+    ],
+    "quaternion": [
+      -0.9647380855438333,
+      0,
+      0,
+      0.2632117518296234
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      26.791875556035606,
+      -49.194900176853196
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 9 1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 9 1",
+    "position": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.9698898108450863,
+      0,
+      0,
+      -0.2435441537357911
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 9 1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 9 1",
+    "position": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.9698898108450863,
+      0,
+      0,
+      -0.2435441537357911
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 9 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 9 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      24.21569783211472,
+      -50.594456148133546
+    ],
+    "quaternion": [
+      -0.9732623771908493,
+      0,
+      0,
+      0.22969620185109052
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      24.21569783211472,
+      -50.594456148133546
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 9 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Outer link 10 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      20.949908925338402,
+      -52.06870287152442
+    ],
+    "quaternion": [
+      -0.9814687686118485,
+      0,
+      0,
+      0.19162217053238334
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      20.949908925338402,
+      -52.06870287152442
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Satin flank -1",
+    "parent": "Outer link 10 1",
+    "position": [
+      -6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      -6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot -1",
+    "parent": "Outer link 10 1",
+    "position": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.4121184852417566,
+      0,
+      0,
+      -0.9111302618846769
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Satin flank 1",
+    "parent": "Outer link 10 1",
+    "position": [
+      6.2625,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.503125,
+      1,
+      1
+    ],
+    "pivot": [
+      6.2625,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Screw slot 1",
+    "parent": "Outer link 10 1",
+    "position": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0.4121184852417566,
+      0,
+      0,
+      -0.9111302618846769
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.306000000000001,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Screw pin",
+    "parent": "Outer link 10 1",
+    "position": [
+      0,
+      1.45,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      16.6,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.45,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Centre link 10 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      18.201421945198224,
+      -53.089622337239234
+    ],
+    "quaternion": [
+      -0.9867242615318007,
+      0,
+      0,
+      0.16240453104677396
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      18.201421945198224,
+      -53.089622337239234
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Polished centre",
+    "parent": "Centre link 10 1",
+    "position": [
+      0,
+      0,
+      0.13
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.03,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.13
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "End link 1",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      19.11454273739558,
+      -3.2291014249612076
+    ],
+    "quaternion": [
+      -0.17191368748319777,
+      0,
+      0,
+      0.9851120159940845
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      19.11454273739558,
+      -3.2291014249612076
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Fitted shoulder",
+    "parent": "End link 1",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Gold inlay",
+    "parent": "End link 1",
+    "position": [
+      0,
+      0,
+      0.59
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.59
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Clasp",
+    "parent": "BraceletAssembly",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Folding blade",
+    "parent": "Clasp",
+    "position": [
+      0,
+      0,
+      -54.2
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -54.2
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Oysterlock shell",
+    "parent": "Clasp",
+    "position": [
+      0,
+      0,
+      -56.42
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -56.42
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Polished strip",
+    "parent": "Clasp",
+    "position": [
+      0,
+      0,
+      -57.95
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -57.95
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Safety latch",
+    "parent": "Clasp",
+    "position": [
+      0,
+      13.4,
+      -58.46
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      13.4,
+      -58.46
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Safety inlay",
+    "parent": "Clasp",
+    "position": [
+      0,
+      13.4,
+      -59.05
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      13.4,
+      -59.05
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Glidelock rail",
+    "parent": "Clasp",
+    "position": [
+      -8.29,
+      -2,
+      -54
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -8.29,
+      -2,
+      -54
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Index 0",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      -15,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      -15,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 1",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      -13,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      -13,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 2",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      -11,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      -11,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 3",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      -9,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      -9,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 4",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      -7,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      -7,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 5",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      -5,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      -5,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 6",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      -3,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      -3,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 7",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      -1,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      -1,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 8",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      1,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      1,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 9",
+    "parent": "Clasp",
+    "position": [
+      -7.48,
+      3,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.48,
+      3,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Glidelock rail",
+    "parent": "Clasp",
+    "position": [
+      8.29,
+      -2,
+      -54
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.29,
+      -2,
+      -54
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Index 0",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      -15,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      -15,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 1",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      -13,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      -13,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 2",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      -11,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      -11,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 3",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      -9,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      -9,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 4",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      -7,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      -7,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 5",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      -5,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      -5,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 6",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      -3,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      -3,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 7",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      -1,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      -1,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 8",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      1,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      1,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "Index 9",
+    "parent": "Clasp",
+    "position": [
+      7.48,
+      3,
+      -53.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.48,
+      3,
+      -53.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "CrownAssembly",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Crown",
+    "parent": "CrownAssembly",
+    "position": [
+      22.3,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      22.3,
+      0,
+      0
+    ],
+    "axis": "X",
+    "offset": 0
+  },
+  {
+    "name": "Stem",
+    "parent": "Crown",
+    "position": [
+      -4.5,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -4.5,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Shank",
+    "parent": "Crown",
+    "position": [
+      -2.2,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.2,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Thread",
+    "parent": "Crown",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Shoulder",
+    "parent": "Crown",
+    "position": [
+      -1.17,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -1.17,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Fluted grip",
+    "parent": "Crown",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.7071067811865475,
+      0.7071067811865476
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Face rim",
+    "parent": "Crown",
+    "position": [
+      1.45,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0.7071067811865475,
+      0,
+      0.7071067811865476
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      1.45,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Coronet",
+    "parent": "Crown",
+    "position": [
+      1.45,
+      0,
+      0
+    ],
+    "quaternion": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      1.45,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Point -2",
+    "parent": "Coronet",
+    "position": [
+      0,
+      0,
+      0.08
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.08
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Finial -2",
+    "parent": "Coronet",
+    "position": [
+      -1.48,
+      1.232,
+      0.079
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -1.48,
+      1.232,
+      0.079
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Point -1",
+    "parent": "Coronet",
+    "position": [
+      0,
+      0,
+      0.08
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.08
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Finial -1",
+    "parent": "Coronet",
+    "position": [
+      -0.74,
+      1.6280000000000001,
+      0.079
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -0.74,
+      1.6280000000000001,
+      0.079
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Triplock dot -1",
+    "parent": "Coronet",
+    "position": [
+      -0.56,
+      -1.73,
+      0.04
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -0.56,
+      -1.73,
+      0.04
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Point 0",
+    "parent": "Coronet",
+    "position": [
+      0,
+      0,
+      0.08
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.08
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Finial 0",
+    "parent": "Coronet",
+    "position": [
+      0,
+      1.76,
+      0.079
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      1.76,
+      0.079
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Triplock dot 0",
+    "parent": "Coronet",
+    "position": [
+      0,
+      -1.73,
+      0.04
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -1.73,
+      0.04
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Point 1",
+    "parent": "Coronet",
+    "position": [
+      0,
+      0,
+      0.08
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.08
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Finial 1",
+    "parent": "Coronet",
+    "position": [
+      0.74,
+      1.6280000000000001,
+      0.079
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.74,
+      1.6280000000000001,
+      0.079
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Triplock dot 1",
+    "parent": "Coronet",
+    "position": [
+      0.56,
+      -1.73,
+      0.04
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0.56,
+      -1.73,
+      0.04
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Point 2",
+    "parent": "Coronet",
+    "position": [
+      0,
+      0,
+      0.08
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.08
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Finial 2",
+    "parent": "Coronet",
+    "position": [
+      1.48,
+      1.232,
+      0.079
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      1.48,
+      1.232,
+      0.079
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Circlet",
+    "parent": "Coronet",
+    "position": [
+      0,
+      -0.8,
+      0.075
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      0.55,
+      1
+    ],
+    "pivot": [
+      0,
+      -0.8,
+      0.075
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Tube",
+    "parent": "CrownAssembly",
+    "position": [
+      20.6,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      20.6,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "Seal",
+    "parent": "CrownAssembly",
+    "position": [
+      21,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.7071067811865475,
+      0.7071067811865476
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      21,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "rubber"
+  },
+  {
+    "name": "dial",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 57,
+    "release": [
+      38.5,
+      44
+    ]
+  },
+  {
+    "name": "Sunray",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      3.26
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      3.26
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Printing",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Rehaut",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Mirror lip",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      5.69
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      5.69
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "silver"
+  },
+  {
+    "name": "Index 12",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 12",
+    "position": [
+      0,
+      11.9,
+      3.55
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      11.9,
+      3.55
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 12",
+    "position": [
+      0,
+      11.9,
+      3.79
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      11.9,
+      3.79
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 1",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.25881904510252074,
+      0.9659258262890683
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 1",
+    "position": [
+      0,
+      12,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 1",
+    "position": [
+      0,
+      12,
+      3.74
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.74
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 2",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.49999999999999994,
+      0.8660254037844387
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 2",
+    "position": [
+      0,
+      12,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 2",
+    "position": [
+      0,
+      12,
+      3.74
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.74
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 4",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.8660254037844386,
+      0.5000000000000001
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 4",
+    "position": [
+      0,
+      12,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 4",
+    "position": [
+      0,
+      12,
+      3.74
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.74
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 5",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.9659258262890683,
+      0.25881904510252074
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 5",
+    "position": [
+      0,
+      12,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 5",
+    "position": [
+      0,
+      12,
+      3.74
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.74
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 6",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -1,
+      6.123233995736766e-17
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 6",
+    "position": [
+      0,
+      11.9,
+      3.55
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      11.9,
+      3.55
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 6",
+    "position": [
+      0,
+      11.9,
+      3.79
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      11.9,
+      3.79
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 7",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.9659258262890683,
+      -0.25881904510252063
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 7",
+    "position": [
+      0,
+      12,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 7",
+    "position": [
+      0,
+      12,
+      3.74
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.74
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 8",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.8660254037844387,
+      -0.4999999999999998
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 8",
+    "position": [
+      0,
+      12,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 8",
+    "position": [
+      0,
+      12,
+      3.74
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.74
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 9",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.7071067811865476,
+      -0.7071067811865475
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 9",
+    "position": [
+      0,
+      11.9,
+      3.55
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      11.9,
+      3.55
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 9",
+    "position": [
+      0,
+      11.9,
+      3.79
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      11.9,
+      3.79
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 10",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.49999999999999994,
+      -0.8660254037844387
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 10",
+    "position": [
+      0,
+      12,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 10",
+    "position": [
+      0,
+      12,
+      3.74
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.74
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Index 11",
+    "parent": "dial",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.258819045102521,
+      -0.9659258262890682
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Setting",
+    "parent": "Index 11",
+    "position": [
+      0,
+      12,
+      3.51
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.51
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Insert",
+    "parent": "Index 11",
+    "position": [
+      0,
+      12,
+      3.74
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      3.74
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "bezel",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 88,
+    "release": [
+      36.5,
+      42
+    ]
+  },
+  {
+    "name": "bezelCarrier",
+    "parent": "bezel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "bezelInsert",
+    "parent": "bezel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Gold graduations",
+    "parent": "bezel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Lip",
+    "parent": "bezel",
+    "position": [
+      0,
+      0,
+      5.37
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      5.37
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Pip collar",
+    "parent": "bezel",
+    "position": [
+      0,
+      18.04,
+      5.53
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      18.04,
+      5.53
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "pip",
+    "parent": "bezel",
+    "position": [
+      0,
+      18.04,
+      5.9
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      0.48
+    ],
+    "pivot": [
+      0,
+      18.04,
+      5.9
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "dateDisc",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 44,
+    "release": [
+      39,
+      45
+    ]
+  },
+  {
+    "name": "Calendar rim",
+    "parent": "dateDisc",
+    "position": [
+      0,
+      0,
+      2.98
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      2.98
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "silver"
+  },
+  {
+    "name": "Printed days",
+    "parent": "dateDisc",
+    "position": [
+      0,
+      0,
+      3.15
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      3.15
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "hands",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 69,
+    "release": [
+      38,
+      44
+    ]
+  },
+  {
+    "name": "hourHand",
+    "parent": "hands",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Sword",
+    "parent": "hourHand",
+    "position": [
+      0,
+      0,
+      3.89
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      3.89
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Stripe",
+    "parent": "hourHand",
+    "position": [
+      0,
+      3.3,
+      3.98
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      3.3,
+      3.98
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Roundel",
+    "parent": "hourHand",
+    "position": [
+      0,
+      7.04,
+      3.92
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      7.04,
+      3.92
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Roundel fill",
+    "parent": "hourHand",
+    "position": [
+      0,
+      7.04,
+      4.06
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      7.04,
+      4.06
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Spoke",
+    "parent": "hourHand",
+    "position": [
+      0,
+      7.04,
+      4.12
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      7.04,
+      4.12
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Spoke",
+    "parent": "hourHand",
+    "position": [
+      0,
+      7.04,
+      4.12
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      7.04,
+      4.12
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Spoke",
+    "parent": "hourHand",
+    "position": [
+      0,
+      7.04,
+      4.12
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      7.04,
+      4.12
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "minuteHand",
+    "parent": "hands",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Blade",
+    "parent": "minuteHand",
+    "position": [
+      0,
+      0,
+      4.29
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      4.29
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Stripe",
+    "parent": "minuteHand",
+    "position": [
+      0,
+      7.34,
+      4.39
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      7.34,
+      4.39
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "secondsHand",
+    "parent": "hands",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "Needle",
+    "parent": "secondsHand",
+    "position": [
+      0,
+      4.86,
+      4.61
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      4.86,
+      4.61
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Lollipop rim",
+    "parent": "secondsHand",
+    "position": [
+      0,
+      10.84,
+      4.59
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      10.84,
+      4.59
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Lollipop fill",
+    "parent": "secondsHand",
+    "position": [
+      0,
+      10.84,
+      4.69
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      10.84,
+      4.69
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "lume"
+  },
+  {
+    "name": "Counterweight",
+    "parent": "secondsHand",
+    "position": [
+      0,
+      -4.04,
+      4.59
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      -4.04,
+      4.59
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Axle",
+    "parent": "secondsHand",
+    "position": [
+      0,
+      0,
+      4.83
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      4.83
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Axle cap",
+    "parent": "secondsHand",
+    "position": [
+      0,
+      0,
+      4.98
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      4.98
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "Cannon pinion",
+    "parent": "hands",
+    "position": [
+      0,
+      0,
+      3.84
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      3.84
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "Hub chamfer",
+    "parent": "hands",
+    "position": [
+      0,
+      0,
+      4.8
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      4.8
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "calendar",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 33,
+    "release": [
+      39.5,
+      45
+    ]
+  },
+  {
+    "name": "calendar race",
+    "parent": "calendar",
+    "position": [
+      0,
+      0,
+      1.55
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      1.55
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "date bridge",
+    "parent": "calendar",
+    "position": [
+      0,
+      0,
+      1.97
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      1.97
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "silver"
+  },
+  {
+    "name": "hour wheel",
+    "parent": "calendar",
+    "position": [
+      0,
+      0,
+      1.86
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      1.86
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "hour wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "arbor",
+    "parent": "hour wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "date driver",
+    "parent": "calendar",
+    "position": [
+      4.96,
+      0,
+      1.86
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      4.96,
+      0,
+      1.86
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "date driver",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "arbor",
+    "parent": "date driver",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "quickset",
+    "parent": "calendar",
+    "position": [
+      8.62,
+      0,
+      1.86
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      8.62,
+      0,
+      1.86
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "quickset",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "arbor",
+    "parent": "quickset",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "setting lever",
+    "parent": "calendar",
+    "position": [
+      0,
+      0,
+      2.25
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      2.25
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "calendar guide",
+    "parent": "calendar",
+    "position": [
+      0,
+      0,
+      1.31
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      1.31
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      11.412678195541842,
+      3.7082039324993685,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11.412678195541842,
+      3.7082039324993685,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      11.412678195541842,
+      3.7082039324993685,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.8179112468498505,
+      -0.5753444118756372
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11.412678195541842,
+      3.7082039324993685,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      11.412678195541842,
+      3.7082039324993685,
+      1.37
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11.412678195541842,
+      3.7082039324993685,
+      1.37
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      11.412678195541842,
+      3.7082039324993685,
+      1.28
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.8179112468498505,
+      -0.5753444118756372
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11.412678195541842,
+      3.7082039324993685,
+      1.28
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      7.053423027509678,
+      9.70820393249937,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.053423027509678,
+      9.70820393249937,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      7.053423027509678,
+      9.70820393249937,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.9541325052014502,
+      -0.2993846397496113
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.053423027509678,
+      9.70820393249937,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      7.347880794884119e-16,
+      12,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.347880794884119e-16,
+      12,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      7.347880794884119e-16,
+      12,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.2794154981989233,
+      0.9601702866503667
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.347880794884119e-16,
+      12,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      7.347880794884119e-16,
+      12,
+      1.37
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.347880794884119e-16,
+      12,
+      1.37
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      7.347880794884119e-16,
+      12,
+      1.28
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.2794154981989233,
+      0.9601702866503667
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.347880794884119e-16,
+      12,
+      1.28
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      -7.053423027509677,
+      9.70820393249937,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.053423027509677,
+      9.70820393249937,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      -7.053423027509677,
+      9.70820393249937,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.8323436061306783,
+      0.5542599763047827
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.053423027509677,
+      9.70820393249937,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      -11.412678195541842,
+      3.7082039324993703,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11.412678195541842,
+      3.7082039324993703,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      -11.412678195541842,
+      3.7082039324993703,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.38126093810682465,
+      0.924467466747156
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11.412678195541842,
+      3.7082039324993703,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      -11.412678195541842,
+      3.7082039324993703,
+      1.37
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11.412678195541842,
+      3.7082039324993703,
+      1.37
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      -11.412678195541842,
+      3.7082039324993703,
+      1.28
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.38126093810682465,
+      0.924467466747156
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11.412678195541842,
+      3.7082039324993703,
+      1.28
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      -11.412678195541845,
+      -3.7082039324993628,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11.412678195541845,
+      -3.7082039324993628,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      -11.412678195541845,
+      -3.7082039324993628,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.8179112468498546,
+      -0.5753444118756315
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11.412678195541845,
+      -3.7082039324993628,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      -7.0534230275096785,
+      -9.708203932499368,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.0534230275096785,
+      -9.708203932499368,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      -7.0534230275096785,
+      -9.708203932499368,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.9541325052014513,
+      -0.29938463974960794
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.0534230275096785,
+      -9.708203932499368,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      -7.0534230275096785,
+      -9.708203932499368,
+      1.37
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.0534230275096785,
+      -9.708203932499368,
+      1.37
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      -7.0534230275096785,
+      -9.708203932499368,
+      1.28
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.9541325052014513,
+      -0.29938463974960794
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.0534230275096785,
+      -9.708203932499368,
+      1.28
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      -2.204364238465236e-15,
+      -12,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.204364238465236e-15,
+      -12,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      -2.204364238465236e-15,
+      -12,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.2794154981989182,
+      0.9601702866503683
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.204364238465236e-15,
+      -12,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      7.053423027509675,
+      -9.708203932499371,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.053423027509675,
+      -9.708203932499371,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      7.053423027509675,
+      -9.708203932499371,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.8323436061306763,
+      0.5542599763047857
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.053423027509675,
+      -9.708203932499371,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      7.053423027509675,
+      -9.708203932499371,
+      1.37
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.053423027509675,
+      -9.708203932499371,
+      1.37
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      7.053423027509675,
+      -9.708203932499371,
+      1.28
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.8323436061306763,
+      0.5542599763047857
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.053423027509675,
+      -9.708203932499371,
+      1.28
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "calendar",
+    "position": [
+      11.412678195541842,
+      -3.708203932499372,
+      1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11.412678195541842,
+      -3.708203932499372,
+      1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "calendar",
+    "position": [
+      11.412678195541842,
+      -3.708203932499372,
+      1.9000000000000001
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.38126093810682465,
+      0.924467466747156
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11.412678195541842,
+      -3.708203932499372,
+      1.9000000000000001
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "mainplate",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 22,
+    "release": [
+      40,
+      46
+    ]
+  },
+  {
+    "name": "milled mainplate",
+    "parent": "mainplate",
+    "position": [
+      0,
+      0,
+      0.86
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.86
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "movement spacer",
+    "parent": "mainplate",
+    "position": [
+      0,
+      0,
+      0.86
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.86
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "spacer channel",
+    "parent": "mainplate",
+    "position": [
+      0,
+      0,
+      0.26
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.26
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "mainplate",
+    "position": [
+      7.347315653655914,
+      10.112712429686843,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.347315653655914,
+      10.112712429686843,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "mainplate",
+    "position": [
+      7.347315653655914,
+      10.112712429686843,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.347315653655914,
+      10.112712429686843,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "mainplate",
+    "position": [
+      -7.3473156536559125,
+      10.112712429686843,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.3473156536559125,
+      10.112712429686843,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "mainplate",
+    "position": [
+      -7.3473156536559125,
+      10.112712429686843,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -7.3473156536559125,
+      10.112712429686843,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "mainplate",
+    "position": [
+      -11.888206453689422,
+      -3.862712429686836,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11.888206453689422,
+      -3.862712429686836,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "mainplate",
+    "position": [
+      -11.888206453689422,
+      -3.862712429686836,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11.888206453689422,
+      -3.862712429686836,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "mainplate",
+    "position": [
+      -2.296212748401287e-15,
+      -12.5,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.296212748401287e-15,
+      -12.5,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "mainplate",
+    "position": [
+      -2.296212748401287e-15,
+      -12.5,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.296212748401287e-15,
+      -12.5,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "mainplate",
+    "position": [
+      11.888206453689419,
+      -3.862712429686846,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11.888206453689419,
+      -3.862712429686846,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "mainplate",
+    "position": [
+      11.888206453689419,
+      -3.862712429686846,
+      0.41
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11.888206453689419,
+      -3.862712429686846,
+      0.41
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "gearTrain",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 12,
+    "release": [
+      40,
+      46
+    ]
+  },
+  {
+    "name": "barrel",
+    "parent": "gearTrain",
+    "position": [
+      -5,
+      6,
+      -0.36
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -5,
+      6,
+      -0.36
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "spring drum",
+    "parent": "barrel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "driving rim",
+    "parent": "barrel",
+    "position": [
+      0,
+      0,
+      0.58
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.58
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "barrel lip",
+    "parent": "barrel",
+    "position": [
+      0,
+      0,
+      -0.66
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -0.66
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "screw",
+    "parent": "barrel",
+    "position": [
+      0,
+      0,
+      -0.99
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -0.99
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "barrel",
+    "position": [
+      0,
+      0,
+      -1.08
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -1.08
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "center wheel",
+    "parent": "gearTrain",
+    "position": [
+      0,
+      0,
+      0.22
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.22
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "center wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "arbor",
+    "parent": "center wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "third wheel",
+    "parent": "gearTrain",
+    "position": [
+      -2,
+      -4.18,
+      0.22
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2,
+      -4.18,
+      0.22
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "third wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "arbor",
+    "parent": "third wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "fourth wheel",
+    "parent": "gearTrain",
+    "position": [
+      -5.55,
+      -6.43,
+      0.22
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -5.55,
+      -6.43,
+      0.22
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "fourth wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "arbor",
+    "parent": "fourth wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "escapement",
+    "parent": "gearTrain",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "escape wheel",
+    "parent": "escapement",
+    "position": [
+      -2.95,
+      -8.93,
+      0.22
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.95,
+      -8.93,
+      0.22
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "escape wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "arbor",
+    "parent": "escape wheel",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "pallet fork",
+    "parent": "escapement",
+    "position": [
+      -2.95,
+      -8.93,
+      0.21
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.95,
+      -8.93,
+      0.21
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "balance",
+    "parent": "gearTrain",
+    "position": [
+      6,
+      -5,
+      -0.43
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      6,
+      -5,
+      -0.43
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "balance rim",
+    "parent": "balance",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "balance spoke",
+    "parent": "balance",
+    "position": [
+      0,
+      0,
+      0.11
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.16425233099048098,
+      0.9864183553463477
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.11
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "balance spoke",
+    "parent": "balance",
+    "position": [
+      0,
+      0,
+      0.11
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.8136470452213503,
+      0.5813591710832176
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0.11
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "hairspring",
+    "parent": "balance",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "blue"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "balance",
+    "position": [
+      0,
+      0,
+      -0.31
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -0.31
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "balance",
+    "position": [
+      0,
+      0,
+      -0.31
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -0.31
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "bridges",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": -10,
+    "release": [
+      48,
+      52
+    ]
+  },
+  {
+    "name": "barrel bridge",
+    "parent": "bridges",
+    "position": [
+      0,
+      0,
+      -1.52
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -1.52
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "train bridge",
+    "parent": "bridges",
+    "position": [
+      0,
+      0,
+      -1.52
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -1.52
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "silver"
+  },
+  {
+    "name": "traversing balance bridge",
+    "parent": "bridges",
+    "position": [
+      6,
+      -5,
+      -1.52
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      6,
+      -5,
+      -1.52
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "bridges",
+    "position": [
+      -5,
+      6,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -5,
+      6,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "bridges",
+    "position": [
+      -5,
+      6,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -5,
+      6,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "bridges",
+    "position": [
+      6,
+      -5,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      6,
+      -5,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "bridges",
+    "position": [
+      6,
+      -5,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      6,
+      -5,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "bridges",
+    "position": [
+      -2,
+      -4.18,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2,
+      -4.18,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "bridges",
+    "position": [
+      -2,
+      -4.18,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2,
+      -4.18,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "bridges",
+    "position": [
+      -5.55,
+      -6.43,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -5.55,
+      -6.43,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "bridges",
+    "position": [
+      -5.55,
+      -6.43,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -5.55,
+      -6.43,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "jewel sink",
+    "parent": "bridges",
+    "position": [
+      -2.95,
+      -8.93,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.95,
+      -8.93,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "ruby",
+    "parent": "bridges",
+    "position": [
+      -2.95,
+      -8.93,
+      -1.81
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -2.95,
+      -8.93,
+      -1.81
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "screw",
+    "parent": "bridges",
+    "position": [
+      -11,
+      3,
+      -1.85
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11,
+      3,
+      -1.85
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "bridges",
+    "position": [
+      -11,
+      3,
+      -1.9400000000000002
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.6435381333569995,
+      0.7654140519453434
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -11,
+      3,
+      -1.9400000000000002
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "bridges",
+    "position": [
+      11,
+      4,
+      -1.85
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11,
+      4,
+      -1.85
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "bridges",
+    "position": [
+      11,
+      4,
+      -1.9400000000000002
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.33415117684842055,
+      -0.9425194910508831
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11,
+      4,
+      -1.9400000000000002
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "bridges",
+    "position": [
+      0,
+      12,
+      -1.85
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      -1.85
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "bridges",
+    "position": [
+      0,
+      12,
+      -1.9400000000000002
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.27941549819892586,
+      0.960170286650366
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      12,
+      -1.9400000000000002
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "bridges",
+    "position": [
+      1,
+      -5,
+      -1.85
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      1,
+      -5,
+      -1.85
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "bridges",
+    "position": [
+      1,
+      -5,
+      -1.9400000000000002
+    ],
+    "quaternion": [
+      0,
+      0,
+      0.8414709848078965,
+      0.5403023058681398
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      1,
+      -5,
+      -1.9400000000000002
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "bridges",
+    "position": [
+      11,
+      -5,
+      -1.85
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11,
+      -5,
+      -1.85
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "bridges",
+    "position": [
+      11,
+      -5,
+      -1.9400000000000002
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.9917788534431158,
+      -0.12796368962740468
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      11,
+      -5,
+      -1.9400000000000002
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "screw",
+    "parent": "bridges",
+    "position": [
+      -9,
+      -6,
+      -1.85
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -9,
+      -6,
+      -1.85
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "bridges",
+    "position": [
+      -9,
+      -6,
+      -1.9400000000000002
+    ],
+    "quaternion": [
+      0,
+      0,
+      -0.057487478104924564,
+      -0.9983462274487422
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      -9,
+      -6,
+      -1.9400000000000002
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "reverser A",
+    "parent": "bridges",
+    "position": [
+      3.2,
+      6,
+      -2.04
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      3.2,
+      6,
+      -2.04
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "reverser A",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "arbor",
+    "parent": "reverser A",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "reverser B",
+    "parent": "bridges",
+    "position": [
+      7.33,
+      6,
+      -2.04
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      7.33,
+      6,
+      -2.04
+    ],
+    "axis": "Z",
+    "offset": 0
+  },
+  {
+    "name": "wheel",
+    "parent": "reverser B",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "arbor",
+    "parent": "reverser B",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "rotor",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": -21,
+    "release": [
+      48,
+      52
+    ]
+  },
+  {
+    "name": "openwork oscillating weight",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -2.97
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -2.97
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "weight rim",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -3.45
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -3.45
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "weight inlay",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -3.65
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -3.65
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "relief groove",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -3.65
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -3.65
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "ball race",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -3.08
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -3.08
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "retainer",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -3.62
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -3.62
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "gold"
+  },
+  {
+    "name": "screw",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -3.65
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -3.65
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "slot",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -3.7399999999999998
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -3.7399999999999998
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "rotor hub",
+    "parent": "rotor",
+    "position": [
+      0,
+      0,
+      -3.1
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -3.1
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "dark"
+  },
+  {
+    "name": "caseGasket",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": -32,
+    "release": [
+      48,
+      52
+    ]
+  },
+  {
+    "name": "O-ring",
+    "parent": "caseGasket",
+    "position": [
+      0,
+      0,
+      -4.04
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -4.04
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "rubber"
+  },
+  {
+    "name": "caseback",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": -41,
+    "release": [
+      48,
+      52
+    ]
+  },
+  {
+    "name": "outer seal land",
+    "parent": "caseback",
+    "position": [
+      0,
+      0,
+      -4.29
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -4.29
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "fluted edge",
+    "parent": "caseback",
+    "position": [
+      0,
+      0,
+      -4.89
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -4.89
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "polished bevel",
+    "parent": "caseback",
+    "position": [
+      0,
+      0,
+      -5.55
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -5.55
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "steel"
+  },
+  {
+    "name": "caseback face",
+    "parent": "caseback",
+    "position": [
+      0,
+      0,
+      -5.88
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      -5.88
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "brushed"
+  },
+  {
+    "name": "CrystalAssembly",
+    "parent": "WatchRoot",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Z",
+    "offset": 108,
+    "release": [
+      36,
+      41
+    ]
+  },
+  {
+    "name": "Sapphire",
+    "parent": "CrystalAssembly",
+    "position": [
+      0,
+      0,
+      5.85
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      5.85
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "",
+    "parent": "CrystalAssembly",
+    "position": [
+      0,
+      0,
+      6.3
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "pivot": [
+      0,
+      0,
+      6.3
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "MeshStandardMaterial"
+  },
+  {
+    "name": "Cyclops",
+    "parent": "CrystalAssembly",
+    "position": [
+      11.2,
+      0,
+      6.34
+    ],
+    "quaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      2.69,
+      1.98,
+      1.32
+    ],
+    "pivot": [
+      11.2,
+      0,
+      6.34
+    ],
+    "axis": "Z",
+    "offset": 0,
+    "material": "ShaderMaterial"
+  }
+]

@@ -256,6 +256,39 @@
           "preserved": false
         }
       }
+    },
+    {
+      "path": "rolex submariner/Astra 6.3 Medium",
+      "key": "rolex-submariner",
+      "modelKey": "astra-6-3",
+      "runId": "90aacb04-b42b-46b1-ab1e-797fd2c8023e",
+      "provider": "codex",
+      "configuredModel": "Astra 6.3 Medium",
+      "resolvedModel": "gpt-6.3-astra",
+      "effort": "medium",
+      "sourceRevision": "65335c3e6c36ea8cfe0b990669e6cbcf7ee79a337290a2690dc50565bf7e4a24",
+      "screenshot": "rolex submariner/Astra 6.3 Medium/screenshots/hero.webp",
+      "evidence": {
+        "hero": {
+          "path": "rolex submariner/Astra 6.3 Medium/screenshots/hero.webp",
+          "revision": "65335c3e6c36ea8cfe0b990669e6cbcf7ee79a337290a2690dc50565bf7e4a24",
+          "width": 1920,
+          "height": 1080
+        },
+        "mobile": {
+          "path": "rolex submariner/Astra 6.3 Medium/screenshots/mobile.webp",
+          "revision": "65335c3e6c36ea8cfe0b990669e6cbcf7ee79a337290a2690dc50565bf7e4a24",
+          "width": 1080,
+          "height": 1920
+        },
+        "firstRender": "rolex submariner/Astra 6.3 Medium/qa/screenshots/desktop/phase-01-p006-initial.webp",
+        "report": "rolex submariner/Astra 6.3 Medium/qa/reports/acceptance.md",
+        "promptPath": "rolex submariner/Astra 6.3 Medium/docs/prompt.md",
+        "attemptProtocol": "iterative",
+        "runtime": {
+          "usageSource": "Provider telemetry unavailable in this session."
+        }
+      }
     }
   ]
 }

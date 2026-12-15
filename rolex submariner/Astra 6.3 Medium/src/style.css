@@ -1,0 +1,45 @@
+@import '@fontsource/bodoni-moda/latin-400.css';
+@import '@fontsource/inter/latin-500.css';
+*{box-sizing:border-box}
+body{margin:0;color:#10283b;background:#f7f8fa;font:500 14px Inter,sans-serif;scrollbar-width:none}
+html::-webkit-scrollbar{display:none}
+main{height:1600vh}
+#stage{position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 2%,#fff 15%,transparent 77%),#c4dceb}
+canvas{position:absolute;width:100%;height:100%;inset:0}
+header,footer{position:absolute;left:3.6%;right:3.6%;display:flex;justify-content:space-between;align-items:center}
+header{top:4%}footer{bottom:4.4%}
+button,footer,small,nav{color:inherit;font:500 11px Inter,sans-serif;letter-spacing:.155em;text-transform:uppercase}
+button{border:0;background:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:12px 0}
+button:hover{opacity:.66}
+i{width:24px;height:8px;border-block:1.5px solid}
+#sound span{font-size:14px;letter-spacing:1px}
+.brand,#scroll{position:absolute;left:50%;transform:translateX(-50%);text-align:center}
+.brand{font:bold clamp(18px,1.7vw,30px) Georgia,serif;letter-spacing:.03em;line-height:1.08}
+svg{display:block;width:1.4em;margin:0 auto .1em;color:#b28c49}
+h1,#depth{position:absolute;text-align:center;width:100%;margin:0;font:400 min(8.1vw,14vh)/1 'Bodoni Moda',serif;text-transform:uppercase;letter-spacing:.195em;padding-left:.195em;top:15%}
+#depth{font-size:min(5.2vw,8vh);letter-spacing:.005em;text-transform:none;top:43%;left:52%;width:45%;opacity:0}
+small{display:block;margin-bottom:1.5em}
+#scroll b{font:normal 20px serif}
+#track{position:absolute;bottom:0;height:3px;background:#cba66a}
+#labels span{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-size:12px;border-bottom:1px solid #9da9b1;padding-bottom:6px}
+#labels i{position:absolute;top:100%;left:50%;height:1px;background:#9da9b1;border:0;transform-origin:left}
+dialog{border:0;background:#fafafa;color:#10283b;width:min(420px,92vw);padding:2em 3em}
+dialog::backdrop{background:#00162c88}
+nav button{width:100%;border-top:1px solid #dce1e4;padding:1.4vh 0}
+#close{margin-left:auto}
+article{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.static main{height:auto}.static #stage{height:78svh;position:relative}.static article{position:relative;width:min(90%,600px);margin:auto;clip-path:none;height:auto;line-height:1.7}
+.static #scroll{display:none}
+@media(max-aspect-ratio:1/1){
+ header,footer{left:5%;right:5%}button,footer,small{font-size:9px;letter-spacing:.11em;gap:7px}
+ h1{top:22%;font-size:9.2vw;letter-spacing:.12em}
+ #ref{display:none}#scroll{position:static;transform:none}
+ #depth{left:0;top:78%;width:100%;font-size:9vw}
+ #labels span{font-size:10px}
+}
+@media(max-height:530px){.brand{font-size:15px}header{top:2%}footer{bottom:2%}h1{top:17%;font-size:11vh}nav{display:grid;grid-template-columns:1fr 1fr;gap:6px}}
+.macro::after{content:'';position:absolute;inset:0;background:linear-gradient(#001122ab,transparent 18%,transparent 81%,#001122bc);pointer-events:none}
+header,footer,#track{z-index:2}
+.macro header,.macro footer{color:#fff}
+#labels span{background:#ffffffdf}
+#labels i{pointer-events:none}

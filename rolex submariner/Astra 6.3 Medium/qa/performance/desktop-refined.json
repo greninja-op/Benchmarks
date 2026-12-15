@@ -1,0 +1,125 @@
+{
+  "renderer": {
+    "frame": 68,
+    "calls": 1,
+    "triangles": 2,
+    "points": 0,
+    "lines": 0,
+    "p": 87,
+    "width": 1920,
+    "height": 1080,
+    "clock": 12
+  },
+  "times": [
+    {
+      "percent": 6,
+      "renderMs": 790.0773560000002,
+      "captureTotalMs": 4961.436868000001
+    },
+    {
+      "percent": 14,
+      "renderMs": 498.72044800000003,
+      "captureTotalMs": 1996.5065129999994
+    },
+    {
+      "percent": 26,
+      "renderMs": 20.000919000000067,
+      "captureTotalMs": 1179.0647210000006
+    },
+    {
+      "percent": 32,
+      "renderMs": 11.3600490000008,
+      "captureTotalMs": 1163.846023
+    },
+    {
+      "percent": 46,
+      "renderMs": 25.588596999999936,
+      "captureTotalMs": 868.7822739999992
+    },
+    {
+      "percent": 52,
+      "renderMs": 12.398299000000407,
+      "captureTotalMs": 717.3499220000012
+    },
+    {
+      "percent": 70,
+      "renderMs": 14.260585999998511,
+      "captureTotalMs": 1008.3871760000002
+    },
+    {
+      "percent": 80,
+      "renderMs": 28.973199000000022,
+      "captureTotalMs": 667.108479999999
+    },
+    {
+      "percent": 84,
+      "renderMs": 31.73926500000016,
+      "captureTotalMs": 751.496235999999
+    },
+    {
+      "percent": 93,
+      "renderMs": 13.398068000000421,
+      "captureTotalMs": 590.5445470000013
+    },
+    {
+      "percent": 100,
+      "renderMs": 10.097479000000021,
+      "captureTotalMs": 487.34893700000066
+    },
+    {
+      "percent": 10,
+      "renderMs": 11.697231999998621,
+      "captureTotalMs": 1031.3903739999987
+    },
+    {
+      "percent": 12,
+      "renderMs": 22.535468000001856,
+      "captureTotalMs": 1679.918525000001
+    },
+    {
+      "percent": 16,
+      "renderMs": 10.633060000000114,
+      "captureTotalMs": 2195.269978999997
+    },
+    {
+      "percent": 21,
+      "renderMs": 9.218895999998495,
+      "captureTotalMs": 2164.679312
+    },
+    {
+      "percent": 28,
+      "renderMs": 23.992044999999052,
+      "captureTotalMs": 2681.7451419999998
+    },
+    {
+      "percent": 39,
+      "renderMs": 17.259444999999687,
+      "captureTotalMs": 2836.069464
+    },
+    {
+      "percent": 55,
+      "renderMs": 14.248802999998588,
+      "captureTotalMs": 1121.631523
+    },
+    {
+      "percent": 58,
+      "renderMs": 14.022900999996637,
+      "captureTotalMs": 1264.1376439999985
+    },
+    {
+      "percent": 63,
+      "renderMs": 26.20050600000104,
+      "captureTotalMs": 2029.7322090000016
+    },
+    {
+      "percent": 82,
+      "renderMs": 11.325879000003624,
+      "captureTotalMs": 1563.194531000001
+    },
+    {
+      "percent": 87,
+      "renderMs": 21.64861600000586,
+      "captureTotalMs": 1214.5898000000016
+    }
+  ]
+}

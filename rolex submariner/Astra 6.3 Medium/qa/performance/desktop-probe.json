@@ -1,0 +1,145 @@
+{
+  "view": "desktop",
+  "chapterCount": 11,
+  "dialogDismissed": true,
+  "raf": {
+    "fps": 1.0169974168265614,
+    "timestamps": [
+      5431.5,
+      7148,
+      8581.3,
+      10081.2,
+      11264.5,
+      12364.5,
+      12564.5,
+      13447.7,
+      13881.1,
+      15697.7,
+      17164.3,
+      17597.6,
+      18914.3,
+      18997.5,
+      20114.2,
+      20180.8
+    ],
+    "stats": {
+      "frame": 52,
+      "calls": 162,
+      "triangles": 101235,
+      "points": 0,
+      "lines": 0,
+      "p": 0,
+      "width": 1920,
+      "height": 1080,
+      "clock": 18.7318
+    },
+    "agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.0 Safari/537.36"
+  },
+  "keyboardScroll": 945,
+  "wheelPositions": [
+    945,
+    995,
+    1045,
+    1105,
+    3005
+  ],
+  "beforeReload": 7776,
+  "afterReload": 7776,
+  "afterReloadStats": {
+    "frame": 34,
+    "calls": 358,
+    "triangles": 223987,
+    "points": 0,
+    "lines": 0,
+    "p": 48,
+    "width": 1920,
+    "height": 1080,
+    "clock": 0.5031999999999772
+  },
+  "reverse": [
+    {
+      "percent": 100,
+      "changed": []
+    },
+    {
+      "percent": 93,
+      "changed": []
+    },
+    {
+      "percent": 84,
+      "changed": []
+    },
+    {
+      "percent": 80,
+      "changed": []
+    },
+    {
+      "percent": 58,
+      "changed": []
+    },
+    {
+      "percent": 52,
+      "changed": []
+    },
+    {
+      "percent": 46,
+      "changed": []
+    },
+    {
+      "percent": 28,
+      "changed": []
+    },
+    {
+      "percent": 26,
+      "changed": []
+    },
+    {
+      "percent": 16,
+      "changed": []
+    },
+    {
+      "percent": 14,
+      "changed": []
+    },
+    {
+      "percent": 84,
+      "changed": []
+    },
+    {
+      "percent": 14,
+      "changed": []
+    },
+    {
+      "percent": 52,
+      "changed": []
+    },
+    {
+      "percent": 28,
+      "changed": []
+    },
+    {
+      "percent": 80,
+      "changed": []
+    },
+    {
+      "percent": 26,
+      "changed": []
+    },
+    {
+      "percent": 58,
+      "changed": []
+    },
+    {
+      "percent": 46,
+      "changed": []
+    }
+  ],
+  "reducedMotion": {
+    "height": 1060,
+    "text": "SUBMARINER\nCHAPTERS\nROLEX\nSOUND OFF\nI│I╎I\nSapphire\nCerachrom\nHands\nDial\nCalendar\nWATER RESISTANCE\n300 m / 1,000 ft\n01　/　ARRIVAL\nREF. 126613LB\nSubmariner Date\n\nReference 126613LB pairs a 41 mm Oystersteel and yellow gold case with a royal blue dial. A sapphire Cyclops lens magnifies the date. The screw-down crown controls the hands, while the ceramic bezel tracks elapsed time.\n\nInside, the automatic calibre 3235 offers approximately 70 hours of power reserve. Chromalight illuminates the hands and"
+  },
+  "contextLoss": {
+    "available": true,
+    "documentClass": " static"
+  }
+}

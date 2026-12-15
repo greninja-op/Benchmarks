@@ -1,0 +1,10181 @@
+[
+  {
+    "mechanicalState": {
+      "state": "NORMAL_TIMEKEEPING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      61.27466666666667,
+      187.86822429872163
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      61.27466666666667,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -35.733333333333334,
+      0
+    ],
+    "watchQuaternion": [
+      -0.3747095052206851,
+      -0.374709505220685,
+      -0.59966055956455,
+      0.5996605595645501
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": -0.30155813953488375,
+    "typographyState": "Arrival",
+    "phase": 1,
+    "pdfPage": 3,
+    "frameId": "phase-01-p000",
+    "path": "qa/screenshots/mobile/phase-01-p000-final.webp",
+    "scrollProgress": 0,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "NORMAL_TIMEKEEPING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      61.27466666666667,
+      187.86822429872163
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      61.27466666666667,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -21.39999999999999,
+      0
+    ],
+    "watchQuaternion": [
+      -0.3747095052206851,
+      -0.374709505220685,
+      -0.59966055956455,
+      0.5996605595645501
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": -0.30155813953488375,
+    "typographyState": "Arrival",
+    "phase": 1,
+    "pdfPage": 3,
+    "frameId": "phase-01-p001_5",
+    "path": "qa/intermediate-frames/mobile/phase-01-p001_5-final.webp",
+    "scrollProgress": 0.015,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "NORMAL_TIMEKEEPING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      61.27466666666667,
+      187.86822429872163
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      61.27466666666667,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      10.133333333333333,
+      0
+    ],
+    "watchQuaternion": [
+      -0.3747095052206851,
+      -0.374709505220685,
+      -0.59966055956455,
+      0.5996605595645501
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": -0.30155813953488375,
+    "typographyState": "Arrival",
+    "phase": 1,
+    "pdfPage": 3,
+    "frameId": "phase-01-p003",
+    "path": "qa/screenshots/mobile/phase-01-p003-final.webp",
+    "scrollProgress": 0.03,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "NORMAL_TIMEKEEPING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      61.27466666666667,
+      187.86822429872163
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      61.27466666666667,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      41.666666666666664,
+      0
+    ],
+    "watchQuaternion": [
+      -0.3747095052206851,
+      -0.374709505220685,
+      -0.59966055956455,
+      0.5996605595645501
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": -0.30155813953488375,
+    "typographyState": "Arrival",
+    "phase": 1,
+    "pdfPage": 3,
+    "frameId": "phase-01-p004_5",
+    "path": "qa/intermediate-frames/mobile/phase-01-p004_5-final.webp",
+    "scrollProgress": 0.045,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "NORMAL_TIMEKEEPING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      61.27466666666667,
+      187.86822429872163
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      61.27466666666667,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.3747095052206851,
+      -0.374709505220685,
+      -0.59966055956455,
+      0.5996605595645501
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": -0.30155813953488375,
+    "typographyState": "Arrival",
+    "phase": 1,
+    "pdfPage": 3,
+    "frameId": "phase-01-p006",
+    "path": "qa/screenshots/mobile/phase-01-p006-final.webp",
+    "scrollProgress": 0.06,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "NORMAL_TIMEKEEPING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      58.63733333333333,
+      200.9753097149115
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      58.63733333333333,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.20949120435891624,
+      -0.20949120435891622,
+      -0.33525600786596865,
+      0.8943323094813667
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "b6ccdb",
+    "waterState": -0.21703260869565222,
+    "typographyState": "Arrival",
+    "phase": 1,
+    "pdfPage": 3,
+    "frameId": "phase-01-p008",
+    "path": "qa/intermediate-frames/mobile/phase-01-p008-final.webp",
+    "scrollProgress": 0.08,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      214.0823951311014
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "54626e",
+    "waterState": -0.1428571428571428,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p010",
+    "path": "qa/screenshots/mobile/phase-02-p010-final.webp",
+    "scrollProgress": 0.1,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      5,
+      55.5,
+      157.60051075824694
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      5,
+      55.5,
+      2.5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.014918062750559527,
+      -0.029690291258683735,
+      -0.03128703884220401,
+      0.9989579867087661
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.37940140845070414,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p011",
+    "path": "qa/intermediate-frames/mobile/phase-02-p011-final.webp",
+    "scrollProgress": 0.11,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      10,
+      55,
+      101.11862638539247
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      10,
+      55,
+      5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.02980503586178796,
+      -0.05931870716114315,
+      -0.06250887466377415,
+      0.9958341184184625
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.9062499999999998,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p012",
+    "path": "qa/screenshots/mobile/phase-02-p012-final.webp",
+    "scrollProgress": 0.12,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 0,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      11,
+      56,
+      79.273484025076
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      11,
+      56,
+      5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -1.3529411764705883,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p013",
+    "path": "qa/intermediate-frames/mobile/phase-02-p013-final.webp",
+    "scrollProgress": 0.13,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 0.8286922291879301,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      11.000000000000002,
+      56,
+      79.273484025076
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      11.000000000000002,
+      56,
+      5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -1.3529411764705883,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p013_9",
+    "path": "qa/intermediate-frames/mobile/phase-02-p013_9-final.webp",
+    "scrollProgress": 0.139,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 1,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      11,
+      56,
+      79.273484025076
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      11,
+      56,
+      5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -1.3529411764705883,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p014",
+    "path": "qa/screenshots/mobile/phase-02-p014-final.webp",
+    "scrollProgress": 0.14,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 1,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      11,
+      56,
+      79.273484025076
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      11,
+      56,
+      5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -1.3529411764705883,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p015",
+    "path": "qa/intermediate-frames/mobile/phase-02-p015-final.webp",
+    "scrollProgress": 0.15,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 1.8286922291879302,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      11,
+      56,
+      79.273484025076
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      11,
+      56,
+      5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -1.3529411764705883,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p015_9",
+    "path": "qa/intermediate-frames/mobile/phase-02-p015_9-final.webp",
+    "scrollProgress": 0.159,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      11,
+      56,
+      79.273484025076
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      11,
+      56,
+      5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -1.3529411764705883,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p016",
+    "path": "qa/screenshots/mobile/phase-02-p016-final.webp",
+    "scrollProgress": 0.16,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "DATE_SETTING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      10.481481481481481,
+      56,
+      101.7641205211243
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      10.481481481481481,
+      56,
+      3.7037037037037033
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.01918994385725248,
+      -0.07763659260344005,
+      -0.029701984599010207,
+      0.9963544036408747
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.9034653465346538,
+    "typographyState": "Sapphire & date",
+    "phase": 2,
+    "pdfPage": 4,
+    "frameId": "phase-02-p017",
+    "path": "qa/intermediate-frames/mobile/phase-02-p017-final.webp",
+    "scrollProgress": 0.17,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "CROWN_UNSCREWING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 22.3,
+      "crownAngle": 0,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      9,
+      56,
+      166.02308193840517
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      9,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.07277505546949486,
+      -0.2944254227738457,
+      -0.11264043255291378,
+      0.9462185765879608
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.32894736842105265,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p018",
+    "path": "qa/screenshots/mobile/phase-03-p018-final.webp",
+    "scrollProgress": 0.18,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "CROWN_UNSCREWING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 23.3,
+      "crownAngle": 6.283185307179586,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      9.648,
+      55.136,
+      165.07937178843952
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      9.648,
+      55.136,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.07245955297648665,
+      -0.32872518215071866,
+      -0.10873290885882722,
+      0.935342997158541
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.32082362904933304,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p019_5",
+    "path": "qa/intermediate-frames/mobile/phase-03-p019_5-final.webp",
+    "scrollProgress": 0.195,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "CROWN_UNSCREWING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 23.78148148148148,
+      "crownAngle": 9.30842267730309,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      10.056000000000001,
+      54.592,
+      164.4851839162389
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      10.056000000000001,
+      54.592,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.07221216944333887,
+      -0.3501032032804713,
+      -0.1061992011044545,
+      0.9278657657882495
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.3156608584785381,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p020",
+    "path": "qa/screenshots/mobile/phase-03-p020-final.webp",
+    "scrollProgress": 0.2,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "CROWN_UNSCREWING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 24.3,
+      "crownAngle": 12.566370614359172,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      10.943999999999999,
+      53.408,
+      163.19195148850815
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      10.943999999999999,
+      53.408,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.07154429357760933,
+      -0.39598832002086504,
+      -0.10049580794922333,
+      0.9099314573352029
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.30429428143071324,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p021",
+    "path": "qa/screenshots/mobile/phase-03-p021-final.webp",
+    "scrollProgress": 0.21,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "CROWN_UNSCREWING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 25.45,
+      "crownAngle": 12.566370614359172,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      11.688,
+      52.416,
+      162.10843242743647
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      11.688,
+      52.416,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.07084913502480228,
+      -0.4336872295267752,
+      -0.09552634707210726,
+      0.8931799953126394
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.29463130659767145,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p022",
+    "path": "qa/intermediate-frames/mobile/phase-03-p022-final.webp",
+    "scrollProgress": 0.22,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "TIME_SETTING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 609.2,
+      "crownX": 26.6,
+      "crownAngle": 12.566370614359172,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      12,
+      52,
+      161.65405346634188
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      12,
+      52,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.0705211263274768,
+      -0.4492772554465315,
+      -0.09339277786049557,
+      0.8856943646221512
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.29054054054054057,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p023",
+    "path": "qa/screenshots/mobile/phase-03-p023-final.webp",
+    "scrollProgress": 0.23,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "TIME_SETTING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 628.50078125,
+      "crownX": 26.6,
+      "crownAngle": 18.530487917658544,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      12,
+      52,
+      161.65405346634188
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      12,
+      52,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.07017863310060636,
+      -0.4443640809263917,
+      -0.09343866019552786,
+      0.8881918372848506
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.29054054054054057,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p024_5",
+    "path": "qa/intermediate-frames/mobile/phase-03-p024_5-final.webp",
+    "scrollProgress": 0.245,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "TIME_SETTING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 660.66875,
+      "crownX": 26.6,
+      "crownAngle": 28.4706834231575,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      12,
+      52,
+      161.65405346634188
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      12,
+      52,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.06960306030584712,
+      -0.43614541678507635,
+      -0.09350879785555763,
+      0.8922940625920592
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.29054054054054057,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p026",
+    "path": "qa/screenshots/mobile/phase-03-p026-final.webp",
+    "scrollProgress": 0.26,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "CROWN_RESEALING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 26.6,
+      "crownAngle": 31.41592653589793,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      12,
+      52,
+      161.65405346634188
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      12,
+      52,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0.0694313856919361,
+      -0.4337031302901749,
+      -0.09352805841394549,
+      0.8934950362182876
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.29054054054054057,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p027",
+    "path": "qa/intermediate-frames/mobile/phase-03-p027-final.webp",
+    "scrollProgress": 0.27,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "CROWN_RESEALING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 23.957384458375856,
+      "crownAngle": 29.263209598753733,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      8.11111111111111,
+      56.407407407407405,
+      159.29295724732967
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      8.11111111111111,
+      56.407407407407405,
+      1.037037037037037
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.017787822440205443,
+      -0.32218188607971515,
+      -0.03892863910396291,
+      0.9457097793258071
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.37595858895705536,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p028",
+    "path": "qa/screenshots/mobile/phase-03-p028-final.webp",
+    "scrollProgress": 0.28,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "CROWN_RESEALING",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.528604752879428,
+      "crownAngle": 20.285921945982196,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0.8888888888888893,
+      64.5925925925926,
+      154.90806426916419
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0.8888888888888893,
+      64.5925925925926,
+      2.962962962962963
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.17685595361195838,
+      -0.09539403720737516,
+      0.06404448341573724,
+      0.9775071628797889
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.5447284345047925,
+    "typographyState": "Time setting",
+    "phase": 3,
+    "pdfPage": 5,
+    "frameId": "phase-03-p029",
+    "path": "qa/intermediate-frames/mobile/phase-03-p029-final.webp",
+    "scrollProgress": 0.29,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "BEZEL_ADJUSTMENT",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 0,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -3,
+      69,
+      152.546968050152
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -3,
+      69,
+      4
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.2568898471879887,
+      0.031542107087391455,
+      0.11771674622792329,
+      0.9587259616541788
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.6415441176470589,
+    "typographyState": "Cerachrom bezel",
+    "phase": 4,
+    "pdfPage": 6,
+    "frameId": "phase-04-p030",
+    "path": "qa/screenshots/mobile/phase-04-p030-final.webp",
+    "scrollProgress": 0.3,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "BEZEL_ADJUSTMENT",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 0.20943951023931953,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -2.2222222222222223,
+      68.48148148148148,
+      160.47594564760018
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -2.2222222222222223,
+      68.48148148148148,
+      4
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.2445931271244769,
+      0.02339559838330658,
+      0.08731356183997645,
+      0.9654031230830846
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.5755558428128233,
+    "typographyState": "Cerachrom bezel",
+    "phase": 4,
+    "pdfPage": 6,
+    "frameId": "phase-04-p031",
+    "path": "qa/intermediate-frames/mobile/phase-04-p031-final.webp",
+    "scrollProgress": 0.31,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "BEZEL_ADJUSTMENT",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 1.3613568165555772,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -0.7777777777777779,
+      67.51851851851852,
+      175.20118975714684
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -0.7777777777777779,
+      67.51851851851852,
+      4
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.22099772031610046,
+      0.008200072388115043,
+      0.030603086778187998,
+      0.9747595690771973
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.46922258979206066,
+    "typographyState": "Cerachrom bezel",
+    "phase": 4,
+    "pdfPage": 6,
+    "frameId": "phase-04-p032",
+    "path": "qa/screenshots/mobile/phase-04-p032-final.webp",
+    "scrollProgress": 0.32,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "BEZEL_ADJUSTMENT",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 3.0368728984701336,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      67,
+      183.13016735459505
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      67,
+      4
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.20791169081775934,
+      0,
+      0,
+      0.9781476007338057
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "081c30",
+    "waterState": -0.4192073170731708,
+    "typographyState": "Cerachrom bezel",
+    "phase": 4,
+    "pdfPage": 6,
+    "frameId": "phase-04-p033",
+    "path": "qa/intermediate-frames/mobile/phase-04-p033-final.webp",
+    "scrollProgress": 0.33,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "BEZEL_ADJUSTMENT",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 4.76474885794452,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      4.925925925925926,
+      64.14814814814815,
+      247.72246210520925
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      4.925925925925926,
+      64.14814814814815,
+      0.6296296296296298
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.1578616924836051,
+      -0.1384417498982911,
+      0,
+      0.9777083245688923
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "747f89",
+    "waterState": -0.13801571709233806,
+    "typographyState": "Cerachrom bezel",
+    "phase": 4,
+    "pdfPage": 6,
+    "frameId": "phase-04-p034",
+    "path": "qa/screenshots/mobile/phase-04-p034-final.webp",
+    "scrollProgress": 0.34,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "BEZEL_ADJUSTMENT",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 5.969026041820607,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      14.074074074074073,
+      58.851851851851855,
+      367.67958092777843
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14.074074074074073,
+      58.851851851851855,
+      -5.629629629629629
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.056712281083965345,
+      -0.38536007601209543,
+      0,
+      0.9210218938712615
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "d4d8dc",
+    "waterState": 0.11256501950585168,
+    "typographyState": "Cerachrom bezel",
+    "phase": 4,
+    "pdfPage": 6,
+    "frameId": "phase-04-p035",
+    "path": "qa/intermediate-frames/mobile/phase-04-p035-final.webp",
+    "scrollProgress": 0.35,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      19,
+      56,
+      432.2718756783927
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      19,
+      56,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5075383629607041,
+      0,
+      0.8616291604415258
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.18811881188118812,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p036",
+    "path": "qa/screenshots/mobile/phase-05-p036-final.webp",
+    "scrollProgress": 0.36,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      6.9765625,
+      56,
+      588.3310646621693
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      6.9765625,
+      56,
+      -3.62109375
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5099155258350097,
+      0,
+      0.8602244803029067
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        23.328
+      ],
+      "bezel": [
+        0,
+        0,
+        7.669421487603306
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.2675075681130171,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p037_5",
+    "path": "qa/intermediate-frames/mobile/phase-05-p037_5-final.webp",
+    "scrollProgress": 0.375,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -13.0625,
+      56,
+      848.4297129684637
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -13.0625,
+      56,
+      5.34375
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5138688158866382,
+      0,
+      0.857868777878799
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        69.98400000000001
+      ],
+      "bezel": [
+        0,
+        0,
+        38.01652892561983
+      ],
+      "hands": [
+        0,
+        0,
+        5.111111111111111
+      ],
+      "dial": [
+        0,
+        0,
+        1.327573253193088
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.3367611336032389,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p039",
+    "path": "qa/screenshots/mobile/phase-05-p039-final.webp",
+    "scrollProgress": 0.39,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -19,
+      56,
+      925.4959791332917
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -19,
+      56,
+      8
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5150380749100542,
+      0,
+      0.8571673007021123
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        96.76800000000001
+      ],
+      "bezel": [
+        0,
+        0,
+        61.553719008264466
+      ],
+      "hands": [
+        0,
+        0,
+        17.88888888888889
+      ],
+      "dial": [
+        0,
+        0,
+        10.406461307287751
+      ],
+      "dateDisc": [
+        0,
+        0,
+        3.259259259259259
+      ],
+      "calendar": [
+        0,
+        0,
+        0.7685950413223142
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p040",
+    "path": "qa/screenshots/mobile/phase-05-p040-final.webp",
+    "scrollProgress": 0.4,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -19.078703703703706,
+      56,
+      925.5353309851436
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -19.078703703703706,
+      56,
+      8.039351851851851
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5151852470958551,
+      0,
+      0.8570788535337825
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        104.976
+      ],
+      "bezel": [
+        0,
+        0,
+        71.93388429752066
+      ],
+      "hands": [
+        0,
+        0,
+        25.954861111111114
+      ],
+      "dial": [
+        0,
+        0,
+        17.12997746055597
+      ],
+      "dateDisc": [
+        0,
+        0,
+        6.875
+      ],
+      "calendar": [
+        0,
+        0,
+        2.8760330578512394
+      ],
+      "mainplate": [
+        0,
+        0,
+        0.4328703703703704
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0.2361111111111111
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p040_5",
+    "path": "qa/intermediate-frames/mobile/phase-05-p040_5-final.webp",
+    "scrollProgress": 0.405,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -20.037037037037035,
+      56,
+      926.0144976518102
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -20.037037037037035,
+      56,
+      8.518518518518519
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5169760651095722,
+      0,
+      0.8559998528643701
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        51.11111111111111
+      ],
+      "dial": [
+        0,
+        0,
+        39.87002253944403
+      ],
+      "dateDisc": [
+        0,
+        0,
+        22
+      ],
+      "calendar": [
+        0,
+        0,
+        14.256198347107436
+      ],
+      "mainplate": [
+        0,
+        0,
+        5.703703703703703
+      ],
+      "gearTrain": [
+        0,
+        0,
+        3.1111111111111107
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p042",
+    "path": "qa/screenshots/mobile/phase-05-p042-final.webp",
+    "scrollProgress": 0.42,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -21.962962962962962,
+      56,
+      926.9774606147732
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -21.962962962962962,
+      56,
+      9.481481481481481
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5205681615496105,
+      0,
+      0.8538201152355562
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        40.74074074074075
+      ],
+      "calendar": [
+        0,
+        0,
+        30.123966942148762
+      ],
+      "mainplate": [
+        0,
+        0,
+        16.296296296296294
+      ],
+      "gearTrain": [
+        0,
+        0,
+        8.88888888888889
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p044",
+    "path": "qa/intermediate-frames/mobile/phase-05-p044-final.webp",
+    "scrollProgress": 0.44,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -23,
+      56,
+      927.4959791332917
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -23,
+      56,
+      10
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5224985647159488,
+      0,
+      0.8526401643540922
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        44
+      ],
+      "calendar": [
+        0,
+        0,
+        33
+      ],
+      "mainplate": [
+        0,
+        0,
+        22
+      ],
+      "gearTrain": [
+        0,
+        0,
+        12
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p046",
+    "path": "qa/screenshots/mobile/phase-05-p046-final.webp",
+    "scrollProgress": 0.46,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -23,
+      56,
+      927.4959791332917
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -23,
+      56,
+      10
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5482932295199138,
+      0,
+      0.8362861558477594
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        44
+      ],
+      "calendar": [
+        0,
+        0,
+        33
+      ],
+      "mainplate": [
+        0,
+        0,
+        22
+      ],
+      "gearTrain": [
+        0,
+        0,
+        12
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Front assembly",
+    "phase": 5,
+    "pdfPage": 7,
+    "frameId": "phase-05-p047_5",
+    "path": "qa/intermediate-frames/mobile/phase-05-p047_5-final.webp",
+    "scrollProgress": 0.475,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -23,
+      56,
+      927.4959791332917
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -23,
+      56,
+      10
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.573576436351046,
+      0,
+      0.8191520442889918
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        44
+      ],
+      "calendar": [
+        0,
+        0,
+        33
+      ],
+      "mainplate": [
+        0,
+        0,
+        22
+      ],
+      "gearTrain": [
+        0,
+        0,
+        12
+      ],
+      "bridges": [
+        0,
+        0,
+        -1.5625
+      ],
+      "rotor": [
+        0,
+        0,
+        -3.28125
+      ],
+      "caseGasket": [
+        0,
+        0,
+        -5
+      ],
+      "caseback": [
+        0,
+        0,
+        -6.40625
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p049",
+    "path": "qa/screenshots/mobile/phase-06-p049-final.webp",
+    "scrollProgress": 0.49,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -22.999999999999996,
+      56,
+      921.5330161703288
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -22.999999999999996,
+      56,
+      4.037037037037036
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.6657610910321573,
+      0,
+      0.7461649748330936
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        44
+      ],
+      "calendar": [
+        0,
+        0,
+        33
+      ],
+      "mainplate": [
+        0,
+        0,
+        22
+      ],
+      "gearTrain": [
+        0,
+        0,
+        12
+      ],
+      "bridges": [
+        0,
+        0,
+        -5
+      ],
+      "rotor": [
+        0,
+        0,
+        -10.5
+      ],
+      "caseGasket": [
+        0,
+        0,
+        -16
+      ],
+      "caseback": [
+        0,
+        0,
+        -20.5
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p050",
+    "path": "qa/screenshots/mobile/phase-06-p050-final.webp",
+    "scrollProgress": 0.5,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -23,
+      56,
+      915.9959791332917
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -23,
+      56,
+      -1.5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.743144825477394,
+      0,
+      0.6691306063588582
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        44
+      ],
+      "calendar": [
+        0,
+        0,
+        33
+      ],
+      "mainplate": [
+        0,
+        0,
+        22
+      ],
+      "gearTrain": [
+        0,
+        0,
+        12
+      ],
+      "bridges": [
+        0,
+        0,
+        -6.8359375
+      ],
+      "rotor": [
+        0,
+        0,
+        -14.35546875
+      ],
+      "caseGasket": [
+        0,
+        0,
+        -21.875
+      ],
+      "caseback": [
+        0,
+        0,
+        -28.02734375
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p050_5",
+    "path": "qa/intermediate-frames/mobile/phase-06-p050_5-final.webp",
+    "scrollProgress": 0.505,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -23,
+      56,
+      904.4959791332917
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -23,
+      56,
+      -13
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.8746197071393957,
+      0,
+      0.4848096202463371
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        44
+      ],
+      "calendar": [
+        0,
+        0,
+        33
+      ],
+      "mainplate": [
+        0,
+        0,
+        22
+      ],
+      "gearTrain": [
+        0,
+        0,
+        12
+      ],
+      "bridges": [
+        0,
+        0,
+        -10
+      ],
+      "rotor": [
+        0,
+        0,
+        -21
+      ],
+      "caseGasket": [
+        0,
+        0,
+        -32
+      ],
+      "caseback": [
+        0,
+        0,
+        -41
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p052",
+    "path": "qa/screenshots/mobile/phase-06-p052-final.webp",
+    "scrollProgress": 0.52,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "EXPLODED_INSPECTION",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -23,
+      56,
+      904.4959791332917
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -23,
+      56,
+      -13
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.8808907382053854,
+      0,
+      0.4733196671848434
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        44
+      ],
+      "calendar": [
+        0,
+        0,
+        33
+      ],
+      "mainplate": [
+        0,
+        0,
+        22
+      ],
+      "gearTrain": [
+        0,
+        0,
+        12
+      ],
+      "bridges": [
+        0,
+        0,
+        -10
+      ],
+      "rotor": [
+        0,
+        0,
+        -21
+      ],
+      "caseGasket": [
+        0,
+        0,
+        -32
+      ],
+      "caseback": [
+        0,
+        0,
+        -41
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p053_5",
+    "path": "qa/intermediate-frames/mobile/phase-06-p053_5-final.webp",
+    "scrollProgress": 0.535,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "REASSEMBLY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -23,
+      56,
+      904.4959791332917
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -23,
+      56,
+      -13
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.8870108331782217,
+      0,
+      0.46174861323503386
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        108
+      ],
+      "bezel": [
+        0,
+        0,
+        88
+      ],
+      "hands": [
+        0,
+        0,
+        69
+      ],
+      "dial": [
+        0,
+        0,
+        57
+      ],
+      "dateDisc": [
+        0,
+        0,
+        44
+      ],
+      "calendar": [
+        0,
+        0,
+        33
+      ],
+      "mainplate": [
+        0,
+        0,
+        22
+      ],
+      "gearTrain": [
+        0,
+        0,
+        12
+      ],
+      "bridges": [
+        0,
+        0,
+        -8.846865043240793
+      ],
+      "rotor": [
+        0,
+        0,
+        -18.578416590805663
+      ],
+      "caseGasket": [
+        0,
+        0,
+        -28.309968138370536
+      ],
+      "caseback": [
+        0,
+        0,
+        -36.272146677287246
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.35,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p055",
+    "path": "qa/screenshots/mobile/phase-06-p055-final.webp",
+    "scrollProgress": 0.55,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "REASSEMBLY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      -1,
+      56,
+      667.8839274058423
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      -1,
+      56,
+      -11.5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.7372773368101242,
+      0,
+      0.6755902076156602
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        71.87821400946873
+      ],
+      "bezel": [
+        0,
+        0,
+        54.76112505817089
+      ],
+      "hands": [
+        0,
+        0,
+        36.998982384326666
+      ],
+      "dial": [
+        0,
+        0,
+        30.221888325661826
+      ],
+      "dateDisc": [
+        0,
+        0,
+        21.70055268415717
+      ],
+      "calendar": [
+        0,
+        0,
+        16.06980545914149
+      ],
+      "mainplate": [
+        0,
+        0,
+        9.94823882954644
+      ],
+      "gearTrain": [
+        0,
+        0,
+        5.426312088843513
+      ],
+      "bridges": [
+        0,
+        0,
+        -2.257624032771969
+      ],
+      "rotor": [
+        0,
+        0,
+        -4.741010468821134
+      ],
+      "caseGasket": [
+        0,
+        0,
+        -7.2243969048703
+      ],
+      "caseback": [
+        0,
+        0,
+        -9.256258534365072
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.297427652733119,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p056_5",
+    "path": "qa/intermediate-frames/mobile/phase-06-p056_5-final.webp",
+    "scrollProgress": 0.565,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "REASSEMBLY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      9.592592592592592,
+      56,
+      553.9596062037368
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      9.592592592592592,
+      56,
+      -10.777777777777779
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.6464939292378066,
+      0,
+      0.7629191303530551
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        39.289751719096564
+      ],
+      "bezel": [
+        0,
+        0,
+        29.11539015426224
+      ],
+      "hands": [
+        0,
+        0,
+        18.346577201288632
+      ],
+      "dial": [
+        0,
+        0,
+        14.73031489641206
+      ],
+      "dateDisc": [
+        0,
+        0,
+        10.28882247189098
+      ],
+      "calendar": [
+        0,
+        0,
+        7.476889863190099
+      ],
+      "mainplate": [
+        0,
+        0,
+        4.498704169239602
+      ],
+      "gearTrain": [
+        0,
+        0,
+        2.4538386377670554
+      ],
+      "bridges": [
+        0,
+        0,
+        -0.5880230196058622
+      ],
+      "rotor": [
+        0,
+        0,
+        -1.2348483411723108
+      ],
+      "caseGasket": [
+        0,
+        0,
+        -1.8816736627387591
+      ],
+      "caseback": [
+        0,
+        0,
+        -2.4108943803840353
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.2563037249283667,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p057",
+    "path": "qa/intermediate-frames/mobile/phase-06-p057-final.webp",
+    "scrollProgress": 0.57,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "REASSEMBLY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      21,
+      56,
+      431.2718756783927
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      21,
+      56,
+      -10
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.5372996083468239,
+      0,
+      0.8433914458128857
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.18811881188118812,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p058",
+    "path": "qa/screenshots/mobile/phase-06-p058-final.webp",
+    "scrollProgress": 0.58,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "REASSEMBLY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      10.5,
+      56,
+      329.230678112842
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      10.5,
+      56,
+      -5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      -0.27982901403099214,
+      0,
+      0.9600498543859288
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": 0.08823529411764708,
+    "typographyState": "Calibre 3235",
+    "phase": 6,
+    "pdfPage": 8,
+    "frameId": "phase-06-p058_5",
+    "path": "qa/intermediate-frames/mobile/phase-06-p058_5-final.webp",
+    "scrollProgress": 0.585,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "ffffff",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p059",
+    "path": "qa/screenshots/mobile/phase-07-p059-final.webp",
+    "scrollProgress": 0.59,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0.016841147018661816,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.5507104233045061,
+    "environmentState": "fdfdfd",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p060",
+    "path": "qa/screenshots/mobile/phase-07-p060-final.webp",
+    "scrollProgress": 0.6,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0.135184342284934,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.4854323167956305,
+    "environmentState": "efefef",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p061",
+    "path": "qa/intermediate-frames/mobile/phase-07-p061-final.webp",
+    "scrollProgress": 0.61,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0.10400000000000002,
+      "night": 0.5575785161583978,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.2524396904870278,
+    "environmentState": "b2b2b2",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p063",
+    "path": "qa/screenshots/mobile/phase-07-p063-final.webp",
+    "scrollProgress": 0.63,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0.648,
+      "night": 0.9362767410104689,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.043549749658625354,
+    "environmentState": "484849",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p065",
+    "path": "qa/intermediate-frames/mobile/phase-07-p065-final.webp",
+    "scrollProgress": 0.65,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 1,
+      "night": 1,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.008400000000000008,
+    "environmentState": "02060a",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p067",
+    "path": "qa/screenshots/mobile/phase-07-p067-final.webp",
+    "scrollProgress": 0.67,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 1,
+      "night": 1,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729125
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.008400000000000008,
+    "environmentState": "02060a",
+    "waterState": -0.10576923076923084,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p068_5",
+    "path": "qa/intermediate-frames/mobile/phase-07-p068_5-final.webp",
+    "scrollProgress": 0.685,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 1,
+      "night": 1,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.008400000000000008,
+    "environmentState": "02060a",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p070",
+    "path": "qa/screenshots/mobile/phase-07-p070-final.webp",
+    "scrollProgress": 0.7,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "LUME_DISPLAY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 1,
+      "night": 1,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.008400000000000008,
+    "environmentState": "02060a",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Chromalight",
+    "phase": 7,
+    "pdfPage": 9,
+    "frameId": "phase-07-p071",
+    "path": "qa/intermediate-frames/mobile/phase-07-p071-final.webp",
+    "scrollProgress": 0.71,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "PRE_DIVE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 1,
+      "night": 1,
+      "drop": 56
+    },
+    "cameraPosition": [
+      0,
+      56,
+      227.18948054729128
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      56,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.008400000000000008,
+    "environmentState": "02060a",
+    "waterState": -0.10576923076923073,
+    "typographyState": "Before the dive",
+    "phase": 8,
+    "pdfPage": 10,
+    "frameId": "phase-08-p072",
+    "path": "qa/screenshots/mobile/phase-08-p072-final.webp",
+    "scrollProgress": 0.72,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "PRE_DIVE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0.68359375,
+      "night": 0.68359375,
+      "drop": 56
+    },
+    "cameraPosition": [
+      7,
+      56,
+      316.1235926966521
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      7,
+      56,
+      -5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.016588867602668093,
+      -0.1631925377679212,
+      -0.03899452845203126,
+      0.9856837382443369
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.18292968750000002,
+    "environmentState": "8e9295",
+    "waterState": 0.0714285714285714,
+    "typographyState": "Before the dive",
+    "phase": 8,
+    "pdfPage": 10,
+    "frameId": "phase-08-p073_5",
+    "path": "qa/intermediate-frames/mobile/phase-08-p073_5-final.webp",
+    "scrollProgress": 0.735,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "PRE_DIVE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0.15625,
+      "night": 0.15625,
+      "drop": 56
+    },
+    "cameraPosition": [
+      14,
+      56,
+      405.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      56,
+      -10
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.032702754063676516,
+      -0.3217124613613294,
+      -0.07687254515134666,
+      0.9431448636786609
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.4738125,
+    "environmentState": "c0d2dd",
+    "waterState": 0.16842105263157892,
+    "typographyState": "Before the dive",
+    "phase": 8,
+    "pdfPage": 10,
+    "frameId": "phase-08-p075",
+    "path": "qa/screenshots/mobile/phase-08-p075-final.webp",
+    "scrollProgress": 0.75,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "PRE_DIVE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      14,
+      54.44,
+      405.161704846013
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      54.44,
+      -9.896
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.032061367841058376,
+      -0.3199369738503133,
+      -0.07732893693506968,
+      0.9437333505647432
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": 0.17765789473684218,
+    "typographyState": "Before the dive",
+    "phase": 8,
+    "pdfPage": 10,
+    "frameId": "phase-08-p076",
+    "path": "qa/intermediate-frames/mobile/phase-08-p076-final.webp",
+    "scrollProgress": 0.76,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "PRE_DIVE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      14,
+      50.72,
+      405.4097048460129
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      50.72,
+      -9.648
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.03053138046146337,
+      -0.31569781542728426,
+      -0.07841596713113741,
+      0.9451209765106509
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": 0.1996842105263158,
+    "typographyState": "Before the dive",
+    "phase": 8,
+    "pdfPage": 10,
+    "frameId": "phase-08-p077",
+    "path": "qa/screenshots/mobile/phase-08-p077-final.webp",
+    "scrollProgress": 0.77,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "PRE_DIVE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      14,
+      44.24,
+      405.84170484601293
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      44.24,
+      -9.216000000000001
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.02786455481238745,
+      -0.30829587779912504,
+      -0.08030510305879186,
+      0.9474852551569819
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": 0.23805263157894735,
+    "typographyState": "Before the dive",
+    "phase": 8,
+    "pdfPage": 10,
+    "frameId": "phase-08-p078_5",
+    "path": "qa/intermediate-frames/mobile/phase-08-p078_5-final.webp",
+    "scrollProgress": 0.785,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "WATER_ENTRY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 56
+    },
+    "cameraPosition": [
+      14,
+      41,
+      406.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      41,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      56,
+      0
+    ],
+    "watchQuaternion": [
+      -0.026530387624992754,
+      -0.30458666081821,
+      -0.0812475394881467,
+      0.948642156933373
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": 0.25723684210526315,
+    "typographyState": "Water entry",
+    "phase": 8,
+    "pdfPage": 10,
+    "frameId": "phase-08-p080",
+    "path": "qa/screenshots/mobile/phase-08-p080-final.webp",
+    "scrollProgress": 0.8,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "WATER_ENTRY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 49.5
+    },
+    "cameraPosition": [
+      14,
+      35,
+      406.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      35,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      49.5,
+      0
+    ],
+    "watchQuaternion": [
+      -0.02239091594357453,
+      -0.3042292532293137,
+      -0.08257577187528672,
+      0.94874888683041
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": 0.29276315789473684,
+    "typographyState": "Water entry",
+    "phase": 9,
+    "pdfPage": 11,
+    "frameId": "phase-09-p081",
+    "path": "qa/intermediate-frames/mobile/phase-09-p081-final.webp",
+    "scrollProgress": 0.81,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "WATER_ENTRY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 43
+    },
+    "cameraPosition": [
+      14,
+      29,
+      406.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      29,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      43,
+      0
+    ],
+    "watchQuaternion": [
+      -0.01825101797139255,
+      -0.30386605355397295,
+      -0.08390243213876065,
+      0.948837553916234
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.56,
+    "environmentState": "c4dceb",
+    "waterState": 0.3282894736842105,
+    "typographyState": "Water entry",
+    "phase": 9,
+    "pdfPage": 11,
+    "frameId": "phase-09-p082",
+    "path": "qa/screenshots/mobile/phase-09-p082-final.webp",
+    "scrollProgress": 0.82,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "WATER_ENTRY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 21.5
+    },
+    "cameraPosition": [
+      14,
+      14.5,
+      406.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      14.5,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      21.5,
+      0
+    ],
+    "watchQuaternion": [
+      0.003616370857034947,
+      -0.2976402348741236,
+      -0.08364676029721213,
+      0.9509997013341707
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.552798833819242,
+    "environmentState": "c4dceb",
+    "waterState": 0.4141447368421053,
+    "typographyState": "Water entry",
+    "phase": 9,
+    "pdfPage": 11,
+    "frameId": "phase-09-p083",
+    "path": "qa/intermediate-frames/mobile/phase-09-p083-final.webp",
+    "scrollProgress": 0.83,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "WATER_ENTRY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": 0
+    },
+    "cameraPosition": [
+      14,
+      0,
+      406.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      14,
+      0,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      0,
+      0
+    ],
+    "watchQuaternion": [
+      0.02548187308350912,
+      -0.29125914211683573,
+      -0.08334745129907634,
+      0.9526657276502964
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.5342274052478134,
+    "environmentState": "c4dceb",
+    "waterState": 0.5,
+    "typographyState": "Water entry",
+    "phase": 9,
+    "pdfPage": 11,
+    "frameId": "phase-09-p084",
+    "path": "qa/screenshots/mobile/phase-09-p084-final.webp",
+    "scrollProgress": 0.84,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "WATER_ENTRY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -12.962962962962962
+    },
+    "cameraPosition": [
+      13.74074074074074,
+      -7.259259259259259,
+      406.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      13.74074074074074,
+      -7.259259259259259,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -12.962962962962962,
+      0
+    ],
+    "watchQuaternion": [
+      0.03315416684437267,
+      -0.2862974218356535,
+      -0.08377671265156099,
+      0.9538951985875654
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.5088338192419826,
+    "environmentState": "c4dceb",
+    "waterState": 0.5429824561403509,
+    "typographyState": "Water entry",
+    "phase": 9,
+    "pdfPage": 11,
+    "frameId": "phase-09-p085",
+    "path": "qa/intermediate-frames/mobile/phase-09-p085-final.webp",
+    "scrollProgress": 0.85,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "WATER_ENTRY",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -25
+    },
+    "cameraPosition": [
+      13.5,
+      -14,
+      406.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      13.5,
+      -14,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -25,
+      0
+    ],
+    "watchQuaternion": [
+      0.04027592489499568,
+      -0.2816682653033478,
+      -0.08416892362960307,
+      0.9549640990581214
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.49500000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 0.5828947368421052,
+    "typographyState": "Water entry",
+    "phase": 9,
+    "pdfPage": 11,
+    "frameId": "phase-09-p085_5",
+    "path": "qa/intermediate-frames/mobile/phase-09-p085_5-final.webp",
+    "scrollProgress": 0.855,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "UNDERWATER",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -50
+    },
+    "cameraPosition": [
+      13,
+      -28,
+      406.05770484601294
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      13,
+      -28,
+      -9
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -50,
+      0
+    ],
+    "watchQuaternion": [
+      0.05505721704316183,
+      -0.27198815423285183,
+      -0.08496373072201656,
+      0.9569599319042911
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.4557725947521867,
+    "environmentState": "c4dceb",
+    "waterState": 1.3357894736842106,
+    "typographyState": "Depth rating",
+    "phase": 10,
+    "pdfPage": 12,
+    "frameId": "phase-10-p087",
+    "path": "qa/screenshots/mobile/phase-10-p087-final.webp",
+    "scrollProgress": 0.87,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "UNDERWATER",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -54.15283203125
+    },
+    "cameraPosition": [
+      11,
+      -49.15283203125,
+      385.2125624856965
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      11,
+      -49.15283203125,
+      -8
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -54.15283203125,
+      0
+    ],
+    "watchQuaternion": [
+      0.061223260459965775,
+      -0.25403599199084714,
+      -0.09841986331986248,
+      0.9602244308785197
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43189504373177845,
+    "environmentState": "c4dceb",
+    "waterState": 1.4772052001953124,
+    "typographyState": "Depth rating",
+    "phase": 10,
+    "pdfPage": 12,
+    "frameId": "phase-10-p088_5",
+    "path": "qa/intermediate-frames/mobile/phase-10-p088_5-final.webp",
+    "scrollProgress": 0.885,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "UNDERWATER",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -64.23828125
+    },
+    "cameraPosition": [
+      9,
+      -76.23828125,
+      364.36742012538
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      9,
+      -76.23828125,
+      -7
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -64.23828125,
+      0
+    ],
+    "watchQuaternion": [
+      0.06735550712608995,
+      -0.2359435956120046,
+      -0.11182166572428896,
+      0.962958862269885
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.6745180376838236,
+    "typographyState": "Depth rating",
+    "phase": 10,
+    "pdfPage": 12,
+    "frameId": "phase-10-p090",
+    "path": "qa/screenshots/mobile/phase-10-p090-final.webp",
+    "scrollProgress": 0.9,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "UNDERWATER",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -76.69677734375
+    },
+    "cameraPosition": [
+      9,
+      -88.69677734375,
+      364.36742012538
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      9,
+      -88.69677734375,
+      -7
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -76.69677734375,
+      0
+    ],
+    "watchQuaternion": [
+      0.06735550712608995,
+      -0.2359435956120046,
+      -0.11182166572428896,
+      0.962958862269885
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.7569639677159925,
+    "typographyState": "Depth rating",
+    "phase": 10,
+    "pdfPage": 12,
+    "frameId": "phase-10-p091_5",
+    "path": "qa/intermediate-frames/mobile/phase-10-p091_5-final.webp",
+    "scrollProgress": 0.915,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "UNDERWATER",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -87.96875
+    },
+    "cameraPosition": [
+      9,
+      -99.96875,
+      364.36742012538
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      9,
+      -99.96875,
+      -7
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -87.96875,
+      0
+    ],
+    "watchQuaternion": [
+      0.06735550712608995,
+      -0.2359435956120046,
+      -0.11182166572428896,
+      0.962958862269885
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8315579044117647,
+    "typographyState": "Depth rating",
+    "phase": 10,
+    "pdfPage": 12,
+    "frameId": "phase-10-p093",
+    "path": "qa/screenshots/mobile/phase-10-p093-final.webp",
+    "scrollProgress": 0.93,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "UNDERWATER",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -93.06640625
+    },
+    "cameraPosition": [
+      9,
+      -105.06640625,
+      364.36742012538
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      9,
+      -105.06640625,
+      -7
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -93.06640625,
+      0
+    ],
+    "watchQuaternion": [
+      0.06735550712608995,
+      -0.2359435956120046,
+      -0.11182166572428896,
+      0.962958862269885
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8652923943014708,
+    "typographyState": "Depth rating",
+    "phase": 10,
+    "pdfPage": 12,
+    "frameId": "phase-10-p094",
+    "path": "qa/intermediate-frames/mobile/phase-10-p094-final.webp",
+    "scrollProgress": 0.94,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "FINALE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -95
+    },
+    "cameraPosition": [
+      9,
+      -107,
+      364.36742012538
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      9,
+      -107,
+      -7
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -95,
+      0
+    ],
+    "watchQuaternion": [
+      0.06735550712608995,
+      -0.2359435956120046,
+      -0.11182166572428896,
+      0.962958862269885
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8780882352941175,
+    "typographyState": "Final signature",
+    "phase": 11,
+    "pdfPage": 13,
+    "frameId": "phase-11-p095",
+    "path": "qa/screenshots/mobile/phase-11-p095-final.webp",
+    "scrollProgress": 0.95,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "FINALE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -95
+    },
+    "cameraPosition": [
+      7.59375,
+      -106.375,
+      363.11452397339286
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      7.59375,
+      -106.375,
+      -5.90625
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -95,
+      0
+    ],
+    "watchQuaternion": [
+      0.05703585696724795,
+      -0.1997942818019681,
+      -0.09468928086534323,
+      0.9735826087541063
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8784287200832468,
+    "typographyState": "Final signature",
+    "phase": 11,
+    "pdfPage": 13,
+    "frameId": "phase-11-p096",
+    "path": "qa/intermediate-frames/mobile/phase-11-p096-final.webp",
+    "scrollProgress": 0.96,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "FINALE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -95
+    },
+    "cameraPosition": [
+      4.5,
+      -105,
+      360.3581524390212
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      4.5,
+      -105,
+      -3.5
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -95,
+      0
+    ],
+    "watchQuaternion": [
+      0.03399401904627438,
+      -0.11907966290070676,
+      -0.05643588767436058,
+      0.9906964374292171
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8791932457786116,
+    "typographyState": "Final signature",
+    "phase": 11,
+    "pdfPage": 13,
+    "frameId": "phase-11-p097",
+    "path": "qa/screenshots/mobile/phase-11-p097-final.webp",
+    "scrollProgress": 0.97,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "FINALE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -95
+    },
+    "cameraPosition": [
+      1.40625,
+      -103.625,
+      357.60178090464956
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      1.40625,
+      -103.625,
+      -1.09375
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -95,
+      0
+    ],
+    "watchQuaternion": [
+      0.010652966408005464,
+      -0.037316907042707334,
+      -0.01768574685983837,
+      0.9990901746656731
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8799797787557986,
+    "typographyState": "Final signature",
+    "phase": 11,
+    "pdfPage": 13,
+    "frameId": "phase-11-p098",
+    "path": "qa/intermediate-frames/mobile/phase-11-p098-final.webp",
+    "scrollProgress": 0.98,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "FINALE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -95
+    },
+    "cameraPosition": [
+      0,
+      -103,
+      356.3488847526624
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      -103,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -95,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8803448275862067,
+    "typographyState": "Final signature",
+    "phase": 11,
+    "pdfPage": 13,
+    "frameId": "phase-11-p099",
+    "path": "qa/screenshots/mobile/phase-11-p099-final.webp",
+    "scrollProgress": 0.99,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "FINALE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -95
+    },
+    "cameraPosition": [
+      0,
+      -103,
+      356.3488847526624
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      -103,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -95,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8803448275862067,
+    "typographyState": "Final signature",
+    "phase": 11,
+    "pdfPage": 13,
+    "frameId": "phase-11-p099_5",
+    "path": "qa/intermediate-frames/mobile/phase-11-p099_5-final.webp",
+    "scrollProgress": 0.995,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  },
+  {
+    "mechanicalState": {
+      "state": "FINALE",
+      "date": 2,
+      "seconds": 48,
+      "minutes": 670.2,
+      "crownX": 22.3,
+      "crownAngle": 18.84955592153876,
+      "bezel": 6.283185307179585,
+      "lume": 0,
+      "night": 0,
+      "drop": -95
+    },
+    "cameraPosition": [
+      0,
+      -103,
+      356.3488847526624
+    ],
+    "cameraQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "cameraTarget": [
+      0,
+      -103,
+      0
+    ],
+    "cameraFov": 23,
+    "watchPosition": [
+      0,
+      -95,
+      0
+    ],
+    "watchQuaternion": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "componentTransforms": {
+      "CrystalAssembly": [
+        0,
+        0,
+        0
+      ],
+      "bezel": [
+        0,
+        0,
+        0
+      ],
+      "hands": [
+        0,
+        0,
+        0
+      ],
+      "dial": [
+        0,
+        0,
+        0
+      ],
+      "dateDisc": [
+        0,
+        0,
+        0
+      ],
+      "calendar": [
+        0,
+        0,
+        0
+      ],
+      "mainplate": [
+        0,
+        0,
+        0
+      ],
+      "gearTrain": [
+        0,
+        0,
+        0
+      ],
+      "bridges": [
+        0,
+        0,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "caseGasket": [
+        0,
+        0,
+        0
+      ],
+      "caseback": [
+        0,
+        0,
+        0
+      ]
+    },
+    "lightingState": 0.43000000000000005,
+    "environmentState": "c4dceb",
+    "waterState": 1.8803448275862067,
+    "typographyState": "Final signature",
+    "phase": 11,
+    "pdfPage": 13,
+    "frameId": "phase-11-p100",
+    "path": "qa/screenshots/mobile/phase-11-p100-final.webp",
+    "scrollProgress": 1,
+    "captureResolution": [
+      1080,
+      1920
+    ]
+  }
+]

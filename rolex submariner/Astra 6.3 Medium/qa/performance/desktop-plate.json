@@ -1,0 +1,45 @@
+{
+  "renderer": {
+    "frame": 33,
+    "calls": 1,
+    "triangles": 2,
+    "points": 0,
+    "lines": 0,
+    "p": 93,
+    "width": 1920,
+    "height": 1080,
+    "clock": 12
+  },
+  "times": [
+    {
+      "percent": 6,
+      "renderMs": 3.502850999997463,
+      "captureTotalMs": 474.9732159999985
+    },
+    {
+      "percent": 26,
+      "renderMs": 5.256730000008247,
+      "captureTotalMs": 179.71809100000246
+    },
+    {
+      "percent": 46,
+      "renderMs": 3.8342439999978524,
+      "captureTotalMs": 111.68304000000353
+    },
+    {
+      "percent": 70,
+      "renderMs": 3.5977920000004815,
+      "captureTotalMs": 95.35376699999324
+    },
+    {
+      "percent": 80,
+      "renderMs": 16.985017999992124,
+      "captureTotalMs": 297.81562100000156
+    },
+    {
+      "percent": 93,
+      "renderMs": 2.9445310000010068,
+      "captureTotalMs": 193.77657899999758
+    }
+  ]
+}

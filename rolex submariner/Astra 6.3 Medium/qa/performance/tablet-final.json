@@ -1,0 +1,70 @@
+{
+  "renderer": {
+    "frame": 41,
+    "calls": 1,
+    "triangles": 2,
+    "points": 0,
+    "lines": 0,
+    "p": 100,
+    "width": 820,
+    "height": 1180,
+    "clock": 12
+  },
+  "times": [
+    {
+      "percent": 6,
+      "renderMs": 593.2074750000029,
+      "captureTotalMs": 4644.949907000002
+    },
+    {
+      "percent": 14,
+      "renderMs": 548.802680000008,
+      "captureTotalMs": 2724.4778249999945
+    },
+    {
+      "percent": 26,
+      "renderMs": 218.692922000002,
+      "captureTotalMs": 2042.3362300000008
+    },
+    {
+      "percent": 32,
+      "renderMs": 9.027170000001206,
+      "captureTotalMs": 1793.907898999998
+    },
+    {
+      "percent": 46,
+      "renderMs": 253.0320650000067,
+      "captureTotalMs": 1655.0750990000088
+    },
+    {
+      "percent": 52,
+      "renderMs": 18.34203400000115,
+      "captureTotalMs": 1048.4961489999987
+    },
+    {
+      "percent": 70,
+      "renderMs": 138.7864419999969,
+      "captureTotalMs": 1274.9669129999966
+    },
+    {
+      "percent": 80,
+      "renderMs": 160.07922900000995,
+      "captureTotalMs": 481.2699280000088
+    },
+    {
+      "percent": 84,
+      "renderMs": 24.20008299998881,
+      "captureTotalMs": 363.3656179999962
+    },
+    {
+      "percent": 93,
+      "renderMs": 6.30357700001332,
+      "captureTotalMs": 475.181700000001
+    },
+    {
+      "percent": 100,
+      "renderMs": 12.166339999996126,
+      "captureTotalMs": 627.2548049999896
+    }
+  ]
+}
