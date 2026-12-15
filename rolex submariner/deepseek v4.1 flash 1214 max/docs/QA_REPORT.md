@@ -75,6 +75,19 @@ with screenshots `qa/reports/production/desktop-hero-1440x900.png`,
 `desktop-scrolled.png`, `desktop-chromalight.png`, `mobile-hero-390x844.png` and
 `mobile-scrolled.png`.
 
+### Rear exploded framing at 1440×900 — fixed
+
+Once the film ran in production again, the live 1440×900 scrolled frame exposed a layout
+collision that the 1920×1080 captures had not shown: in the rear-exploded chapter the right-hand
+annotation column (“12 Bridges & gear train”, “07 Oyster caseback”, “09 Perpetual rotor”) printed
+across the caseback. `cameraAt()` now applies a rear-only adjustment for desktop aspects below
+16:9 (e.g. 1440×900, 1280×800): the framing pulls back 9% and pans left 0.038 m only while the
+rear stack is open, so the bracelet top clears the header, the clasp stays above the footer and
+the caseback clears the labels. 16:9 (1920×1080) and portrait are untouched.
+
+Verified with `?inspect=1` captures at 1440×900, 1280×800 and 1920×1080; the existing 1920×1080
+keyframe set remains valid.
+
 ## Unit tests
 
 `tests/mechanics.test.ts` — 19 tests covering:

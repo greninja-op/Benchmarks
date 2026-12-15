@@ -208,6 +208,26 @@ export function cameraAt(p: number, time = 0, aspect = 16 / 9): CameraPose {
     target.x += panX;
     position.x += panX;
   }
+  // Rear exploded view at 16:10-class desktop aspects: the caseback reaches
+  // into the right-hand annotation column when the horizontal field is
+  // narrower than 16:9. Pan the framing left a little only while the rear
+  // stack is open, so labels and parts stay clear; 16:9 and portrait are
+  // untouched (they already compose without overlap).
+  if (aspect >= 0.85 && aspect < 1.777) {
+    const rearOpen = smoothstep(0.475, 0.495, x) * (1 - smoothstep(0.552, 0.575, x));
+    const narrowDesktop = 1 - smoothstep(1.68, 1.777, aspect);
+    const rearK = rearOpen * narrowDesktop;
+    if (rearK > 0) {
+      // Pull back slightly so the bracelet clears the header and fits the
+      // shorter 16:10 frame, then pan left. In this rear 3/4 view screen-right
+      // maps toward −X, so subtracting from both camera and target moves the
+      // rendered stack left; 16:9 already composes cleanly and is untouched.
+      position.sub(target).multiplyScalar(1 + 0.09 * rearK).add(target);
+      const pan = 0.038 * rearK;
+      target.x -= pan;
+      position.x -= pan;
+    }
+  }
   // Restrained breathing so the frame is never mechanically dead.
   const envelope = 0.45 + 0.55 * smoothstep(0.0, 0.08, x);
   position.x += Math.sin(time * 0.23 + 0.2) * 0.0011 * envelope;

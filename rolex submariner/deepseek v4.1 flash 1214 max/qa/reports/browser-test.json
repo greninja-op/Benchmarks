@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:38:53.443Z",
+  "generatedAt": "2026-12-15T16:01:58.550Z",
   "url": "http://127.0.0.1:5173/",
   "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   "passed": 15,
@@ -9,7 +9,7 @@
     {
       "name": "boot: intro starts below the hero",
       "ok": true,
-      "detail": "first sample p=0.0071"
+      "detail": "first sample p=0.0076"
     },
     {
       "name": "boot: settles at the hero pose",
@@ -19,7 +19,7 @@
     {
       "name": "scroll: native scroll advances progress",
       "ok": true,
-      "detail": "p=0.3710"
+      "detail": "p=0.3612"
     },
     {
       "name": "determinism: same seek -> same pose",
@@ -49,7 +49,7 @@
     {
       "name": "pixels: frame is live, not blank or NaN",
       "ok": true,
-      "detail": "mean=5.72 sd=15.48 colors=1461 glError=0"
+      "detail": "mean=5.71 sd=15.46 colors=1453 glError=0"
     },
     {
       "name": "reduced: reading view replaces the film",

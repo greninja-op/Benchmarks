@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:53:54.582Z",
+  "generatedAt": "2026-12-15T16:01:19.164Z",
   "url": "http://127.0.0.1:4173/",
   "mode": "production build, no debug API, real wheel + touch",
   "passed": 18,
@@ -69,17 +69,17 @@
     {
       "name": "mobile: touch swipe scrolls the page",
       "ok": true,
-      "detail": "scrollY 0 -> 398, pct 06% -> 09%"
+      "detail": "scrollY 0 -> 411, pct 06% -> 10%"
     },
     {
       "name": "mobile: touch swipe drives the film timeline",
       "ok": true,
-      "detail": "pct=09%"
+      "detail": "pct=10%"
     },
     {
       "name": "mobile: continued swipes advance through chapters",
       "ok": true,
-      "detail": "scrollY=3852 pct=39% chapter=\"05 / 11 · Front anatomy\""
+      "detail": "scrollY=3937 pct=40% chapter=\"05 / 11 · Front anatomy\""
     },
     {
       "name": "mobile: swipe back rewinds the timeline",

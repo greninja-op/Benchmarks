@@ -246,11 +246,11 @@
       "configuredModel": "DeepSeek V4.1 Flash 1214 (Max)",
       "effort": "max",
       "screenshot": "rolex submariner/deepseek v4.1 flash 1214 max/screenshots/hero.webp",
-      "sourceRevision": "faa8b760849d5b3a1d7eddef389ae286e7c7b69a626c526090c033f6994b1b72",
+      "sourceRevision": "a1add7457b2135ac3a424b7842a225ced80696390bbf73c7f2ae65efa770f9ff",
       "evidence": {
         "hero": {
           "path": "rolex submariner/deepseek v4.1 flash 1214 max/screenshots/hero.webp",
-          "revision": "faa8b760849d5b3a1d7eddef389ae286e7c7b69a626c526090c033f6994b1b72",
+          "revision": "a1add7457b2135ac3a424b7842a225ced80696390bbf73c7f2ae65efa770f9ff",
           "width": 1440,
           "height": 900,
           "preserved": false

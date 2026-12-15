@@ -67,9 +67,17 @@ try {
   record('scroll: native scroll advances progress', scrolled.progress > 0.2, `p=${scrolled.progress.toFixed(4)}`);
 
   // ---- 3. Deterministic seek -------------------------------------------
-  const a = await page.evaluate(() => { const s = window.__INSPECT__.seek(0.46); return { p: s.progress, calls: window.__INSPECT__.getStats().drawCalls, tris: window.__INSPECT__.getStats().triangles }; });
+  // Wait for the rendered frame to catch up with the seek before reading the
+  // renderer's counters, otherwise getStats() can still describe the prior pose.
+  const sample = async () => page.evaluate(async () => {
+    const s = window.__INSPECT__.seek(0.46);
+    await window.__INSPECT__.screenshotReady();
+    const stats = window.__INSPECT__.getStats();
+    return { p: s.progress, calls: stats.drawCalls, tris: stats.triangles };
+  });
+  const a = await sample();
   await page.waitForTimeout(300);
-  const b = await page.evaluate(() => { const s = window.__INSPECT__.seek(0.46); return { p: s.progress, calls: window.__INSPECT__.getStats().drawCalls, tris: window.__INSPECT__.getStats().triangles }; });
+  const b = await sample();
   record('determinism: same seek -> same pose', Math.abs(a.p - b.p) < 1e-6 && a.calls === b.calls && a.tris === b.tris, `p=${a.p.toFixed(4)} calls=${a.calls}/${b.calls} tris=${a.tris}/${b.tris}`);
 
   // ---- 4. Chapter dialog ------------------------------------------------
