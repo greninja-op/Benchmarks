@@ -1,0 +1,18 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+1
+CREATIVE DIRECTION / IMPLEMENTATION BRIEF • 01
+SUBMARINER / A journey into depth
+Opening composition • use the supplied hero as a visual target.
+Build mandate
+Build a premium scroll-driven product experience for
+the blue and gold Submariner Date, reference
+126613LB. One persistent 3D watch, one camera rig,
+no scene swaps disguised as animation. Use all
+images as art direction, not as final image-sequence
+playback.
+Deliver a responsive website, procedural or verified
+modeled geometry, working mechanical states,
+reversible scroll timeline, and a reference-frame
+capture set.
+The visual narrative progresses from white studio to blue detail lighting, returns to white for engineering, dims to black for lume, then reveals real water for
+the first time. Final underwater typography is live HTML.

@@ -1,0 +1,20 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+7
+07 / 36–49%
+The anatomy / front explosion
+Visual reference • generated concept, not a validated CAD render.
+Keep watch upright, from a three-quarter side
+perspective. Separate front crystal, bezel insert and
+carrier, hands, dial, date disc, calendar assembly and
+movement in logical axial layers. Retain complete
+bracelet and maintain spacing. Use projected 3D
+anchor points for HTML labels, with staggered
+appearance and no overlap.
+Environment Pure white #FFFFFF, neutral shadows,
+dark navy labels. No water or caustics required here.
+Animation checkpoints
+36%: assembled side rest.
+39%: crystal/bezel release.
+42%: hands, dial and calendar separate.
+46%: full front separation.
+49%: orbit toward rear.

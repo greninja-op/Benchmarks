@@ -1,0 +1,41 @@
+{
+  "name": "submariner-126613lb-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PROJECT SUBMARINER — scroll-driven photoreal 3D product film for the Rolex Submariner Date 126613LB (independent concept).",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "capture": "node scripts/capture.mjs",
+    "capture:checkpoints": "node scripts/capture.mjs --mode checkpoints",
+    "perf": "node scripts/perf.mjs",
+    "qa": "node scripts/qa.mjs"
+  },
+  "dependencies": {
+    "@fontsource/bodoni-moda": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/rajdhani": "^5.3.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "playwright-core": "^1.66.0",
+    "pngjs": "^7.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.4"
+  }
+}

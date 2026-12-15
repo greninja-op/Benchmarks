@@ -1,0 +1,103 @@
+{
+  "plates": [
+    {
+      "slug": "01-arrival",
+      "title": "Chapter 1 \u00b7 Arrival",
+      "reference": "p03-phase-01-arrival.png",
+      "render": "phase-01-arrival-p0060-hero.webp",
+      "file": "compare-01-arrival.webp",
+      "width": 2925,
+      "height": 860
+    },
+    {
+      "slug": "02-date-optics",
+      "title": "Chapter 2 \u00b7 Date & optics",
+      "reference": "p04-phase-02-date-optics.png",
+      "render": "phase-02-date-p0140-date-29.webp",
+      "file": "compare-02-date-optics.webp",
+      "width": 2925,
+      "height": 860
+    },
+    {
+      "slug": "03-crown",
+      "title": "Chapter 3 \u00b7 Crown & setting",
+      "reference": "p05-phase-03-crown-time-setting.png",
+      "render": "phase-03-crown-p0260-time-setting.webp",
+      "file": "compare-03-crown.webp",
+      "width": 2925,
+      "height": 860
+    },
+    {
+      "slug": "04-bezel",
+      "title": "Chapter 4 \u00b7 Cerachrom bezel",
+      "reference": "p06-phase-04-bezel-engineering-transition.png",
+      "render": "phase-04-bezel-p0320-bezel-macro.webp",
+      "file": "compare-04-bezel.webp",
+      "width": 2925,
+      "height": 860
+    },
+    {
+      "slug": "05-front-explosion",
+      "title": "Chapter 5 \u00b7 Front anatomy",
+      "reference": "p07-phase-05-anatomy-front-explosion.png",
+      "render": "phase-05-front-explosion-p0460-explosion.webp",
+      "file": "compare-05-front-explosion.webp",
+      "width": 2925,
+      "height": 860
+    },
+    {
+      "slug": "06-rear-architecture",
+      "title": "Chapter 6 \u00b7 Rear architecture",
+      "reference": "p08-phase-06-rear-architecture-reassembly.png",
+      "render": "phase-06-rear-reassembly-p0520-rear.webp",
+      "file": "compare-06-rear-architecture.webp",
+      "width": 2100,
+      "height": 860
+    },
+    {
+      "slug": "07-chromalight",
+      "title": "Chapter 7 \u00b7 Chromalight",
+      "reference": "p09-phase-07-chromalight-light-to-darkness.jpeg",
+      "render": "phase-07-chromalight-p0670-lume.webp",
+      "file": "compare-07-chromalight.webp",
+      "width": 2421,
+      "height": 860
+    },
+    {
+      "slug": "08-pre-dive",
+      "title": "Chapter 8 \u00b7 Pre-dive",
+      "reference": "p10-phase-08-before-the-dive-dry-air.png",
+      "render": "phase-08-pre-dive-p0800-dry.webp",
+      "file": "compare-08-pre-dive.webp",
+      "width": 2100,
+      "height": 860
+    },
+    {
+      "slug": "09-impact",
+      "title": "Chapter 9 \u00b7 Impact",
+      "reference": "p11-phase-09-moment-of-impact.png",
+      "render": "phase-09-impact-p0840-partial.webp",
+      "file": "compare-09-impact.webp",
+      "width": 2755,
+      "height": 860
+    },
+    {
+      "slug": "10-depth",
+      "title": "Chapter 10 \u00b7 Depth",
+      "reference": "p12-phase-10-depth-performance.png",
+      "render": "phase-10-depth-p0900-depth.webp",
+      "file": "compare-10-depth.webp",
+      "width": 2925,
+      "height": 860
+    },
+    {
+      "slug": "11-finale",
+      "title": "Chapter 11 \u00b7 Finale",
+      "reference": "p13-phase-11-final-signature.png",
+      "render": "phase-11-finale-p1000-final.webp",
+      "file": "compare-11-finale.webp",
+      "width": 1975,
+      "height": 860
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+9
+09 / 59–72%
+Chromalight / light to darkness
+Visual reference • generated concept, not a validated CAD render.
+Turn from vertical side rest to straight-on, medium
+framing. Keep camera and watch stationary as
+exposure and studio lighting fade. Only luminous
+inserts in hands, hour markers and bezel pip emit blue
+light. No glowing date numerals, lettering or whole
+bezel.
+Environment White #F7F8FA → charcoal #101820 →
+black #02060A; emissive ice blue #56CFFF.
+Reference is cropped from storyboard; agent renders
+standalone.
+Animation checkpoints
+59%: face-on bright.
+63%: halfway dim.
+67%: black background, blue lume.
+70%: hold, seconds moving.
+72%: lighting rises toward pre-dive.

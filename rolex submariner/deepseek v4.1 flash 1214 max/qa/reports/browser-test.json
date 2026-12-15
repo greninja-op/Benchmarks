@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-12-15T15:26:02.888Z",
+  "url": "http://127.0.0.1:5173/",
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "passed": 15,
+  "total": 15,
+  "ok": true,
+  "results": [
+    {
+      "name": "boot: intro starts below the hero",
+      "ok": true,
+      "detail": "first sample p=0.0065"
+    },
+    {
+      "name": "boot: settles at the hero pose",
+      "ok": true,
+      "detail": "p=0.0600 scrollY=n/a"
+    },
+    {
+      "name": "scroll: native scroll advances progress",
+      "ok": true,
+      "detail": "p=0.3643"
+    },
+    {
+      "name": "determinism: same seek -> same pose",
+      "ok": true,
+      "detail": "p=0.4600 calls=129/129 tris=722137/722137"
+    },
+    {
+      "name": "chapters: dialog opens with 11 rows",
+      "ok": true,
+      "detail": "rows=12"
+    },
+    {
+      "name": "chapters: row jumps to its phase",
+      "ok": true,
+      "detail": "phase=chromalight p=0.6840"
+    },
+    {
+      "name": "webgl: WebGL2 context active",
+      "ok": true,
+      "detail": "WebGL 2.0 (OpenGL ES 3.0 Chromium) · ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028A0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    {
+      "name": "webgl: draw calls within budget",
+      "ok": true,
+      "detail": "calls=98 tris=404733"
+    },
+    {
+      "name": "pixels: frame is live, not blank or NaN",
+      "ok": true,
+      "detail": "mean=5.71 sd=15.46 colors=1448 glError=0"
+    },
+    {
+      "name": "reduced: reading view replaces the film",
+      "ok": true,
+      "detail": "height=4201"
+    },
+    {
+      "name": "reduced: motion mode restores the film",
+      "ok": true,
+      "detail": "p=0.0600"
+    },
+    {
+      "name": "mobile: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "console: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "console: no page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "network: no failed same-origin requests",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

@@ -1,0 +1,1516 @@
+{
+  "project": "PROJECT SUBMARINER - Submariner Date 126613LB scroll experience",
+  "description": "Index of files produced by scripts/organize_references.py. Originals in references/extracted-images/ were not modified.",
+  "sourcePdf": "Submariner_Animation_Production_Brief.pdf",
+  "originals": {
+    "4": {
+      "file": "xref-004-1774x887.png",
+      "sha256": "f1f0998cd89dcb724906d0aac1104b4b4afd94f49dc0d9449a0cb8bbcb3f3e11",
+      "bytes": 2362652,
+      "width": 1774,
+      "height": 887
+    },
+    "7": {
+      "file": "xref-007-1672x941.png",
+      "sha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "bytes": 2939347,
+      "width": 1672,
+      "height": 941
+    },
+    "8": {
+      "file": "xref-008-1774x887.png",
+      "sha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "bytes": 2666457,
+      "width": 1774,
+      "height": 887
+    },
+    "11": {
+      "file": "xref-011-1774x887.png",
+      "sha256": "d703e8a5dbeb41e5b732ca8142de12b16ae6a5813cffcac3cc5d7e346748a8d4",
+      "bytes": 3302306,
+      "width": 1774,
+      "height": 887
+    },
+    "13": {
+      "file": "xref-013-1774x887.png",
+      "sha256": "be26b6f9917456736c6e7fcded2f24bab7604f65a990463de32a607baf26ed3e",
+      "bytes": 3184899,
+      "width": 1774,
+      "height": 887
+    },
+    "15": {
+      "file": "xref-015-1774x887.png",
+      "sha256": "38a654a7885b8f7406eb65e387a6339eb1f63e6c670143c0ab81fe621ddd6506",
+      "bytes": 2921096,
+      "width": 1774,
+      "height": 887
+    },
+    "17": {
+      "file": "xref-017-1774x887.png",
+      "sha256": "a67ac0affbce18a94effc8fa0ef70268a5b0384ee1d859a48b138b3303eff04b",
+      "bytes": 2921993,
+      "width": 1774,
+      "height": 887
+    },
+    "19": {
+      "file": "xref-019-1774x887.png",
+      "sha256": "1309e3816df66f9025ac0f362b393d020f805ee501ba0e1db07703d499fcc864",
+      "bytes": 2978776,
+      "width": 1774,
+      "height": 887
+    },
+    "21": {
+      "file": "xref-021-1199x1312.png",
+      "sha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "bytes": 1959330,
+      "width": 1199,
+      "height": 1312
+    },
+    "23": {
+      "file": "xref-023-592x443.jpeg",
+      "sha256": "11e90aa6f5977d0ddde1e026a2526eabf8fb48cb56434afbdc09d60af65b4508",
+      "bytes": 49513,
+      "width": 592,
+      "height": 443
+    },
+    "25": {
+      "file": "xref-025-1199x1312.png",
+      "sha256": "2668418150cbbf3a3a50a474c4b29b8c985d6ca2478ad5a09c4c64da70c13f14",
+      "bytes": 3412398,
+      "width": 1199,
+      "height": 1312
+    },
+    "27": {
+      "file": "xref-027-1672x941.png",
+      "sha256": "f1df14c493d2acd0ac813b31f669432f75fb7ebdcb99458faef35be68df0026a",
+      "bytes": 2869366,
+      "width": 1672,
+      "height": 941
+    },
+    "29": {
+      "file": "xref-029-1774x887.png",
+      "sha256": "28e8e9f135892a47cce3d640203c959717c025b58ec1311e4e2e628a89e1232f",
+      "bytes": 2935652,
+      "width": 1774,
+      "height": 887
+    },
+    "31": {
+      "file": "xref-031-1086x1448.png",
+      "sha256": "e094c60235b9b3ba91abdd8c2d20fcaa9af2d77d7bd101999aff9634d8597769",
+      "bytes": 2887273,
+      "width": 1086,
+      "height": 1448
+    },
+    "33": {
+      "file": "xref-033-941x1672.png",
+      "sha256": "363b54e0af0e896fe360bff33a9c8d2d215851ebe4c64ff20bbd5728ac74307c",
+      "bytes": 2739082,
+      "width": 941,
+      "height": 1672
+    },
+    "41": {
+      "file": "xref-041-946x1536.png",
+      "sha256": "bad1134319824762fb1530ca4a1823669eb49b70a66a5b2d20d9eee095b0208b",
+      "bytes": 944137,
+      "width": 946,
+      "height": 1536
+    },
+    "42": {
+      "file": "xref-042-2172x724.png",
+      "sha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "bytes": 1769014,
+      "width": 2172,
+      "height": 724
+    },
+    "43": {
+      "file": "xref-043-1774x887.png",
+      "sha256": "cffc884d2990671542e4e6714b839de03c44b669eb27f4435e200966d6239b50",
+      "bytes": 3188087,
+      "width": 1774,
+      "height": 887
+    },
+    "44": {
+      "file": "xref-044-1774x887.png",
+      "sha256": "d32a1a8286ed408342cead7e36de37f4fd58f20a1d3cc61602f81e2ebc606364",
+      "bytes": 3218340,
+      "width": 1774,
+      "height": 887
+    },
+    "45": {
+      "file": "xref-045-1672x941.png",
+      "sha256": "52b2bd16e4140a0592ecbf3050fa816f98aebb9b19f0989f0010cf4b1c618a82",
+      "bytes": 3324266,
+      "width": 1672,
+      "height": 941
+    },
+    "46": {
+      "file": "xref-046-1086x1448.png",
+      "sha256": "e98cab25ae80331c0eb7e59cfbcecc745f6a125e32815c516a02848982ba90b3",
+      "bytes": 3002317,
+      "width": 1086,
+      "height": 1448
+    },
+    "48": {
+      "file": "xref-048-1086x1448.png",
+      "sha256": "1f0fe542c6207e4832e7e3f875ec3e45def8195672b91b89efb8461c9d434da1",
+      "bytes": 3528413,
+      "width": 1086,
+      "height": 1448
+    },
+    "49": {
+      "file": "xref-049-1086x1448.png",
+      "sha256": "9b088f4e2134203a123d92ac8416288b3dfb5eabe5faba075acddd86adfea3d7",
+      "bytes": 3356921,
+      "width": 1086,
+      "height": 1448
+    },
+    "50": {
+      "file": "xref-050-1774x887.png",
+      "sha256": "4bceb4d68dc4434f444787b588a6d2fa217c51437f9e73cfeeebbff351781c72",
+      "bytes": 2742434,
+      "width": 1774,
+      "height": 887
+    },
+    "51": {
+      "file": "xref-051-1672x941.png",
+      "sha256": "3741650a30b792d0cd4330b77c04ea4b47d2fb29b5fd6cfd923fea4b9199da1a",
+      "bytes": 2917390,
+      "width": 1672,
+      "height": 941
+    }
+  },
+  "generatedCount": 82,
+  "generated": [
+    {
+      "path": "references/storyboard/revised/xref-007-revised-journey-storyboard-12-panel-source.png",
+      "kind": "copy",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "note": "Full revised 12-panel journey board (composite, untouched)."
+    },
+    {
+      "path": "references/storyboard/revised/panel-01-reveal.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        22,
+        148,
+        433,
+        311
+      ],
+      "size": [
+        411,
+        163
+      ],
+      "note": "Clean panel crop of xref-007 - 01 - The Reveal - assigned to phase-01-arrival"
+    },
+    {
+      "path": "references/storyboard/revised/panel-02-signature-design.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        443,
+        148,
+        834,
+        311
+      ],
+      "size": [
+        391,
+        163
+      ],
+      "note": "Clean panel crop of xref-007 - 02 - Signature Design - assigned to phase-01-arrival / phase-02-date-optics"
+    },
+    {
+      "path": "references/storyboard/revised/panel-03-the-date.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        845,
+        148,
+        1232,
+        311
+      ],
+      "size": [
+        387,
+        163
+      ],
+      "note": "Clean panel crop of xref-007 - 03 - The Date - assigned to phase-02-date-optics"
+    },
+    {
+      "path": "references/storyboard/revised/panel-04-the-bezel.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        1237,
+        148,
+        1654,
+        311
+      ],
+      "size": [
+        417,
+        163
+      ],
+      "note": "Clean panel crop of xref-007 - 04 - The Bezel - assigned to phase-04-bezel-engineering-transition"
+    },
+    {
+      "path": "references/storyboard/revised/panel-05-the-crown.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        22,
+        389,
+        430,
+        535
+      ],
+      "size": [
+        408,
+        146
+      ],
+      "note": "Clean panel crop of xref-007 - 05 - The Crown - assigned to phase-03-crown-time-setting"
+    },
+    {
+      "path": "references/storyboard/revised/panel-06-legibility.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        442,
+        389,
+        831,
+        535
+      ],
+      "size": [
+        389,
+        146
+      ],
+      "note": "Clean panel crop of xref-007 - 06 - Legibility - assigned to phase-07-chromalight-light-to-darkness"
+    },
+    {
+      "path": "references/storyboard/revised/panel-07-the-movement.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        837,
+        389,
+        1164,
+        535
+      ],
+      "size": [
+        327,
+        146
+      ],
+      "note": "Clean panel crop of xref-007 - 07 - The Movement - assigned to phase-06-rear-architecture-reassembly"
+    },
+    {
+      "path": "references/storyboard/revised/panel-08-exploded-view.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        1186,
+        389,
+        1654,
+        535
+      ],
+      "size": [
+        468,
+        146
+      ],
+      "note": "Clean panel crop of xref-007 - 08 - Exploded View - assigned to phase-05-anatomy-front-explosion"
+    },
+    {
+      "path": "references/storyboard/revised/panel-09-reassembly.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        22,
+        611,
+        425,
+        760
+      ],
+      "size": [
+        403,
+        149
+      ],
+      "note": "Clean panel crop of xref-007 - 09 - Reassembly - assigned to phase-06-rear-architecture-reassembly"
+    },
+    {
+      "path": "references/storyboard/revised/panel-10-the-dive.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        437,
+        611,
+        829,
+        760
+      ],
+      "size": [
+        392,
+        149
+      ],
+      "note": "Clean panel crop of xref-007 - 10 - The Dive - assigned to phase-09-moment-of-impact"
+    },
+    {
+      "path": "references/storyboard/revised/panel-11-underwater.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        840,
+        611,
+        1226,
+        760
+      ],
+      "size": [
+        386,
+        149
+      ],
+      "note": "Clean panel crop of xref-007 - 11 - Underwater - assigned to phase-10-depth-performance"
+    },
+    {
+      "path": "references/storyboard/revised/panel-12-the-submariner.png",
+      "kind": "crop",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "cropBox": [
+        1238,
+        611,
+        1653,
+        760
+      ],
+      "size": [
+        415,
+        149
+      ],
+      "note": "Clean panel crop of xref-007 - 12 - The Submariner - assigned to phase-11-final-signature"
+    },
+    {
+      "path": "references/storyboard/revised/_contact-sheet.png",
+      "kind": "contact-sheet",
+      "note": "REVISED JOURNEY STORYBOARD (xref-007) - 12 clean panel crops"
+    },
+    {
+      "path": "references/verification/crop-overlay-xref-007-revised-12-panel.png",
+      "kind": "crop-overlay",
+      "xref": 7,
+      "sourceFile": "references/extracted-images/xref-007-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3fbaa33e49a94b26b0158ae21c031c5be9921e2bba7b286fcd24ff0a99b84564",
+      "note": "xref-007 crop boxes (inset from panel rules, captions excluded)"
+    },
+    {
+      "path": "references/storyboard/closing/xref-008-closing-storyboard-6-panel-source.png",
+      "kind": "copy",
+      "xref": 8,
+      "sourceFile": "references/extracted-images/xref-008-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "note": "Full closing storyboard (composite, untouched)."
+    },
+    {
+      "path": "references/storyboard/closing/panel-01-explorer-view-white.png",
+      "kind": "crop",
+      "xref": 8,
+      "sourceFile": "references/extracted-images/xref-008-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "cropBox": [
+        2,
+        1,
+        590,
+        439
+      ],
+      "size": [
+        588,
+        438
+      ],
+      "note": "Clean panel crop of xref-008 - 01 - Explorer View (White) - assigned to phase-05-anatomy-front-explosion / phase-06-rear-architecture-reassembly"
+    },
+    {
+      "path": "references/storyboard/closing/panel-02-reassembly.png",
+      "kind": "crop",
+      "xref": 8,
+      "sourceFile": "references/extracted-images/xref-008-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "cropBox": [
+        597,
+        1,
+        1180,
+        439
+      ],
+      "size": [
+        583,
+        438
+      ],
+      "note": "Clean panel crop of xref-008 - 02 - Reassembly - assigned to phase-06-rear-architecture-reassembly"
+    },
+    {
+      "path": "references/storyboard/closing/panel-03-lume-reveal.png",
+      "kind": "crop",
+      "xref": 8,
+      "sourceFile": "references/extracted-images/xref-008-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "cropBox": [
+        1187,
+        1,
+        1773,
+        439
+      ],
+      "size": [
+        586,
+        438
+      ],
+      "note": "Clean panel crop of xref-008 - 03 - Lume Reveal - assigned to phase-07-chromalight-light-to-darkness"
+    },
+    {
+      "path": "references/storyboard/closing/panel-04-water-entry.png",
+      "kind": "crop",
+      "xref": 8,
+      "sourceFile": "references/extracted-images/xref-008-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "cropBox": [
+        2,
+        445,
+        590,
+        887
+      ],
+      "size": [
+        588,
+        442
+      ],
+      "note": "Clean panel crop of xref-008 - 04 - Water Entry - assigned to phase-08-before-the-dive-dry-air (pose only) / phase-09-moment-of-impact"
+    },
+    {
+      "path": "references/storyboard/closing/panel-05-depth-and-performance.png",
+      "kind": "crop",
+      "xref": 8,
+      "sourceFile": "references/extracted-images/xref-008-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "cropBox": [
+        597,
+        445,
+        1180,
+        887
+      ],
+      "size": [
+        583,
+        442
+      ],
+      "note": "Clean panel crop of xref-008 - 05 - Depth & Performance - assigned to phase-10-depth-performance"
+    },
+    {
+      "path": "references/storyboard/closing/panel-06-final-reveal.png",
+      "kind": "crop",
+      "xref": 8,
+      "sourceFile": "references/extracted-images/xref-008-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "cropBox": [
+        1187,
+        445,
+        1773,
+        887
+      ],
+      "size": [
+        586,
+        442
+      ],
+      "note": "Clean panel crop of xref-008 - 06 - Final Reveal - assigned to phase-11-final-signature"
+    },
+    {
+      "path": "references/storyboard/closing/_contact-sheet.png",
+      "kind": "contact-sheet",
+      "note": "CLOSING STORYBOARD (xref-008) - 6 clean panel crops (3 x 2)"
+    },
+    {
+      "path": "references/verification/crop-overlay-xref-008-closing-6-panel.png",
+      "kind": "crop-overlay",
+      "xref": 8,
+      "sourceFile": "references/extracted-images/xref-008-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a3e8f348863ab1b75af9e489956c506b74a527f54ef4152f62b4f1b116d13054",
+      "note": "xref-008 crop boxes (clean 3 x 2 split, titles inside panels retained)"
+    },
+    {
+      "path": "references/storyboard/earlier/xref-051-earlier-9-panel-keyframes-sheet-SUPERSEDED.png",
+      "kind": "copy",
+      "xref": 51,
+      "sourceFile": "references/extracted-images/xref-051-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "3741650a30b792d0cd4330b77c04ea4b47d2fb29b5fd6cfd923fea4b9199da1a",
+      "note": "Earlier 9-panel 'keyframes' sheet. SUPERSEDED by the revised journey + closing boards; archive use only."
+    },
+    {
+      "path": "references/keyframes/p01-opening-hero-target.png",
+      "kind": "copy",
+      "xref": 4,
+      "sourceFile": "references/extracted-images/xref-004-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "f1f0998cd89dcb724906d0aac1104b4b4afd94f49dc0d9449a0cb8bbcb3f3e11",
+      "note": "Cover hero / white studio target (PDF page 1). Same bytes as environments/lighting-targets copy."
+    },
+    {
+      "path": "references/environments/lighting-targets/xref-004-white-studio-hero-light-target.png",
+      "kind": "copy",
+      "xref": 4,
+      "sourceFile": "references/extracted-images/xref-004-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "f1f0998cd89dcb724906d0aac1104b4b4afd94f49dc0d9449a0cb8bbcb3f3e11",
+      "note": "PDF page 14 white-studio lighting target. CONTAINS watch + title; not a clean background plate."
+    },
+    {
+      "path": "references/keyframes/p03-phase-01-arrival.png",
+      "kind": "copy",
+      "xref": 11,
+      "sourceFile": "references/extracted-images/xref-011-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "d703e8a5dbeb41e5b732ca8142de12b16ae6a5813cffcac3cc5d7e346748a8d4",
+      "note": "PDF p3 | phase-01-arrival | 0-10% | xref-011"
+    },
+    {
+      "path": "references/keyframes/p04-phase-02-date-optics.png",
+      "kind": "copy",
+      "xref": 13,
+      "sourceFile": "references/extracted-images/xref-013-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "be26b6f9917456736c6e7fcded2f24bab7604f65a990463de32a607baf26ed3e",
+      "note": "PDF p4 | phase-02-date-optics | 10-18% | xref-013"
+    },
+    {
+      "path": "references/keyframes/p05-phase-03-crown-time-setting.png",
+      "kind": "copy",
+      "xref": 15,
+      "sourceFile": "references/extracted-images/xref-015-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "38a654a7885b8f7406eb65e387a6339eb1f63e6c670143c0ab81fe621ddd6506",
+      "note": "PDF p5 | phase-03-crown-time-setting | 18-30% | xref-015"
+    },
+    {
+      "path": "references/keyframes/p06-phase-04-bezel-engineering-transition.png",
+      "kind": "copy",
+      "xref": 17,
+      "sourceFile": "references/extracted-images/xref-017-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "a67ac0affbce18a94effc8fa0ef70268a5b0384ee1d859a48b138b3303eff04b",
+      "note": "PDF p6 | phase-04-bezel-engineering-transition | 30-36% | xref-017"
+    },
+    {
+      "path": "references/keyframes/p07-phase-05-anatomy-front-explosion.png",
+      "kind": "copy",
+      "xref": 19,
+      "sourceFile": "references/extracted-images/xref-019-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "1309e3816df66f9025ac0f362b393d020f805ee501ba0e1db07703d499fcc864",
+      "note": "PDF p7 | phase-05-anatomy-front-explosion | 36-49% | xref-019"
+    },
+    {
+      "path": "references/keyframes/p08-phase-06-rear-architecture-reassembly.png",
+      "kind": "copy",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "note": "PDF p8 | phase-06-rear-architecture-reassembly | 49-59% | xref-021 technical poster"
+    },
+    {
+      "path": "references/keyframes/p09-phase-07-chromalight-light-to-darkness.jpeg",
+      "kind": "copy",
+      "xref": 23,
+      "sourceFile": "references/extracted-images/xref-023-592x443.jpeg",
+      "sourceSize": [
+        592,
+        443
+      ],
+      "sourceSha256": "11e90aa6f5977d0ddde1e026a2526eabf8fb48cb56434afbdc09d60af65b4508",
+      "note": "PDF p9 | phase-07-chromalight-light-to-darkness | 59-72% | xref-023 (slightly larger copy in environments/lighting-targets)"
+    },
+    {
+      "path": "references/keyframes/p10-phase-08-before-the-dive-dry-air.png",
+      "kind": "copy",
+      "xref": 25,
+      "sourceFile": "references/extracted-images/xref-025-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "2668418150cbbf3a3a50a474c4b29b8c985d6ca2478ad5a09c4c64da70c13f14",
+      "note": "PDF p10 | phase-08-before-the-dive-dry-air | 72-80% | xref-025"
+    },
+    {
+      "path": "references/keyframes/p11-phase-09-moment-of-impact.png",
+      "kind": "copy",
+      "xref": 27,
+      "sourceFile": "references/extracted-images/xref-027-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "f1df14c493d2acd0ac813b31f669432f75fb7ebdcb99458faef35be68df0026a",
+      "note": "PDF p11 | phase-09-moment-of-impact | 80-87% | xref-027"
+    },
+    {
+      "path": "references/keyframes/p12-phase-10-depth-performance.png",
+      "kind": "copy",
+      "xref": 29,
+      "sourceFile": "references/extracted-images/xref-029-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "28e8e9f135892a47cce3d640203c959717c025b58ec1311e4e2e628a89e1232f",
+      "note": "PDF p12 | phase-10-depth-performance | 87-95% | xref-029"
+    },
+    {
+      "path": "references/keyframes/p13-phase-11-final-signature.png",
+      "kind": "copy",
+      "xref": 31,
+      "sourceFile": "references/extracted-images/xref-031-1086x1448.png",
+      "sourceSize": [
+        1086,
+        1448
+      ],
+      "sourceSha256": "e094c60235b9b3ba91abdd8c2d20fcaa9af2d77d7bd101999aff9634d8597769",
+      "note": "PDF p13 | phase-11-final-signature | 95-100% | xref-031"
+    },
+    {
+      "path": "references/environments/lighting-targets/xref-023-black-lume-light-target.jpeg",
+      "kind": "copy",
+      "xref": 23,
+      "sourceFile": "references/extracted-images/xref-023-592x443.jpeg",
+      "sourceSize": [
+        592,
+        443
+      ],
+      "sourceSha256": "11e90aa6f5977d0ddde1e026a2526eabf8fb48cb56434afbdc09d60af65b4508",
+      "note": "PDF p14 black/lume lighting target (also PDF p9 phase plate). Cropped from closing board panel 03; contains storyboard title + watch. Not a clean plate."
+    },
+    {
+      "path": "references/environments/plates/xref-033-ocean-caustics-clean.png",
+      "kind": "copy",
+      "xref": 33,
+      "sourceFile": "references/extracted-images/xref-033-941x1672.png",
+      "sourceSize": [
+        941,
+        1672
+      ],
+      "sourceSha256": "363b54e0af0e896fe360bff33a9c8d2d215851ebe4c64ff20bbd5728ac74307c",
+      "note": "PDF p14 ocean-caustics reference plate. Only watch-free supplied environment plate; still a lighting/mood target, not a texture to paste."
+    },
+    {
+      "path": "references/keyframes/alternate/xref-041-full-watch-ice-blue-portrait.png",
+      "kind": "copy",
+      "xref": 41,
+      "sourceFile": "references/extracted-images/xref-041-946x1536.png",
+      "sourceSize": [
+        946,
+        1536
+      ],
+      "sourceSha256": "bad1134319824762fb1530ca4a1823669eb49b70a66a5b2d20d9eee095b0208b",
+      "note": "PDF p17 'Original watch photo' (generated concept) - full watch + complete bracelet, ice-blue background."
+    },
+    {
+      "path": "references/keyframes/alternate/xref-046-underwater-loop-splash-portrait.png",
+      "kind": "copy",
+      "xref": 46,
+      "sourceFile": "references/extracted-images/xref-046-1086x1448.png",
+      "sourceSize": [
+        1086,
+        1448
+      ],
+      "sourceSha256": "e98cab25ae80331c0eb7e59cfbcecc745f6a125e32815c516a02848982ba90b3",
+      "note": "PDF p17 dive study - watch with bracelet looped, surface splash + bubbles. Use only after water entry."
+    },
+    {
+      "path": "references/keyframes/alternate/xref-048-face-on-floating-water-caustics-portrait.png",
+      "kind": "copy",
+      "xref": 48,
+      "sourceFile": "references/extracted-images/xref-048-1086x1448.png",
+      "sourceSize": [
+        1086,
+        1448
+      ],
+      "sourceSha256": "1f0fe542c6207e4832e7e3f875ec3e45def8195672b91b89efb8461c9d434da1",
+      "note": "PDF p18 earlier ocean study - face-on full watch on bright caustic water; water contact. Use only after water entry."
+    },
+    {
+      "path": "references/keyframes/alternate/xref-049-face-on-water-ripples-caustics-portrait.png",
+      "kind": "copy",
+      "xref": 49,
+      "sourceFile": "references/extracted-images/xref-049-1086x1448.png",
+      "sourceSize": [
+        1086,
+        1448
+      ],
+      "sourceSha256": "9b088f4e2134203a123d92ac8416288b3dfb5eabe5faba075acddd86adfea3d7",
+      "note": "PDF p18 earlier ocean study - face-on full watch on caustic/rippling water. Use only after water entry."
+    },
+    {
+      "path": "references/keyframes/alternate/xref-050-shallow-underwater-wide.png",
+      "kind": "copy",
+      "xref": 50,
+      "sourceFile": "references/extracted-images/xref-050-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "4bceb4d68dc4434f444787b588a6d2fa217c51437f9e73cfeeebbff351781c72",
+      "note": "PDF p18 earlier ocean/impact study - shallow underwater wide with surface at top; bracelet touches/exits frame. Use only after water entry."
+    },
+    {
+      "path": "references/keyframes/_contact-sheet-phase-plates.png",
+      "kind": "contact-sheet",
+      "note": "PHASE REFERENCE PLATES - PDF pages 1 & 3-13 (keyed by PDF page + phase)"
+    },
+    {
+      "path": "references/mechanical-details/engineering/xref-042-white-engineering-panorama-source.png",
+      "kind": "copy",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "note": "PDF p17 white engineering exploded panorama (composite, untouched)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/panorama-panel-01-optics-dial.png",
+      "kind": "crop",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "cropBox": [
+        0,
+        130,
+        729,
+        621
+      ],
+      "size": [
+        729,
+        491
+      ],
+      "note": "Clean split band 1: crystal + gasket rings + blue ceramic bezel insert/carrier + hands + dial + retaining ring. Cut in the empty valley x=464-469 before date disc."
+    },
+    {
+      "path": "references/mechanical-details/engineering/panorama-panel-02-calendar-movement.png",
+      "kind": "crop",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "cropBox": [
+        728,
+        190,
+        1488,
+        568
+      ],
+      "size": [
+        760,
+        378
+      ],
+      "note": "Clean split band 2: date disc, calendar mechanism, gear train, balance, barrel, mainplate, bridges and Perpetual rotor. Cut in the empty valleys x~725-730 and x~1462-1487."
+    },
+    {
+      "path": "references/mechanical-details/engineering/panorama-panel-03-case-bracelet-caseback-crown.png",
+      "kind": "crop",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "cropBox": [
+        1432,
+        0,
+        2172,
+        724
+      ],
+      "size": [
+        740,
+        724
+      ],
+      "note": "Split band 3: case middle with end-links/bracelet stubs, complete caseback gasket C-ring, caseback, stem, seals, tube and crown. Starts at x=1432 (56 px overlap with band 2) so the gasket C-ring is not clipped; a narrow rim of the movement bridge from band 2 is visible at the left edge as context. Runs to right edge; end-links touch top/bottom edges by design."
+    },
+    {
+      "path": "references/mechanical-details/engineering/panorama-detail-01-crystal-bezel.png",
+      "kind": "crop",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "cropBox": [
+        0,
+        132,
+        500,
+        619
+      ],
+      "size": [
+        500,
+        487
+      ],
+      "note": "Detail: sapphire crystal, gasket rings, Cerachrom insert and gold-toothed carrier."
+    },
+    {
+      "path": "references/mechanical-details/engineering/panorama-detail-02-dial-hands-date-disc.png",
+      "kind": "crop",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "cropBox": [
+        468,
+        195,
+        870,
+        558
+      ],
+      "size": [
+        402,
+        363
+      ],
+      "note": "Detail: applied markers/dial, hands, retaining ring, date disc numbered 1-31."
+    },
+    {
+      "path": "references/mechanical-details/engineering/panorama-detail-03-escapement-gear-train.png",
+      "kind": "crop",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "cropBox": [
+        960,
+        196,
+        1240,
+        566
+      ],
+      "size": [
+        280,
+        370
+      ],
+      "note": "Detail: balance wheel, gold gear train, barrel and mainplate."
+    },
+    {
+      "path": "references/mechanical-details/engineering/panorama-detail-04-rotor-and-bridges.png",
+      "kind": "crop",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "cropBox": [
+        1190,
+        192,
+        1500,
+        566
+      ],
+      "size": [
+        310,
+        374
+      ],
+      "note": "Detail: Perpetual rotor with gold coronet, bridges and jewelled mainplate."
+    },
+    {
+      "path": "references/mechanical-details/engineering/panorama-detail-05-caseback-crown-seals.png",
+      "kind": "crop",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "cropBox": [
+        1770,
+        0,
+        2172,
+        724
+      ],
+      "size": [
+        402,
+        724
+      ],
+      "note": "Detail: caseback, caseback gasket ring, stem, seals, tube and fluted crown."
+    },
+    {
+      "path": "references/verification/crop-overlay-xref-042-panorama-bands.png",
+      "kind": "crop-overlay",
+      "xref": 42,
+      "sourceFile": "references/extracted-images/xref-042-2172x724.png",
+      "sourceSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b3b49b8b33f77d547bd155f6c077061b8d677e3f14a19a50fa872d734fe17a3a",
+      "note": "xref-042 panorama split: band 1 clean at x=728; band 2 ends x=1488 with gasket-tip context; band 3 starts x=1432 (56 px overlap) so the gasket C-ring stays intact"
+    },
+    {
+      "path": "references/mechanical-details/engineering/xref-021-technical-overview-poster-source.png",
+      "kind": "copy",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "note": "PDF p8 / p17 technical overview poster, full 1199x1312 (composite, untouched)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-panel-01-assembled-watch.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        24,
+        22,
+        300,
+        572
+      ],
+      "size": [
+        276,
+        550
+      ],
+      "note": "Clean poster split: Poster left column top: complete assembled watch (front-on) + 'Complete Watch (Assembled)' caption."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-panel-02-oyster-bracelet-full-length.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        84,
+        570,
+        236,
+        1040
+      ],
+      "size": [
+        152,
+        470
+      ],
+      "note": "Clean poster split: Poster left column middle: Oyster bracelet shown full length + caption."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-panel-03-technical-overview-calibre-3235.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        6,
+        1042,
+        298,
+        1298
+      ],
+      "size": [
+        292,
+        256
+      ],
+      "note": "Clean poster split: Poster left column bottom: Technical Overview (Caliber 3235) fact card."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-panel-04-exploded-stack-labelled.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        296,
+        16,
+        804,
+        1298
+      ],
+      "size": [
+        508,
+        1282
+      ],
+      "note": "Clean poster split: Poster centre: labelled vertical exploded stack (22 callouts) from sapphire crystal to caseback."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-panel-05-cards-exterior-dial-calendar.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        802,
+        16,
+        1192,
+        501
+      ],
+      "size": [
+        390,
+        485
+      ],
+      "note": "Clean poster split: Poster right column cards 1-3: Exterior & Crystal, Dial & Hands, Calendar System."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-panel-06-cards-timekeeping-geartrain.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        802,
+        500,
+        1192,
+        802
+      ],
+      "size": [
+        390,
+        302
+      ],
+      "note": "Clean poster split: Poster right column cards 4-5: Timekeeping (Escapement), Gear Train & Winding."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-panel-07-cards-movement-plates-case-bracelet.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        802,
+        802,
+        1192,
+        1284
+      ],
+      "size": [
+        390,
+        482
+      ],
+      "note": "Clean poster split: Poster right column cards 6-8: Movement Plates (Cal. 3235), Case & Sealing, Bracelet (Oyster)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-card-01-exterior-and-crystal.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        804,
+        16,
+        1190,
+        184
+      ],
+      "size": [
+        386,
+        168
+      ],
+      "note": "Card 1 - Exterior & Crystal (sapphire crystal, Ceramic Bezel Insert, Rotating Bezel, Crystal Gasket)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-card-02-dial-and-hands.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        804,
+        184,
+        1190,
+        342
+      ],
+      "size": [
+        386,
+        158
+      ],
+      "note": "Card 2 - Dial & Hands (Dial blue sunburst; Hour Hand Mercedes; Minute Hand Baton; Seconds Hand Lollipop)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-card-03-calendar-system.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        804,
+        342,
+        1190,
+        501
+      ],
+      "size": [
+        386,
+        159
+      ],
+      "note": "Card 3 - Calendar System (Date Disc 1-31; Date Mechanism Quickset; Date Bridge)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-card-04-timekeeping-escapement.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        804,
+        501,
+        1190,
+        652
+      ],
+      "size": [
+        386,
+        151
+      ],
+      "note": "Card 4 - Timekeeping (Escapement): Balance Wheel & Hairspring, Pallet Fork, Escape Wheel, Balance Bridge."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-card-05-gear-train-and-winding.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        804,
+        652,
+        1190,
+        803
+      ],
+      "size": [
+        386,
+        151
+      ],
+      "note": "Card 5 - Gear Train & Winding: Mainspring Barrel, Gear Train, Automatic Rotor, Reversing Gears."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-card-06-movement-plates-cal-3235.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        804,
+        803,
+        1190,
+        954
+      ],
+      "size": [
+        386,
+        151
+      ],
+      "note": "Card 6 - Movement Plates (Cal. 3235): Main Plate, Automatic Module Plate, Calendar Plate, Bridge (with jewels)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-card-07-case-and-sealing.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        804,
+        954,
+        1190,
+        1122
+      ],
+      "size": [
+        386,
+        168
+      ],
+      "note": "Card 7 - Case & Sealing: Case Middle, Caseback, Caseback Gasket, Crown (poster labels this 'Twinklock' - see spec research: it should be Triplock)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/poster-card-08-bracelet-oyster.png",
+      "kind": "crop",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "cropBox": [
+        804,
+        1122,
+        1190,
+        1284
+      ],
+      "size": [
+        386,
+        162
+      ],
+      "note": "Card 8 - Bracelet (Oyster): Oyster Bracelet full length, End Link, Clasp (folding Oysterlock), Link (steel & gold)."
+    },
+    {
+      "path": "references/mechanical-details/engineering/_contact-sheet-poster-panels.png",
+      "kind": "contact-sheet",
+      "note": "TECHNICAL OVERVIEW POSTER (xref-021) - clean split panels"
+    },
+    {
+      "path": "references/mechanical-details/engineering/_contact-sheet-panorama-panels.png",
+      "kind": "contact-sheet",
+      "note": "WHITE ENGINEERING PANORAMA (xref-042) - split bands + detail crops"
+    },
+    {
+      "path": "references/mechanical-details/engineering/_contact-sheet-poster-cards.png",
+      "kind": "contact-sheet",
+      "note": "POSTER DETAIL CARDS (xref-021) - 8 individual cards"
+    },
+    {
+      "path": "references/verification/crop-overlay-xref-021-poster-panels.png",
+      "kind": "crop-overlay",
+      "xref": 21,
+      "sourceFile": "references/extracted-images/xref-021-1199x1312.png",
+      "sourceSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "99ac3c38920de26f57483e66942f83979daa226f35680bacfe02550f516cf4e3",
+      "note": "xref-021 poster split: left column panels 1-3, centre stack panel 4, 8 right-hand cards"
+    },
+    {
+      "path": "references/mechanical-details/archive-superseded/xref-043-dark-navy-exploded-front-SUPERSEDED.png",
+      "kind": "copy",
+      "xref": 43,
+      "sourceFile": "references/extracted-images/xref-043-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "cffc884d2990671542e4e6714b839de03c44b669eb27f4435e200966d6239b50",
+      "note": "PDF p17 dark navy exploded-front concept. SUPERSEDED by the white engineering direction; archive use only."
+    },
+    {
+      "path": "references/mechanical-details/macro/xref-044-dial-macro-ice-blue.png",
+      "kind": "copy",
+      "xref": 44,
+      "sourceFile": "references/extracted-images/xref-044-1774x887.png",
+      "sourceSize": [
+        1774,
+        887
+      ],
+      "sourceSha256": "d32a1a8286ed408342cead7e36de37f4fd58f20a1d3cc61602f81e2ebc606364",
+      "note": "PDF p17 macro study: front-on dial + Cyclops + date 28 on ice blue. Dial print is the cleanest in the supplied set."
+    },
+    {
+      "path": "references/mechanical-details/macro/xref-045-date-cyclops-macro-water-caustics.png",
+      "kind": "copy",
+      "xref": 45,
+      "sourceFile": "references/extracted-images/xref-045-1672x941.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "sourceSha256": "52b2bd16e4140a0592ecbf3050fa816f98aebb9b19f0989f0010cf4b1c618a82",
+      "note": "PDF p17 macro study: date/Cyclops + dial macro with water caustics. Use only after water entry / as optics-macro mood."
+    },
+    {
+      "path": "references/keyframes/alternate/_contact-sheet-alternate-studies.png",
+      "kind": "contact-sheet",
+      "note": "ARCHIVE / ALTERNATE STUDIES (PDF pages 17-18) - only after water entry unless noted"
+    },
+    {
+      "path": "references/verification/pages-contact-sheet-18-pages.png",
+      "kind": "contact-sheet",
+      "note": "ALL 18 PDF PAGES - rendered at 150 dpi (1755 x 1240) from the source PDF"
+    },
+    {
+      "path": "references/verification/extracted-images-contact-sheet-25-unique.png",
+      "kind": "contact-sheet",
+      "note": "25 UNIQUE EMBEDDED IMAGES extracted from the PDF (originals in extracted-images/)"
+    }
+  ]
+}

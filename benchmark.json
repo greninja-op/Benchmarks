@@ -237,6 +237,25 @@
       "effort": "high",
       "screenshot": "rolex submariner/Muse Ember 1.1/screenshots/hero.webp",
       "sourceRevision": "118f88688b1454c212c55e2abd25e8167f42fd8c"
+    },
+    {
+      "path": "rolex submariner/deepseek v4.1 flash 1214 max",
+      "key": "rolex-submariner",
+      "modelKey": "deepseek-v4-1-flash-1214-max",
+      "provider": "manual",
+      "configuredModel": "DeepSeek V4.1 Flash 1214 (Max)",
+      "effort": "max",
+      "screenshot": "rolex submariner/deepseek v4.1 flash 1214 max/screenshots/hero.webp",
+      "sourceRevision": "b725f334c4e2ad9eb82e37d0560ab353257a52ba712738097d493bf4da0d08b7",
+      "evidence": {
+        "hero": {
+          "path": "rolex submariner/deepseek v4.1 flash 1214 max/screenshots/hero.webp",
+          "revision": "b725f334c4e2ad9eb82e37d0560ab353257a52ba712738097d493bf4da0d08b7",
+          "width": 1440,
+          "height": 900,
+          "preserved": false
+        }
+      }
     }
   ]
 }

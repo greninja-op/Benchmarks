@@ -1,0 +1,13 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+14
+14 / ART DIRECTION
+Environment reference plates
+Ocean caustics reference
+White studio lighting reference
+Black / lume reference
+Generate clean background-only plates from the renderer for white studio, dry navy studio, black lume, split air/water and underwater depth. Existing
+white/black references contain watches; they are lighting targets, not reusable clean plates. Use procedural HDR-style softboxes, noise-based projected
+caustics, a water surface normal map and underwater attenuation.
+Typography: Use a refined high-contrast serif (e.g. Bodoni Moda) for campaign headings and a restrained sans (e.g. Inter) for UI and labels; neither is
+claimed to be Rolex’s proprietary font. Tracking 0.14–0.24em on hero title. Dark text #10283B on white; ivory #F4F5F2 on dark; gold #CBA66A only for
+accents. Maintain WCAG AA contrast for informational text.

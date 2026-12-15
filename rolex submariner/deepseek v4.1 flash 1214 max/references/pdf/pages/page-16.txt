@@ -1,0 +1,23 @@
+SUBMARINER  /  INDEPENDENT CONCEPT  /  PRODUCTION SPECIFICATION
+16
+16 / AGENT HANDOFF
+Implementation contract & acceptance
+Required model nodes: watchRoot, case, caseback, caseGasket, crystal, cyclops, bezelCarrier, bezelInsert, pip, dial, hourHand, minuteHand,
+secondsHand, dateDisc, crown, stem, tube, seals, mainplate, calendar, barrel, gearTrain, balance, escapement, bridges, rotor, braceletLinks, clasp. Create
+a manifest of pivots, axes, assembled local transforms and exploded offsets.
+Mechanical rules: Dial fixed; hands move in normal mode; minute/hour gearing remains linked; seconds stops only during demonstrated time-setting. Date
+changes discretely in the demonstration, not continuously in normal timekeeping. Crown must be fully sealed before water entry. Lume confined to actual
+luminous inserts. Never represent the watch as having a battery or circuit board.
+Agent-generated intermediate captures: Render every checkpoint listed on pages 3–13 at consistent 1920×1080 framing, plus mobile 1080×1920
+adaptations. Export named PNG/WebP reference stills and a JSON manifest containing progress, camera pose, object transforms, lighting state and
+material parameters. Add standalone rear explosion, dry pre-dive, half-immersion and clean background plates. Render in-betweens in code every frame;
+do not generate hundreds of unrelated AI images.
+Acceptance: Check p=0, 0.1, 0.2 ... 1 and all listed sub-checkpoints with screenshots; test reverse scrolling, reload mid-page, resize, touch, keyboard,
+reduced motion and slow GPU. No clipping of complete bracelet in engineering/dive/finale; no material discontinuities, floating unrelated parts, date text
+morphing, impossible crown motion, premature water or unreadable labels. Deliver source, setup instructions, asset provenance, performance
+measurements and a list of unresolved fidelity gaps.
+Verified product reference: Rolex Submariner Date 126613LB, 41 mm, yellow Rolesor, calibre 3235, approximately 70 h reserve, 300 m rating. Reference
+images are generated concepts and may contain incorrect text, geometry or movement layout. Confirm mechanical dimensions and parts against authorized
+technical references before claiming exact fidelity.
+Sources: Rolex official model specifications • Rolex movement description • GSAP ScrollTrigger documentation • Three.js documentation. Stack configuration and scroll allocations are proposed design
+decisions.
