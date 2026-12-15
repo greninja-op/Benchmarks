@@ -64,6 +64,15 @@ npm run preview    # serve the production bundle on :4173
 npm test           # 19 deterministic timeline/mechanics unit tests
 ```
 
+### Live deployment
+
+- Benchmark gallery: <https://benchmark.greninja.dev/#/gallery/rolex%20submariner>
+- This submission: <https://benchmark.greninja.dev/rolex-submariner/deepseek-v4-1-flash-1214-max/index.html>
+- Source: <https://github.com/greninja-op/Benchmarks/tree/main/rolex%20submariner/deepseek%20v4.1%20flash%201214%20max>
+
+The deployed build is the relative-base production bundle. The authoring API is not exposed to
+visitors; it is only installed in development or with `?inspect=1`.
+
 ### Quality gates
 
 ```bash

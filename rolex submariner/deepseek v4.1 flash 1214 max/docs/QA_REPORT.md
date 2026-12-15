@@ -21,6 +21,20 @@ hand-written or estimated; the numbers come from `qa/keyframe-manifest.json`,
 | Mobile horizontal overflow | **0 px** at 390×844 | `qa/reports/browser-test.json` |
 | Reduced-motion reading view | **Pass** (film unmounted, reading edition rendered) | `qa/reports/browser-test.json` |
 
+## Deployment verification
+
+The submission is published to the benchmark repository and served by the Studio deployment:
+
+| Check | Result | Evidence |
+|-------|--------|----------|
+| Repository submission | **Pushed** to `main` | `rolex submariner/deepseek v4.1 flash 1214 max` |
+| Gallery listing | **Listed** (12 submissions, 6 providers) | `qa/reports/deployment-gallery.webp` |
+| Run detail page | **Renders** with the live preview | `qa/reports/deployment-run.webp` |
+| Deployed page | **HTTP 200**, canvas renders, no console errors | `qa/reports/deployment-hero.webp` |
+| Production debug API | **Not exposed** (`window.__INSPECT__` undefined) | verified in headless Chrome |
+| Chapter navigation in production | **Works** without the debug API | dialog opens, row jumps to chromalight |
+| `?inspect=1` opt-in | **Installs** the authoring API | verified in headless Chrome |
+
 ## Unit tests
 
 `tests/mechanics.test.ts` — 19 tests covering:
