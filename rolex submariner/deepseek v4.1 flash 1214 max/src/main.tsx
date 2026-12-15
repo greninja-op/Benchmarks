@@ -14,6 +14,7 @@ import '@fontsource/rajdhani/700.css';
 import './ui/ui.css';
 import App from './App';
 import { installInspectApi } from './inspect';
+import { startRuntimeClock } from './timeline/runtime';
 
 async function boot() {
   try {
@@ -30,9 +31,11 @@ async function boot() {
   } catch {
     // System fallbacks remain usable if a webfont fails.
   }
+  // The runtime clock drives the load intro, scroll scrub and all time-based
+  // choreography. It must run for every visitor, independent of the debug API.
+  startRuntimeClock();
   // The authoring/debug surface is development-only, or explicitly opted into
-  // with ?inspect=1 for reproducible benchmark captures. Production visitors
-  // get the public navigation helpers instead.
+  // with ?inspect=1 for reproducible benchmark captures.
   if (import.meta.env.DEV || new URLSearchParams(window.location.search).has('inspect')) {
     installInspectApi();
   }

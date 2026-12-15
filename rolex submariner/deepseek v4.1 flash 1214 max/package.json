@@ -14,7 +14,8 @@
     "capture": "node scripts/capture.mjs",
     "capture:checkpoints": "node scripts/capture.mjs --mode checkpoints",
     "perf": "node scripts/perf.mjs",
-    "qa": "node scripts/qa.mjs"
+    "qa": "node scripts/qa.mjs",
+    "verify:production": "node scripts/verify-production.mjs"
   },
   "dependencies": {
     "@fontsource/bodoni-moda": "^5.3.1",

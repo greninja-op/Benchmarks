@@ -13,6 +13,7 @@ hand-written or estimated; the numbers come from `qa/keyframe-manifest.json`,
 | Production build | **Pass** | `npm run build` → `dist/` |
 | Deterministic keyframe capture | **47 / 47 frames** | `qa/screenshots/`, `qa/keyframe-manifest.json` |
 | Browser acceptance checks | **15 / 15 pass** | `qa/reports/browser-test.json` |
+| Production visitor checks (no debug API, real wheel + touch) | **18 / 18 pass** | `qa/reports/production/production-verification.json` |
 | Console / page errors | **0** | `qa/reports/browser-test.json` |
 | Failed same-origin requests | **0** | `qa/reports/browser-test.json` |
 | WebGL health | **WebGL 2.0, no GL error, context not lost** | `probePixels()` |
@@ -34,6 +35,45 @@ The submission is published to the benchmark repository and served by the Studio
 | Production debug API | **Not exposed** (`window.__INSPECT__` undefined) | verified in headless Chrome |
 | Chapter navigation in production | **Works** without the debug API | dialog opens, row jumps to chromalight |
 | `?inspect=1` opt-in | **Installs** the authoring API | verified in headless Chrome |
+
+### Production regression found after first deploy — fixed
+
+The first published bundle was **frozen at 00%** for normal visitors: the hero was blank, the
+watch never entered, and wheel/touch scrolling appeared dead on both desktop and mobile. Root
+cause: `startRuntimeClock()` — the single requestAnimationFrame loop that drives the load intro,
+scroll scrub and time-based choreography — was only called inside `installInspectApi()`. When
+the debug API was correctly gated behind dev / `?inspect=1`, the production build stopped
+starting the clock. The dev server and the inspect-driven capture script never noticed, because
+they always installed the API. The first deployment check only asserted that the page, canvas
+and chapter links existed, not that they animated.
+
+Fix: `src/main.tsx` now calls `startRuntimeClock()` unconditionally before the gated install;
+`installInspectApi()` only exposes the authoring surface. Rebuilt `dist/` and added
+`scripts/verify-production.mjs`, which exercises the visitor path with no debug API.
+
+| Production visitor check (no debug API) | Result |
+|------------------------------------------|--------|
+| Debug API not exposed | Pass — `window.__INSPECT__` undefined |
+| Load intro plays and settles at hero 06% | Pass |
+| Hero copy + WebGL canvas present after intro | Pass — hero opacity 1.0, title 1412×132, canvas 1440×900 |
+| Mouse wheel scrolls the page | Pass — scrollY 0 → 5,760 |
+| Wheel drives the film timeline | Pass — 09% → 52% |
+| Chapter readout follows scroll | Pass — “06 / 11 · Rear architecture” at 52% |
+| Deep scroll reaches later chapter | Pass — 100% finale |
+| Chapters dialog opens | Pass |
+| Chapter jump works without debug API | Pass — chromalight at 68%, scrollY 7,767 |
+| Scrolling back up rewinds timeline | Pass — back to 06%, scrollY 0 |
+| Mobile load intro settles at 06% | Pass — 390×844 touch context |
+| Mobile real touch swipe scrolls | Pass — scrollY 0 → 421, 06% → 10% |
+| Continued swipes advance chapters | Pass — scrollY 3,987, 40%, “05 / 11 · Front anatomy” |
+| Swipe back rewinds | Pass — back to 06%, scrollY 0 |
+| `?inspect=1` opt-in | Pass |
+| Console / page errors | 0 |
+
+**18 / 18 production visitor checks pass** — `qa/reports/production/production-verification.json`,
+with screenshots `qa/reports/production/desktop-hero-1440x900.png`,
+`desktop-scrolled.png`, `desktop-chromalight.png`, `mobile-hero-390x844.png` and
+`mobile-scrolled.png`.
 
 ## Unit tests
 

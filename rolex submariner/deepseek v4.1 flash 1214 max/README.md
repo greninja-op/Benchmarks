@@ -78,13 +78,19 @@ visitors; it is only installed in development or with `?inspect=1`.
 ```bash
 npm run typecheck  # tsc --noEmit
 npm test           # vitest run
-npm run capture    # 47 deterministic keyframes -> qa/screenshots + qa/keyframe-manifest.json
+npm run capture    # 58 deterministic keyframes -> qa/screenshots, qa/intermediate-frames + qa/keyframe-manifest.json
 npm run qa         # 15 browser acceptance checks -> qa/reports/browser-test.json
 npm run perf       # frame-time sampling -> qa/performance/performance-report.json
+npm run verify:production  # 18 checks WITHOUT the debug API, real wheel + touch (preview on :4173)
 ```
 
 `capture`, `qa` and `perf` expect a running server (dev or preview) and a local Chrome; set
 `CHROME_PATH` if Chrome is not at the default Windows path.
+
+`verify:production` is the visitor-path gate: it opens the production bundle with no
+`?inspect=1`, waits for the load intro, scrolls with real mouse-wheel and real touch events,
+opens the chapter dialog and checks that progress rewinds. Run it against `npm run preview`
+(default `http://127.0.0.1:4173/`) or pass `--url` to test a deployed page.
 
 ## How it is built
 

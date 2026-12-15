@@ -4,6 +4,10 @@
 
 The whole film is a pure function of one scalar: **master progress `p ∈ [0, 1]`**.
 
+`src/main.tsx` starts the single runtime frame clock (`startRuntimeClock()`) unconditionally for
+every visitor once fonts are ready. It is the only loop that steps the intro, the smoothed scroll
+progress and the ambient clock; it must never be coupled to the dev-only inspection API.
+
 - `App.tsx` gives the page a tall `.journey` element (1400 `svh`) and pins a `.pin-stage` with
   GSAP ScrollTrigger. ScrollTrigger reports a raw 0–1 progress.
 - `runtime.ts` smooths that into `runtime.progress` with a frame-rate-independent exponential

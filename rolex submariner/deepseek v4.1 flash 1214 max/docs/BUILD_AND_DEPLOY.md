@@ -91,6 +91,10 @@ In a production build the API is only installed when the URL contains `?inspect=
 visitors never get the authoring surface. The in-page navigation (chapter dialog, edge rail,
 reduced-motion chips) uses the public runtime helpers and works without the debug API.
 
+The runtime clock is **not** part of this gating: `startRuntimeClock()` runs in `main.tsx` for
+every page load. Verify the visitor path with `npm run verify:production` against the preview
+server; it uses real wheel/touch input and asserts the intro plays and progress advances.
+
 ## Benchmark submission layout
 
 The submission in `greninja-op/Benchmarks` follows the repository contract:

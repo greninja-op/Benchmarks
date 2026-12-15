@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-15T15:53:54.582Z",
+  "url": "http://127.0.0.1:4173/",
+  "mode": "production build, no debug API, real wheel + touch",
+  "passed": 18,
+  "total": 18,
+  "ok": true,
+  "checks": [
+    {
+      "name": "desktop: debug API not exposed",
+      "ok": true,
+      "detail": "window.__INSPECT__ is undefined"
+    },
+    {
+      "name": "desktop: load intro plays and settles at hero 06%",
+      "ok": true,
+      "detail": "pct=06% scrollY=0 after 0ms"
+    },
+    {
+      "name": "desktop: hero copy + canvas present after intro",
+      "ok": true,
+      "detail": "heroOpacity=1.00 title=1412x132 canvas=1440x900"
+    },
+    {
+      "name": "desktop: mouse wheel scrolls the page",
+      "ok": true,
+      "detail": "scrollY=5760 of 12601"
+    },
+    {
+      "name": "desktop: wheel drives the film timeline",
+      "ok": true,
+      "detail": "pct 09% -> 52%"
+    },
+    {
+      "name": "desktop: chapter readout follows the scroll",
+      "ok": true,
+      "detail": "chapter=\"06 / 11 · Rear architecture\" pct=52%"
+    },
+    {
+      "name": "desktop: deep scroll reaches a later chapter",
+      "ok": true,
+      "detail": "pct=100% scrollY=11701 chapter=\"11 / 11 · Final signature\""
+    },
+    {
+      "name": "desktop: chapters dialog opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: chapter jump scrolls without debug API",
+      "ok": true,
+      "detail": "pct=68% scrollY=7767 chapter=\"07 / 11 · Chromalight\""
+    },
+    {
+      "name": "desktop: scrolling back up rewinds the timeline",
+      "ok": true,
+      "detail": "pct=06% scrollY=0"
+    },
+    {
+      "name": "mobile: intro settles at hero 06%",
+      "ok": true,
+      "detail": "pct=06% scrollY=0"
+    },
+    {
+      "name": "mobile: debug API not exposed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: touch swipe scrolls the page",
+      "ok": true,
+      "detail": "scrollY 0 -> 398, pct 06% -> 09%"
+    },
+    {
+      "name": "mobile: touch swipe drives the film timeline",
+      "ok": true,
+      "detail": "pct=09%"
+    },
+    {
+      "name": "mobile: continued swipes advance through chapters",
+      "ok": true,
+      "detail": "scrollY=3852 pct=39% chapter=\"05 / 11 · Front anatomy\""
+    },
+    {
+      "name": "mobile: swipe back rewinds the timeline",
+      "ok": true,
+      "detail": "scrollY=0 pct=06%"
+    },
+    {
+      "name": "inspect opt-in (?inspect=1) still works for QA",
+      "ok": true,
+      "detail": "{\"inspect\":\"object\",\"ready\":true}"
+    },
+    {
+      "name": "no console or page errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": []
+}

@@ -21,7 +21,6 @@ import {
   runtime,
   setAmbientClock,
   snapProgress,
-  startRuntimeClock,
 } from './timeline/runtime';
 import { seekToProgress, setPose as setPoseNavigation } from './timeline/navigation';
 import { WATCH } from './watch/exterior';
@@ -343,7 +342,6 @@ const api: InspectApi = {
 
 export function installInspectApi() {
   (window as unknown as { __INSPECT__: InspectApi }).__INSPECT__ = api;
-  startRuntimeClock();
   const poll = () => {
     if (readyResolved) return;
     if (runtime.ready) {
