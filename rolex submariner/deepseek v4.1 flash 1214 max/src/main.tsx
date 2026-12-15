@@ -30,7 +30,12 @@ async function boot() {
   } catch {
     // System fallbacks remain usable if a webfont fails.
   }
-  installInspectApi();
+  // The authoring/debug surface is development-only, or explicitly opted into
+  // with ?inspect=1 for reproducible benchmark captures. Production visitors
+  // get the public navigation helpers instead.
+  if (import.meta.env.DEV || new URLSearchParams(window.location.search).has('inspect')) {
+    installInspectApi();
+  }
   const root = document.getElementById('root');
   if (root) createRoot(root).render(<App />);
 }

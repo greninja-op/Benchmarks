@@ -14,6 +14,7 @@ import {
   finishIntro,
   runtime,
 } from '../timeline/runtime';
+import { seekToProgress, setPose as setLockedPose } from '../timeline/navigation';
 import { bezelStateAt, crownStateAt, dateStateAt, stateAt } from '../timeline/mechanics';
 import { environmentAt } from '../timeline/choreography';
 import { Annotations } from './Annotations';
@@ -376,24 +377,24 @@ export function Overlay({
     }
     finishIntro(true);
     const target = POSE_TARGETS[phase.id];
-    window.__INSPECT__?.seek(target);
+    seekToProgress(target);
   }, []);
 
   const goHome = useCallback(() => {
     if (runtime.reducedMotion) {
       setReducedPose(0.06);
       window.scrollTo({ top: 0, behavior: 'auto' });
-      window.__INSPECT__?.setPose(0.06, true);
+      setLockedPose(0.06, true);
       return;
     }
     finishIntro(true);
-    window.__INSPECT__?.seek(runtime.scrollMinP);
+    seekToProgress(runtime.scrollMinP);
   }, []);
 
   const setPose = useCallback((p: number, scroll = false) => {
     const target = Math.max(runtime.scrollMinP, Math.min(1, p));
     setReducedPose(target);
-    window.__INSPECT__?.setPose(target, true);
+    setLockedPose(target, true);
     if (scroll) {
       const reading = document.getElementById('reading-view');
       if (reading) reading.scrollIntoView({ behavior: 'auto', block: 'start' });
@@ -585,7 +586,7 @@ export function Overlay({
   const railPhase = (phase: PhaseDef) => {
     const target = POSE_TARGETS[phase.id];
     finishIntro(true);
-    window.__INSPECT__?.seek(target);
+    seekToProgress(target);
   };
 
   if (reduced) {

@@ -23,6 +23,7 @@ import {
   snapProgress,
   startRuntimeClock,
 } from './timeline/runtime';
+import { seekToProgress, setPose as setPoseNavigation } from './timeline/navigation';
 import { WATCH } from './watch/exterior';
 
 export interface InspectApi {
@@ -74,35 +75,15 @@ function scrollRange() {
 
 function seek(p: number, opts: { release?: boolean } = {}) {
   const x = clamp01(p);
-  finishIntro(true);
-  const minP = runtime.scrollMinP;
-  if (x < minP - 1e-5) {
-    runtime.lockP = opts.release ? null : x;
+  if (opts.release && x < runtime.scrollMinP - 1e-5) {
+    finishIntro(true);
+    runtime.lockP = null;
     runtime.progress = x;
-    runtime.target = minP;
+    runtime.target = runtime.scrollMinP;
     const { start } = scrollRange();
     window.scrollTo({ top: start, behavior: 'instant' as ScrollBehavior });
-    requestAnimationFrame(() => {
-      if (runtime.lockP !== null) {
-        runtime.progress = x;
-      }
-    });
   } else {
-    runtime.lockP = null;
-    const { start, end } = scrollRange();
-    const s = (x - minP) / (1 - minP);
-    window.scrollTo({ top: start + clamp01(s) * (end - start), behavior: 'instant' as ScrollBehavior });
-    runtime.target = x;
-    runtime.progress = x;
-    // ScrollTrigger computes progress from integer scroll offsets and can land
-    // a few 1e-5 below a chapter boundary. Restore the exact requested seek in
-    // the next frame; a subsequent user scroll will take over normally.
-    requestAnimationFrame(() => {
-      if (runtime.lockP === null) {
-        runtime.target = x;
-        runtime.progress = x;
-      }
-    });
+    seekToProgress(x);
   }
   return api.getState();
 }
@@ -122,12 +103,7 @@ const api: InspectApi = {
   phases: PHASES,
   seek,
   setPose(p: number, scrollTop = true) {
-    finishIntro(true);
-    const x = clamp01(p);
-    runtime.lockP = x;
-    runtime.progress = x;
-    runtime.target = x;
-    if (scrollTop) window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    setPoseNavigation(p, scrollTop);
     return api.getState();
   },
   seekPhase,
