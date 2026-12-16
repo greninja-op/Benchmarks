@@ -306,7 +306,40 @@
         "artifactHash": "65335c3e6c36ea8cfe0b990669e6cbcf7ee79a337290a2690dc50565bf7e4a24",
         "browserVerified": true,
         "source": "https://github.com/greninja-op/Benchmarks/blob/54e665670f2db86716bd0d2a1820445bbdb2370b/rolex%20submariner/Astra%206.3%20Medium/qa/reports/acceptance.md",
-        "notes": "Iterative run started December 15 and published December 16, 2026 (IST). The original hero is preserved separately. Seven timeline tests passed. Chromium verified 87 desktop, 87 mobile, 11 tablet and 11 ultrawide frames. Software rendering averaged 1.02 desktop and 2.75 mobile-emulation fps during concurrent checks. Hardware frame rates remain unverified. The checksum covers the production JavaScript bundle. Provider usage, cost, generation time and invocation counters were unavailable."
+        "notes": "Iterative run started December 15 and published December 16, 2026 (IST). The original hero is preserved separately. Seven timeline tests passed. Chromium verified 87 desktop, 87 mobile, 11 tablet and 11 ultrawide frames. Software rendering averaged 1.02 desktop and 2.75 mobile-emulation fps during concurrent checks. Hardware frame rates remain unverified. The checksum covers the production JavaScript bundle. Provider usage, cost, generation time and invocation counters were unavailable. Artifact estimates give 9.4–9.5k prompt tokens and 26.1–26.3k tokens in the final authored files. Observed wall-clock time from reference extraction was about 6 minutes to the first desktop capture report and 8 hours 12 minutes to the production browser check, including pauses and QA.",
+        "estimates": {
+          "kind": "artifact and timestamp estimates",
+          "tokens": {
+            "prompt": {
+              "min": 9427,
+              "max": 9524
+            },
+            "finalAuthoredFiles": {
+              "min": 26141,
+              "max": 26338
+            },
+            "method": "Tokenized the archived prompt and final src/, scripts/, tests/, index.html, README.md and docs/provenance.md with o200k_base and cl100k_base. These counts cover only the named artifacts. Provider requests, hidden reasoning, tool results, retries and subagent exchanges are outside the measurement."
+          },
+          "timeline": {
+            "referenceExtractionAt": "2026-12-15T21:02:33+05:30",
+            "initialDesktopCaptureReportAt": "2026-12-15T21:08:39+05:30",
+            "productionBrowserCheckAt": "2026-12-16T05:14:22+05:30",
+            "observedToInitialCaptureMs": 366000,
+            "observedToProductionCheckMs": 29509000,
+            "method": "Intervals between workspace file timestamps for references/pdf/1.txt, qa/reports/desktop-initial.json and qa/reports/production.json. The intervals include non-generation work and any pauses."
+          },
+          "unavailable": [
+            "provider input tokens",
+            "provider output tokens",
+            "cached tokens",
+            "reasoning tokens",
+            "active generation time",
+            "time to first token",
+            "provider attempts",
+            "provider tool-call count",
+            "actual cost"
+          ]
+        }
       }
     }
   ]
