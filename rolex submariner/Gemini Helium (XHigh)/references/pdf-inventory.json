@@ -1,0 +1,1126 @@
+{
+  "pageCount": 18,
+  "metadata": {
+    "format": "PDF 1.4",
+    "title": "(anonymous)",
+    "author": "(anonymous)",
+    "subject": "(unspecified)",
+    "keywords": "",
+    "creator": "(unspecified)",
+    "producer": "ReportLab PDF Library - (opensource)",
+    "creationDate": "D:20261128063220+00'00'",
+    "modDate": "D:20261128063220+00'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "pages": [
+    {
+      "page": 1,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-01.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 864,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 4,
+          "filename": "p01_img01_xref4_1774x887.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              502.0,
+              334.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-02.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 530,
+      "imageCount": 2,
+      "images": [
+        {
+          "xref": 7,
+          "filename": "p02_img01_xref7_1672x941.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              424.0,
+              318.99
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 8,
+          "filename": "p02_img02_xref8_1774x887.png",
+          "bboxes": [
+            [
+              427.0,
+              104.0,
+              809.0,
+              295.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-03.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 659,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 11,
+          "filename": "p03_img01_xref11_1774x887.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              512.0,
+              339.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-04.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 667,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 13,
+          "filename": "p04_img01_xref13_1774x887.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              512.0,
+              339.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-05.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 783,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 15,
+          "filename": "p05_img01_xref15_1774x887.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              512.0,
+              339.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-06.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 764,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 17,
+          "filename": "p06_img01_xref17_1774x887.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              512.0,
+              339.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-07.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 771,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 19,
+          "filename": "p07_img01_xref19_1774x887.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              512.0,
+              339.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-08.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 799,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 21,
+          "filename": "p08_img01_xref21_1199x1312.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              288.75,
+              374.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-09.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 748,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 23,
+          "filename": "p09_img01_xref23_592x443.jpeg",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              402.81,
+              374.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-10.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 760,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 25,
+          "filename": "p10_img01_xref25_1199x1312.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              288.75,
+              374.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-11.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 691,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 27,
+          "filename": "p11_img01_xref27_1672x941.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              512.0,
+              368.52
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-12.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 735,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 29,
+          "filename": "p12_img01_xref29_1774x887.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              512.0,
+              339.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-13.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 719,
+      "imageCount": 1,
+      "images": [
+        {
+          "xref": 31,
+          "filename": "p13_img01_xref31_1086x1448.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              244.5,
+              374.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-14.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 922,
+      "imageCount": 3,
+      "images": [
+        {
+          "xref": 23,
+          "filename": "p09_img01_xref23_592x443.jpeg",
+          "bboxes": [
+            [
+              552.0,
+              104.0,
+              802.0,
+              291.08
+            ]
+          ],
+          "reused": true
+        },
+        {
+          "xref": 4,
+          "filename": "p01_img01_xref4_1774x887.png",
+          "bboxes": [
+            [
+              292.0,
+              104.0,
+              542.0,
+              229.0
+            ]
+          ],
+          "reused": true
+        },
+        {
+          "xref": 33,
+          "filename": "p14_img03_xref33_941x1672.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              154.56,
+              304.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-15.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 2411,
+      "imageCount": 0,
+      "images": []
+    },
+    {
+      "page": 16,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-16.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 2422,
+      "imageCount": 0,
+      "images": []
+    },
+    {
+      "page": 17,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-17.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 259,
+      "imageCount": 6,
+      "images": [
+        {
+          "xref": 41,
+          "filename": "p17_img01_xref41_946x1536.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              146.7,
+              274.0
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 43,
+          "filename": "p17_img02_xref43_1774x887.png",
+          "bboxes": [
+            [
+              552.0,
+              104.0,
+              822.0,
+              239.0
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 42,
+          "filename": "p17_img03_xref42_2172x724.png",
+          "bboxes": [
+            [
+              292.0,
+              104.0,
+              562.0,
+              194.0
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 46,
+          "filename": "p17_img04_xref46_1086x1448.png",
+          "bboxes": [
+            [
+              552.0,
+              285.0,
+              649.5,
+              415.0
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 44,
+          "filename": "p17_img05_xref44_1774x887.png",
+          "bboxes": [
+            [
+              42.0,
+              285.0,
+              282.0,
+              405.0
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 45,
+          "filename": "p17_img06_xref45_1672x941.png",
+          "bboxes": [
+            [
+              292.0,
+              285.0,
+              522.99,
+              415.0
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "widthPt": 842.0,
+      "heightPt": 595.0,
+      "renderedFile": "rendered-pages/page-18.png",
+      "renderedSize": [
+        1800,
+        1272
+      ],
+      "textLength": 283,
+      "imageCount": 6,
+      "images": [
+        {
+          "xref": 49,
+          "filename": "p18_img01_xref49_1086x1448.png",
+          "bboxes": [
+            [
+              292.0,
+              104.0,
+              427.0,
+              284.0
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 50,
+          "filename": "p18_img02_xref50_1774x887.png",
+          "bboxes": [
+            [
+              552.0,
+              104.0,
+              802.0,
+              229.0
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 48,
+          "filename": "p18_img03_xref48_1086x1448.png",
+          "bboxes": [
+            [
+              42.0,
+              104.0,
+              177.0,
+              284.0
+            ]
+          ],
+          "reused": false
+        },
+        {
+          "xref": 11,
+          "filename": "p03_img01_xref11_1774x887.png",
+          "bboxes": [
+            [
+              292.0,
+              295.0,
+              542.0,
+              420.0
+            ]
+          ],
+          "reused": true
+        },
+        {
+          "xref": 27,
+          "filename": "p11_img01_xref27_1672x941.png",
+          "bboxes": [
+            [
+              552.0,
+              295.0,
+              802.0,
+              435.7
+            ]
+          ],
+          "reused": true
+        },
+        {
+          "xref": 51,
+          "filename": "p18_img06_xref51_1672x941.png",
+          "bboxes": [
+            [
+              42.0,
+              295.0,
+              292.0,
+              435.7
+            ]
+          ],
+          "reused": false
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "xref": 4,
+      "filename": "p01_img01_xref4_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2362652,
+      "pages": [
+        1,
+        14
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          502.0,
+          334.0
+        ]
+      ]
+    },
+    {
+      "xref": 7,
+      "filename": "p02_img01_xref7_1672x941.png",
+      "ext": "png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2939347,
+      "pages": [
+        2
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          424.0,
+          318.99
+        ]
+      ]
+    },
+    {
+      "xref": 8,
+      "filename": "p02_img02_xref8_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2666457,
+      "pages": [
+        2
+      ],
+      "bboxesOnFirstPage": [
+        [
+          427.0,
+          104.0,
+          809.0,
+          295.0
+        ]
+      ]
+    },
+    {
+      "xref": 11,
+      "filename": "p03_img01_xref11_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3302306,
+      "pages": [
+        3,
+        18
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          512.0,
+          339.0
+        ]
+      ]
+    },
+    {
+      "xref": 13,
+      "filename": "p04_img01_xref13_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3184899,
+      "pages": [
+        4
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          512.0,
+          339.0
+        ]
+      ]
+    },
+    {
+      "xref": 15,
+      "filename": "p05_img01_xref15_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2921096,
+      "pages": [
+        5
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          512.0,
+          339.0
+        ]
+      ]
+    },
+    {
+      "xref": 17,
+      "filename": "p06_img01_xref17_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2921993,
+      "pages": [
+        6
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          512.0,
+          339.0
+        ]
+      ]
+    },
+    {
+      "xref": 19,
+      "filename": "p07_img01_xref19_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2978776,
+      "pages": [
+        7
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          512.0,
+          339.0
+        ]
+      ]
+    },
+    {
+      "xref": 21,
+      "filename": "p08_img01_xref21_1199x1312.png",
+      "ext": "png",
+      "width": 1199,
+      "height": 1312,
+      "bytes": 1959330,
+      "pages": [
+        8
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          288.75,
+          374.0
+        ]
+      ]
+    },
+    {
+      "xref": 23,
+      "filename": "p09_img01_xref23_592x443.jpeg",
+      "ext": "jpeg",
+      "width": 592,
+      "height": 443,
+      "bytes": 49513,
+      "pages": [
+        9,
+        14
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          402.81,
+          374.0
+        ]
+      ]
+    },
+    {
+      "xref": 25,
+      "filename": "p10_img01_xref25_1199x1312.png",
+      "ext": "png",
+      "width": 1199,
+      "height": 1312,
+      "bytes": 3412398,
+      "pages": [
+        10
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          288.75,
+          374.0
+        ]
+      ]
+    },
+    {
+      "xref": 27,
+      "filename": "p11_img01_xref27_1672x941.png",
+      "ext": "png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2869366,
+      "pages": [
+        11,
+        18
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          512.0,
+          368.52
+        ]
+      ]
+    },
+    {
+      "xref": 29,
+      "filename": "p12_img01_xref29_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2935652,
+      "pages": [
+        12
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          512.0,
+          339.0
+        ]
+      ]
+    },
+    {
+      "xref": 31,
+      "filename": "p13_img01_xref31_1086x1448.png",
+      "ext": "png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 2887273,
+      "pages": [
+        13
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          244.5,
+          374.0
+        ]
+      ]
+    },
+    {
+      "xref": 33,
+      "filename": "p14_img03_xref33_941x1672.png",
+      "ext": "png",
+      "width": 941,
+      "height": 1672,
+      "bytes": 2739082,
+      "pages": [
+        14
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          154.56,
+          304.0
+        ]
+      ]
+    },
+    {
+      "xref": 41,
+      "filename": "p17_img01_xref41_946x1536.png",
+      "ext": "png",
+      "width": 946,
+      "height": 1536,
+      "bytes": 944137,
+      "pages": [
+        17
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          146.7,
+          274.0
+        ]
+      ]
+    },
+    {
+      "xref": 43,
+      "filename": "p17_img02_xref43_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3188087,
+      "pages": [
+        17
+      ],
+      "bboxesOnFirstPage": [
+        [
+          552.0,
+          104.0,
+          822.0,
+          239.0
+        ]
+      ]
+    },
+    {
+      "xref": 42,
+      "filename": "p17_img03_xref42_2172x724.png",
+      "ext": "png",
+      "width": 2172,
+      "height": 724,
+      "bytes": 1769014,
+      "pages": [
+        17
+      ],
+      "bboxesOnFirstPage": [
+        [
+          292.0,
+          104.0,
+          562.0,
+          194.0
+        ]
+      ]
+    },
+    {
+      "xref": 46,
+      "filename": "p17_img04_xref46_1086x1448.png",
+      "ext": "png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 3002317,
+      "pages": [
+        17
+      ],
+      "bboxesOnFirstPage": [
+        [
+          552.0,
+          285.0,
+          649.5,
+          415.0
+        ]
+      ]
+    },
+    {
+      "xref": 44,
+      "filename": "p17_img05_xref44_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3218340,
+      "pages": [
+        17
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          285.0,
+          282.0,
+          405.0
+        ]
+      ]
+    },
+    {
+      "xref": 45,
+      "filename": "p17_img06_xref45_1672x941.png",
+      "ext": "png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3324266,
+      "pages": [
+        17
+      ],
+      "bboxesOnFirstPage": [
+        [
+          292.0,
+          285.0,
+          522.99,
+          415.0
+        ]
+      ]
+    },
+    {
+      "xref": 49,
+      "filename": "p18_img01_xref49_1086x1448.png",
+      "ext": "png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 3356921,
+      "pages": [
+        18
+      ],
+      "bboxesOnFirstPage": [
+        [
+          292.0,
+          104.0,
+          427.0,
+          284.0
+        ]
+      ]
+    },
+    {
+      "xref": 50,
+      "filename": "p18_img02_xref50_1774x887.png",
+      "ext": "png",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2742434,
+      "pages": [
+        18
+      ],
+      "bboxesOnFirstPage": [
+        [
+          552.0,
+          104.0,
+          802.0,
+          229.0
+        ]
+      ]
+    },
+    {
+      "xref": 48,
+      "filename": "p18_img03_xref48_1086x1448.png",
+      "ext": "png",
+      "width": 1086,
+      "height": 1448,
+      "bytes": 3528413,
+      "pages": [
+        18
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          104.0,
+          177.0,
+          284.0
+        ]
+      ]
+    },
+    {
+      "xref": 51,
+      "filename": "p18_img06_xref51_1672x941.png",
+      "ext": "png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2917390,
+      "pages": [
+        18
+      ],
+      "bboxesOnFirstPage": [
+        [
+          42.0,
+          295.0,
+          292.0,
+          435.7
+        ]
+      ]
+    }
+  ]
+}

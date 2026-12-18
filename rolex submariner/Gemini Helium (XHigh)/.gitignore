@@ -1,0 +1,11 @@
+node_modules/
+Submariner_Animation_Production_Brief.pdf
+references/pdf/
+references/rendered-pages/
+references/extracted-images/
+qa/screenshots/
+qa/intermediate-frames/
+qa/environments/
+qa/reference-comparisons/
+*.log
+.DS_Store

@@ -1,0 +1,1088 @@
+{
+  "revision": "final",
+  "timestamp": "2026-12-18T19:16:57.771Z",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "reverseMatch": true,
+  "frameCount": 14,
+  "frames": [
+    {
+      "frameId": "phase-01-arrival-p006",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-01-arrival-p006-final.png",
+      "pdfPage": 3,
+      "phase": "phase-01",
+      "scrollProgress": 0.06,
+      "cameraPosition": [
+        0,
+        0.011,
+        0.118
+      ],
+      "cameraTarget": [
+        0,
+        -0.001,
+        0.004
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        -0.0085,
+        0
+      ],
+      "watchQuaternion": [
+        -0.4255474838907525,
+        -0.42554748389075236,
+        -0.5647205848508178,
+        0.5647205848508179
+      ],
+      "mechanicalState": "NORMAL_TIMEKEEPING",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#fafcfe",
+        "bgMid": "#eef4f9",
+        "bgBottom": "#c4dceb",
+        "exposure": 0.96,
+        "keyIntensity": 1.6,
+        "fillIntensity": 0.62,
+        "rimIntensity": 1.25,
+        "envIntensity": 0.82,
+        "studioCausticStrength": 0.75,
+        "shadowOpacity": 0.28,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "dark",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": 0.0626,
+        "maxX": 0.9374,
+        "minY": 0.417,
+        "maxY": 1.7626
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 148,
+        "textures": 43
+      }
+    },
+    {
+      "frameId": "phase-02-date-p012",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-02-date-p012-final.png",
+      "pdfPage": 4,
+      "phase": "phase-02",
+      "scrollProgress": 0.12,
+      "cameraPosition": [
+        0.005614399999999999,
+        0.00019360000000000002,
+        0.037984
+      ],
+      "cameraTarget": [
+        0.005614399999999999,
+        -0.00019360000000000002,
+        0.003484
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#153352",
+        "bgMid": "#0e2842",
+        "bgBottom": "#081c30",
+        "exposure": 0.96,
+        "keyIntensity": 1.55,
+        "fillIntensity": 0.45,
+        "rimIntensity": 1.75,
+        "envIntensity": 0.72,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "light",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": -0.4306,
+        "maxX": 1.2279,
+        "minY": -1.9058,
+        "maxY": 2.8206
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-02-date-p015",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-02-date-p015-final.png",
+      "pdfPage": 4,
+      "phase": "phase-02",
+      "scrollProgress": 0.15,
+      "cameraPosition": [
+        0.0058,
+        0.0002,
+        0.036
+      ],
+      "cameraTarget": [
+        0.0058,
+        -0.0002,
+        0.0035
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "DATE_SETTING",
+      "crownSealed": true,
+      "datePosition": 29,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#153352",
+        "bgMid": "#0e2842",
+        "bgBottom": "#081c30",
+        "exposure": 0.96,
+        "keyIntensity": 1.55,
+        "fillIntensity": 0.45,
+        "rimIntensity": 1.75,
+        "envIntensity": 0.72,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "light",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": -0.505,
+        "maxX": 1.2737,
+        "minY": -2.0804,
+        "maxY": 2.9764
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-03-crown-p023",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-03-crown-p023-final.png",
+      "pdfPage": 5,
+      "phase": "phase-03",
+      "scrollProgress": 0.23,
+      "cameraPosition": [
+        0.036,
+        -0.002,
+        0.046
+      ],
+      "cameraTarget": [
+        0.0185,
+        0,
+        0.001
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.02395360153903921,
+        -0.28586286968856367,
+        0.007148060983638517,
+        0.9579444398976918
+      ],
+      "mechanicalState": "TIME_SETTING",
+      "crownSealed": false,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#0b223a",
+        "bgMid": "#081c30",
+        "bgBottom": "#04101c",
+        "exposure": 0.96,
+        "keyIntensity": 1.55,
+        "fillIntensity": 0.45,
+        "rimIntensity": 1.75,
+        "envIntensity": 0.72,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "light",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": -0.5498,
+        "maxX": 1.097,
+        "minY": -2.5491,
+        "maxY": 3.5821
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-03-crown-p026",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-03-crown-p026-final.png",
+      "pdfPage": 5,
+      "phase": "phase-03",
+      "scrollProgress": 0.26,
+      "cameraPosition": [
+        0.036,
+        -0.002,
+        0.046
+      ],
+      "cameraTarget": [
+        0.0185,
+        0,
+        0.001
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.02395360153903921,
+        -0.28586286968856367,
+        0.007148060983638517,
+        0.9579444398976918
+      ],
+      "mechanicalState": "TIME_SETTING",
+      "crownSealed": false,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#0b223a",
+        "bgMid": "#081c30",
+        "bgBottom": "#04101c",
+        "exposure": 0.96,
+        "keyIntensity": 1.55,
+        "fillIntensity": 0.45,
+        "rimIntensity": 1.75,
+        "envIntensity": 0.72,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "light",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": -0.5552,
+        "maxX": 1.0984,
+        "minY": -2.5694,
+        "maxY": 3.6045
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-04-bezel-p032",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-04-bezel-p032-final.png",
+      "pdfPage": 6,
+      "phase": "phase-04",
+      "scrollProgress": 0.32,
+      "cameraPosition": [
+        0,
+        0.017,
+        0.056
+      ],
+      "cameraTarget": [
+        0,
+        0.0145,
+        0.004
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0.08987854919801104,
+        0,
+        0,
+        0.9959527330119943
+      ],
+      "mechanicalState": "BEZEL_ADJUSTMENT",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#585d66",
+        "bgMid": "#565a61",
+        "bgBottom": "#535559",
+        "exposure": 0.96,
+        "keyIntensity": 1.5595022135838463,
+        "fillIntensity": 0.47565597667638493,
+        "rimIntensity": 1.6929867184969225,
+        "envIntensity": 0.727601770867077,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0.01900442716769252,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "light",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": -0.1499,
+        "maxX": 1.1499,
+        "minY": -0.6983,
+        "maxY": 2.3711
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-05-explode-p046",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-05-explode-p046-final.png",
+      "pdfPage": 7,
+      "phase": "phase-05",
+      "scrollProgress": 0.46,
+      "cameraPosition": [
+        0,
+        0.008,
+        0.268
+      ],
+      "cameraTarget": [
+        -0.006,
+        0,
+        -0.004
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0.022,
+        0,
+        0.008
+      ],
+      "watchQuaternion": [
+        0.035470336388868554,
+        -0.46140980145486815,
+        0.018466241771156758,
+        0.8862854214488066
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 1,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#FFFFFF",
+        "bgMid": "#FAFBFD",
+        "bgBottom": "#EEF2F6",
+        "exposure": 0.96,
+        "keyIntensity": 1.65,
+        "fillIntensity": 0.74,
+        "rimIntensity": 1.1,
+        "envIntensity": 0.8,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0.22,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "dark",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": 0.1965,
+        "maxX": 0.9345,
+        "minY": 0.1257,
+        "maxY": 0.8733
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-06-rear-p052",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-06-rear-p052-final.png",
+      "pdfPage": 8,
+      "phase": "phase-06",
+      "scrollProgress": 0.52,
+      "cameraPosition": [
+        0,
+        0.006,
+        0.242
+      ],
+      "cameraTarget": [
+        0.004,
+        0,
+        -0.004
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        -0.012000000000000004,
+        0,
+        0.006
+      ],
+      "watchQuaternion": [
+        0.02116845766208558,
+        -0.9339323979226066,
+        0.05610328397941927,
+        0.35238415690473807
+      ],
+      "mechanicalState": "EXPLODED_INSPECTION",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 1,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#FFFFFF",
+        "bgMid": "#FAFBFD",
+        "bgBottom": "#EEF2F6",
+        "exposure": 0.96,
+        "keyIntensity": 1.65,
+        "fillIntensity": 0.74,
+        "rimIntensity": 1.1,
+        "envIntensity": 0.8,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0.22,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "dark",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": -0.0093,
+        "maxX": 0.6694,
+        "minY": 0.0931,
+        "maxY": 0.8668
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-06-rear-p058",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-06-rear-p058-final.png",
+      "pdfPage": 8,
+      "phase": "phase-06",
+      "scrollProgress": 0.58,
+      "cameraPosition": [
+        0,
+        0.00004687500000000091,
+        0.1457578125
+      ],
+      "cameraTarget": [
+        0.00003125000000000003,
+        0,
+        -0.00003125000000000003
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        -0.00009375000000000182,
+        0,
+        0.00004687500000000091
+      ],
+      "watchQuaternion": [
+        0.00021394047956992013,
+        -0.00943885229084576,
+        0.0005670117148639647,
+        0.9999552693968955
+      ],
+      "mechanicalState": "REASSEMBLY",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0.000500000000000056,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#FFFFFF",
+        "bgMid": "#FAFBFD",
+        "bgBottom": "#EEF2F6",
+        "exposure": 0.96,
+        "keyIntensity": 1.65,
+        "fillIntensity": 0.74,
+        "rimIntensity": 1.1,
+        "envIntensity": 0.8,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0.22,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "dark",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": 0.3386,
+        "maxX": 0.7001,
+        "minY": -0.0213,
+        "maxY": 1.0209
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-07-lume-p067",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-07-lume-p067-final.png",
+      "pdfPage": 9,
+      "phase": "phase-07",
+      "scrollProgress": 0.67,
+      "cameraPosition": [
+        0,
+        0,
+        0.112
+      ],
+      "cameraTarget": [
+        0,
+        0,
+        0
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "LUME_DISPLAY",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 1,
+      "environmentState": {
+        "bgTop": "#02060a",
+        "bgMid": "#040910",
+        "bgBottom": "#010306",
+        "exposure": 0.92,
+        "keyIntensity": 0.21999999999999997,
+        "fillIntensity": 0.09999999999999998,
+        "rimIntensity": 0.72,
+        "envIntensity": 0.21999999999999997,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0,
+        "fogColor": "#F7F8FA",
+        "fogDensity": 0,
+        "inkMode": "light",
+        "skyMix": 0
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": false,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": 0.2894,
+        "maxX": 0.7653,
+        "minY": -0.1878,
+        "maxY": 1.1878
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 149,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-08-predive-p080",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-08-predive-p080-final.png",
+      "pdfPage": 10,
+      "phase": "phase-08",
+      "scrollProgress": 0.8,
+      "cameraPosition": [
+        0,
+        0.006,
+        0.245
+      ],
+      "cameraTarget": [
+        0,
+        0.004,
+        -0.022
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        0.032,
+        0
+      ],
+      "watchQuaternion": [
+        -0.044171455030193006,
+        -0.30399204824869597,
+        0.00683351533287142,
+        0.9516254621594956
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#dae8f2",
+        "bgMid": "#77a9cc",
+        "bgBottom": "#083b60",
+        "exposure": 0.95,
+        "keyIntensity": 1.6,
+        "fillIntensity": 0.6,
+        "rimIntensity": 1.25,
+        "envIntensity": 0.78,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0.24,
+        "fogColor": "#031B2C",
+        "fogDensity": 0,
+        "inkMode": "dark",
+        "skyMix": 1
+      },
+      "waterState": {
+        "visible": true,
+        "levelY": -0.022,
+        "planeOpacity": 1,
+        "impactAge": 0,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": true,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": 0.4057,
+        "maxX": 0.6891,
+        "minY": -0.0295,
+        "maxY": 0.6081
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 150,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-09-impact-p084",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-09-impact-p084-final.png",
+      "pdfPage": 11,
+      "phase": "phase-09",
+      "scrollProgress": 0.84,
+      "cameraPosition": [
+        0,
+        -0.009072886297376058,
+        0.23335276967930033
+      ],
+      "cameraTarget": [
+        0,
+        -0.015183673469387714,
+        -0.02062973760932945
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        -0.03240233236151589,
+        0
+      ],
+      "watchQuaternion": [
+        -0.039962926220004275,
+        -0.24448836979965793,
+        0.024416278661082147,
+        0.968520648668362
+      ],
+      "mechanicalState": "WATER_ENTRY",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#94a5bb",
+        "bgMid": "#4f7899",
+        "bgBottom": "#052b47",
+        "exposure": 0.95,
+        "keyIntensity": 1.5125514403292182,
+        "fillIntensity": 0.5300411522633746,
+        "rimIntensity": 1.4831961591220846,
+        "envIntensity": 0.7566803840877916,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0.24,
+        "fogColor": "#031B2C",
+        "fogDensity": 0.37894375857338747,
+        "inkMode": "light",
+        "skyMix": 1
+      },
+      "waterState": {
+        "visible": true,
+        "levelY": -0.022,
+        "planeOpacity": 1,
+        "impactAge": 0.3235294117647061,
+        "rippleStrength": 0.9980267284282717,
+        "splashStrength": 0.9822872507286886,
+        "bubbleDensity": 1,
+        "causticsStrength": 0.428125,
+        "godRaysStrength": 0,
+        "underwaterMaskActive": true,
+        "cameraUnderwater": 0
+      },
+      "watchWorldBounds": {
+        "minX": 0.3963,
+        "maxX": 0.6714,
+        "minY": 0.3366,
+        "maxY": 1.0016
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 152,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-10-depth-p090",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-10-depth-p090-final.png",
+      "pdfPage": 12,
+      "phase": "phase-10",
+      "scrollProgress": 0.9,
+      "cameraPosition": [
+        -0.0011601562500000047,
+        -0.03329687500000007,
+        0.22103906249999997
+      ],
+      "cameraTarget": [
+        0.0025312500000000105,
+        -0.04003125000000007,
+        -0.018
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        -0.004640625000000019,
+        -0.06896093750000003,
+        0
+      ],
+      "watchQuaternion": [
+        -0.037972047771066504,
+        -0.21678635616973477,
+        0.03246725840393836,
+        0.974939832245279
+      ],
+      "mechanicalState": "UNDERWATER",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#074678",
+        "bgMid": "#052e54",
+        "bgBottom": "#031929",
+        "exposure": 0.96,
+        "keyIntensity": 1.45,
+        "fillIntensity": 0.48,
+        "rimIntensity": 1.75,
+        "envIntensity": 0.74,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0.24,
+        "fogColor": "#031B2C",
+        "fogDensity": 0.5787199999999999,
+        "inkMode": "light",
+        "skyMix": 1
+      },
+      "waterState": {
+        "visible": true,
+        "levelY": -0.022,
+        "planeOpacity": 0.980324074074074,
+        "impactAge": 1,
+        "rippleStrength": 0.4424214838416022,
+        "splashStrength": 0,
+        "bubbleDensity": 0.9138228046457857,
+        "causticsStrength": 0.85,
+        "godRaysStrength": 1,
+        "underwaterMaskActive": true,
+        "cameraUnderwater": 1
+      },
+      "watchWorldBounds": {
+        "minX": 0.353,
+        "maxX": 0.6337,
+        "minY": 0.4322,
+        "maxY": 1.134
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 153,
+        "textures": 44
+      }
+    },
+    {
+      "frameId": "phase-11-finale-p100",
+      "revision": "final",
+      "resolution": "1920x1080",
+      "file": "screenshots/desktop/phase-11-finale-p100-final.png",
+      "pdfPage": 13,
+      "phase": "phase-11",
+      "scrollProgress": 1,
+      "cameraPosition": [
+        0,
+        -0.104,
+        0.228
+      ],
+      "cameraTarget": [
+        0,
+        -0.108,
+        -0.015
+      ],
+      "cameraFov": 30,
+      "watchPosition": [
+        0,
+        -0.092,
+        0
+      ],
+      "watchQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "mechanicalState": "FINALE",
+      "crownSealed": true,
+      "datePosition": 28,
+      "explosionFactor": 0,
+      "lumeIntensity": 0,
+      "environmentState": {
+        "bgTop": "#053156",
+        "bgMid": "#031e34",
+        "bgBottom": "#010f1b",
+        "exposure": 0.96,
+        "keyIntensity": 1.45,
+        "fillIntensity": 0.48,
+        "rimIntensity": 1.75,
+        "envIntensity": 0.74,
+        "studioCausticStrength": 0,
+        "shadowOpacity": 0.24,
+        "fogColor": "#031B2C",
+        "fogDensity": 0.32,
+        "inkMode": "light",
+        "skyMix": 1
+      },
+      "waterState": {
+        "visible": false,
+        "levelY": -0.022,
+        "planeOpacity": 0,
+        "impactAge": 1,
+        "rippleStrength": 0,
+        "splashStrength": 0,
+        "bubbleDensity": 0,
+        "causticsStrength": 0.5525,
+        "godRaysStrength": 0.62,
+        "underwaterMaskActive": true,
+        "cameraUnderwater": 1
+      },
+      "watchWorldBounds": {
+        "minX": 0.3998,
+        "maxX": 0.6262,
+        "minY": 0.0401,
+        "maxY": 0.6931
+      },
+      "renderStats": {
+        "calls": 6,
+        "triangles": 730,
+        "geometries": 153,
+        "textures": 44
+      }
+    }
+  ]
+}

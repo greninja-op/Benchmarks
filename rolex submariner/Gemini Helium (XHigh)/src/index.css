@@ -1,0 +1,613 @@
+/* ==========================================================================
+   PROJECT SUBMARINER — Design System & Typography
+   Palette & font pairing per Production Brief p14:
+   - Display serif: Bodoni Moda (not claimed as Rolex proprietary font)
+   - UI & technical sans: Inter
+   ========================================================================== */
+
+:root {
+  --color-studio-white: #f7f8fa;
+  --color-studio-ice: #c4dceb;
+  --color-dry-navy: #081c30;
+  --color-dry-blue: #102b46;
+  --color-eng-white: #ffffff;
+  --color-charcoal: #101820;
+  --color-lume-black: #02060a;
+  --color-chromalight: #56cfff;
+  --color-ocean-blue: #07518a;
+  --color-ocean-depths: #031b2c;
+  --color-ink-dark: #10283b;
+  --color-ink-light: #f4f5f2;
+  --color-gold-accent: #cba66a;
+
+  --font-display: 'Bodoni Moda', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* 3-size body scale below hero */
+  --text-heading: clamp(1.375rem, 2.2vw, 2.125rem);
+  --text-body: clamp(0.9375rem, 1.05vw, 1.0625rem);
+  --text-sm: 0.8125rem;
+
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  background: var(--color-studio-white);
+  color: var(--color-ink-dark);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  scroll-behavior: auto;
+}
+
+body {
+  position: relative;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(16, 40, 59, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 40, 59, 0.5);
+}
+
+.experience-root {
+  position: relative;
+  width: 100%;
+}
+
+/* Fixed WebGL stage behind accessible text */
+.canvas-stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  z-index: 1;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+
+/* Monumental background title layer (behind canvas? No, canvas is opaque so
+   we render a transparent title overlay cleanly layered with optical framing
+   above/around the watch with pointer-events: none — OR composite behind
+   watch in alpha canvas! Actually alpha canvas lets true SUBMARINER serif
+   sit BEHIND the 3D watch itself just like PDF p1 & p13!) */
+.backdrop-title-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.canvas-stage.transparent-bg {
+  z-index: 2;
+}
+
+.ui-overlay-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Minimal top header bar — single line, borderless, phase-adaptive ink */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(1rem, 2.2vw, 1.75rem) clamp(1.25rem, 3.2vw, 3rem);
+  pointer-events: none;
+  transition: color 120ms var(--ease-luxury);
+}
+
+.site-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 1.45vw, 1.35rem);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  pointer-events: auto;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-brand-ref {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  opacity: 0.72;
+  font-variant-numeric: tabular-nums;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.9rem, 1.8vw, 1.75rem);
+  pointer-events: auto;
+}
+
+.site-nav-btn {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: 0.25rem 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: inherit;
+  opacity: 0.72;
+  cursor: pointer;
+  white-space: nowrap;
+  position: relative;
+  transition: opacity 200ms var(--ease-luxury);
+}
+
+.site-nav-btn:hover,
+.site-nav-btn:focus-visible {
+  opacity: 1;
+  outline: none;
+}
+
+.site-nav-btn[aria-current='true'] {
+  opacity: 1;
+  font-weight: 500;
+}
+
+.site-nav-btn[aria-current='true']::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: var(--color-gold-accent);
+}
+
+/* Monumental hero & finale wordmark */
+.hero-wordmark {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: clamp(7.5vh, 10vh, 12.5vh);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  pointer-events: none;
+  padding: 0 clamp(1rem, 4vw, 3rem);
+  z-index: 6;
+  will-change: opacity, transform;
+}
+
+.hero-crown-svg {
+  width: clamp(22px, 2.2vw, 34px);
+  height: auto;
+  margin-bottom: 0.55rem;
+  opacity: 0.88;
+}
+
+.hero-wordmark-brand {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+  opacity: 0.84;
+}
+
+.hero-wordmark-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.65rem, 6.9vw, 6.75rem);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: 0.21em;
+  margin-right: -0.21em;
+  text-transform: uppercase;
+}
+
+.finale-wordmark {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: clamp(6vh, 9vh, 12vh);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  pointer-events: none;
+  padding: 0 clamp(1rem, 4vw, 3rem);
+  z-index: 6;
+  will-change: opacity, transform;
+}
+
+.finale-wordmark-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 5.6vw, 5.25rem);
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: 0.24em;
+  margin-right: -0.24em;
+  text-transform: uppercase;
+  color: var(--color-ink-light);
+}
+
+.finale-wordmark-meta {
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: rgba(244, 245, 242, 0.82);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Chapter editorial caption (clean, unboxed, anchored cleanly in negative space) */
+.chapter-caption {
+  position: fixed;
+  bottom: clamp(2rem, 5vh, 4rem);
+  left: clamp(1.25rem, 3.2vw, 3rem);
+  max-width: min(30rem, 38vw);
+  z-index: 10;
+  pointer-events: none;
+  will-change: opacity, transform;
+}
+
+.chapter-caption.align-right {
+  left: auto;
+  right: clamp(1.25rem, 3.2vw, 3rem);
+  text-align: right;
+}
+
+.chapter-caption.align-top-left {
+  bottom: auto;
+  top: clamp(5.2rem, 11vh, 7.5rem);
+}
+
+.chapter-caption.ink-light {
+  text-shadow: 0 2px 18px rgba(3, 16, 30, 0.88), 0 0 34px rgba(3, 16, 30, 0.65);
+}
+
+.chapter-caption-title {
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.5rem;
+}
+
+.chapter-caption-body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: 1.5;
+  opacity: 0.84;
+  max-width: 42ch;
+}
+
+/* Depth rating callout (Phase 10, PDF p12) */
+.depth-spec {
+  position: fixed;
+  right: clamp(1.5rem, 6vw, 7rem);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  pointer-events: none;
+  text-align: right;
+  color: var(--color-ink-light);
+  will-change: opacity, transform;
+}
+
+.depth-spec-value {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4.75rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.depth-spec-sub {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+  margin-top: 0.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.depth-spec-rule {
+  width: 3.5rem;
+  height: 1px;
+  background: var(--color-gold-accent);
+  margin: 1rem 0 0.85rem auto;
+  opacity: 0.85;
+}
+
+.depth-spec-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  color: rgba(244, 245, 242, 0.82);
+}
+
+/* Slim vertical progress indicator on right edge */
+.timeline-rail {
+  position: fixed;
+  right: clamp(0.85rem, 1.8vw, 1.5rem);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: min(34vh, 220px);
+  border-radius: 999px;
+  z-index: 15;
+  pointer-events: none;
+  overflow: hidden;
+  transition: background-color 360ms var(--ease-luxury);
+}
+
+.timeline-rail-fill {
+  width: 100%;
+  height: 100%;
+  transform-origin: top center;
+  background: var(--color-gold-accent);
+  will-change: transform;
+}
+
+/* Engineering projected 3D annotations (Phases 05 & 06) */
+.annotations-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 8;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.annotations-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.eng-label {
+  position: absolute;
+  transform: translate(0, -50%);
+  font-family: var(--font-sans);
+  color: var(--color-ink-dark);
+  white-space: nowrap;
+  will-change: opacity, transform;
+}
+
+.eng-label.side-left {
+  transform: translate(-100%, -50%);
+  text-align: right;
+}
+
+.eng-label-name {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+}
+
+.eng-label-detail {
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: rgba(16, 40, 59, 0.72);
+  margin-top: 1px;
+}
+
+/* Accessible invisible scroll track that drives the pinned canvas */
+.scroll-track {
+  position: relative;
+  width: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.scroll-chapter-marker {
+  position: absolute;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Skip link / keyboard accessibility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Reduced motion layout — calm chapter cards without long pinned scroll */
+.reduced-motion-view {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  background: var(--color-studio-white);
+  color: var(--color-ink-dark);
+  padding: 5rem clamp(1.25rem, 5vw, 4rem) 4rem;
+}
+
+.rm-header {
+  max-width: 65ch;
+  margin: 0 auto 3rem;
+}
+
+.rm-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.rm-chapters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.rm-chapter {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(16, 40, 59, 0.18);
+}
+
+.rm-chapter h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-heading);
+  font-weight: 400;
+  margin-bottom: 0.4rem;
+}
+
+.rm-chapter p {
+  font-size: var(--text-body);
+  opacity: 0.85;
+}
+
+.rm-pose-btn {
+  margin-top: 0.75rem;
+  appearance: none;
+  background: none;
+  border: 1px solid rgba(16, 40, 59, 0.35);
+  color: inherit;
+  padding: 0.4rem 0.9rem;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: border-color 180ms var(--ease-luxury), background-color 180ms var(--ease-luxury);
+}
+
+.rm-pose-btn:hover,
+.rm-pose-btn[aria-pressed='true'] {
+  background: var(--color-ink-dark);
+  color: var(--color-ink-light);
+  border-color: var(--color-ink-dark);
+}
+
+/* Tablet & mobile adaptations */
+@media (max-width: 1024px) {
+  .site-nav {
+    gap: 0.85rem;
+  }
+  .chapter-caption {
+    max-width: min(26rem, 62vw);
+  }
+  .depth-spec {
+    right: clamp(1.25rem, 4vw, 3rem);
+    top: auto;
+    bottom: clamp(2rem, 6vh, 4rem);
+    transform: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .site-nav {
+    display: none;
+  }
+  .site-header {
+    padding: 1rem 1.25rem;
+  }
+  .hero-wordmark {
+    top: 12vh;
+  }
+  .hero-wordmark-title {
+    font-size: clamp(2rem, 9.5vw, 3.2rem);
+    letter-spacing: 0.16em;
+    margin-right: -0.16em;
+  }
+  .chapter-caption,
+  .chapter-caption.align-right {
+    left: 1.25rem;
+    right: 1.25rem;
+    bottom: 1.5rem;
+    top: auto;
+    max-width: none;
+    text-align: left;
+  }
+  .depth-spec {
+    left: 1.25rem;
+    right: 1.25rem;
+    top: auto;
+    bottom: 2rem;
+    transform: none;
+    text-align: left;
+  }
+  .depth-spec-rule {
+    margin: 0.75rem auto 0.65rem 0;
+  }
+  .finale-wordmark {
+    bottom: 4.5vh;
+  }
+  .finale-wordmark-title {
+    font-size: clamp(1.85rem, 8.8vw, 2.8rem);
+    letter-spacing: 0.18em;
+    margin-right: -0.18em;
+  }
+  .timeline-rail {
+    display: none;
+  }
+  .eng-label-detail {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
