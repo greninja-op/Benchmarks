@@ -341,6 +341,126 @@
           ]
         }
       }
+    },
+    {
+      "path": "airpods max/Astra 6.3 Medium",
+      "key": "airpods-max",
+      "modelKey": "astra-6-3",
+      "runId": "3b46990f-16b7-4d9d-8b27-a2692542f99f",
+      "provider": "openai",
+      "configuredModel": "Astra 6.3 Medium",
+      "effort": "medium",
+      "sourceRevision": "11b7e7f31943459ca8f658a3e73f4aab9c0decf76c1f940f1e0bf6c9496e57ed",
+      "screenshot": "airpods max/Astra 6.3 Medium/screenshots/hero.webp",
+      "usage": {
+        "elapsedMs": 709800
+      },
+      "evidence": {
+        "hero": {
+          "path": "airpods max/Astra 6.3 Medium/screenshots/hero.webp",
+          "width": 1440,
+          "height": 900,
+          "revision": "11b7e7f31943459ca8f658a3e73f4aab9c0decf76c1f940f1e0bf6c9496e57ed",
+          "preserved": false
+        },
+        "mobile": {
+          "path": "airpods max/Astra 6.3 Medium/screenshots/mobile.webp",
+          "width": 390,
+          "height": 844,
+          "revision": "11b7e7f31943459ca8f658a3e73f4aab9c0decf76c1f940f1e0bf6c9496e57ed",
+          "preserved": false
+        },
+        "firstRender": "airpods max/Astra 6.3 Medium/screenshots/first-hero.webp",
+        "firstMobile": "airpods max/Astra 6.3 Medium/screenshots/first-mobile.webp",
+        "captures": [
+          "airpods max/Astra 6.3 Medium/screenshots/first-hero.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/first-mobile.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p014.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p018.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p022.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p035.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p046.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p053.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p065.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p081.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p095.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero-p100.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/hero.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p014.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p018.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p022.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p035.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p046.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p053.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p065.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p081.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p095.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile-p100.webp",
+          "airpods max/Astra 6.3 Medium/screenshots/mobile.webp"
+        ],
+        "report": "airpods max/Astra 6.3 Medium/qa/report.md",
+        "runData": "airpods max/Astra 6.3 Medium/qa/run.json",
+        "build": "airpods max/Astra 6.3 Medium/AirPods-Max-Astra-6.3-Medium.html",
+        "source": "airpods max/Astra 6.3 Medium/README.md",
+        "runtime": "Three.js 0.180.0 / Vite 7.3.1 / WebGL 2",
+        "date": "2026-12-18",
+        "reviewedAt": "2026-12-18",
+        "apiId": "gpt-6.3-astra",
+        "harness": "Codex (ChatGPT Work)",
+        "effort": "medium",
+        "promptRevision": "sha256:1eb7871c6f045ef928673eb33d96e407b98e0ab3223bcbed71527ab990eb03ff",
+        "promptText": "# Role & Objective\nYou are a Principal Creative Technologist, 3D WebGL/Graphics Engineer, and Apple-caliber UI/UX Designer. Build a photorealistic, interactive, scroll-driven product showcase website for **Apple AirPods Max**—completely in code with **zero external 3D embeds or Spline dependencies**.\n\nChoose the best production-grade 3D web stack for maximum photorealism, smooth 60fps scroll choreography, and custom PBR shaders (such as **React + Vite + Three.js / React Three Fiber + Drei + GSAP ScrollTrigger + Lenis**, or **Vanilla Three.js + WebGL2 + custom GLSL/PBR materials + GSAP**).\n\n---\n\n# Reference & Hardware Accuracy Mandate\n1. **Analyze the Attached Reference Images:** Use every attached keyframe image as exact visual ground truth for geometry, proportions, surface finish, close-up camera angles, knit patterns, internal driver housing, exploded-view layer order, and Smart Case fit:\n   - Full front profile & silhouette (`1000227209.jpg`)\n   - Side profile showing the anodized aluminum cup, stainless-steel telescoping arm, knurled Digital Crown, Noise Control button, and microphone slits (`1000227210.jpg`, `1000227211.jpg`, `1000227214.jpg`)\n   - Macro close-up of the woven textile ear cushion mesh & inner knitted **\"L\" / \"R\"** acoustic mesh (`1000227212.jpg`, `1000227216.jpg`)\n   - Magnetic ear cushion detachment revealing the inner acoustic baffle and perforated speaker housing (`1000227217.jpg`, `1000227215.jpg`)\n   - Multi-layer horizontal **Exploded View** of internal speaker driver, H1 chip/sensor assembly, and outer shell (`1000227213.jpg`)\n   - Closed **Smart Case** housing the headphones with magnetic flap (`1000227208.jpg`)\n2. **Verify Authentic Details:** Cross-reference official Apple AirPods Max industrial design dimensions and hardware anatomy so every chamfer, vent slot, sensor cutout, and material response is pinpoint accurate.\n\n---\n\n# Photorealistic 3D Modeling & PBR Material Requirements\n**Strictly avoid cartoonish, flat, or low-poly geometry.** Construct a high-detail, multi-part hierarchical 3D model of the AirPods Max and its Smart Case directly in code using high-segment parametric/extruded geometries, lathe profiles, bevels, and procedural normal/bump/roughness textures:\n\n- **Studio Lighting & Reflections:**\n  - Use a custom studio HDRI environment map (`PMREMGenerator` / `Lightformer` studio softboxes) paired with animated directional key and rim lights.\n  - Enable `ACESFilmicToneMapping`, physically accurate specular highlights, and subtle real-time contact shadows.\n  - **Dynamic Light Shifting:** As the user scrolls and the camera orbits/zooms, animate the studio rim/key light angles so realistic metallic specular highlights visibly glide and shift across the curved anodized aluminum cups.\n- **Anodized Aluminum Ear Cups:**\n  - High-metalness (`metalness: 0.92`), micro-bead-blasted roughness (`roughness: 0.22–0.28`) with a subtle procedural micro-grain normal map, chamfered edges, bottom acoustic vents, and recessed microphone cutouts.\n- **Telescoping Stainless-Steel Arms:**\n  - Mirror-polished chrome finish (`metalness: 1.0`, `roughness: 0.06`) sliding smoothly out of the soft-touch headband sleeves.\n- **Breathable Knit-Mesh Canopy & Ear Cushions:**\n  - Procedural high-resolution woven textile canvas textures (albedo, bump/normal, and alpha/perforation map for the headband canopy) capturing the 3D diamond-knit fabric pattern of the cushions and the subtle darker-weave **\"L\"** and **\"R\"** acoustic mesh inside each cup.\n- **Precision Controls:**\n  - **Digital Crown:** Individually modeled radial knurled ridges around the perimeter that physically rotate along their local axis during scroll zoom.\n  - **Noise Control Button:** Flush oval pill button with crisp beveled seating.\n- **Internal Acoustic Components (for Detach & Exploded States):**\n  - Magnetic attachment ring & pins, perforated inner speaker grille, custom 40mm dynamic driver with dual-neodymium ring magnet assembly, H1 logic board/flex cables, and optical/position sensors.\n- **Smart Case:**\n  - Contoured soft-touch matte microfiber/leather-grain outer shell with articulated magnetic top flap that opens and closes smoothly.\n\n---\n\n# Single-Model Scroll Choreography (Step-by-Step Sequence)\nEverything must happen seamlessly on **one persistent, interactive 3D AirPods Max model** driven smoothly by scroll position (with optional subtle mouse-parallax micro-tilt):\n\n1. **Stage 1 — Hero Entrance (0%–12% Scroll):**\n   - The website opens with the full AirPods Max centered in an iconic, clean front-three-quarter studio pose against a refined Apple-grade minimalist backdrop.\n   - Crisp display typography introduces **AirPods Max** with subtle fade/mask reveals—zero visual clutter.\n2. **Stage 2 — Dynamic Colorway Morphing (12%–26% Scroll):**\n   - As the user scrolls through the color showcase section (and also clickable via minimal floating color swatches), the single 3D headset smoothly interpolates its PBR material colors across the 5 signature finishes (**Silver, Space Gray, Sky Blue, Pink, Green**)—updating the anodized aluminum, headband canopy, knit-mesh cushions, and Smart Case in real time.\n3. **Stage 3 — Macro Zoom: Digital Crown & Noise Control Button (26%–44% Scroll):**\n   - The headset smoothly rotates and the camera pushes into an extreme macro close-up of the upper right ear cup.\n   - Studio reflections sweep across the curved aluminum edge while the **Digital Crown visibly rotates its knurled dial**.\n   - Precision **animated technical leader lines** (SVG/2D-projected 3D anchors) extend cleanly from the **Digital Crown** and **Noise Control button**, revealing sleek, minimal callout cards detailing their exact functions (volume control, track navigation, Siri, Active Noise Cancellation, and Transparency mode).\n4. **Stage 4 — Acoustic Knit-Mesh & Canopy Macro (44%–58% Scroll):**\n   - The camera glides across the breathable knit-mesh headband canopy and dives into a macro angle of the memory-foam ear cushion textile and inner woven **\"L\" / \"R\"** acoustic mesh, highlighting the zero-pressure comfort and custom weave texture.\n5. **Stage 5 — Magnetic Ear Cushion Detach & Snap-Back Animation (58%–72% Scroll):**\n   - As the user scrolls, both knit-mesh ear cushions smoothly unseat and lift away from the aluminum ear cups, revealing the perforated inner acoustic housing and magnetic connectors—then glide back and **magnetically snap** cleanly into place.\n6. **Stage 6 — Engineering Exploded View (72%–88% Scroll):**\n   - The headset rotates to a three-quarter side profile and smoothly expands horizontally into a multi-layered **exploded view** (`1000227213.jpg`), separating the outer anodized aluminum shell, H1 chip & sensor electronics, 40mm dual-neodymium ring magnet driver, acoustic baffle, and knit cushion—complete with crisp technical callout lines—before smoothly reassembling as scrolling continues.\n7. **Stage 7 — Smart Case Finale (88%–100% Scroll):**\n   - At the bottom of the page, the AirPods Max smoothly rotates back into its neutral upright alignment, the ear cups swivel flat, and the color-matched **Smart Case** rises into frame with its magnetic flap open.\n   - The headphones glide downward into the Smart Case with exact fit, and the **magnetic flap folds shut** cleanly (`1000227208.jpg`) alongside final summary specifications and a minimal CTA.\n\n---\n\n# UI, Typography & Engineering Standards\n- **Aesthetic:** Ultra-clean, Apple-inspired editorial minimalism (`SF Pro Display` / `Inter` typography, high-contrast negative space, subtle glassmorphic HUD badges, zero boxy borders or generic templates).\n- **Precision Leader Lines:** Project exact 3D mesh socket coordinates (`Vector3.project(camera)`) to 2D screen space so every pointer line stays locked onto its exact hardware button or exploded component at any viewport resolution.\n- **Performance:** Optimize geometry instancing, procedural texture caching, and `requestAnimationFrame` delta smoothing so scroll scrubbing feels effortlessly fluid at 60fps across desktop and mobile.\n-\n\nIt's astra 6.3 medium okey , I also need the cost and all other tokens and all read the agents.md to find out what all to push okey\n",
+        "artifactHash": "11b7e7f31943459ca8f658a3e73f4aab9c0decf76c1f940f1e0bf6c9496e57ed",
+        "browserVerified": true,
+        "elapsedMs": 709800,
+        "notes": "Measured 11m 49.8s from workspace start through reverse captures. Text prompt 1,869 tokens and authored files 16,800 tokens using o200k_base. Combined artifact estimate 18,669 tokens or USD 0.686952 at standard API rates. Provider billing and session counts unavailable. First and refined browser renders retained. SwiftShader desktop and mobile emulation.",
+        "estimates": {
+          "kind": "Artifact-only token and price proxy",
+          "tokens": {
+            "inputTokens": 1869,
+            "outputTokens": 16800,
+            "totalTokens": 18669,
+            "byFile": {
+              "index.html": 778,
+              "src/main.js": 4753,
+              "src/model.js": 6184,
+              "src/style.css": 2508,
+              "qa/check.mjs": 729,
+              "qa/standalone.mjs": 288,
+              "package.json": 144,
+              "qa/report.md": 939,
+              "README.md": 477
+            }
+          },
+          "cost": {
+            "amount": 0.686952,
+            "currency": "USD"
+          },
+          "method": "o200k_base counts for the submitted text prompt and listed final files. Excludes image inputs, chat context, tools, reasoning, revisions, generated build and dependencies. This estimate covers those artifacts only and cannot reconstruct the session bill.",
+          "pricing": {
+            "model": "gpt-6.3-astra",
+            "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+            "standardUSDPerMillion": {
+              "input": 8,
+              "output": 40
+            }
+          },
+          "unavailable": [
+            "provider input and output counts",
+            "cache read and write counts",
+            "reasoning tokens",
+            "bill",
+            "attempts",
+            "tool call totals",
+            "active generation time"
+          ],
+          "timeline": {
+            "start": "2026-12-18T07:15:06.894Z",
+            "end": "2026-12-18T07:26:56.694Z",
+            "scope": "Wall time from initial workspace check through the final desktop and mobile reverse captures, including research, implementation and tool waits. Excludes later documentation and publication. Active generation time unavailable."
+          }
+        }
+      }
     }
   ]
 }

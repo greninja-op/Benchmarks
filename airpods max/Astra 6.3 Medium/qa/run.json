@@ -1,0 +1,55 @@
+{
+  "runId": "3b46990f-16b7-4d9d-8b27-a2692542f99f",
+  "provider": "openai",
+  "configuredModel": "Astra 6.3 Medium",
+  "effort": "medium",
+  "usage": {
+    "elapsedMs": 709800
+  },
+  "timer": {
+    "start": "2026-12-18T07:15:06.894Z",
+    "end": "2026-12-18T07:26:56.694Z",
+    "scope": "Wall time from initial workspace check through the final desktop and mobile reverse captures, including research, implementation and tool waits. Excludes later documentation and publication. Active generation time unavailable."
+  },
+  "estimates": {
+    "kind": "Artifact-only token and price proxy",
+    "tokens": {
+      "inputTokens": 1869,
+      "outputTokens": 16800,
+      "totalTokens": 18669,
+      "byFile": {
+        "index.html": 778,
+        "src/main.js": 4753,
+        "src/model.js": 6184,
+        "src/style.css": 2508,
+        "qa/check.mjs": 729,
+        "qa/standalone.mjs": 288,
+        "package.json": 144,
+        "qa/report.md": 939,
+        "README.md": 477
+      }
+    },
+    "cost": {
+      "amount": 0.686952,
+      "currency": "USD"
+    },
+    "method": "o200k_base counts for the submitted text prompt and listed final files. Excludes image inputs, chat context, tools, reasoning, revisions, generated build and dependencies. This estimate covers those artifacts only and cannot reconstruct the session bill.",
+    "pricing": {
+      "model": "gpt-6.3-astra",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "standardUSDPerMillion": {
+        "input": 8,
+        "output": 40
+      }
+    },
+    "unavailable": [
+      "provider input and output counts",
+      "cache read and write counts",
+      "reasoning tokens",
+      "bill",
+      "attempts",
+      "tool call totals",
+      "active generation time"
+    ]
+  }
+}

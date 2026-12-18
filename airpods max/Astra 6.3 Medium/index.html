@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AirPods Max — Design in detail</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <button id="home" aria-label="AirPods Max home">
+          <svg width="25" height="30" viewBox="0 0 32 38" fill="currentColor">
+            <path
+              d="M23 0q.8 7-7.3 9Q15 3 23 0M16 11C13 11 11 8 6 10-4 14 1 29 7 35c4 4 5-1 10-1s6 5 10 0q3-4 4-8c-7-3-8-10-2-14-5-7-10-1-13-1"
+            />
+          </svg>
+        </button>
+        <nav>
+          <button>Overview</button><button>Design</button><button>Audio</button
+          ><button>Smart Case</button>
+        </nav>
+        <button
+          id="sound"
+          aria-pressed="false"
+          aria-label="Toggle ambient sound"
+        >
+          <span
+            ><i style="height: 6px"></i><i style="height: 13px"></i
+            ><i style="height: 9px"></i><i style="height: 17px"></i
+            ><i style="height: 7px"></i><i style="height: 12px"></i
+            ><i style="height: 5px"></i></span
+          ><b>Sound off</b>
+        </button>
+      </header>
+      <h1>AirPods Max</h1>
+      <div id="shadow"></div>
+      <canvas
+        aria-label="Interactive AirPods Max headphones"
+        role="img"
+      ></canvas>
+      <section id="copy">
+        <small></small>
+        <h2></h2>
+        <p></p>
+        <a href="https://support.apple.com/en-us/111858">View tech specs ↗︎</a>
+      </section>
+      <svg id="leaders"></svg>
+      <div id="labels"></div>
+      <footer>
+        <div id="finishes">
+          <strong>Sky Blue</strong>
+          <div id="dots"></div>
+        </div>
+        <button id="next">
+          <span>Scroll to explore</span
+          ><svg width="16" height="20" viewBox="0 0 20 24">
+            <path d="M10 2v18m-7-7 7 7 7-7" />
+          </svg>
+        </button>
+        <div id="progress">
+          <output>01 <span>/ 07</span></output
+          ><button aria-label="Previous chapter">←</button
+          ><button aria-label="Next chapter">→</button>
+        </div>
+      </footer>
+      <aside hidden>
+        AirPods Max with a breathable knit canopy, memory foam cushions, and a
+        40 mm dynamic driver. Enable WebGL 2 to explore the model.
+        <a href="https://support.apple.com/en-us/111858">View specifications</a>
+      </aside>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
