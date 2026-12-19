@@ -1,0 +1,2352 @@
+{
+  "version": "1.0.0",
+  "reference": "Rolex Submariner Date 126613LB",
+  "caseDiameterMeters": 0.041,
+  "space": "blender_upright",
+  "coordinateConvention": {
+    "blender_upright": "+X=3h crown, -Y=dial front, +Z=12h up, +Y=caseback rear (meters)",
+    "three_yup": "(x, y, z)_blender -> (x, z, -y)_threejs (+X=3h, +Y=12h, +Z=dial front)",
+    "rotationSign": "Looking at dial front: CW hands = +Y (Blender) / -Z (Three.js); CCW bezel = -Y (Blender) / +Z (Three.js)"
+  },
+  "totalTriangles": 275986,
+  "totalVertices": 138527,
+  "nodeCount": 28,
+  "nodes": {
+    "watchRoot": {
+      "parent": null,
+      "layer": "core",
+      "pivot_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bbox_min_watch": [
+        -0.0204,
+        -0.007924,
+        -0.031339
+      ],
+      "bbox_max_watch": [
+        0.023395,
+        0.072231,
+        0.029068
+      ],
+      "bbox_min_three": [
+        -0.0204,
+        -0.031339,
+        -0.072231
+      ],
+      "bbox_max_three": [
+        0.023395,
+        0.029068,
+        0.007924
+      ],
+      "triangle_count": 275986,
+      "role": "Single persistent hero watch root (identity rotation in Blender & Three.js)"
+    },
+    "case": {
+      "parent": "watchRoot",
+      "layer": "core",
+      "pivot_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bbox_min_watch": [
+        -0.02011,
+        -0.00555,
+        -0.0238
+      ],
+      "bbox_max_watch": [
+        0.021677,
+        0.00395,
+        0.0238
+      ],
+      "bbox_min_three": [
+        -0.02011,
+        -0.0238,
+        -0.00395
+      ],
+      "bbox_max_three": [
+        0.021677,
+        0.0238,
+        0.00555
+      ],
+      "triangle_count": 22576,
+      "role": "904L Oystersteel midcase, solid no-hole lugs, crown guards & rehaut"
+    },
+    "caseback": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        0.0,
+        0.00395,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        -0.00395
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.00395
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.045,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.045
+      ],
+      "exploded_offset": [
+        0.0,
+        0.045,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        0.00395,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        -0.00395
+      ],
+      "bbox_min_watch": [
+        -0.0171,
+        0.00323,
+        -0.0171
+      ],
+      "bbox_max_watch": [
+        0.0171,
+        0.0057,
+        0.0171
+      ],
+      "bbox_min_three": [
+        -0.0171,
+        -0.0171,
+        -0.0057
+      ],
+      "bbox_max_three": [
+        0.0171,
+        0.0171,
+        -0.00323
+      ],
+      "triangle_count": 41472,
+      "role": "Solid blank 904L steel caseback, Bergeon #5 \u00d829.50mm 144 flutes"
+    },
+    "caseGasket": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        0.0,
+        0.0036,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        -0.0036
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0036
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0405,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0405
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0405,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        0.0036,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        -0.0036
+      ],
+      "bbox_min_watch": [
+        -0.0163,
+        0.00325,
+        -0.0163
+      ],
+      "bbox_max_watch": [
+        0.0163,
+        0.00395,
+        0.0163
+      ],
+      "bbox_min_three": [
+        -0.0163,
+        -0.0163,
+        -0.00395
+      ],
+      "bbox_max_three": [
+        0.0163,
+        0.0163,
+        -0.00325
+      ],
+      "triangle_count": 6144,
+      "role": "Black synthetic rubber O-ring between case and caseback"
+    },
+    "crystal": {
+      "parent": "watchRoot",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.0068,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.0068
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0068
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.0445,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.0445
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.0445,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.0068,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.0068
+      ],
+      "bbox_min_watch": [
+        -0.01525,
+        -0.0068,
+        -0.01525
+      ],
+      "bbox_max_watch": [
+        0.01525,
+        -0.0049,
+        0.01525
+      ],
+      "bbox_min_three": [
+        -0.01525,
+        -0.01525,
+        0.0049
+      ],
+      "bbox_max_three": [
+        0.01525,
+        0.01525,
+        0.0068
+      ],
+      "triangle_count": 2688,
+      "role": "Flat sapphire crystal \u00d830.50mm, IOR 1.76, 45-deg bevel, 6 o'clock LEC"
+    },
+    "cyclops": {
+      "parent": "watchRoot",
+      "layer": "front",
+      "pivot_watch": [
+        0.00985,
+        -0.0068,
+        0.0
+      ],
+      "pivot_three": [
+        0.00985,
+        0.0,
+        0.0068
+      ],
+      "pivot": [
+        0.00985,
+        0.0,
+        0.0068
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.052,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.052
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.052,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.00985,
+        -0.0068,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.00985,
+        0.0,
+        0.0068
+      ],
+      "bbox_min_watch": [
+        0.007025,
+        -0.007924,
+        -0.00225
+      ],
+      "bbox_max_watch": [
+        0.012675,
+        -0.006804,
+        0.00225
+      ],
+      "bbox_min_three": [
+        0.007025,
+        -0.00225,
+        0.006804
+      ],
+      "bbox_max_three": [
+        0.012675,
+        0.00225,
+        0.007924
+      ],
+      "triangle_count": 2736,
+      "role": "2.5x curved plano-convex sapphire magnifier over 3 o'clock date aperture"
+    },
+    "bezelCarrier": {
+      "parent": "watchRoot",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.00315,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00315
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00315
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.0275,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.0275
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.0275,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00315,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00315
+      ],
+      "bbox_min_watch": [
+        -0.0204,
+        -0.006515,
+        -0.0204
+      ],
+      "bbox_max_watch": [
+        0.0204,
+        -0.00306,
+        0.0204
+      ],
+      "bbox_min_three": [
+        -0.0204,
+        -0.0204,
+        0.00306
+      ],
+      "bbox_max_three": [
+        0.0204,
+        0.0204,
+        0.006515
+      ],
+      "triangle_count": 45344,
+      "role": "18k yellow gold unidirectional CCW bezel ring (60 outer flutes / 120 clicks)"
+    },
+    "bezelInsert": {
+      "parent": "bezelCarrier",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.00605,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00605
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00605
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.0335,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.0335
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.0335,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.0029,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.0029
+      ],
+      "bbox_min_watch": [
+        -0.0186,
+        -0.00632,
+        -0.0186
+      ],
+      "bbox_max_watch": [
+        0.0186,
+        -0.0046,
+        0.0186
+      ],
+      "bbox_min_three": [
+        -0.0186,
+        -0.0186,
+        0.0046
+      ],
+      "bbox_max_three": [
+        0.0186,
+        0.0186,
+        0.00632
+      ],
+      "triangle_count": 4096,
+      "role": "Deep blue Cerachrom insert with recessed PVD 18k gold graduations"
+    },
+    "pip": {
+      "parent": "bezelCarrier",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.00632,
+        0.017018
+      ],
+      "pivot_three": [
+        0.0,
+        0.017018,
+        0.00632
+      ],
+      "pivot": [
+        0.0,
+        0.017018,
+        0.00632
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.0375,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.0375
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.0375,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00317,
+        0.017018
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.017018,
+        0.00317
+      ],
+      "bbox_min_watch": [
+        -0.00115,
+        -0.006515,
+        0.015868
+      ],
+      "bbox_max_watch": [
+        0.00115,
+        -0.006115,
+        0.018168
+      ],
+      "bbox_min_three": [
+        -0.00115,
+        0.015868,
+        0.006115
+      ],
+      "bbox_max_three": [
+        0.00115,
+        0.018168,
+        0.006515
+      ],
+      "triangle_count": 2176,
+      "role": "12 o'clock gold cup & domed Chromalight pearl (only glowing bezel element)"
+    },
+    "dial": {
+      "parent": "watchRoot",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.00315,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00315
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00315
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.012,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.012
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.012,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00315,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00315
+      ],
+      "bbox_min_watch": [
+        -0.01425,
+        -0.0035,
+        -0.014246
+      ],
+      "bbox_max_watch": [
+        0.01425,
+        -0.00275,
+        0.014246
+      ],
+      "bbox_min_three": [
+        -0.01425,
+        -0.014246,
+        0.00275
+      ],
+      "bbox_max_three": [
+        0.01425,
+        0.014246,
+        0.0035
+      ],
+      "triangle_count": 9492,
+      "role": "Fixed royal-blue sunray dial + 11 gold applied markers + applied coronet"
+    },
+    "hourHand": {
+      "parent": "watchRoot",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.00375,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00375
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00375
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.017,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.017
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.017,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00375,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00375
+      ],
+      "bbox_min_watch": [
+        -0.00134,
+        -0.00394,
+        -0.00123
+      ],
+      "bbox_max_watch": [
+        0.00134,
+        -0.00374,
+        0.0083
+      ],
+      "bbox_min_three": [
+        -0.00134,
+        -0.00123,
+        0.00374
+      ],
+      "bbox_max_three": [
+        0.00134,
+        0.0083,
+        0.00394
+      ],
+      "triangle_count": 1410,
+      "role": "Faceted gold Mercedes hour hand"
+    },
+    "minuteHand": {
+      "parent": "watchRoot",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.00412,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00412
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00412
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.02,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.02,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00412,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00412
+      ],
+      "bbox_min_watch": [
+        -0.00095,
+        -0.0043,
+        -0.00145
+      ],
+      "bbox_max_watch": [
+        0.00095,
+        -0.00411,
+        0.012605
+      ],
+      "bbox_min_three": [
+        -0.00095,
+        -0.00145,
+        0.00411
+      ],
+      "bbox_max_three": [
+        0.00095,
+        0.012605,
+        0.0043
+      ],
+      "triangle_count": 352,
+      "role": "Faceted gold sword minute hand (geared 12:1 to hourHand)"
+    },
+    "secondsHand": {
+      "parent": "watchRoot",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.00446,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00446
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00446
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.023,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.023
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.023,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00446,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00446
+      ],
+      "bbox_min_watch": [
+        -0.00076,
+        -0.00468,
+        -0.004
+      ],
+      "bbox_max_watch": [
+        0.00076,
+        -0.00445,
+        0.0126
+      ],
+      "bbox_min_three": [
+        -0.00076,
+        -0.004,
+        0.00445
+      ],
+      "bbox_max_three": [
+        0.00076,
+        0.0126,
+        0.00468
+      ],
+      "triangle_count": 1436,
+      "role": "Gold lollipop seconds hand (halts ONLY during crown time-setting)"
+    },
+    "dateDisc": {
+      "parent": "watchRoot",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.00265,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00265
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00265
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.0075,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.0075
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.0075,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00265,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00265
+      ],
+      "bbox_min_watch": [
+        -0.013,
+        -0.00265,
+        -0.013
+      ],
+      "bbox_max_watch": [
+        0.013,
+        -0.00243,
+        0.013
+      ],
+      "bbox_min_three": [
+        -0.013,
+        -0.013,
+        0.00243
+      ],
+      "bbox_max_three": [
+        0.013,
+        0.013,
+        0.00265
+      ],
+      "triangle_count": 2048,
+      "role": "Matte white ring with black 1-31 numerals (discrete 360/31 deg indexing)"
+    },
+    "crown": {
+      "parent": "watchRoot",
+      "layer": "crown",
+      "pivot_watch": [
+        0.01895,
+        0.0004,
+        0.0
+      ],
+      "pivot_three": [
+        0.01895,
+        0.0,
+        -0.0004
+      ],
+      "pivot": [
+        0.01895,
+        0.0,
+        -0.0004
+      ],
+      "axis_watch": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_three": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset_watch": [
+        0.036,
+        0.0,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.036,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset": [
+        0.036,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.01895,
+        0.0004,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.01895,
+        0.0,
+        -0.0004
+      ],
+      "bbox_min_watch": [
+        0.01895,
+        -0.0031,
+        -0.0035
+      ],
+      "bbox_max_watch": [
+        0.023395,
+        0.0039,
+        0.0035
+      ],
+      "bbox_min_three": [
+        0.01895,
+        -0.0035,
+        -0.0039
+      ],
+      "bbox_max_three": [
+        0.023395,
+        0.0035,
+        0.0031
+      ],
+      "triangle_count": 19100,
+      "role": "18k gold Triplock crown (24 flutes, raised coronet + small-LARGE-small dots)"
+    },
+    "stem": {
+      "parent": "watchRoot",
+      "layer": "crown",
+      "pivot_watch": [
+        0.0062,
+        0.0004,
+        0.0
+      ],
+      "pivot_three": [
+        0.0062,
+        0.0,
+        -0.0004
+      ],
+      "pivot": [
+        0.0062,
+        0.0,
+        -0.0004
+      ],
+      "axis_watch": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_three": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset_watch": [
+        0.011,
+        0.0,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.011,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset": [
+        0.011,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0062,
+        0.0004,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0062,
+        0.0,
+        -0.0004
+      ],
+      "bbox_min_watch": [
+        0.0062,
+        -0.00022,
+        -0.00062
+      ],
+      "bbox_max_watch": [
+        0.0221,
+        0.001019,
+        0.00062
+      ],
+      "bbox_min_three": [
+        0.0062,
+        -0.00062,
+        -0.001019
+      ],
+      "bbox_max_three": [
+        0.0221,
+        0.00062,
+        0.00022
+      ],
+      "triangle_count": 792,
+      "role": "Winding stem coupling Triplock crown to mainplate keyless works"
+    },
+    "tube": {
+      "parent": "watchRoot",
+      "layer": "crown",
+      "pivot_watch": [
+        0.01535,
+        0.0004,
+        0.0
+      ],
+      "pivot_three": [
+        0.01535,
+        0.0,
+        -0.0004
+      ],
+      "pivot": [
+        0.01535,
+        0.0,
+        -0.0004
+      ],
+      "axis_watch": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_three": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset_watch": [
+        0.0195,
+        0.0,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0195,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset": [
+        0.0195,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.01535,
+        0.0004,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.01535,
+        0.0,
+        -0.0004
+      ],
+      "bbox_min_watch": [
+        0.01535,
+        -0.0021,
+        -0.0025
+      ],
+      "bbox_max_watch": [
+        0.02155,
+        0.0029,
+        0.0025
+      ],
+      "bbox_min_three": [
+        0.01535,
+        -0.0025,
+        -0.0029
+      ],
+      "bbox_max_three": [
+        0.02155,
+        0.0025,
+        0.0021
+      ],
+      "triangle_count": 4232,
+      "role": "Ref. 24-7030 threaded steel Triplock case tube"
+    },
+    "seals": {
+      "parent": "watchRoot",
+      "layer": "crown",
+      "pivot_watch": [
+        0.0205,
+        0.0004,
+        0.0
+      ],
+      "pivot_three": [
+        0.0205,
+        0.0,
+        -0.0004
+      ],
+      "pivot": [
+        0.0205,
+        0.0,
+        -0.0004
+      ],
+      "axis_watch": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "axis_three": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset_watch": [
+        0.0275,
+        0.0,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0275,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset": [
+        0.0275,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0205,
+        0.0004,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0205,
+        0.0,
+        -0.0004
+      ],
+      "bbox_min_watch": [
+        -0.015645,
+        -0.0056,
+        -0.015645
+      ],
+      "bbox_max_watch": [
+        0.02179,
+        0.00294,
+        0.015645
+      ],
+      "bbox_min_three": [
+        -0.015645,
+        -0.015645,
+        -0.00294
+      ],
+      "bbox_max_three": [
+        0.02179,
+        0.015645,
+        0.0056
+      ],
+      "triangle_count": 7680,
+      "role": "Triple-waterproofness O-ring stack (3 tube + 1 crown head) + crystal gasket"
+    },
+    "mainplate": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        0.0,
+        -0.00165,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00165
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00165
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.009,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.009
+      ],
+      "exploded_offset": [
+        0.0,
+        0.009,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00165,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00165
+      ],
+      "bbox_min_watch": [
+        -0.01425,
+        -0.00165,
+        -0.01425
+      ],
+      "bbox_max_watch": [
+        0.01425,
+        0.00114,
+        0.01425
+      ],
+      "bbox_min_three": [
+        -0.01425,
+        -0.01425,
+        -0.00114
+      ],
+      "bbox_max_three": [
+        0.01425,
+        0.01425,
+        0.00165
+      ],
+      "triangle_count": 8556,
+      "role": "Calibre 3235 \u00d828.50mm perlage base plate (approximated)"
+    },
+    "calendar": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        0.0,
+        -0.00235,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00235
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00235
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.0035,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.0035
+      ],
+      "exploded_offset": [
+        0.0,
+        -0.0035,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00235,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00235
+      ],
+      "bbox_min_watch": [
+        -0.0119,
+        -0.00233,
+        -0.0119
+      ],
+      "bbox_max_watch": [
+        0.0119,
+        -0.00167,
+        0.0119
+      ],
+      "bbox_min_three": [
+        -0.0119,
+        -0.0119,
+        0.00167
+      ],
+      "bbox_max_three": [
+        0.0119,
+        0.0119,
+        0.00233
+      ],
+      "triangle_count": 13100,
+      "role": "Dial-side quick-set calendar works beneath dateDisc (approximated)"
+    },
+    "barrel": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        -0.002451,
+        -0.00095,
+        0.006386
+      ],
+      "pivot_three": [
+        -0.002451,
+        0.006386,
+        0.00095
+      ],
+      "pivot": [
+        -0.002451,
+        0.006386,
+        0.00095
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0135,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0135
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0135,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        -0.002451,
+        -0.00095,
+        0.006386
+      ],
+      "assembled_local_pos_three": [
+        -0.002451,
+        0.006386,
+        0.00095
+      ],
+      "bbox_min_watch": [
+        -0.008207,
+        -0.0012,
+        0.000634
+      ],
+      "bbox_max_watch": [
+        0.003305,
+        0.00165,
+        0.012138
+      ],
+      "bbox_min_three": [
+        -0.008207,
+        0.000634,
+        -0.00165
+      ],
+      "bbox_max_three": [
+        0.003305,
+        0.012138,
+        0.0012
+      ],
+      "triangle_count": 9044,
+      "role": "High-capacity thin-wall mainspring barrel (~70h reserve, approximated)"
+    },
+    "gearTrain": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        0.0,
+        -0.00095,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.00095
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.00095
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0175,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0175
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0175,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        -0.00095,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        0.00095
+      ],
+      "bbox_min_watch": [
+        -0.006547,
+        -0.00233,
+        -0.006547
+      ],
+      "bbox_max_watch": [
+        0.0131,
+        0.00235,
+        0.009413
+      ],
+      "bbox_min_three": [
+        -0.006547,
+        -0.006547,
+        -0.00235
+      ],
+      "bbox_max_three": [
+        0.0131,
+        0.009413,
+        0.00233
+      ],
+      "triangle_count": 17640,
+      "role": "Meshing center/third/fourth wheels & pinions (approximated)"
+    },
+    "balance": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        0.00129,
+        -0.00095,
+        -0.00836
+      ],
+      "pivot_three": [
+        0.00129,
+        -0.00836,
+        0.00095
+      ],
+      "pivot": [
+        0.00129,
+        -0.00836,
+        0.00095
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0255,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0255
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0255,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.00129,
+        -0.00095,
+        -0.00836
+      ],
+      "assembled_local_pos_three": [
+        0.00129,
+        -0.00836,
+        0.00095
+      ],
+      "bbox_min_watch": [
+        -0.00371,
+        -0.0009,
+        -0.01336
+      ],
+      "bbox_max_watch": [
+        0.00629,
+        0.00243,
+        -0.00336
+      ],
+      "bbox_min_three": [
+        -0.00371,
+        -0.01336,
+        -0.00243
+      ],
+      "bbox_max_three": [
+        0.00629,
+        -0.00336,
+        0.0009
+      ],
+      "triangle_count": 7556,
+      "role": "4-spoke gold Microstella balance + blue Parachrom overcoil + Paraflex"
+    },
+    "escapement": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        -0.001265,
+        -0.00095,
+        -0.00565
+      ],
+      "pivot_three": [
+        -0.001265,
+        -0.00565,
+        0.00095
+      ],
+      "pivot": [
+        -0.001265,
+        -0.00565,
+        0.00095
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0215,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0215
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0215,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        -0.001265,
+        -0.00095,
+        -0.00565
+      ],
+      "assembled_local_pos_three": [
+        -0.001265,
+        -0.00565,
+        0.00095
+      ],
+      "bbox_min_watch": [
+        -0.003333,
+        -0.001,
+        -0.008902
+      ],
+      "bbox_max_watch": [
+        0.001216,
+        0.00195,
+        -0.003588
+      ],
+      "bbox_min_three": [
+        -0.003333,
+        -0.008902,
+        -0.00195
+      ],
+      "bbox_max_three": [
+        0.001216,
+        -0.003588,
+        0.001
+      ],
+      "triangle_count": 4288,
+      "role": "Chronergy-inspired skeletonized escape wheel & pallet fork (approximated)"
+    },
+    "bridges": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        0.0,
+        0.00125,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        -0.00125
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.00125
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.03,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.03
+      ],
+      "exploded_offset": [
+        0.0,
+        0.03,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        0.00125,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        -0.00125
+      ],
+      "bbox_min_watch": [
+        -0.0142,
+        0.00127,
+        -0.014197
+      ],
+      "bbox_max_watch": [
+        0.014196,
+        0.00274,
+        0.014199
+      ],
+      "bbox_min_three": [
+        -0.0142,
+        -0.014197,
+        -0.00274
+      ],
+      "bbox_max_three": [
+        0.014196,
+        0.014199,
+        -0.00127
+      ],
+      "triangle_count": 22184,
+      "role": "Sunray-brushed rhodium multi-bridges, jewels & screws (approximated)"
+    },
+    "rotor": {
+      "parent": "watchRoot",
+      "layer": "rear",
+      "pivot_watch": [
+        0.0,
+        0.0028,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        -0.0028
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0028
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0355,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0355
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0355,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        0.0028,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        -0.0028
+      ],
+      "bbox_min_watch": [
+        -0.0139,
+        0.00284,
+        -0.01322
+      ],
+      "bbox_max_watch": [
+        0.003363,
+        0.003813,
+        0.0139
+      ],
+      "bbox_min_three": [
+        -0.0139,
+        -0.01322,
+        -0.003813
+      ],
+      "bbox_max_three": [
+        0.003363,
+        0.0139,
+        -0.00284
+      ],
+      "triangle_count": 10388,
+      "role": "REAR-MOST monobloc cut-out oscillating weight w/ ball bearing & tri-lobe hub"
+    },
+    "braceletLinks": {
+      "parent": "watchRoot",
+      "layer": "bracelet",
+      "pivot_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "bbox_min_watch": [
+        -0.01046,
+        -0.0029,
+        -0.031339
+      ],
+      "bbox_max_watch": [
+        0.01046,
+        0.063208,
+        0.029068
+      ],
+      "bbox_min_three": [
+        -0.01046,
+        -0.031339,
+        -0.063208
+      ],
+      "bbox_max_three": [
+        0.01046,
+        0.029068,
+        0.0029
+      ],
+      "triangle_count": 8912,
+      "role": "2 SELs + 11 solid 3-piece Rolesor Oyster links (6x 12h + 5x 6h)"
+    },
+    "clasp": {
+      "parent": "watchRoot",
+      "layer": "bracelet",
+      "pivot_watch": [
+        0.0,
+        0.067969,
+        -0.008419
+      ],
+      "pivot_three": [
+        0.0,
+        -0.008419,
+        -0.067969
+      ],
+      "pivot": [
+        0.0,
+        -0.008419,
+        -0.067969
+      ],
+      "axis_watch": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "exploded_offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "assembled_local_pos_watch": [
+        0.0,
+        0.067969,
+        -0.008419
+      ],
+      "assembled_local_pos_three": [
+        0.0,
+        -0.008419,
+        -0.067969
+      ],
+      "bbox_min_watch": [
+        -0.0094,
+        0.054263,
+        -0.029507
+      ],
+      "bbox_max_watch": [
+        0.0094,
+        0.072231,
+        0.015423
+      ],
+      "bbox_min_three": [
+        -0.0094,
+        -0.029507,
+        -0.072231
+      ],
+      "bbox_max_three": [
+        0.0094,
+        0.015423,
+        -0.054263
+      ],
+      "triangle_count": 6816,
+      "role": "Oysterlock safety clasp + Glidelock 10x2mm rack + blades"
+    }
+  },
+  "children": {
+    "seals_crystalGasket": {
+      "parent": "seals",
+      "layer": "front",
+      "pivot_watch": [
+        0.0,
+        -0.0049,
+        0.0
+      ],
+      "pivot_three": [
+        0.0,
+        0.0,
+        0.0049
+      ],
+      "axis_watch": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "axis_three": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exploded_offset_watch": [
+        0.0,
+        -0.0405,
+        0.0
+      ],
+      "exploded_offset_three": [
+        0.0,
+        0.0,
+        0.0405
+      ],
+      "exploded_local_delta_watch": [
+        -0.0275,
+        -0.0405,
+        0.0
+      ],
+      "exploded_local_delta_three": [
+        -0.0275,
+        0.0,
+        0.0405
+      ],
+      "bbox_min_watch": [
+        -0.015645,
+        -0.0056,
+        -0.015645
+      ],
+      "bbox_max_watch": [
+        0.015645,
+        -0.0049,
+        0.015645
+      ],
+      "bbox_min_three": [
+        -0.015645,
+        -0.015645,
+        0.0049
+      ],
+      "bbox_max_three": [
+        0.015645,
+        0.015645,
+        0.0056
+      ],
+      "role": "Sapphire crystal perimeter gasket (explodes along dial axis behind crystal, NOT +X with crown seals)"
+    }
+  },
+  "disclaimer": "Approximated Calibre 3235 internal geometry; original procedural textures with placeholder serials (00CONCPT, 00DEMO35, C0N). Non-official concept showcase."
+}

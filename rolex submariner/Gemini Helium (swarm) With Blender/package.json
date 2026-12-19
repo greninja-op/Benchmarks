@@ -1,0 +1,33 @@
+{
+  "name": "submariner-126613lb-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Independent interactive WebGL2 horological film concept for Submariner Date 126613LB (not affiliated with Rolex SA).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/bodoni-moda": "^5.2.6",
+    "@fontsource/inter": "^5.2.6",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "gsap": "3.15.1",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
+  }
+}

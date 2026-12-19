@@ -563,6 +563,61 @@
         "elapsedMs": 2077771,
         "notes": "Built end-to-end with Gemini Helium (XHigh) in Antigravity from Submariner_Animation_Production_Brief.pdf (all 18 pages ingested and visually inspected). Iterated across v001 -> v002 -> v003 -> final with Playwright WebGL2 captures (desktop 1920x1080, tablet 1024x768, mobile 1080x1920), 6 clean background-only plates, 10/10 passing Vitest checks, 0 console/page errors, and verified reverse-seek determinism. Provider token counts and billing are not exposed by the harness and are left unreported."
       }
+    },
+    {
+      "path": "rolex submariner/Gemini Helium (swarm) With Blender",
+      "key": "rolex-submariner",
+      "modelKey": "gemini-helium-swarm-blender",
+      "provider": "gemini",
+      "configuredModel": "Gemini Helium (swarm) With Blender",
+      "effort": "swarm",
+      "sourceRevision": "37eca28043113d83ac98c16e7f26ba24b81297df3615321ee66a26420f184693",
+      "screenshot": "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/hero.webp",
+      "preview": "https://benchmark.greninja.dev/rolex-submariner/gemini-helium-swarm-blender/",
+      "evidence": {
+        "hero": {
+          "path": "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/hero.webp",
+          "width": 1920,
+          "height": 1080,
+          "revision": "37eca28043113d83ac98c16e7f26ba24b81297df3615321ee66a26420f184693",
+          "preserved": false
+        },
+        "mobile": {
+          "path": "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/mobile.webp",
+          "width": 1080,
+          "height": 1920,
+          "revision": "37eca28043113d83ac98c16e7f26ba24b81297df3615321ee66a26420f184693",
+          "preserved": false
+        },
+        "captures": [
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/hero.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/date.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/crown.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/bezel.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/exploded.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/rear.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/lume.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/predive.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/impact.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/depth.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/finale.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/mobile.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/mobile-exploded.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/mobile-finale.webp",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/cycles-front.png",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/cycles-cyclops.png",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/cycles-front-explosion.png",
+          "rolex submariner/Gemini Helium (swarm) With Blender/screenshots/cycles-rear-explosion.png"
+        ],
+        "source": "rolex submariner/Gemini Helium (swarm) With Blender/README.md",
+        "runtime": "Blender 5.3 Cycles OptiX (275,986 tris / 32.53 MB GLB) + Three.js 0.187.0 / R3F 9.8.2 / React 19.3.1 / Vite 8.4.4 / GSAP 3.15.1 / WebGL2",
+        "date": "2026-12-19",
+        "reviewedAt": "2026-12-19",
+        "harness": "Antigravity (swarm)",
+        "effort": "swarm",
+        "browserVerified": true,
+        "notes": "Independent concept built with Gemini Helium (swarm) With Blender (Blender 5.3 Cycles OptiX CAD/lookdev -> validated 32.53 MB GLB with 28/28 required nodes and 275,986 unique triangles -> subpath-safe Three.js WebGL2 interactive product film). Zero refs/ photos bundled; Calibre 3235 internal geometry is explicitly approximated. Verified 60.01 FPS desktop (1920x1080) and 59.99 FPS mobile (1080x1920) with 0 console/page errors, 11/11 exact scroll reversibility (SSIM 1.000000), and 0 clipping. Provider token counts and billing are not exposed by the harness and are left unreported."
+      }
     }
   ]
 }
